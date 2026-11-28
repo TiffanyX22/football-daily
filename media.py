@@ -187,3 +187,60 @@ def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2
         return photos
     except Exception:
         return []
+
+# Official club/league and licensed Spanish league broadcaster accounts.
+LEAGUE_CHANNELS = {
+    'esp.1': [('realmadrid', 'UCWV3obpZVGgJ3j9FVhEjF2Q', 'Real Madrid 官方频道'),
+              ('LALIGA', 'UCTv-XvfzLX3i4IGWAm4sbmA', 'LALIGA 官方频道'),
+              ('ESPNFC', 'UC6c1z7bA__85CIWZ_jpCK-Q', 'ESPN FC（官方转播方）')],
+}
+
+
+@functools.lru_cache(maxsize=12)
+def channel_highlight_catalog(handle, fetch):
+    data = json_script(fetch('https://www.youtube.com/@' + handle + '/videos'), 'ytInitialData')
+    result = []
+    def walk(obj):
+        if isinstance(obj, dict):
+            item = obj.get('lockupViewModel')
+            if item:
+                title = item.get('metadata', {}).get('lockupMetadataViewModel', {}).get('title', {}).get('content', '')
+                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi', title, re.I):
+                    result.append({'id': item.get('contentId'), 'title': title})
+            item = obj.get('videoRenderer')
+            if item:
+                title = ''.join(r.get('text', '') for r in item.get('title', {}).get('runs', []))
+                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi', title, re.I):
+                    result.append({'id': item.get('videoId'), 'title': title})
+            for child in obj.values(): walk(child)
+        elif isinstance(obj, list):
+            for child in obj: walk(child)
+    walk(data)
+    return result
+
+
+def league_highlights(home, away, kickoff, fetch, slug):
+    names = [key(ALIASES.get(team, team)) for team in (home, away)]
+    for handle, channel_id, publisher in LEAGUE_CHANNELS.get(slug, []):
+        if handle == 'realmadrid' and 'Real Madrid' not in (home, away):
+            continue
+        try:
+            for video in channel_highlight_catalog(handle, fetch):
+                if not video['id'] or not all(name in key(video['title']) for name in names):
+                    continue
+                url = 'https://www.youtube.com/watch?v=' + video['id']
+                player = json_script(fetch(url), 'ytInitialPlayerResponse')
+                details = player.get('videoDetails', {})
+                meta = player.get('microformat', {}).get('playerMicroformatRenderer', {})
+                published = dt.datetime.fromisoformat(meta.get('publishDate', '').replace('Z', '+00:00'))
+                if details.get('channelId') != channel_id or player.get('playabilityStatus', {}).get('status') != 'OK':
+                    continue
+                if not (kickoff <= published <= kickoff + dt.timedelta(days=2)):
+                    continue
+                if not all(name in key(details.get('title', '')) for name in names):
+                    continue
+                return [{'url': url, 'title': details['title'], 'publisher': publisher,
+                         'channel_id': channel_id, 'published': published.isoformat()}]
+        except Exception:
+            continue
+    return []

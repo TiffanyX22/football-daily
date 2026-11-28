@@ -12,6 +12,7 @@ class MadridTests(unittest.TestCase):
         self.assertTrue(eligible(event, now, since, {}))
         self.assertFalse(eligible(event, now, since, {'42': {'status': 'sent'}}))
         self.assertFalse(eligible(event, now, since, {'42': {'status': 'reserved'}}))
+        self.assertTrue(eligible(event, now, since, {'42': {'status': 'waiting_materials'}}))
         self.assertFalse(eligible(event, now, now, {}))
         other = copy.deepcopy(event)
         other['competitions'][0]['competitors'][0]['team']['id'] = '999'

@@ -6,14 +6,14 @@ import subprocess
 
 STATE = Path('data/daily-delivery.json')
 FIRST_DAY = '2026-11-25'
-MAX_RETRIES = 8
+MAX_RETRIES = 192
 
 
 def missing_media(report):
     missing = {}
     for match in report['matches']:
         fields = []
-        if not match.get('photos'):
+        if not any(p.get('kind', '') not in ('video-cover', 'cover', 'logo') for p in match.get('photos', [])):
             fields.append('缺已核实配图')
         if not match.get('highlights'):
             fields.append('缺官方集锦')

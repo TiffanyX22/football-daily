@@ -135,7 +135,7 @@ jobs:
           REQUIRE_COMPLETE_MEDIA: ${{ inputs.require_complete_media }}
         run: |
           if [ -n "$SMTP_USERNAME" ] && [ -n "$SMTP_PASSWORD" ] && [ -n "$REPORT_EMAIL" ]; then
-            python -c "import os; from daily_delivery import waiting; waiting(os.environ['REPORT_DATE'], os.environ['REQUIRE_COMPLETE_MEDIA'] == 'true')"
+            python -c "import os; from daily_delivery import waiting; waiting(os.environ['REPORT_DATE'], True)"
           fi
       - name: Email PNG and ZIP attachments
         if: env.REPORT_DATE != '' && inputs.partial_day != true

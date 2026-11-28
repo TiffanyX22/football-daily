@@ -140,9 +140,13 @@ def main():
     from player_name_lookup import require_names
     require_names(report)
     from daily_delivery import load, save, phase, missing_media, waiting
-    strict = os.environ.get('REQUIRE_COMPLETE_MEDIA') == 'true'
+    strict = True  # User requires real photos and official highlights before every delivery.
     if not args.dry_run:
         state = load()
+        if missing_media(report):
+            waiting(report['day'], strict=True)
+            print('Email held: waiting for all real match photos and official highlights')
+            return
         if args.correction:
             previous = state.get(report['day'], {})
             if previous.get('status') not in ('pending', 'complete') or not previous.get('accepted'):

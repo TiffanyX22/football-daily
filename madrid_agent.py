@@ -19,7 +19,7 @@ GALLERY_LIMIT = 30  # verified photos of this exact match on the 图集 page
 
 def eligible(event, now, since, deliveries):
     competition = event.get('competitions', [{}])[0]
-    return (str(event.get('id')) not in deliveries
+    return (deliveries.get(str(event.get('id')), {}).get('status') not in ('sent', 'reserved', 'needs_review')
             and any(str(c.get('team', {}).get('id')) == '86' for c in competition.get('competitors', []))
             and competition.get('status', {}).get('type', {}).get('completed', False)
             and since <= instant(event['date']) <= now
@@ -100,9 +100,6 @@ def main():
         if match.get('gallery'):
             match['gallery_url'] = f"{base}/real-madrid/{match['id']}-gallery.html"
         metadata = draw_match(match, day, path, fetch, base)
-        if not metadata['image_embedded']:
-            print('Waiting for a verified match photo:', match['id'])
-            continue
         match['poster'] = {'filename': path.name, 'url': f'{base}/posters/{day}/{path.name}', **metadata}
         report = {'day': day, 'start': since.astimezone(LA).isoformat(), 'end': now.astimezone(LA).isoformat(),
                   'generated': now.astimezone(LA).isoformat(), 'matches': [match], 'errors': [], 'partial_day': False,
@@ -118,10 +115,16 @@ def main():
                     render_gallery(match, day, f"{base}/real-madrid/{match['id']}.html#{match['id']}"))
         from player_name_lookup import require_names, enrich_report, queue_missing
         enrich_report(report)
-        if queue_missing(report, 'madrid'):
+        missing_names = queue_missing(report, 'madrid')
+        from daily_delivery import missing_media
+        media_gaps = missing_media(report).get(str(match['id']), [])
+        if missing_names or media_gaps:
             if args.send:
+                state['deliveries'][str(match['id'])] = {'status': 'waiting_materials',
+                    'missing': (['中文名'] if missing_names else []) + media_gaps,
+                    'last_attempt': now.isoformat(), 'match': match['home'] + ' vs ' + match['away']}
                 checkpoint(state)
-            print('Waiting for automatic Chinese transliterations:', match['id'])
+            print('Email held for complete materials:', match['id'], (['中文名'] if missing_names else []) + media_gaps)
             continue
         require_names(report)
         messages = build_messages(report, out, os.environ.get('SMTP_USERNAME', 'test@example.invalid'),

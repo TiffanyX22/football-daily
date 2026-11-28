@@ -25,5 +25,5 @@ class WatchdogTests(unittest.TestCase):
         self.assertEqual(target(state, now), '')
         state['2026-11-25']['last_attempt'] = '2026-11-25T23:00:00+00:00'
         self.assertEqual(target(state, now), '2026-11-25')
-        state['2026-11-25']['attempts'] = 8
+        state['2026-11-25']['attempts'] = 192
         self.assertEqual(target(state, now), '')

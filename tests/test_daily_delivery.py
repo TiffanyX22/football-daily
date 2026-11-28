@@ -70,7 +70,7 @@ class DailyDeliveryTests(unittest.TestCase):
     def test_queue_excludes_delivered_and_exhausted(self):
         state = {'2026-11-24': {'status': 'pending'},
                  '2026-11-25': {'status': 'complete'},
-                 '2026-11-26': {'status': 'pending', 'attempts': 8},
+                 '2026-11-26': {'status': 'pending', 'attempts': 192},
                  '2026-11-27': {'status': 'pending', 'last_attempt': '2026-11-28'},
                  '2026-11-28': {'status': 'waiting'}}
         self.assertEqual(delivery.next_pending(state), '2026-11-28')
@@ -163,7 +163,7 @@ class DailyDeliveryTests(unittest.TestCase):
             self.assertEqual(len(list(msg.iter_attachments())), 10)
 
     def test_smtp_reservation_and_ambiguous_failure(self):
-        report = fixture()
+        report = fixture(False)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             (root/'reports').mkdir()
@@ -191,6 +191,20 @@ class DailyDeliveryTests(unittest.TestCase):
                 self.assertEqual(state[report['day']]['status'], 'needs_review')
                 mail_report.main()
                 self.assertEqual(smtp.send_message.call_count, 1)
+
+    def test_missing_media_is_held_even_when_environment_requests_non_strict(self):
+        report = fixture()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root/'reports').mkdir()
+            (root/'reports'/'2026-11-25.json').write_text(json.dumps(report))
+            with patch.dict(os.environ, {'REQUIRE_COMPLETE_MEDIA':'false'}), patch('sys.argv',
+                 ['mail_report.py','--date','2026-11-25','--out',temp]), \
+                 patch('daily_delivery.load', return_value={}), patch('daily_delivery.waiting') as waiting, \
+                 patch('mail_report.smtplib.SMTP_SSL') as smtp:
+                mail_report.main()
+                smtp.assert_not_called()
+                waiting.assert_called_once_with('2026-11-25', strict=True)
 
 
 if __name__ == '__main__':

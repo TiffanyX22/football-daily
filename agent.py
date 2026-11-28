@@ -284,7 +284,7 @@ def standings(summary, competitors):
 
 
 def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None):
-    from media import uefa_photos, broadcast_highlights, first_side
+    from media import uefa_photos, broadcast_highlights, first_side, league_highlights
     pictures = photos(summary, event['id'], photo_limit)
     if focus:
         # Recap photos: drop any whose caption is about the opponent.
@@ -295,6 +295,8 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
     reviewed_images, reviewed_videos = curated_assets(event['id'], home, away)
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
     clips = reviewed_videos or official_highlights(home, away, instant(event['date']).astimezone(LA).date(), rules, slug)
+    if not clips:
+        clips = league_highlights(home, away, instant(event['date']), fetch, slug)
     if not clips:
         clips = broadcast_highlights(home, away, instant(event['date']), fetch)
     if not clips:
