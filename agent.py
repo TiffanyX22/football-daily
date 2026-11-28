@@ -303,7 +303,7 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
         clips = [v for v in reviewed.get('verified_highlights', [])
                  if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
-                 and v.get('channel_id') == 'UCET00YnetHT7tOpu12v8jxg']
+                 and v.get('channel_id') in {'UCET00YnetHT7tOpu12v8jxg', 'UCWV3obpZVGgJ3j9FVhEjF2Q', 'UCTv-XvfzLX3i4IGWAm4sbmA', 'UC6c1z7bA__85CIWZ_jpCK-Q'}]
     return pictures, clips
 
 
