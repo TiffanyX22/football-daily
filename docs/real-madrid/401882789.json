@@ -1,0 +1,126 @@
+{
+  "day": "2026-11-28",
+  "start": "2026-11-24T00:00:00-08:00",
+  "end": "2026-11-28T14:18:12.017381-08:00",
+  "generated": "2026-11-28T14:18:12.017381-08:00",
+  "matches": [
+    {
+      "id": "401882789",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Real Madrid",
+      "away": "Alavés",
+      "score": "1–2",
+      "kickoff": "2026-11-28T12:00:00-08:00",
+      "finished": "2026-11-28T13:54:21-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid",
+      "timeline": [
+        {
+          "minute": "22'",
+          "type": "Goal",
+          "players": "Toni Martínez",
+          "player": {
+            "id": "181757",
+            "name": "Toni Martínez",
+            "name_zh": "托尼·马丁内斯",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Real Madrid 0, Alaves 1. Toni Martínez (Alaves) left footed shot from the centre of the box to the bottom left corner following a fast break."
+        },
+        {
+          "minute": "61'",
+          "type": "Goal",
+          "players": "Ángel Pérez",
+          "player": {
+            "id": "374621",
+            "name": "Ángel Pérez",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "198832",
+            "name": "Mariano Díaz",
+            "name_zh": "马里亚诺·迪亚斯",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Real Madrid 0, Alaves 2. Ángel Pérez (Alaves) right footed shot from very close range to the bottom left corner. Assisted by Mariano Díaz."
+        },
+        {
+          "minute": "69'",
+          "type": "Goal",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "scoring": true,
+          "text": "Goal! Real Madrid 1, Alaves 2. Kylian Mbappé (Real Madrid) left footed shot from the centre of the box to the high centre of the goal. Assisted by Jude Bellingham following a corner."
+        },
+        {
+          "minute": "88'",
+          "type": "Red Card",
+          "players": "Jude Bellingham",
+          "player": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Jude Bellingham (Real Madrid)."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1128/r1752670_1296x729_16-9.jpg",
+          "caption": "Jude Bellingham looks frustrated.",
+          "credit": "(Photo by Denis Doyle/Getty Images)",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882789"
+        }
+      ],
+      "team_logos": {
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "Alavés": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Real Madrid：33分，第3名，已赛14场，距本组榜首3分。",
+        "Alavés：19分，第8名，已赛14场，距本组榜首17分。"
+      ],
+      "impact": "Real Madrid本场获得0分，Alavés获得3分。",
+      "gallery": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1128/r1752670_1296x729_16-9.jpg",
+          "caption": "Jude Bellingham looks frustrated.",
+          "credit": "(Photo by Denis Doyle/Getty Images)",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882789"
+        }
+      ],
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882789-gallery.html",
+      "poster": {
+        "filename": "madrid-401882789-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/madrid-401882789-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      }
+    }
+  ],
+  "errors": [],
+  "partial_day": false,
+  "coverage": "皇马男足赛后独立图文",
+  "email_subject": "皇马赛后特辑 · Real Madrid 1–2 Alavés · 2026-11-28"
+}
