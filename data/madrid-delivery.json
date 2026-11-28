@@ -8,12 +8,9 @@
       "resent_at": "2026-11-25T09:32:35.432270+00:00"
     },
     "401882789": {
-      "status": "waiting_materials",
-      "missing": [
-        "缺官方集锦"
-      ],
-      "last_attempt": "2026-11-28T22:21:29.021011+00:00",
-      "match": "Real Madrid vs Alavés"
+      "status": "reserved",
+      "reserved_at": "2026-11-28T22:23:40.498640+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
