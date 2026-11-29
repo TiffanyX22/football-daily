@@ -3,7 +3,7 @@
   "start": "2026-11-27T16:00:00-08:00",
   "end": "2026-11-28T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-29T08:58:21.114546-08:00",
+  "generated": "2026-11-29T09:11:05.942123-08:00",
   "matches": [
     {
       "id": "401882796",
@@ -2450,17 +2450,6 @@
     }
   ],
   "errors": [
-    "独立赛果源有记录但主清单未匹配：Leeds 3–0 Coventry（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Ipswich 2–2 Aston Villa（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Inter 4–0 Genoa（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Paderborn 8–1 Schalke（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Hamburg 0–0 B Munich（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Cologne 5–0 Elversberg（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Mainz 2–1 Union Berlin（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Stuttgart 2–2 E Frankfurt（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Malaga 3–4 Ath Bilbao（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Le Havre 1–3 Strasbourg（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：PSG 2–0 Lorient（可能漏报或队名别名缺失）",
     "英超：缺少中文队名：AFC Bournemouth, Hull City, Coventry City",
     "西甲：缺少中文队名：Racing Santander, Deportivo, Málaga",
     "法甲：缺少中文队名：Le Mans, AJ Auxerre, Troyes",
@@ -2802,19 +2791,7 @@
   "audit": {
     "url": "https://www.soccerbase.com/matches/results.sd?date=2026-11-28",
     "expected": 20,
-    "findings": [
-      "独立赛果源有记录但主清单未匹配：Leeds 3–0 Coventry（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Ipswich 2–2 Aston Villa（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Inter 4–0 Genoa（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Paderborn 8–1 Schalke（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Hamburg 0–0 B Munich（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Cologne 5–0 Elversberg（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Mainz 2–1 Union Berlin（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Stuttgart 2–2 E Frankfurt（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Malaga 3–4 Ath Bilbao（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Le Havre 1–3 Strasbourg（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：PSG 2–0 Lorient（可能漏报或队名别名缺失）"
-    ],
+    "findings": [],
     "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
   },
   "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
