@@ -206,6 +206,14 @@ class DailyDeliveryTests(unittest.TestCase):
                 smtp.assert_not_called()
                 waiting.assert_called_once_with('2026-11-25', strict=True)
 
+    def test_material_backoff_applies_to_every_retry_entry(self):
+        now = dt.datetime(2026,11,29,17,tzinfo=dt.timezone.utc)
+        self.assertFalse(delivery.retry_due({'status':'waiting','attempts':81,'last_attempt':'2026-11-29T16:50:00+00:00'},now))
+        self.assertTrue(delivery.retry_due({'status':'waiting','attempts':81,'last_attempt':'2026-11-29T15:50:00+00:00'},now))
+        self.assertFalse(delivery.retry_due({'status':'pending','attempts':1,'last_attempt':'2026-11-29T16:50:00+00:00'},now))
+        self.assertTrue(delivery.retry_due({'status':'pending','attempts':1,'last_attempt':'2026-11-29T16:40:00+00:00'},now))
+        self.assertFalse(delivery.retry_due({'status':'complete','attempts':1},now))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -60,10 +60,24 @@ def phase(report, state, strict=False):
     return 'initial'
 
 
+def retry_due(entry, now=None):
+    if entry.get('status') not in ('waiting', 'pending') or entry.get('attempts', 0) >= MAX_RETRIES:
+        return False
+    last = entry.get('last_attempt')
+    if not last:
+        return True
+    now = now or dt.datetime.now(dt.timezone.utc)
+    interval = 900 if entry.get('attempts', 0) < 3 else 3600
+    previous = dt.datetime.fromisoformat(last)
+    if previous.tzinfo is None:
+        previous = previous.replace(tzinfo=dt.timezone.utc)
+    return (now - previous).total_seconds() >= interval
+
+
 def next_pending(state):
     candidates = [(entry.get('last_attempt', ''), day) for day, entry in state.items()
                   if day >= FIRST_DAY and entry.get('status') in ('pending', 'waiting')
-                  and entry.get('attempts', 0) < MAX_RETRIES]
+                  and retry_due(entry)]
     return min(candidates)[1] if candidates else ''
 
 

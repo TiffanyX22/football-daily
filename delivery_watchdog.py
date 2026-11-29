@@ -6,7 +6,7 @@ from pathlib import Path
 import urllib.request
 from zoneinfo import ZoneInfo
 
-from daily_delivery import FIRST_DAY, MAX_RETRIES
+from daily_delivery import FIRST_DAY, MAX_RETRIES, retry_due
 
 LA = ZoneInfo('America/Los_Angeles')
 ACTIVE = {'queued', 'in_progress', 'pending', 'waiting', 'requested'}
@@ -19,14 +19,13 @@ def target(state, now):
     day = due
     while day >= dt.date.fromisoformat(FIRST_DAY):
         entry = state.get(str(day), {})
-        if not entry or entry.get('status') == 'waiting':
+        if not entry or (entry.get('status') == 'waiting' and retry_due(entry, now)):
             return str(day)
         day -= dt.timedelta(days=1)
     for day, entry in sorted(state.items()):
         if day > str(due) or entry.get('status') != 'pending' or entry.get('attempts', 0) >= MAX_RETRIES:
             continue
-        last = entry.get('last_attempt')
-        if not last or (now - dt.datetime.fromisoformat(last)).total_seconds() >= 3600:
+        if retry_due(entry, now):
             return day
     return ''
 

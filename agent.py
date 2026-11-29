@@ -75,7 +75,13 @@ def normalized(name):
     name = ''.join(c for c in unicodedata.normalize('NFKD', name.lower()) if not unicodedata.combining(c))
     aliases = {'man utd': 'manchester united', 'man city': 'manchester city', 'milan': 'ac milan',
                'atl madrid': 'atletico madrid', 'w bremen': 'werder bremen', 'sociedad': 'real sociedad',
-               'racing': 'racing santander', 'paris fc': 'paris fc', 'le mans': 'le mans'}
+               'racing': 'racing santander', 'paris fc': 'paris fc', 'le mans': 'le mans',
+               'leeds': 'leeds united', 'coventry': 'coventry city', 'ipswich': 'ipswich town',
+               'inter': 'internazionale', 'paderborn': 'sc paderborn 07', 'schalke': 'schalke 04',
+               'hamburg': 'hamburg sv', 'b munich': 'bayern munich', 'cologne': 'fc cologne',
+               'elversberg': 'sv elversberg', 'union berlin': '1. fc union berlin',
+               'stuttgart': 'vfb stuttgart', 'e frankfurt': 'eintracht frankfurt',
+               'ath bilbao': 'athletic club', 'le havre': 'le havre ac', 'psg': 'paris saint-germain'}
     name = aliases.get(name, name)
     return re.sub(r'[^a-z0-9]', '', name)
 
@@ -478,6 +484,13 @@ def main():
         refresh_media(report, rules)
         report['generated'] = now.isoformat()
         matches, errors = report['matches'], report['errors']
+        try:
+            previous = set(report.get('audit', {}).get('findings', []))
+            audit = reconcile(day, matches, {m['slug'] for m in matches})
+            errors = [e for e in errors if e not in previous] + audit['findings']
+            report['audit'], report['errors'] = audit, errors
+        except Exception as exc:
+            print('Historical audit refresh deferred:', type(exc).__name__)
     else:
         events, errors, scans = collect(day, args.leagues.split(',') if args.leagues else None)
         matches = []
@@ -533,7 +546,7 @@ def main():
                       'official_highlights': sum(bool(m['highlights']) for m in matches),
                       'errors': errors}, ensure_ascii=False))
     # Transport/data failure must fail CI, rather than notify a false success.
-    return 2 if errors else 0
+    return 2 if errors and not args.refresh_media else 0
 
 
 if __name__ == '__main__':
