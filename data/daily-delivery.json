@@ -27,8 +27,8 @@
   },
   "2026-11-28": {
     "status": "waiting",
-    "attempts": 16,
+    "attempts": 17,
     "strict": true,
-    "last_attempt": "2026-11-29T03:03:01.168993+00:00"
+    "last_attempt": "2026-11-29T03:13:03.660832+00:00"
   }
 }
