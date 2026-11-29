@@ -9,6 +9,8 @@ HEIGHT = 1312
 
 def draw_covers(report, folder, fetch, prefix):
     matches = report['matches']
+    if len(matches) > 9:
+        return draw_compact_cover(report, folder, fetch, prefix)
     chunks = [matches[i:i + 9] for i in range(0, len(matches), 9)] or [[]]
     assets = []
     for page, batch in enumerate(chunks, 1):
@@ -65,3 +67,52 @@ def draw_covers(report, folder, fetch, prefix):
         image.save(path, 'PNG', optimize=True)
         assets.append({'filename': path.name, 'url': prefix + '/' + path.name, 'matches': len(batch), 'team_crests_embedded': loaded})
     return assets
+
+
+def draw_compact_cover(report, folder, fetch, prefix):
+    """One daily cover, using two columns when the full slate exceeds nine games."""
+    matches = report['matches']
+    columns = 2 if len(matches) <= 32 else 3
+    rows = math.ceil(len(matches) / columns)
+    row_h = min(92, 944 // rows)
+    image = Image.new('RGB', (WIDTH, HEIGHT), '#101b18')
+    draw = ImageDraw.Draw(image)
+    draw.text((52, 42), '今日男足赛果', font=font(64), fill='white')
+    draw.text((56, 134), 'DAILY FOOTBALL / FULL-TIME RESULTS', font=font(23), fill='#b0c1b4')
+    draw.text((56, 181), report['day'] + ' · 洛杉矶 / Los Angeles', font=font(27), fill='white')
+    loaded = 0
+    cell_w = 976 // columns
+    for index, match in enumerate(matches):
+        column, row = divmod(index, rows)
+        x, y = 52 + column * cell_w, 266 + row * row_h
+        w = cell_w - 16
+        draw.rounded_rectangle((x, y, x+w, y+row_h-6), radius=6, fill='#16251e')
+        def text(value, x0, top, size, width, color, align='left'):
+            while font(size).getlength(value) > width and size > 9:
+                size -= 1
+            if align == 'right':
+                x0 += width-font(size).getlength(value)
+            draw.text((x0, top), value, font=font(size), fill=color)
+        for side in ('home', 'away'):
+            home = side == 'home'
+            name = match[side]
+            label_x = x+7 if home else x+w*0.67
+            label_w = w*0.30
+            crest_x = int(x+w*(0.33 if home else 0.59))
+            try:
+                data,_ = fetch(match['team_logos'][name], binary=True)
+                crest = ImageOps.contain(Image.open(io.BytesIO(data)).convert('RGBA'),(30,30))
+                image.paste(crest,(crest_x,y+16),crest)
+                loaded += 1
+            except Exception:
+                pass
+            text(TEAM_NAMES.get(name,name),label_x,y+10,21,label_w,'white','right' if home else 'left')
+            text(name,label_x,y+40,13,label_w,'#b0c1b4','right' if home else 'left')
+        score=match['score'].replace('–','-')
+        text(score,x+w*0.445,y+13,27,w*0.145,'#d5f48f')
+        text(match['league'],x+w*0.40,y+52,13,w*0.24,'#b0c1b4')
+    draw.text((56,1242),f"{len(matches)}场 / matches · LA {report['end'][11:16]} · 单张全览 / All results",font=font(22),fill='#b0c1b4')
+    path=folder/f"cover-{report['day']}-social-1.png"
+    path.parent.mkdir(parents=True,exist_ok=True)
+    image.save(path,'PNG',optimize=True)
+    return [{'filename':path.name,'url':prefix+'/'+path.name,'matches':len(matches),'team_crests_embedded':loaded}]

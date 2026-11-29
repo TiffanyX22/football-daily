@@ -101,7 +101,7 @@ def build_messages(report, folder, sender, recipient):
             markup += '<p>本批首张预览：</p><img style="width:100%;max-width:540px;height:auto" src="cid:' + cid + '">'
         if report.get('errors'):
             markup += '<h3>本期资料缺项</h3><p>' + html.escape('\n'.join(report['errors'])).replace('\n', '<br>') + '</p>'
-        markup += '<p>图片含来源说明；部分配图为已标明的官方视频封面。完整文件请保存附件。</p></body></html>'
+        markup += '<p>配图为本场已核实现场照，版权归原作者。官方集锦见上方链接；完整图片请保存附件。</p></body></html>'
         msg.add_alternative(markup, subtype='html')
         if batch:
             with Image.open(batch[0]) as image:

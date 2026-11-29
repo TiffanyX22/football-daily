@@ -50,6 +50,17 @@ def curated_assets(event_id, home, away):
     path = Path(__file__).with_name('reviewed-media.json')
     item = json.loads(path.read_text()).get(str(event_id), {}) if path.exists() else {}
     images, videos = [], []
+    # Exact-event editorial photographs reviewed against their official match page.
+    # Never treat a highlight thumbnail as a match photograph.
+    for photo in item.get('verified_photos', []):
+        try:
+            if photo.get('kind') != 'match_photo' or not photo.get('source', '').startswith('https://'):
+                continue
+            _, mime = fetch(photo['url'], binary=True)
+            if mime.startswith('image/'):
+                images.append(photo)
+        except Exception:
+            continue
     for page in item.get('pages', []):
         try:
             body = fetch(page['url'])
@@ -67,6 +78,8 @@ def curated_assets(event_id, home, away):
                 videos.append({'url': page['url'], 'title': page['caption'], 'publisher': page['publisher']})
         except Exception:
             continue
+    from media import official_video_pages
+    videos.extend(official_video_pages(item.get('official_video_pages', []), fetch))
     return images, videos
 
 
@@ -131,7 +144,10 @@ def fetch(url, binary=False):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'FootballDigest/1.0 (personal noncommercial digest)'})
             with urllib.request.urlopen(req, timeout=20) as r:
-                data = r.read(4_000_000)
+                limit = 12_000_000 if binary else 4_000_000
+                data = r.read(limit + 1)
+                if len(data) > limit:
+                    raise ValueError('Source exceeds download size limit')
                 if binary:
                     return data, r.headers.get('Content-Type', '')
                 return data.decode('utf-8', errors='replace')
@@ -300,16 +316,20 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         pictures += uefa_photos(home, away, instant(event['date']), finished, fetch, reviewed.get('uefa_url'), photo_limit, focus)
     reviewed_images, reviewed_videos = curated_assets(event['id'], home, away)
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
-    clips = reviewed_videos or official_highlights(home, away, instant(event['date']).astimezone(LA).date(), rules, slug)
+    clips = reviewed_videos
+    if not clips:
+        reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
+        from media import LEAGUE_CHANNELS
+        channels = {'UCET00YnetHT7tOpu12v8jxg'} | {channel_id for values in LEAGUE_CHANNELS.values() for _, channel_id, _ in values}
+        clips = [v for v in reviewed.get('verified_highlights', [])
+                 if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
+                 and v.get('channel_id') in channels]
     if not clips:
         clips = league_highlights(home, away, instant(event['date']), fetch, slug)
     if not clips:
+        clips = official_highlights(home, away, instant(event['date']).astimezone(LA).date(), rules, slug)
+    if not clips and slug == 'uefa.champions':
         clips = broadcast_highlights(home, away, instant(event['date']), fetch)
-    if not clips:
-        reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
-        clips = [v for v in reviewed.get('verified_highlights', [])
-                 if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
-                 and v.get('channel_id') in {'UCET00YnetHT7tOpu12v8jxg', 'UCWV3obpZVGgJ3j9FVhEjF2Q', 'UCTv-XvfzLX3i4IGWAm4sbmA', 'UC6c1z7bA__85CIWZ_jpCK-Q'}]
     return pictures, clips
 
 

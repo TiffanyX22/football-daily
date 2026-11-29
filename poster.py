@@ -21,8 +21,8 @@ TEAM_NAMES = json.loads(Path(__file__).with_name('team-names.json').read_text())
 def font(size):
     candidates = [os.environ.get('POSTER_FONT', ''),
                   '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc',
-                  '/System/Library/Fonts/Hiragino Sans GB.ttc',
-                  '/System/Library/Fonts/Supplemental/Arial Unicode.ttf']
+                  '/System/Library/Fonts/Supplemental/Arial Unicode.ttf',
+                  '/System/Library/Fonts/Hiragino Sans GB.ttc']
     path = next((p for p in candidates if p and Path(p).exists()), None)
     if not path:
         raise RuntimeError('Chinese font required. Install fonts-noto-cjk or set POSTER_FONT.')
@@ -180,15 +180,17 @@ def paginate(path, breaks, title, target=None):
 
 
 def export(report, out, fetch, refresh_ids=None):
+    from functools import lru_cache
+    # Reuse a crest/photo within this export only; never cache live score queries.
+    fetch = lru_cache(maxsize=256)(fetch)
     repository = os.environ.get('GITHUB_REPOSITORY', 'TiffanyX22/football-daily')
     owner, repo = repository.split('/', 1)
     base = os.environ.get('PUBLIC_BASE_URL', f'https://{owner.lower()}.github.io/{repo}').rstrip('/')
     prefix = base + '/posters/' + report['day']
     folder = out / 'posters' / report['day']
     from cover import draw_covers
-    if refresh_ids is None:
-        report['covers'] = draw_covers(report, folder, fetch, prefix)
-        report['cover'] = report['covers'][0]
+    report['covers'] = draw_covers(report, folder, fetch, prefix)
+    report['cover'] = report['covers'][0]
     generated = [folder / a['filename'] for a in report['covers']]
     for match in report['matches']:
         if refresh_ids is not None and str(match['id']) not in refresh_ids:
@@ -204,7 +206,10 @@ def export(report, out, fetch, refresh_ids=None):
     if refresh_ids is None:
         generated.extend(export_tables(report, out, fetch, prefix, folder))
     else:
-        generated.extend(folder / chart['filename'] for chart in report.get('standings_charts', []))
+        # Redraw names/crests using the saved table rows, preserving the historical points.
+        report['errors'] = [error for error in report['errors'] if '：缺少中文队名：' not in error]
+        generated.extend(export_tables(report, out, fetch, prefix, folder,
+                                       snapshots=report.get('standings_charts', [])))
     if generated:
         bundle = folder / ('football-' + report['day'] + '-social.zip')
         with zipfile.ZipFile(bundle, 'w', zipfile.ZIP_DEFLATED) as archive:

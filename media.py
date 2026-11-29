@@ -5,6 +5,7 @@ import html
 import json
 import re
 import unicodedata
+from urllib.parse import urlencode
 
 
 def key(value):
@@ -190,27 +191,35 @@ def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2
 
 # Official club/league and licensed Spanish league broadcaster accounts.
 LEAGUE_CHANNELS = {
+    'ger.1': [('bundesliga', 'UC6UL29enLNe4mqwTfAyeNuw', 'Bundesliga 官方频道')],
+    'ita.1': [('seriea', 'UCBJeMCIeLQos7wacox4hmLQ', 'Serie A 官方频道')],
+    'fra.1': [('beINSPORTSUSA', 'UC0YatYmg5JRYzXJPxIdRd8g', 'beIN SPORTS USA（官方转播方）'), ('Ligue1', 'UCQsH5XtIc9hONE1BQjucM0g', 'Ligue 1 官方频道')],
+    'eng.1': [('NBCSports', 'UCqZQlzSHbVJrwrn5XvzrzcA', 'NBC Sports（官方转播方）'),
+              ('BrentfordFC', 'UCAalMUm3LIf504ItA3rqfug', 'Brentford 官方频道'),
+              ('LeedsUnited', 'UCyQcJHDN4uYfPa1DHzKVSnw', 'Leeds United 官方频道'),
+              ('avfcofficial', 'UCICNP0mvtr0prFwGUQIABfQ', 'Aston Villa 官方频道')],
     'esp.1': [('realmadrid', 'UCWV3obpZVGgJ3j9FVhEjF2Q', 'Real Madrid 官方频道'),
               ('LALIGA', 'UCTv-XvfzLX3i4IGWAm4sbmA', 'LALIGA 官方频道'),
               ('ESPNFC', 'UC6c1z7bA__85CIWZ_jpCK-Q', 'ESPN FC（官方转播方）')],
 }
 
 
-@functools.lru_cache(maxsize=12)
-def channel_highlight_catalog(handle, fetch):
-    data = json_script(fetch('https://www.youtube.com/@' + handle + '/videos'), 'ytInitialData')
+@functools.lru_cache(maxsize=128)
+def channel_highlight_catalog(handle, fetch, query=None):
+    suffix = '/search?' + urlencode({'query': query}) if query else '/videos'
+    data = json_script(fetch('https://www.youtube.com/@' + handle + suffix), 'ytInitialData')
     result = []
     def walk(obj):
         if isinstance(obj, dict):
             item = obj.get('lockupViewModel')
             if item:
                 title = item.get('metadata', {}).get('lockupMetadataViewModel', {}).get('title', {}).get('content', '')
-                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi', title, re.I):
+                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi|özet|Week \d+ - Ligue 1', title, re.I):
                     result.append({'id': item.get('contentId'), 'title': title})
             item = obj.get('videoRenderer')
             if item:
                 title = ''.join(r.get('text', '') for r in item.get('title', {}).get('runs', []))
-                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi', title, re.I):
+                if re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi|özet|Week \d+ - Ligue 1', title, re.I):
                     result.append({'id': item.get('videoId'), 'title': title})
             for child in obj.values(): walk(child)
         elif isinstance(obj, list):
@@ -220,12 +229,21 @@ def channel_highlight_catalog(handle, fetch):
 
 
 def league_highlights(home, away, kickoff, fetch, slug):
-    names = [key(ALIASES.get(team, team)) for team in (home, away)]
+    aliases = dict(ALIASES, **{'Internazionale': 'Inter', 'SC Paderborn 07': 'Paderborn',
+        'Hamburg SV': 'Hamburger SV', 'Bayern Munich': 'FC Bayern', 'FC Cologne': 'Köln',
+        '1. FC Union Berlin': 'Union Berlin', 'Paris Saint-Germain': 'Paris Saint-Germain',
+        'Le Havre AC': 'Le Havre', 'Troyes': 'Troyes'})
+    names = [key(aliases.get(team, team)) for team in (home, away)]
     for handle, channel_id, publisher in LEAGUE_CHANNELS.get(slug, []):
         if handle == 'realmadrid' and 'Real Madrid' not in (home, away):
             continue
         try:
-            for video in channel_highlight_catalog(handle, fetch):
+            candidates = channel_highlight_catalog(handle, fetch)
+            if not any(all(name in key(video['title']) for name in names) for video in candidates):
+                candidates = channel_highlight_catalog(handle, fetch, home + ' ' + away)
+            for video in candidates:
+                if re.search(r'women|u-?19|youth|féminin|frauen', video['title'], re.I):
+                    continue
                 if not video['id'] or not all(name in key(video['title']) for name in names):
                     continue
                 url = 'https://www.youtube.com/watch?v=' + video['id']
@@ -244,3 +262,32 @@ def league_highlights(home, away, kickoff, fetch, slug):
         except Exception:
             continue
     return []
+
+
+def official_video_pages(pages, fetch):
+    """Accept reviewed official video pages only while their VideoObject remains valid.
+
+    A news article, a thumbnail, or a bare player link cannot satisfy this gate.
+    """
+    from urllib.parse import urlsplit
+    clips = []
+    for page in pages:
+        if urlsplit(page['url']).hostname != 'sport.sky.it':
+            continue
+        try:
+            body = fetch(page['url'])
+            for script in re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', body, re.S):
+                data = json.loads(script)
+                entries = data if isinstance(data, list) else [data]
+                for entry in entries:
+                    if entry.get('@type') != 'VideoObject' or entry.get('name') != page['title']:
+                        continue
+                    if urlsplit(entry.get('embedUrl', '')).hostname != 'player.sky.it':
+                        continue
+                    published = dt.datetime.fromisoformat(entry['uploadDate'])
+                    if published.strftime('/%Y/%m/%d/') not in page['url']:
+                        continue
+                    clips.append(dict(page, published=published.isoformat(), embed_url=entry['embedUrl']))
+        except Exception:
+            continue
+    return clips

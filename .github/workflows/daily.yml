@@ -27,7 +27,7 @@ on:
         default: false
         type: boolean
       require_complete_media:
-        description: 'Manual only: hold initial email until media complete (scheduled runs send clearly marked gaps)'
+        description: 'Compatibility input; every delivery requires complete real photos and official highlights'
         required: false
         default: false
         type: boolean

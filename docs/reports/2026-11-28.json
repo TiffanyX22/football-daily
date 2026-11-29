@@ -3,7 +3,7 @@
   "start": "2026-11-27T16:00:00-08:00",
   "end": "2026-11-28T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-29T09:11:05.942123-08:00",
+  "generated": "2026-11-29T09:22:39.771442-08:00",
   "matches": [
     {
       "id": "401882796",
@@ -38,12 +38,28 @@
           "text": "Goal! Real Betis 0, Rayo Vallecano 1. Jorge de Frutos (Rayo Vallecano) right footed shot from the centre of the box to the bottom left corner. Assisted by Isi Palazón."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://statics-maker.llt-services.com/ray/images/2026/11/28/large/920261c4-1204-4c9d-a286-a763a722d39c-47.jpg",
+          "source": "https://www.rayovallecano.es/noticias/real-betis-0-rayo-vallecano-1",
+          "caption": "Real Betis 0 - Rayo Vallecano 1",
+          "credit": "Rayo Vallecano",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Real Betis": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
         "Rayo Vallecano": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=4U1IOIvERUE",
+          "title": "REAL BETIS 0 - 1 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-28T07:12:34-08:00"
+        }
+      ],
       "standings": [
         "Real Betis：27分，第4名，已赛14场，距本组榜首9分。",
         "Rayo Vallecano：15分，第13名，已赛13场，距本组榜首21分。"
@@ -60,14 +76,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401882796-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401875081",
@@ -138,12 +150,28 @@
           "text": "Goal! Frosinone 3, Parma 0. Tomás Bobcek (Frosinone) left footed shot from a difficult angle on the left to the centre of the goal. Assisted by Alessio Zerbin with a through ball."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.frosinonecalcio.com/wp-content/uploads/2026/11/bobcek-frosinone-parma.jpeg",
+          "source": "https://www.frosinonecalcio.com/frosinone-parma-3-0/",
+          "caption": "FROSINONE - PARMA, 3-0 - Frosinone Calcio",
+          "credit": "Frosinone Calcio",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Frosinone": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
         "Parma": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=s-9TFGqpHS8",
+          "title": "Bobcek Fires Three in First Start! | FROSINONE-PARMA | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-28T08:57:38-08:00"
+        }
+      ],
       "standings": [
         "Frosinone：23分，第6名，已赛13场，距本组榜首12分。",
         "Parma：8分，第18名，已赛13场，距本组榜首27分。"
@@ -160,14 +188,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401875081-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884719",
@@ -358,12 +382,28 @@
           "text": "Goal! Paderborn 8, Schalke 04 1. Felix Götze (Paderborn) right footed shot from the centre of the box to the top left corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/imago1086470795h_1.jpg?crop=0px%2C0px%2C4974px%2C3314px",
+          "caption": "Marino makes it three! — Just seconds after Džeko had a great chance at one end, Paderborn go up the other and add a third. Curda gets free down the right and whips in a low cross that Marino fires home from close range. Schalke are sinking without a trace.",
+          "credit": "IMAGO/Ulrich Hufnagel",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/sc-paderborn-07-vs-fc-schalke-04/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "SC Paderborn 07": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
         "Schalke 04": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=GcSX5WUGQQU",
+          "title": "8 GOALS! Paderborn Go Crazy! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-28T09:34:15-08:00"
+        }
+      ],
       "standings": [
         "SC Paderborn 07：13分，第10名，已赛11场，距本组榜首11分。",
         "Schalke 04：7分，第16名，已赛11场，距本组榜首17分。"
@@ -380,14 +420,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401884719-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884721",
@@ -494,12 +530,28 @@
           "text": "Goal! FC Cologne 5, Elversberg 0. Saïd El Mala (FC Cologne) right footed shot from the centre of the box to the bottom right corner. Assisted by Joël Schmied following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/imago1086474898h.jpg?crop=0px,0px,4000px,2667px",
+          "caption": "Full-time: Cologne 5-0 Elvesberg — René Wagner's side build on a superb first half performance with a further two goals in the second 45 to round off a five-star performance, keeping a second league clean sheet of the campaign in the process. Marius Bülter was the hat-trick hero, whilst Saïd El Mala netted a double to hand Elversberg their heaviest-ever defeat in their short Bundesliga history.",
+          "credit": "IMAGO/Steffie Wunderl",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fc-koeln-vs-sv-elversberg/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "FC Cologne": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
         "SV Elversberg": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://sport.sky.it/calcio/bundesliga/video/2026/11/28/colonia-elversberg-gol-highlights-1143731",
+          "title": "Colonia-Elversberg 5-0: gol e highlights",
+          "publisher": "Sky Sport（官方转播方，可能有地区限制）",
+          "published": "2026-11-28T19:19:06+01:00",
+          "embed_url": "https://player.sky.it/player/external.html?id=1143731"
+        }
+      ],
       "standings": [
         "FC Cologne：13分，第9名，已赛11场，距本组榜首11分。",
         "SV Elversberg：13分，第12名，已赛11场，距本组榜首11分。"
@@ -516,14 +568,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401884721-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884722",
@@ -558,13 +606,28 @@
           "caption": "Joshua Kimmich (2nd from left, Bayern Munich) leaves the field after being sent off. Photo: Marcus Brandt/dpa - IMPORTANT NOTICE: In accordance with the regulations of the Bundesliga and the DFB (German Football Association), it is prohibited to use or a",
           "credit": "(Photo by Marcus Brandt/picture alliance via Getty Images)",
           "source": "https://www.espn.com/soccer/report/_/gameId/401884722"
+        },
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/imago1086473499h.jpg?crop=0px,0px,4500px,3000px",
+          "caption": "Full-time: Hamburg 0-0 Bayern Munich — HSV extend their unbeaten run at home to four games after holding the reigning champions to a goalless stalemate at the Volksparkstadion. Bayern dominated proceedings but had to play the second half with ten men after Joshua Kimmich's dismissal on the stroke of half time. Both goalkeepers had little to do as Hamburg and Bayern shared the spoils.",
+          "credit": "IMAGO/Eibner-Pressefoto/Marcel von Fehrn",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/hamburger-sv-vs-fc-bayern-muenchen/liveticker/",
+          "kind": "match_photo"
         }
       ],
       "team_logos": {
         "Hamburg SV": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
         "Bayern Munich": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=Lsggpr_RNCU",
+          "title": "Massive Draw At Home! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 2026/27",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-28T08:52:01-08:00"
+        }
+      ],
       "standings": [
         "Hamburg SV：13分，第13名，已赛11场，距本组榜首11分。",
         "Bayern Munich：23分，第2名，已赛11场，距本组榜首1分。"
@@ -584,9 +647,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884723",
@@ -663,12 +724,28 @@
           "text": "Goal! Mainz 2, Union Berlin 1. Anthony Caci (Mainz) right footed shot from the centre of the box to the centre of the goal. Assisted by Nadiem Amiri."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/imago1086476465h.jpg?crop=0px,0px,4257px,2838px",
+          "caption": "Full-time: Mainz 2-1 Union Berlin — Mainz come from behind to claim all three points against Union Berlin in added time. The visitors took a deserved first-half lead through Haberer and had opportunities to extend their advantage, with Zentner making some important saves to keep the hosts in contention. Despite struggling to break down a stubborn Union defence for much of the afternoon, Mainz found a way to turn the game on its head thanks to Amiri's brace of assists for Tietz and Caci. The 05ers are now six points clear of the drop zone in the Bundesliga table. ",
+          "credit": "IMAGO/Tobias Wentzell",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/1-fsv-mainz-05-vs-1-fc-union-berlin/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Mainz": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
         "1. FC Union Berlin": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://sport.sky.it/calcio/bundesliga/video/2026/11/28/mainz-union-berlino-gol-highlights-1143733",
+          "title": "Mainz-Union Berlino 2-1: gol e highlights",
+          "publisher": "Sky Sport（官方转播方，可能有地区限制）",
+          "published": "2026-11-28T19:19:47+01:00",
+          "embed_url": "https://player.sky.it/player/external.html?id=1143733"
+        }
+      ],
       "standings": [
         "Mainz：13分，第11名，已赛11场，距本组榜首11分。",
         "1. FC Union Berlin：7分，第17名，已赛11场，距本组榜首17分。"
@@ -685,14 +762,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401884723-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879226",
@@ -802,7 +875,15 @@
         "Manchester United": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
         "Brentford": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=ZUNIU9wILqw",
+          "title": "Manchester United v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-28T09:36:06-08:00"
+        }
+      ],
       "standings": [
         "Manchester United：8分，第19名，已赛12场，距本组榜首20分。",
         "Brentford：20分，第5名，已赛12场，距本组榜首8分。"
@@ -822,9 +903,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879227",
@@ -913,7 +992,15 @@
         "Leeds United": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
         "Coventry City": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=E88ApRcOOF0",
+          "title": "Leeds United v. Coventry City | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-28T09:31:13-08:00"
+        }
+      ],
       "standings": [
         "Leeds United：20分，第6名，已赛12场，距本组榜首8分。",
         "Coventry City：12分，第16名，已赛12场，距本组榜首16分。"
@@ -933,9 +1020,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882790",
@@ -1070,7 +1155,15 @@
           "text": "Goal! Malaga 3, Athletic Club 4. Adrián Niño (Malaga) right footed shot from the centre of the box to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://statics-maker.llt-services.com/mga/images/2026/11/28/large/b0882fb3-e10c-459f-a658-c0887b78a4ec-822.jpeg",
+          "source": "https://www.malagacf.com/en/news/el-athletic-club-vence-en-la-rosaleda-3-4",
+          "caption": "Athletic Club beat Málaga 3-4 at La Rosaleda",
+          "credit": "Málaga CF",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Málaga": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
         "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
@@ -1100,13 +1193,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401882790-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876394",
@@ -1254,12 +1344,28 @@
           "text": "Goal! Angers 2, Lens 5. Abdallah Sima (Lens) header from the centre of the box to the top right corner. Assisted by Florian Sotoca with a cross."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.rclens.fr/media/2026/11/sco_rcl_jpg.jpeg",
+          "source": "https://www.rclens.fr/fr/compte-rendu-angers-sco-rclens-ligue1-20261128",
+          "caption": "Angers SCO - RC Lens (2-5)",
+          "credit": "RC Lens",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Angers": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
         "Lens": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=oiGBWaKswvo",
+          "title": "Angers vs Lens | HIGHLIGHTS | Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-28T11:23:28-08:00"
+        }
+      ],
       "standings": [
         "Angers：8分，第17名，已赛12场，距本组榜首21分。",
         "Lens：17分，第8名，已赛12场，距本组榜首12分。"
@@ -1276,14 +1382,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401876394-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401874826",
@@ -1360,12 +1462,28 @@
           "text": "Goal! Torino 1, Lazio 2. Ché Adams (Torino) header from the right side of the six yard box to the bottom left corner. Assisted by Gvidas Gineitis with a cross following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/bvipf9klcgr1j7wa20yd",
+          "source": "https://www.legaseriea.it/serie-a/news/torino-lazio-2026-2027-1-2-cronaca-risultato-gol",
+          "caption": "Torino-Lazio 1-2, biancocelesti inarrestabili | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Torino": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
         "Lazio": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=2QVacqZb27k",
+          "title": "Lazio Score Two in Two Minutes! | TORINO-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-28T11:44:54-08:00"
+        }
+      ],
       "standings": [
         "Torino：14分，第13名，已赛13场，距本组榜首21分。",
         "Lazio：35分，第1名，已赛13场，距本组榜首0分。"
@@ -1382,14 +1500,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401874826-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401878752",
@@ -1493,7 +1607,15 @@
         "Ipswich Town": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
         "Aston Villa": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=5FDP6fPpjSA",
+          "title": "Ipswich Town v. Aston Villa | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-28T12:02:37-08:00"
+        }
+      ],
       "standings": [
         "Ipswich Town：12分，第15名，已赛12场，距本组榜首16分。",
         "Aston Villa：15分，第11名，已赛12场，距本组榜首13分。"
@@ -1513,9 +1635,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882793",
@@ -1619,7 +1739,15 @@
         "Elche": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
         "Atlético Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=UPe82zLmDYQ",
+          "title": "A FLYING START! 🚀 Elche vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+          "publisher": "ESPN FC（官方转播方）",
+          "channel_id": "UC6c1z7bA__85CIWZ_jpCK-Q",
+          "published": "2026-11-28T11:39:56-08:00"
+        }
+      ],
       "standings": [
         "Elche：11分，第19名，已赛14场，距本组榜首25分。",
         "Atlético Madrid：34分，第2名，已赛14场，距本组榜首2分。"
@@ -1639,9 +1767,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884726",
@@ -1739,12 +1865,28 @@
           "text": "Goal! Stuttgart 2, Eintracht Frankfurt 2. Younes Ebnoutalib (Eintracht Frankfurt) right footed shot from the centre of the box to the bottom right corner. Assisted by Jonathan Burkardt."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/GettyImages-2307268359.jpg?crop=0px%2C0px%2C3984px%2C2659px",
+          "caption": "Stuttgart lead! — Jaquez breaks Frankfurt's lines with a superb pass into the feet of Demirović, who flicks the ball around the corner for Prömel. Charging down on goal, he places the ball past Atubolu with an excellent composed finish. ",
+          "credit": "Alexander Hassenstein",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/vfb-stuttgart-vs-eintracht-frankfurt/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "VfB Stuttgart": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
         "Eintracht Frankfurt": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=QOGRLUDveF4",
+          "title": "Two Quick Responses! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-28T11:51:59-08:00"
+        }
+      ],
       "standings": [
         "VfB Stuttgart：14分，第8名，已赛11场，距本组榜首10分。",
         "Eintracht Frankfurt：16分，第7名，已赛11场，距本组榜首8分。"
@@ -1761,14 +1903,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401884726-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876387",
@@ -1834,7 +1972,15 @@
         "Paris Saint-Germain": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
         "Lorient": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=-U72bGdXzrw",
+          "title": "Paris Saint-Germain vs Lorient | HIGHLIGHTS Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-28T14:43:14-08:00"
+        }
+      ],
       "standings": [
         "Paris Saint-Germain：29分，第1名，已赛12场，距本组榜首0分。",
         "Lorient：16分，第11名，已赛12场，距本组榜首13分。"
@@ -1854,9 +2000,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876388",
@@ -1969,12 +2113,28 @@
           "text": "Goal! Nice 4, Troyes 1. Elye Wahi (Nice) header from very close range to the bottom right corner. Assisted by Niels Nkounkou with a cross."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.ogcnice-assets.com/images/articles/unes/2026/11/wahi-estac.jpg",
+          "source": "https://www.ogcnice.com/en/resume/131191/le-gym-and-wahi-enjoy-themselves.html",
+          "caption": "Le Gym and Wahi enjoy themselves",
+          "credit": "OGC Nice",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Nice": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
         "Troyes": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=_U1cu3QgO5w",
+          "title": "Nice vs Troyes | HIGHLIGHTS | 11/28/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-28T17:01:12-08:00"
+        }
+      ],
       "standings": [
         "Nice：20分，第6名，已赛12场，距本组榜首9分。",
         "Troyes：11分，第16名，已赛12场，距本组榜首18分。"
@@ -1991,14 +2151,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401876388-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876390",
@@ -2061,12 +2217,28 @@
           "text": "Goal! Le Mans 2, Lille 1. Antoine Rabillard (Le Mans) right footed shot from the right side of the box to the high centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.losc.fr/sites/default/files/inline-images/DSC01520.jpg",
+          "source": "https://www.losc.fr/actualites/2026-11-28/le-mans-losc-le-compte-rendu",
+          "caption": "Le Mans-LOSC (2-1) : match report photograph",
+          "credit": "LOSC",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Le Mans": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
         "Lille": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=EF2OlhtOXko",
+          "title": "Le Mans vs Lille | HIGHLIGHTS | Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-28T15:29:15-08:00"
+        }
+      ],
       "standings": [
         "Le Mans：14分，第13名，已赛12场，距本组榜首15分。",
         "Lille：21分，第4名，已赛12场，距本组榜首8分。"
@@ -2083,14 +2255,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401876390-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876391",
@@ -2191,12 +2359,28 @@
           "text": "Goal! Le Havre 1, Strasbourg 3. Sota Nakamura (Le Havre) left footed shot from the left side of the box to the bottom left corner. Assisted by Ayumu Seko."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://hac.football/storage/5581/conversions/Mizuta-1-thumbnail.jpg",
+          "source": "https://hac.football/fr/posts/hac-rc-strasbourg-1-3-le-hac-n-a-pas-encore-la-cl%C3%A9",
+          "caption": "HAC - RC Strasbourg : 1-3",
+          "credit": "Havre Athletic Club",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Le Havre AC": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
         "Strasbourg": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=RNjJQUEaP4E",
+          "title": "Le Havre vs Strasbourg | HIGHLIGHTS | Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-28T14:02:39-08:00"
+        }
+      ],
       "standings": [
         "Le Havre AC：2分，第18名，已赛12场，距本组榜首27分。",
         "Strasbourg：13分，第14名，已赛12场，距本组榜首16分。"
@@ -2213,14 +2397,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401876391-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401874977",
@@ -2297,12 +2477,28 @@
           "text": "Goal! Inter Milan 4, Genoa 0. Marcus Thuram (Inter Milan) left footed shot from very close range to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/chvpy2mmln6ri512h3kp",
+          "source": "https://www.legaseriea.it/serie-a/news/inter-genoa-2026-2027-4-0-cronaca-risultato-gol",
+          "caption": "Inter-Genoa 4-0, gara chiusa già nel primo tempo | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Internazionale": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
         "Genoa": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=3ixBm9foRas",
+          "title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-28T14:36:55-08:00"
+        }
+      ],
       "standings": [
         "Internazionale：32分，第2名，已赛13场，距本组榜首3分。",
         "Genoa：16分，第11名，已赛13场，距本组榜首19分。"
@@ -2319,14 +2515,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/401874977-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882789",
@@ -2449,13 +2641,7 @@
       "media_missing": []
     }
   ],
-  "errors": [
-    "英超：缺少中文队名：AFC Bournemouth, Hull City, Coventry City",
-    "西甲：缺少中文队名：Racing Santander, Deportivo, Málaga",
-    "法甲：缺少中文队名：Le Mans, AJ Auxerre, Troyes",
-    "德甲：缺少中文队名：SC Paderborn 07, SV Elversberg, Schalke 04",
-    "意甲：缺少中文队名：Frosinone"
-  ],
+  "errors": [],
   "scans": [
     {
       "league": "afc.asian.cup",
@@ -2799,27 +2985,15 @@
     {
       "filename": "cover-2026-11-28-social-1.png",
       "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/cover-2026-11-28-social-1.png",
-      "matches": 9,
-      "team_crests_embedded": 18
-    },
-    {
-      "filename": "cover-2026-11-28-social-2.png",
-      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/cover-2026-11-28-social-2.png",
-      "matches": 9,
-      "team_crests_embedded": 18
-    },
-    {
-      "filename": "cover-2026-11-28-social-3.png",
-      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/cover-2026-11-28-social-3.png",
-      "matches": 2,
-      "team_crests_embedded": 4
+      "matches": 20,
+      "team_crests_embedded": 40
     }
   ],
   "cover": {
     "filename": "cover-2026-11-28-social-1.png",
     "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/cover-2026-11-28-social-1.png",
-    "matches": 9,
-    "team_crests_embedded": 18
+    "matches": 20,
+    "team_crests_embedded": 40
   },
   "standings_charts": [
     {
@@ -2945,7 +3119,7 @@
         },
         {
           "team": "AFC Bournemouth",
-          "team_zh": "",
+          "team_zh": "伯恩茅斯",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
           "gamesPlayed": "11",
           "losses": "3",
@@ -3040,7 +3214,7 @@
         },
         {
           "team": "Hull City",
-          "team_zh": "",
+          "team_zh": "赫尔城",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
           "gamesPlayed": "11",
           "losses": "3",
@@ -3116,7 +3290,7 @@
         },
         {
           "team": "Coventry City",
-          "team_zh": "",
+          "team_zh": "考文垂",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
           "gamesPlayed": "12",
           "losses": "8",
@@ -3210,7 +3384,7 @@
           "overall": "2-1-8"
         }
       ],
-      "bilingual_complete": false,
+      "bilingual_complete": true,
       "logos_complete": true
     },
     {
@@ -3317,7 +3491,7 @@
         },
         {
           "team": "Racing Santander",
-          "team_zh": "",
+          "team_zh": "桑坦德竞技",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
           "gamesPlayed": "14",
           "losses": "6",
@@ -3431,7 +3605,7 @@
         },
         {
           "team": "Deportivo",
-          "team_zh": "",
+          "team_zh": "拉科鲁尼亚",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
           "gamesPlayed": "13",
           "losses": "4",
@@ -3583,7 +3757,7 @@
         },
         {
           "team": "Málaga",
-          "team_zh": "",
+          "team_zh": "马拉加",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "gamesPlayed": "14",
           "losses": "9",
@@ -3601,7 +3775,7 @@
           "overall": "0-5-9"
         }
       ],
-      "bilingual_complete": false,
+      "bilingual_complete": true,
       "logos_complete": true
     },
     {
@@ -3841,7 +4015,7 @@
         },
         {
           "team": "Le Mans",
-          "team_zh": "",
+          "team_zh": "勒芒",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
           "gamesPlayed": "12",
           "losses": "4",
@@ -3879,7 +4053,7 @@
         },
         {
           "team": "AJ Auxerre",
-          "team_zh": "",
+          "team_zh": "欧塞尔",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
           "gamesPlayed": "11",
           "losses": "6",
@@ -3898,7 +4072,7 @@
         },
         {
           "team": "Troyes",
-          "team_zh": "",
+          "team_zh": "特鲁瓦",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
           "gamesPlayed": "12",
           "losses": "7",
@@ -3954,7 +4128,7 @@
           "overall": "0-2-10"
         }
       ],
-      "bilingual_complete": false,
+      "bilingual_complete": true,
       "logos_complete": true
     },
     {
@@ -4137,7 +4311,7 @@
         },
         {
           "team": "SC Paderborn 07",
-          "team_zh": "",
+          "team_zh": "帕德博恩",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
           "gamesPlayed": "11",
           "losses": "4",
@@ -4175,7 +4349,7 @@
         },
         {
           "team": "SV Elversberg",
-          "team_zh": "",
+          "team_zh": "埃尔弗斯贝格",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
           "gamesPlayed": "11",
           "losses": "6",
@@ -4251,7 +4425,7 @@
         },
         {
           "team": "Schalke 04",
-          "team_zh": "",
+          "team_zh": "沙尔克04",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
           "gamesPlayed": "11",
           "losses": "6",
@@ -4307,7 +4481,7 @@
           "overall": "1-2-8"
         }
       ],
-      "bilingual_complete": false,
+      "bilingual_complete": true,
       "logos_complete": true
     },
     {
@@ -4414,7 +4588,7 @@
         },
         {
           "team": "Frosinone",
-          "team_zh": "",
+          "team_zh": "弗罗西诺内",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
           "gamesPlayed": "13",
           "losses": "4",
@@ -4698,10 +4872,10 @@
           "overall": "1-3-8"
         }
       ],
-      "bilingual_complete": false,
+      "bilingual_complete": true,
       "logos_complete": true
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-11-28/football-2026-11-28-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }

@@ -31,12 +31,17 @@ def tables(payload):
     return result
 
 
-def export_tables(report, out, fetch, prefix, folder):
+def export_tables(report, out, fetch, prefix, folder, snapshots=None):
     assets = []
     for slug, league in sorted({(m['slug'], m['league']) for m in report['matches']}):
         source = f'https://site.web.api.espn.com/apis/v2/sports/soccer/{slug}/standings'
         try:
-            groups = tables(json.loads(fetch(source)))
+            if snapshots is None:
+                groups = tables(json.loads(fetch(source)))
+            else:
+                names = json.loads(Path(__file__).with_name('team-names.json').read_text())
+                groups = [{'name': chart['group'], 'rows': [dict(row, team_zh=names.get(row['team'], ''))
+                           for row in chart['rows']]} for chart in snapshots if chart['league'] == league]
         except Exception:
             report['errors'].append(f'{league}：积分表抓取失败，未生成积分图')
             continue
@@ -48,7 +53,8 @@ def export_tables(report, out, fetch, prefix, folder):
             draw.text((48, 35), league + ' · 积分榜 / TABLE', fill=ACCENT, font=font(39))
             draw.text((48, 102), report['day'] + ' · ' + group['name'], fill=FG, font=font(24))
             updated = dt.datetime.now(ZoneInfo('America/Los_Angeles')).strftime('%m-%d %H:%M')
-            draw.text((48, 152), '更新 / Updated ' + updated + ' LA · 浅绿为本期参赛球队', fill=MUTED, font=font(21))
+            label = '更新 / Updated ' + updated + ' LA' if snapshots is None else '原期积分快照 / Saved table snapshot'
+            draw.text((48, 152), label + ' · 浅绿为本期参赛球队', fill=MUTED, font=font(21))
             missing_names = [r['team'] for r in rows if not r['team_zh']]
             missing_logos = []
             if missing_names:
@@ -85,7 +91,7 @@ def export_tables(report, out, fetch, prefix, folder):
             if missing_logos:
                 report['errors'].append(league+'：队标加载失败：'+', '.join(missing_logos))
             draw.text((48,1240),'场 / GP · 净 / GD · 分 / PTS · 各队场次可能不同',font=font(20),fill=MUTED)
-            draw.text((48,1275),'来源：ESPN · 抓取时快照 / Current snapshot',font=font(18),fill=MUTED)
+            draw.text((48,1275),'来源：ESPN · 本期保存快照 / Saved snapshot',font=font(18),fill=MUTED)
             path=folder/f'standings-{slug}-{group_index}-zh-en-crests-social.png'
             image.save(path,'PNG',optimize=True)
             assets.append({'url':prefix+'/'+path.name,'filename':path.name,'league':league,

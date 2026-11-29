@@ -51,3 +51,22 @@ class PosterTests(unittest.TestCase):
             with Image.open(path) as image:
                 self.assertEqual(image.size, (1080, 1312))
             self.assertEqual(result['height'], 1312)
+
+
+class FullDayCoverTests(unittest.TestCase):
+    def test_twenty_matches_stay_on_one_bilingual_cover(self):
+        from cover import draw_covers
+        from unittest.mock import patch
+        import io
+        logo=io.BytesIO()
+        Image.new('RGB',(32,32),'green').save(logo,'PNG')
+        def fetch(url,binary=False):return logo.getvalue(),'image/png'
+        match={'home':'Arsenal','away':'Lens','league':'欧冠','score':'1–0',
+               'team_logos':{'Arsenal':'https://example.com/a.png','Lens':'https://example.com/b.png'}}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)
+            result=draw_covers({'matches':[match]*20,'day':'2026-11-28','end':'2026-11-28T16:00:00-08:00'},folder,fetch,'https://example.com')
+            self.assertEqual(len(result),1)
+            self.assertEqual(result[0]['matches'],20)
+            self.assertEqual(result[0]['team_crests_embedded'],40)
+            with Image.open(folder/result[0]['filename']) as image:self.assertEqual(image.size,(1080,1312))
