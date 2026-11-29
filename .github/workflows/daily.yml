@@ -9,6 +9,10 @@ on:
       timezone: America/Los_Angeles
   workflow_dispatch:
     inputs:
+      force_retry:
+        description: 'Manual recovery only: bypass material retry cooldown once'
+        type: boolean
+        default: false
       correction:
         description: 'Explicit corrected edition of a previously delivered report'
         type: boolean
@@ -59,6 +63,7 @@ jobs:
           REQUESTED_DATE: ${{ inputs.report_date }}
           PREVIEW: ${{ inputs.partial_day }}
           CORRECTION: ${{ inputs.correction }}
+          FORCE_RETRY: ${{ inputs.force_retry }}
         run: |
           python - <<'PY'
           import datetime as dt, os
@@ -73,7 +78,7 @@ jobs:
           else:
               retry = os.environ.get('PREVIEW') != 'true' and state.get(str(day), {}).get('status') in ('pending', 'waiting')
           entry = state.get(str(day), {})
-          if day and entry.get('status') in ('waiting', 'pending') and os.environ.get('CORRECTION') != 'true' and not retry_due(entry, now):
+          if day and entry.get('status') in ('waiting', 'pending') and os.environ.get('CORRECTION') != 'true' and os.environ.get('FORCE_RETRY') != 'true' and not retry_due(entry, now):
               print('Material retry is cooling down; no work or duplicate notification.')
               day, retry = '', False
           from pathlib import Path
