@@ -72,17 +72,20 @@ jobs:
               day, retry = next_scheduled_report(state, day)
           else:
               retry = os.environ.get('PREVIEW') != 'true' and state.get(str(day), {}).get('status') in ('pending', 'waiting')
-          if retry and day and os.environ.get('CORRECTION') != 'true' and not retry_due(state.get(str(day), {}), now):
+          entry = state.get(str(day), {})
+          if day and entry.get('status') in ('waiting', 'pending') and os.environ.get('CORRECTION') != 'true' and not retry_due(entry, now):
               print('Material retry is cooling down; no work or duplicate notification.')
               day, retry = '', False
+          from pathlib import Path
+          retry = bool(retry and day and Path(f'docs/reports/{day}.json').exists())
           with open(os.environ['GITHUB_ENV'], 'a') as f:
               f.write(f'REPORT_DATE={day}\nBUILD_STARTED={now.isoformat()}\nMEDIA_RETRY={str(retry).lower()}\n')
-          if retry and day:
+          if day and os.environ.get('PREVIEW') != 'true':
               import subprocess
               subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
               subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
-              from daily_delivery import retry_attempt
-              retry_attempt(day)
+              from daily_delivery import begin_attempt
+              begin_attempt(day, now)
           PY
       - name: Install image export tools and Chinese font
         if: env.REPORT_DATE != ''

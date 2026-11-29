@@ -214,6 +214,15 @@ class DailyDeliveryTests(unittest.TestCase):
         self.assertTrue(delivery.retry_due({'status':'pending','attempts':1,'last_attempt':'2026-11-29T16:40:00+00:00'},now))
         self.assertFalse(delivery.retry_due({'status':'complete','attempts':1},now))
 
+    def test_first_attempt_is_recorded_before_work_and_retries_missing_reports_safely(self):
+        state = {}
+        now = dt.datetime(2026,11,29,17,tzinfo=dt.timezone.utc)
+        with patch('daily_delivery.load', return_value=state), patch('daily_delivery.save'):
+            delivery.begin_attempt(dt.date(2026,11,29), now)
+        self.assertEqual(state['2026-11-29']['status'], 'waiting')
+        self.assertEqual(state['2026-11-29']['attempts'], 1)
+        self.assertFalse(delivery.retry_due(state['2026-11-29'], now))
+
 
 if __name__ == '__main__':
     unittest.main()

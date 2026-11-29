@@ -94,6 +94,18 @@ def next_scheduled_report(state, latest_due, reports=Path('docs/reports')):
     return pending, bool(pending)
 
 
+def begin_attempt(day, now=None):
+    """Record attempts before install/generation, including the first edition."""
+    day = str(day)
+    state = load()
+    entry = state.setdefault(day, {'status': 'waiting', 'strict': True, 'attempts': 0})
+    if entry.get('status') in ('reserved', 'needs_review', 'complete'):
+        return
+    entry['attempts'] = entry.get('attempts', 0) + 1
+    entry['last_attempt'] = (now or dt.datetime.now(dt.timezone.utc)).isoformat()
+    save(state)
+
+
 def retry_attempt(day):
     day = str(day)
     state = load()
