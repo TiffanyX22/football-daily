@@ -3,7 +3,7 @@
   "start": "2026-11-27T16:00:00-08:00",
   "end": "2026-11-28T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-28T21:23:17.644373-08:00",
+  "generated": "2026-11-28T21:33:15.273516-08:00",
   "matches": [
     {
       "id": "401882796",
@@ -1075,7 +1075,15 @@
         "Málaga": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
         "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=6lDY1Jrldt8",
+          "title": "MÁLAGA CF 3 - 4 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-28T09:25:57-08:00"
+        }
+      ],
       "standings": [
         "Málaga：5分，第20名，已赛14场，距本组榜首31分。",
         "Athletic Club：19分，第7名，已赛13场，距本组榜首17分。"
@@ -1097,7 +1105,6 @@
       },
       "media_missing": [
         "缺已核实配图",
-        "缺官方集锦",
         "海报未嵌入图片"
       ]
     },
