@@ -17,12 +17,12 @@
     "accepted": 1
   },
   "2026-11-27": {
-    "status": "pending",
+    "status": "reserved",
     "attempts": 22,
     "strict": false,
-    "phase": "correction",
+    "phase": "supplement",
     "total": 1,
-    "accepted": 1,
+    "accepted": 0,
     "last_attempt": "2026-11-29T20:39:38.157989-08:00"
   },
   "2026-11-28": {
