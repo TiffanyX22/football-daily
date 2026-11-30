@@ -37,7 +37,7 @@
   "2026-11-29": {
     "status": "waiting",
     "strict": true,
-    "attempts": 1,
-    "last_attempt": "2026-11-29T16:03:02.385437-08:00"
+    "attempts": 2,
+    "last_attempt": "2026-11-29T16:18:05.161492-08:00"
   }
 }
