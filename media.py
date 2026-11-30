@@ -25,64 +25,6 @@ def json_script(body, variable):
 
 
 @functools.lru_cache(maxsize=2)
-def cbs_catalog(fetch):
-    body = fetch('https://www.youtube.com/@cbssportsgolazo/videos')
-    data = json_script(body, 'ytInitialData')
-    videos = []
-
-    def walk(obj):
-        if isinstance(obj, dict):
-            if 'lockupViewModel' in obj:
-                v = obj['lockupViewModel']
-                title = v.get('metadata', {}).get('lockupMetadataViewModel', {}).get('title', {}).get('content', '')
-                if 'Highlights' in title:
-                    videos.append({'id': v.get('contentId'), 'title': title})
-            if 'videoRenderer' in obj:
-                v = obj['videoRenderer']
-                title = ''.join(r.get('text', '') for r in v.get('title', {}).get('runs', []))
-                if 'Highlights' in title:
-                    videos.append({'id': v.get('videoId'), 'title': title})
-            for value in obj.values():
-                walk(value)
-        elif isinstance(obj, list):
-            for value in obj:
-                walk(value)
-    walk(data)
-    return videos
-
-
-def broadcast_highlights(home, away, kickoff, fetch):
-    # These are licensed broadcaster highlights, not a UEFA-issued video.
-    # Verify exact channel ID and publication date using the public watch page.
-    aliases = dict(ALIASES, **{'Borussia Dortmund': 'Borussia Dortmund',
-                             'Slovan Bratislava': 'Slovan Bratislava', 'RB Leipzig': 'RB Leipzig'})
-    names = [key(aliases.get(n, n)) for n in (home, away)]
-    try:
-        candidates = cbs_catalog(fetch)
-        for item in candidates:
-            if not all(n in key(item['title']) for n in names):
-                continue
-            url = 'https://www.youtube.com/watch?v=' + item['id']
-            player = json_script(fetch(url), 'ytInitialPlayerResponse')
-            details = player.get('videoDetails', {})
-            meta = player.get('microformat', {}).get('playerMicroformatRenderer', {})
-            if details.get('channelId') != 'UCET00YnetHT7tOpu12v8jxg':
-                continue
-            published = dt.datetime.fromisoformat(meta.get('publishDate', '').replace('Z', '+00:00'))
-            if not (kickoff <= published <= kickoff + dt.timedelta(days=2)):
-                continue
-            if player.get('playabilityStatus', {}).get('status') != 'OK':
-                continue
-            if not all(n in key(details.get('title', '')) for n in names):
-                continue
-            return [{'url': url, 'title': details['title'], 'publisher': 'CBS Sports Golazo（官方转播方，美国可看）',
-                     'channel_id': details['channelId'], 'published': published.isoformat()}]
-    except Exception:
-        pass
-    return []
-
-
-@functools.lru_cache(maxsize=2)
 def uefa_match_urls(fetch):
     body = fetch('https://www.uefa.com/uefachampionsleague/')
     return list(dict.fromkeys('https://www.uefa.com' + path for path in
@@ -191,6 +133,7 @@ def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2
 
 # Official club/league and licensed Spanish league broadcaster accounts.
 LEAGUE_CHANNELS = {
+    'uefa.champions': [('cbssportsgolazo', 'UCET00YnetHT7tOpu12v8jxg', 'CBS Sports Golazo（官方转播方）')],
     'ger.1': [('bundesliga', 'UC6UL29enLNe4mqwTfAyeNuw', 'Bundesliga 官方频道')],
     'ita.1': [('seriea', 'UCBJeMCIeLQos7wacox4hmLQ', 'Serie A 官方频道')],
     'fra.1': [('beINSPORTSUSA', 'UC0YatYmg5JRYzXJPxIdRd8g', 'beIN SPORTS USA（官方转播方）'), ('Ligue1', 'UCQsH5XtIc9hONE1BQjucM0g', 'Ligue 1 官方频道')],
@@ -228,39 +171,61 @@ def channel_highlight_catalog(handle, fetch, query=None):
     return result
 
 
+VIDEO_NAMES = {
+    'Internazionale': ['Inter', 'Inter Milan'], 'SC Paderborn 07': ['Paderborn'],
+    'Hamburg SV': ['Hamburger SV'], 'Bayern Munich': ['Bayern', 'FC Bayern'],
+    'FC Cologne': ['Köln'], '1. FC Union Berlin': ['Union Berlin'],
+    'Le Havre AC': ['Le Havre'], 'Borussia Mönchengladbach': ["M'gladbach", 'Gladbach'],
+    'Paris Saint-Germain': ['PSG'], 'AS Roma': ['Roma'], 'Manchester United': ['Man United', 'Man Utd'],
+    'Manchester City': ['Man City'], 'Sporting CP': ['Sporting Lisbon', 'Sporting CP'],
+    'Slavia Prague': ['Slavia Praha'], 'Shakhtar Donetsk': ['Shakhtar'],
+    'AFC Bournemouth': ['Bournemouth'], 'Brighton & Hove Albion': ['Brighton'],
+    'Tottenham Hotspur': ['Tottenham'], 'Newcastle United': ['Newcastle'],
+    'Racing Santander': ['Racing Club', 'Racing de Santander'], 'Celta Vigo': ['Celta'],
+    'VfB Stuttgart': ['Stuttgart'], 'Viking FK': ['Viking'], 'Sabah FK': ['Sabah'],
+}
+
+
 def league_highlights(home, away, kickoff, fetch, slug):
-    aliases = dict(ALIASES, **{'Internazionale': 'Inter', 'SC Paderborn 07': 'Paderborn',
-        'Hamburg SV': 'Hamburger SV', 'Bayern Munich': 'FC Bayern', 'FC Cologne': 'Köln',
-        '1. FC Union Berlin': 'Union Berlin', 'Paris Saint-Germain': 'Paris Saint-Germain',
-        'Le Havre AC': 'Le Havre', 'Troyes': 'Troyes'})
-    names = [key(aliases.get(team, team)) for team in (home, away)]
+    terms = [{key_spaced(name) for name in [team, ALIASES.get(team, team), *VIDEO_NAMES.get(team, [])]}
+             for team in (home, away)]
+
+    def matches_title(title):
+        if re.search(r"women|u[- ]?(?:17|19|21|23)\b|youth|féminin|frauen|classic|throwback", title, re.I):
+            return False
+        words = ' ' + key_spaced(title) + ' '
+        return all(any(f' {name} ' in words for name in names) for names in terms)
+
     for handle, channel_id, publisher in LEAGUE_CHANNELS.get(slug, []):
         if handle == 'realmadrid' and 'Real Madrid' not in (home, away):
             continue
-        try:
-            candidates = channel_highlight_catalog(handle, fetch)
-            if not any(all(name in key(video['title']) for name in names) for video in candidates):
-                candidates = channel_highlight_catalog(handle, fetch, home + ' ' + away)
+        seen = set()
+        # A stale or unplayable front-page candidate must not suppress the match search.
+        for query in (None, home + ' ' + away):
+            try:
+                candidates = channel_highlight_catalog(handle, fetch, query)
+            except Exception as exc:
+                print(f'Highlight catalog {handle}: {type(exc).__name__}')
+                continue
             for video in candidates:
-                if re.search(r'women|u-?19|youth|féminin|frauen', video['title'], re.I):
+                video_id = video['id']
+                if not video_id or video_id in seen or not matches_title(video['title']):
                     continue
-                if not video['id'] or not all(name in key(video['title']) for name in names):
-                    continue
-                url = 'https://www.youtube.com/watch?v=' + video['id']
-                player = json_script(fetch(url), 'ytInitialPlayerResponse')
-                details = player.get('videoDetails', {})
-                meta = player.get('microformat', {}).get('playerMicroformatRenderer', {})
-                published = dt.datetime.fromisoformat(meta.get('publishDate', '').replace('Z', '+00:00'))
-                if details.get('channelId') != channel_id or player.get('playabilityStatus', {}).get('status') != 'OK':
-                    continue
-                if not (kickoff <= published <= kickoff + dt.timedelta(days=2)):
-                    continue
-                if not all(name in key(details.get('title', '')) for name in names):
-                    continue
-                return [{'url': url, 'title': details['title'], 'publisher': publisher,
-                         'channel_id': channel_id, 'published': published.isoformat()}]
-        except Exception:
-            continue
+                seen.add(video_id)
+                url = 'https://www.youtube.com/watch?v=' + video_id
+                try:
+                    player = json_script(fetch(url), 'ytInitialPlayerResponse')
+                    details = player.get('videoDetails', {})
+                    meta = player.get('microformat', {}).get('playerMicroformatRenderer', {})
+                    published = dt.datetime.fromisoformat(meta.get('publishDate', '').replace('Z', '+00:00'))
+                    if details.get('channelId') != channel_id or player.get('playabilityStatus', {}).get('status') != 'OK':
+                        continue
+                    if not (kickoff <= published <= kickoff + dt.timedelta(days=2)) or not matches_title(details.get('title', '')):
+                        continue
+                    return [{'url': url, 'title': details['title'], 'publisher': publisher,
+                             'channel_id': channel_id, 'published': published.isoformat()}]
+                except (OSError, ValueError, TypeError) as exc:
+                    print(f'Highlight verification {handle}/{video_id}: {type(exc).__name__}')
     return []
 
 

@@ -1,4 +1,5 @@
 name: Daily men's football
+run-name: ${{ inputs.report_date && format('Football report · {0}', inputs.report_date) || 'Football report · scheduled cutoff or recovery' }}
 on:
   schedule:
     - cron: '0 16 * * *'
@@ -223,18 +224,26 @@ jobs:
           else
             echo 'Attachment email enabled; skipping duplicate GitHub notification.'
           fi
-      - name: Surface pending or exhausted media retries
+      - name: Record delivery result and next eligible retry
         if: env.REPORT_DATE != '' && inputs.partial_day != true
         run: |
           python - <<'PY'
-          import os
-          from daily_delivery import load, MAX_RETRIES
-          entry = load().get(os.environ['REPORT_DATE'], {})
-          if entry.get('status') in ('pending', 'waiting'):
-              attempts = entry.get('attempts', 0)
-              print(f'::warning::Report delivery pending; media retry attempts {attempts}/{MAX_RETRIES}')
-              if attempts >= MAX_RETRIES:
-                  print('::warning::Material retry budget exhausted; waiting for manual review, not a workflow crash')
+          import datetime as dt, json, os
+          from pathlib import Path
+          from daily_delivery import load, retry_interval
+          day = os.environ['REPORT_DATE']
+          entry = load().get(day, {})
+          status = entry.get('status', 'unknown')
+          lines = [f'### {day} · {status}', f"Recorded generation attempts: {entry.get('attempts', 0)}"]
+          if status in ('pending', 'waiting'):
+              from delay_notice import missing_items
+              report = json.loads(Path(f'docs/reports/{day}.json').read_text())
+              lines.extend('- ' + item for item in missing_items(report))
+              eligible = dt.datetime.fromisoformat(entry['last_attempt']) + retry_interval(entry['attempts'])
+              lines.append(f'Eligible for the next retry from {eligible.isoformat()}.')
+          print('\n'.join(lines))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('\n\n'.join(lines) + '\n')
           PY
       - name: Surface incomplete data as a failed check
         if: env.REPORT_DATE != '' && steps.generate.outcome == 'failure'

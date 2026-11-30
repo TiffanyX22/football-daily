@@ -100,6 +100,7 @@ def normalized(name):
                'tottenham': 'tottenham hotspur', 'roma': 'as roma', 'freiburg': 'sc freiburg',
                'hoffenheim': 'tsg hoffenheim', 'augsburg': 'fc augsburg', 'b dortmund': 'borussia dortmund',
                'b leverkusen': 'bayer leverkusen', 'auxerre': 'aj auxerre', 'rennes': 'stade rennais',
+               "b m'gladbach": 'borussia monchengladbach', 'nottm forest': 'nottingham forest',
                'monaco': 'as monaco'}
     name = aliases.get(name, name)
     return re.sub(r'[^a-z0-9]', '', name)
@@ -133,11 +134,16 @@ def reconcile(day, matches, leagues):
             expected.append((current, home, away, '–'.join(score)))
     findings = []
     for slug, home, away, score in expected:
-        found = next((m for m in matches if m['slug'] == slug and normalized(m['home']) == normalized(home)
-                      and normalized(m['away']) == normalized(away)), None)
-        if not found:
+        def same_team(match, side, name):
+            aliases = match.get('team_aliases', {}).get(side, [])
+            return any(normalized(value) == normalized(name) for value in [match[side], *aliases])
+        candidates = [m for m in matches if m['slug'] == slug and same_team(m, 'home', home)
+                      and same_team(m, 'away', away)]
+        if not candidates:
             findings.append(f'独立赛果源有记录但主清单未匹配：{home} {score} {away}（可能漏报或队名别名缺失）')
-        elif found['score'] != score:
+        elif len(candidates) > 1:
+            findings.append(f'球队别名匹配到多场比赛：{home} vs {away}')
+        elif candidates[0]['score'] != score:
             findings.append(f'比分冲突：{home} vs {away}')
     return {'url': url, 'expected': len(expected), 'findings': findings,
             'scope': '五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准'}
@@ -312,7 +318,7 @@ def standings(summary, competitors):
 
 
 def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None):
-    from media import uefa_photos, broadcast_highlights, first_side, league_highlights
+    from media import uefa_photos, first_side, league_highlights
     pictures = photos(summary, event['id'], photo_limit)
     if focus:
         # Recap photos: drop any whose caption is about the opponent.
@@ -326,7 +332,7 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
         from media import LEAGUE_CHANNELS
-        channels = {'UCET00YnetHT7tOpu12v8jxg'} | {channel_id for values in LEAGUE_CHANNELS.values() for _, channel_id, _ in values}
+        channels = {channel_id for values in LEAGUE_CHANNELS.values() for _, channel_id, _ in values}
         clips = [v for v in reviewed.get('verified_highlights', [])
                  if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
                  and v.get('channel_id') in channels]
@@ -334,18 +340,20 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         clips = league_highlights(home, away, instant(event['date']), fetch, slug)
     if not clips:
         clips = official_highlights(home, away, instant(event['date']).astimezone(LA).date(), rules, slug)
-    if not clips and slug == 'uefa.champions':
-        clips = broadcast_highlights(home, away, instant(event['date']), fetch)
     return pictures, clips
 
 
-def refresh_media(report, rules):
+def refresh_media(report, rules, already_checked=()):
     """Only change missing media, never recalculate the historical match set."""
     from daily_delivery import missing_media
     pending = missing_media(report)
     def refresh(match):
         try:
             summary = get_json(BASE + match['slug'] + '/summary?event=' + match['id'])
+        except Exception as exc:
+            print(f"ESPN summary unavailable for {match['id']}: {exc}; checking independent media sources")
+            summary = {}
+        try:
             event = {'id': match['id'], 'date': match['kickoff']}
             pictures, clips = discover_media(summary, event, match['slug'], match['home'],
                                               match['away'], instant(match['finished']), rules)
@@ -357,7 +365,8 @@ def refresh_media(report, rules):
         except Exception as exc:
             print(f"Media retry {match['id']}: {type(exc).__name__}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(refresh, [m for m in report['matches'] if str(m['id']) in pending]))
+        list(pool.map(refresh, [m for m in report['matches'] if str(m['id']) in pending
+                                and str(m['id']) not in already_checked]))
     return report
 
 
@@ -409,6 +418,8 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
             'score': '–'.join(scores), 'kickoff': instant(event['date']).astimezone(LA).isoformat(),
             'finished': finished.astimezone(LA).isoformat(), 'source': source_url(event),
             'timeline': timeline, 'photos': pictures[:2],
+            'team_aliases': {side['homeAway']: [side['team'][field] for field in ('shortDisplayName', 'abbreviation')
+                                              if side['team'].get(field)] for side in sides},
             'team_logos': {s['team']['displayName']: s['team'].get('logo') or next((l['href'] for l in s['team'].get('logos', []) if l.get('href', '').startswith('https://')), '') for s in sides},
             'highlights': clips,
             'standings': standings(summary, sides), 'impact': impact}
@@ -482,6 +493,69 @@ body{{margin:0;background:#101715;color:#edf5ed;font:17px/1.7 system-ui,sans-ser
     return ''.join(parts)
 
 
+def collect_matches(day, start, end, rules, leagues):
+    events, errors, scans = collect(day, leagues)
+    matches = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {pool.submit(make_match, slug, event, start, end, rules): event
+                   for (slug, _), event in events.items()}
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                match = future.result()
+                if match:
+                    matches.append(match)
+            except Exception as e:
+                errors.append(f'{futures[future]["name"]}: {type(e).__name__}: {e}')
+    matches.sort(key=lambda m: (m['kickoff'], m['slug'], m['id']))
+    ids = [m['id'] for m in matches]
+    if len(ids) != len(set(ids)):
+        raise RuntimeError('Duplicate event IDs across competitions; publication stopped')
+    return matches, errors, scans
+
+
+TABLE_ERRORS = ('：积分表抓取失败', '：缺少中文队名：', '：队标加载失败：')
+AUDIT_UNAVAILABLE = '独立赛果源不可用，无法完成交叉核对'
+
+
+def refresh_data(report, day, start, end, rules, leagues):
+    """Recheck the full competition scope, then repair incomplete score data in its original window."""
+    previous_findings = set(report.get('audit', {}).get('findings', []))
+    errors = [error for error in report['errors'] if error not in previous_findings
+              and error != AUDIT_UNAVAILABLE and not any(code in error for code in TABLE_ERRORS)]
+    matches = report['matches']
+    def audit_scores():
+        try:
+            return reconcile(day, matches, leagues), []
+        except Exception as exc:
+            return {'scope': '独立赛果核对失败', 'findings': [str(exc)]}, [AUDIT_UNAVAILABLE]
+
+    audit, unavailable = audit_scores()
+    changed = set()
+    if errors or (not unavailable and audit['findings']):
+        print('Retrying primary score sources for the original report window')
+        fresh, errors, scans = collect_matches(day, start, end, rules, leagues)
+        previous = {match['id']: match for match in matches}
+        recovered = {match['id'] for match in fresh}
+        for match in fresh:
+            old = previous.get(match['id'])
+            if old:
+                for field in ('photos', 'highlights'):
+                    urls = {item['url'] for item in match[field]}
+                    match[field].extend(item for item in old[field] if item['url'] not in urls)
+                if old['score'] == match['score']:
+                    match['standings'] = old['standings']
+            changed.add(str(match['id']))
+        for match_id in sorted(previous.keys() - recovered):
+            fresh.append(previous[match_id])
+            errors.append(f'主源尚未重新确认已保存比赛：{match_id}')
+        matches = sorted(fresh, key=lambda match: (match['kickoff'], match['slug'], match['id']))
+        report['matches'], report['scans'] = matches, sorted(scans, key=lambda row: (row['league'], row['date']))
+        audit, unavailable = audit_scores()
+    report['audit'], report['coverage'] = audit, audit['scope']
+    report['errors'] = errors + (unavailable or audit['findings'])
+    return changed
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', help='LA planned reporting day YYYY-MM-DD')
@@ -501,41 +575,21 @@ def main():
     if end > now:
         parser.error('Cannot generate a future cutoff before 16:00 LA; use a completed reporting day')
     rules = json.loads(Path(__file__).with_name('publishers.json').read_text())
+    leagues = args.leagues.split(',') if args.leagues else LEAGUES
     if args.refresh_media:
         report = json.loads((Path(args.out) / 'reports' / f'{day}.json').read_text())
         if report['day'] != str(day) or report.get('partial_day') or report['start'] != start.isoformat() or report['end'] != end.isoformat():
             raise RuntimeError('Refusing to refresh a non-final report or mismatched window')
         from daily_delivery import missing_media
-        refresh_ids = set(missing_media(report))
-        refresh_media(report, rules)
+        rebuilt = refresh_data(report, day, start, end, rules, leagues)
+        refresh_ids = rebuilt.union(missing_media(report))
+        refresh_media(report, rules, already_checked=rebuilt)
         report['generated'] = now.isoformat()
-        matches, errors = report['matches'], report['errors']
-        try:
-            previous = set(report.get('audit', {}).get('findings', []))
-            audit = reconcile(day, matches, {m['slug'] for m in matches})
-            errors = [e for e in errors if e not in previous] + audit['findings']
-            report['audit'], report['errors'] = audit, errors
-        except Exception as exc:
-            print('Historical audit refresh deferred:', type(exc).__name__)
+        matches = report['matches']
     else:
-        events, errors, scans = collect(day, args.leagues.split(',') if args.leagues else None)
-        matches = []
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            futures = {pool.submit(make_match, slug, event, start, end, rules): event
-                       for (slug, _), event in events.items()}
-            for future in concurrent.futures.as_completed(futures):
-                try:
-                    match = future.result()
-                    if match:
-                        matches.append(match)
-                except Exception as e:
-                    errors.append(f'{futures[future]["name"]}: {type(e).__name__}: {e}')
-        matches.sort(key=lambda m: (m['kickoff'], m['slug'], m['id']))
-        ids = [m['id'] for m in matches]
-        if len(ids) != len(set(ids)):
-            raise RuntimeError('Duplicate event IDs across competitions; publication stopped')
+        matches, errors, scans = collect_matches(day, start, end, rules, leagues)
         try:
-            audit = reconcile(day, matches, args.leagues.split(',') if args.leagues else LEAGUES)
+            audit = reconcile(day, matches, leagues)
             errors.extend(audit['findings'])
         except Exception as e:
             audit = {'findings': [str(e)], 'scope': '独立赛果核对失败'}
@@ -570,10 +624,10 @@ def main():
     print(json.dumps({'date': str(day), 'matches': len(matches),
                       'photos': sum(len(m['photos']) for m in matches),
                       'official_highlights': sum(bool(m['highlights']) for m in matches),
-                      'errors': errors}, ensure_ascii=False))
+                      'errors': report['errors']}, ensure_ascii=False))
     # A generated report with explicit missing data stays queued; it is not a job crash.
     # Unexpected exceptions still fail CI normally.
-    if errors:
+    if report['errors']:
         print('::warning::Report awaiting data verification; complete email held')
     return 0
 

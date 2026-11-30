@@ -67,7 +67,7 @@ class DailyDeliveryTests(unittest.TestCase):
         report['partial_day'] = True
         self.assertIsNone(delivery.phase(report, {}))
 
-    def test_queue_excludes_delivered_and_exhausted(self):
+    def test_queue_prioritizes_waiting_initial_editions(self):
         state = {'2026-11-24': {'status': 'pending'},
                  '2026-11-25': {'status': 'complete'},
                  '2026-11-26': {'status': 'pending', 'attempts': 192},
@@ -113,8 +113,10 @@ class DailyDeliveryTests(unittest.TestCase):
     def test_refresh_failure_preserves_snapshot(self):
         report = fixture()
         before = copy.deepcopy(report)
-        with patch('agent.get_json', side_effect=TimeoutError):
+        with patch('agent.get_json', side_effect=TimeoutError), \
+             patch('agent.discover_media', side_effect=TimeoutError) as lookup:
             agent.refresh_media(report, {})
+            self.assertEqual(lookup.call_args.args[0], {})
         self.assertEqual(report, before)
 
     def test_dst_fixed_local_window(self):

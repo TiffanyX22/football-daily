@@ -6,7 +6,7 @@ from pathlib import Path
 import urllib.request
 from zoneinfo import ZoneInfo
 
-from daily_delivery import FIRST_DAY, MAX_RETRIES, retry_due
+from daily_delivery import next_scheduled_report
 
 LA = ZoneInfo('America/Los_Angeles')
 ACTIVE = {'queued', 'in_progress', 'pending', 'waiting', 'requested'}
@@ -15,19 +15,8 @@ ACTIVE = {'queued', 'in_progress', 'pending', 'waiting', 'requested'}
 def target(state, now):
     local = now.astimezone(LA)
     due = local.date() - dt.timedelta(days=local.hour < 16)
-    # Recover initial editions before spending time on optional media supplements.
-    day = due
-    while day >= dt.date.fromisoformat(FIRST_DAY):
-        entry = state.get(str(day), {})
-        if not entry or (entry.get('status') == 'waiting' and retry_due(entry, now)):
-            return str(day)
-        day -= dt.timedelta(days=1)
-    for day, entry in sorted(state.items()):
-        if day > str(due) or entry.get('status') != 'pending' or entry.get('attempts', 0) >= MAX_RETRIES:
-            continue
-        if retry_due(entry, now):
-            return day
-    return ''
+    day, _ = next_scheduled_report(state, due, now=now)
+    return day
 
 
 def should_dispatch(day, runs, now):

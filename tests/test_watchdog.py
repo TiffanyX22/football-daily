@@ -27,3 +27,6 @@ class WatchdogTests(unittest.TestCase):
         self.assertEqual(target(state, now), '2026-11-25')
         state['2026-11-25']['attempts'] = 192
         self.assertEqual(target(state, now), '')
+        next_day = now + dt.timedelta(days=1)
+        state['2026-11-26'] = {'status': 'complete'}
+        self.assertEqual(target(state, next_day), '2026-11-25')

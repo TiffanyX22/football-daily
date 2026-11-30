@@ -6,7 +6,7 @@ import subprocess
 
 STATE = Path('data/daily-delivery.json')
 FIRST_DAY = '2026-11-25'
-MAX_RETRIES = 192
+SLOW_RETRY_AFTER = 192
 
 
 def missing_media(report):
@@ -60,29 +60,42 @@ def phase(report, state, strict=False):
     return 'initial'
 
 
+def retry_interval(attempts):
+    if attempts >= SLOW_RETRY_AFTER:
+        return dt.timedelta(days=1)
+    return dt.timedelta(minutes=15 if attempts < 3 else 60)
+
+
 def retry_due(entry, now=None):
-    if entry.get('status') not in ('waiting', 'pending') or entry.get('attempts', 0) >= MAX_RETRIES:
+    if entry.get('status') not in ('waiting', 'pending'):
         return False
     last = entry.get('last_attempt')
     if not last:
         return True
     now = now or dt.datetime.now(dt.timezone.utc)
-    interval = 900 if entry.get('attempts', 0) < 3 else 3600
     previous = dt.datetime.fromisoformat(last)
     if previous.tzinfo is None:
         previous = previous.replace(tzinfo=dt.timezone.utc)
-    return (now - previous).total_seconds() >= interval
+    return now - previous >= retry_interval(entry.get('attempts', 0))
 
 
-def next_pending(state):
-    candidates = [(entry.get('last_attempt', ''), day) for day, entry in state.items()
-                  if day >= FIRST_DAY and entry.get('status') in ('pending', 'waiting')
-                  and retry_due(entry)]
-    return min(candidates)[1] if candidates else ''
+def next_pending(state, now=None, latest_due=None):
+    candidates = []
+    for day, entry in state.items():
+        if day < FIRST_DAY or (latest_due and day > str(latest_due)) or not retry_due(entry, now):
+            continue
+        last = dt.datetime.fromisoformat(entry.get('last_attempt') or '1970-01-01')
+        if last.tzinfo is None:
+            last = last.replace(tzinfo=dt.timezone.utc)
+        candidates.append((entry['status'] != 'waiting', last, day))
+    return min(candidates)[2] if candidates else ''
 
 
-def next_scheduled_report(state, latest_due, reports=Path('docs/reports')):
+def next_scheduled_report(state, latest_due, reports=Path('docs/reports'), now=None):
     """Pick one missing edition before using a backup slot for media retries."""
+    latest = state.get(str(latest_due), {})
+    if latest.get('status') == 'waiting' and retry_due(latest, now):
+        return str(latest_due), True
     day = latest_due
     first = dt.date.fromisoformat(FIRST_DAY)
     while day >= first:
@@ -90,7 +103,7 @@ def next_scheduled_report(state, latest_due, reports=Path('docs/reports')):
         if key not in state:
             return key, False
         day -= dt.timedelta(days=1)
-    pending = next_pending(state)
+    pending = next_pending(state, now, latest_due)
     return pending, bool(pending)
 
 

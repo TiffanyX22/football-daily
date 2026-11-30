@@ -35,13 +35,16 @@ def export_tables(report, out, fetch, prefix, folder, snapshots=None):
     assets = []
     for slug, league in sorted({(m['slug'], m['league']) for m in report['matches']}):
         source = f'https://site.web.api.espn.com/apis/v2/sports/soccer/{slug}/standings'
+        saved = [chart for chart in snapshots or [] if chart['league'] == league]
         try:
-            if snapshots is None:
+            if not saved:
                 groups = tables(json.loads(fetch(source)))
+                if not groups and slug in ('eng.1', 'esp.1', 'ita.1', 'ger.1', 'fra.1'):
+                    raise ValueError('Domestic league standings missing')
             else:
                 names = json.loads(Path(__file__).with_name('team-names.json').read_text())
                 groups = [{'name': chart['group'], 'rows': [dict(row, team_zh=names.get(row['team'], ''))
-                           for row in chart['rows']]} for chart in snapshots if chart['league'] == league]
+                           for row in chart['rows']]} for chart in saved]
         except Exception:
             report['errors'].append(f'{league}：积分表抓取失败，未生成积分图')
             continue
@@ -53,7 +56,7 @@ def export_tables(report, out, fetch, prefix, folder, snapshots=None):
             draw.text((48, 35), league + ' · 积分榜 / TABLE', fill=ACCENT, font=font(39))
             draw.text((48, 102), report['day'] + ' · ' + group['name'], fill=FG, font=font(24))
             updated = dt.datetime.now(ZoneInfo('America/Los_Angeles')).strftime('%m-%d %H:%M')
-            label = '更新 / Updated ' + updated + ' LA' if snapshots is None else '原期积分快照 / Saved table snapshot'
+            label = '更新 / Updated ' + updated + ' LA' if not saved else '原期积分快照 / Saved table snapshot'
             draw.text((48, 152), label + ' · 浅绿为本期参赛球队', fill=MUTED, font=font(21))
             missing_names = [r['team'] for r in rows if not r['team_zh']]
             missing_logos = []

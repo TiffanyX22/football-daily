@@ -55,3 +55,24 @@ class HighlightDiscoveryTests(unittest.TestCase):
             self.assertEqual(len(league_highlights('Frosinone','Parma',kickoff,fetch,'ita.1')),1)
             player['microformat']['playerMicroformatRenderer']['publishDate']='2025-11-28T18:00:00Z'
             self.assertEqual(league_highlights('Frosinone','Parma',kickoff,fetch,'ita.1'),[])
+
+    def test_ucl_uses_channel_search_after_stale_upload_and_skips_unverifiable_candidate(self):
+        from media import league_highlights
+        from unittest.mock import patch
+        kickoff = dt.datetime(2026, 11, 25, 18, tzinfo=dt.timezone.utc)
+        title = 'PSG vs Roma | UCL Highlights'
+        def catalog(handle, fetch, query):
+            self.assertEqual(handle, 'cbssportsgolazo')
+            ids = ['stale'] if query is None else ['broken', 'new']
+            return [{'id': i, 'title': title} for i in ids]
+        def fetch(url):
+            if url.endswith('broken'):
+                raise TimeoutError()
+            date = '2025-11-25' if url.endswith('stale') else '2026-11-25'
+            player = {'videoDetails': {'channelId': 'UCET00YnetHT7tOpu12v8jxg', 'title': title},
+                      'playabilityStatus': {'status': 'OK'},
+                      'microformat': {'playerMicroformatRenderer': {'publishDate': date + 'T22:00:00Z'}}}
+            return 'var ytInitialPlayerResponse = ' + json.dumps(player) + ';'
+        with patch('media.channel_highlight_catalog', side_effect=catalog):
+            clips = league_highlights('Paris Saint-Germain', 'AS Roma', kickoff, fetch, 'uefa.champions')
+        self.assertTrue(clips[0]['url'].endswith('new'))
