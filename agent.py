@@ -94,7 +94,13 @@ def normalized(name):
                'hamburg': 'hamburg sv', 'b munich': 'bayern munich', 'cologne': 'fc cologne',
                'elversberg': 'sv elversberg', 'union berlin': '1. fc union berlin',
                'stuttgart': 'vfb stuttgart', 'e frankfurt': 'eintracht frankfurt',
-               'ath bilbao': 'athletic club', 'le havre': 'le havre ac', 'psg': 'paris saint-germain'}
+               'ath bilbao': 'athletic club', 'le havre': 'le havre ac', 'psg': 'paris saint-germain',
+               'bournemouth': 'afc bournemouth', 'brighton': 'brighton & hove albion',
+               'newcastle': 'newcastle united', 'c palace': 'crystal palace', 'hull': 'hull city',
+               'tottenham': 'tottenham hotspur', 'roma': 'as roma', 'freiburg': 'sc freiburg',
+               'hoffenheim': 'tsg hoffenheim', 'augsburg': 'fc augsburg', 'b dortmund': 'borussia dortmund',
+               'b leverkusen': 'bayer leverkusen', 'auxerre': 'aj auxerre', 'rennes': 'stade rennais',
+               'monaco': 'as monaco'}
     name = aliases.get(name, name)
     return re.sub(r'[^a-z0-9]', '', name)
 

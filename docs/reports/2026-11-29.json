@@ -3,7 +3,7 @@
   "start": "2026-11-28T16:00:00-08:00",
   "end": "2026-11-29T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-29T19:25:08.099334-08:00",
+  "generated": "2026-11-29T19:33:11.282787-08:00",
   "matches": [
     {
       "id": "401875031",
@@ -38,12 +38,28 @@
           "text": "Goal! Udinese 1, Fiorentina 0. Sandi Lovric (Udinese) right footed shot from the right side of the box to the bottom left corner. Assisted by Nicolò Zaniolo."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/bhwdkyyfepwkxohvxhd7",
+          "caption": "Udinese-Fiorentina 1-0, torna al gol Lovric | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/udinese-fiorentina-2026-2027-1-0-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Udinese": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
         "Fiorentina": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=TUs4tmgXgRQ",
+          "title": "Lovric Sends Udinese Back to Winning Ways | UDINESE-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-29T06:01:58-08:00"
+        }
+      ],
       "standings": [
         "Udinese：9分，第17名，已赛13场，距本组榜首26分。",
         "Fiorentina：9分，第16名，已赛13场，距本组榜首26分。"
@@ -60,14 +76,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401875031-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879229",
@@ -127,7 +139,15 @@
         "Everton": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
         "Liverpool": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=0tNQcp_AkEQ",
+          "title": "Everton v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T06:49:12-08:00"
+        }
+      ],
       "standings": [
         "Everton：17分，第10名，已赛12场，距本组榜首12分。",
         "Liverpool：22分，第4名，已赛12场，距本组榜首7分。"
@@ -147,9 +167,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882787",
@@ -204,12 +222,28 @@
           "text": "Goal! Valencia 1, Osasuna 1. Hugo Duro (Valencia) header from the centre of the box to the top right corner. Assisted by David Otorbi with a cross."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.valenciacf.com/public/Image/2026/11/webvcfosasunacronica05856.jpg",
+          "caption": "crònica | empat del valència cf davant ca osasuna (1-1) - Valencia CF",
+          "credit": "Valencia CF",
+          "source": "https://www.valenciacf.com/cronica-empat-del-valencia-cf-davant-cs-osasuna-1-1",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Valencia": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
         "Osasuna": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=0cbK4WQ7XCE",
+          "title": "VALENCIA CF 1 - 1 CA OSASUNA | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-29T07:07:20-08:00"
+        }
+      ],
       "standings": [
         "Valencia：13分，第16名，已赛14场，距本组榜首26分。",
         "Osasuna：16分，第11名，已赛14场，距本组榜首23分。"
@@ -226,14 +260,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401882787-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876393",
@@ -298,12 +328,28 @@
           "text": "Goal! Auxerre 0, Marseille 2. Igor Paixão (Marseille) converts the penalty with a right footed shot to the bottom left corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.aja.fr/wp-content/uploads/2026/11/380324_0073.jpg",
+          "caption": "L'AJA s'incline face à l'OM (0-2) - AJA",
+          "credit": "AJ Auxerre",
+          "source": "https://www.aja.fr/laja-sincline-face-a-lom-0-2/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "AJ Auxerre": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
         "Marseille": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=JE5CcOvBO1U",
+          "title": "Auxerre vs Marseille | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-29T08:57:24-08:00"
+        }
+      ],
       "standings": [
         "AJ Auxerre：11分，第16名，已赛12场，距本组榜首18分。",
         "Marseille：21分，第3名，已赛12场，距本组榜首8分。"
@@ -320,14 +366,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401876393-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401874992",
@@ -340,12 +382,28 @@
       "finished": "2026-11-29T07:52:16-08:00",
       "source": "https://www.espn.com/soccer/match/_/gameId/401874992/napoli-sassuolo",
       "timeline": [],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/v7rdixeht8ratobhca6h",
+          "caption": "Sassuolo-Napoli 0-0, tante occasioni, nessun gol | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/sassuolo-napoli-0-0",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Sassuolo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
         "Napoli": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=kUoMFxW18No",
+          "title": "The Neroverdi End Losing Streak | SASSUOLO-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-29T08:34:18-08:00"
+        }
+      ],
       "standings": [
         "Sassuolo：9分，第18名，已赛13场，距本组榜首26分。",
         "Napoli：19分，第8名，已赛13场，距本组榜首16分。"
@@ -362,14 +420,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401874992-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879224",
@@ -446,7 +500,15 @@
         "Sunderland": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
         "Tottenham Hotspur": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=ayoXCja0LWM",
+          "title": "Sunderland v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T08:46:31-08:00"
+        }
+      ],
       "standings": [
         "Sunderland：9分，第18名，已赛12场，距本组榜首20分。",
         "Tottenham Hotspur：18分，第8名，已赛12场，距本组榜首11分。"
@@ -466,9 +528,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879228",
@@ -566,7 +626,15 @@
         "Fulham": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
         "AFC Bournemouth": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=_BMF69JRERs",
+          "title": "Fulham v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T09:14:46-08:00"
+        }
+      ],
       "standings": [
         "Fulham：11分，第17名，已赛12场，距本组榜首18分。",
         "AFC Bournemouth：21分，第5名，已赛12场，距本组榜首8分。"
@@ -586,9 +654,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879230",
@@ -707,7 +773,15 @@
         "Crystal Palace": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
         "Hull City": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=iaeBj8UzgmI",
+          "title": "Crystal Palace v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T08:58:38-08:00"
+        }
+      ],
       "standings": [
         "Crystal Palace：7分，第20名，已赛12场，距本组榜首22分。",
         "Hull City：17分，第9名，已赛12场，距本组榜首12分。"
@@ -727,9 +801,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879231",
@@ -770,7 +842,15 @@
         "Brighton & Hove Albion": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
         "Newcastle United": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=qXmjKxR1rSc",
+          "title": "Brighton v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T08:41:11-08:00"
+        }
+      ],
       "standings": [
         "Brighton & Hove Albion：22分，第3名，已赛12场，距本组榜首7分。",
         "Newcastle United：16分，第12名，已赛12场，距本组榜首13分。"
@@ -790,9 +870,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884724",
@@ -877,12 +955,28 @@
           "text": "Goal! Freiburg 2, RB Leipzig 2. Christoph Baumgartner (RB Leipzig) right footed shot from the centre of the box to the centre of the goal. Assisted by Tidiam Gomis with a headed pass."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/GettyImages-2306896695.jpg?crop=80px,93px,2210px,1472px",
+          "caption": "Full-time: Freiburg 2-2 RB Leipzig",
+          "credit": "SILAS STEIN",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/sport-club-freiburg-vs-rb-leipzig/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "SC Freiburg": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
         "RB Leipzig": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=qjh9ed1f5ns",
+          "title": "RB Strikes Back LATE! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 – Bundesliga 2026/27",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-29T15:00:03-08:00"
+        }
+      ],
       "standings": [
         "SC Freiburg：23分，第3名，已赛11场，距本组榜首1分。",
         "RB Leipzig：22分，第4名，已赛11场，距本组榜首2分。"
@@ -899,14 +993,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401884724-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882794",
@@ -1044,7 +1134,15 @@
         "Deportivo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
         "Barcelona": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=vs2MdiqjJkM",
+          "title": "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-29T09:22:50-08:00"
+        }
+      ],
       "standings": [
         "Deportivo：15分，第13名，已赛14场，距本组榜首24分。",
         "Barcelona：39分，第1名，已赛14场，距本组榜首0分。"
@@ -1064,9 +1162,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876386",
@@ -1167,12 +1263,28 @@
           "text": "Goal! Toulouse 3, Rennes 2. Estéban Lepaul (Rennes) converts the penalty with a right footed shot to the bottom left corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.staderennais.com/sites/default/files/styles/og_image/private/2026-11/380581_0202.jpg.webp?itok=0sW48DSj",
+          "caption": "Malgré tout, tout n’est pas à jeter (3-2) | Stade Rennais F.C.",
+          "credit": "Stade Rennais",
+          "source": "https://www.staderennais.com/actualites/ligue-1-mcdonalds/malgre-tout-tout-nest-pas-a-jeter-3-2",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Toulouse": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
         "Stade Rennais": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=BCXzlpnggZs",
+          "title": "Toulouse vs Stade Rennes | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-29T12:00:36-08:00"
+        }
+      ],
       "standings": [
         "Toulouse：17分，第10名，已赛12场，距本组榜首12分。",
         "Stade Rennais：17分，第11名，已赛12场，距本组榜首12分。"
@@ -1189,14 +1301,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401876386-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401878753",
@@ -1287,12 +1395,28 @@
           "text": "Goal! Arsenal 2, Manchester City 2. Jurriën Timber (Arsenal) with an attempt from the right side of the six yard box to the bottom right corner following a corner.Goal confirmed following VAR Review."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.mancity.com/meta/media/a5xj3ovp/1-2-cele.png?width=976",
+          "caption": "City held to a point in thriller with Arsenal",
+          "credit": "Manchester City",
+          "source": "https://www.mancity.com/news/mens/arsenal-v-city-november-29-premier-league-match-report-63931564",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Arsenal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "Manchester City": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
+          "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+          "publisher": "NBC Sports（官方转播方）",
+          "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+          "published": "2026-11-29T11:49:16-08:00"
+        }
+      ],
       "standings": [
         "Arsenal：29分，第1名，已赛12场，距本组榜首0分。",
         "Manchester City：23分，第2名，已赛12场，距本组榜首6分。"
@@ -1309,14 +1433,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401878753-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884725",
@@ -1417,12 +1537,28 @@
           "text": "Goal! Hoffenheim 0, Augsburg 4. Juma Bah (Augsburg) header from the right side of the six yard box to the centre of the goal. Assisted by Alexis Claude-Maurice with a cross following a set piece situation.Goal confirmed following VAR Review."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/imago1086549773h.jpg?crop=0px,0px,4466px,2977px",
+          "caption": "Full-time: Hoffenheim 0-4 Augsburg",
+          "credit": "IMAGO/kolbert-press/Philip Ziegler",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/tsg-hoffenheim-vs-fc-augsburg/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "TSG Hoffenheim": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
         "FC Augsburg": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=DX4tBHeCMFM",
+          "title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 – Bundesliga",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-29T10:48:17-08:00"
+        }
+      ],
       "standings": [
         "TSG Hoffenheim：12分，第15名，已赛11场，距本组榜首12分。",
         "FC Augsburg：15分，第8名，已赛11场，距本组榜首9分。"
@@ -1439,14 +1575,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401884725-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401874769",
@@ -1542,12 +1674,28 @@
           "text": "Goal! Roma 4, Monza 0. Santiago Castro (Roma) right footed shot from the centre of the box to the bottom right corner. Assisted by Daniele Ghilardi."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://media.asroma.com/prod/images/gm_preview/b9626dd4b150-lin0571.jpg",
+          "caption": "4-0 win over Monza: Malen, a Soule brace and Castro seal victory",
+          "credit": "AS Roma",
+          "source": "https://www.asroma.com/en/news/76296/4-0-win-over-monza-malen-a-soule-brace-and-castro-seal-victory",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "AS Roma": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
         "Monza": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=XcHrMAeOiTo",
+          "title": "Another Haul for the Giallorossi! | ROMA-MONZA | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-29T11:44:47-08:00"
+        }
+      ],
       "standings": [
         "AS Roma：33分，第2名，已赛13场，距本组榜首2分。",
         "Monza：10分，第15名，已赛13场，距本组榜首25分。"
@@ -1564,14 +1712,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401874769-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882795",
@@ -1640,12 +1784,28 @@
           "text": "Goal! Celta Vigo 1, Villarreal 2. Georges Mikautadze (Villarreal) right footed shot from the centre of the box to the centre of the goal. Assisted by Santi Comesaña with a through ball."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "source": "https://rccelta.es/equipo/actualidad/el-celta-se-queda-sin-premio-ante-el-villarreal-1-2/",
+          "url": "https://rccelta.es/app/uploads/2026/11/WhatsApp-Image-2026-11-30-at-00.24.31-1-scaled.jpeg",
+          "caption": "El Celta se queda sin premio ante el Villarreal (1-2) | Celta",
+          "credit": "RC Celta",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Celta Vigo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
         "Villarreal": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=-BgzTN6d42Q",
+          "title": "CELTA 1 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-29T11:37:26-08:00"
+        }
+      ],
       "standings": [
         "Celta Vigo：13分，第15名，已赛14场，距本组榜首26分。",
         "Villarreal：18分，第10名，已赛14场，距本组榜首21分。"
@@ -1662,14 +1822,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401882795-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884727",
@@ -1740,12 +1896,28 @@
           "text": "Goal! Borussia Dortmund 1, Bayer 04 Leverkusen 2. Equi Fernández (Bayer 04 Leverkusen) header from very close range to the bottom left corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/10/GettyImages-2307415387.jpg?crop=0px,93px,3074px,2046px",
+          "caption": "Full-time: Borussia Dortmund 1-2 Bayer Leverkusen",
+          "credit": "Dean Mouhtaropoulos",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11/borussia-dortmund-vs-bayer-04-leverkusen/liveticker/",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Borussia Dortmund": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
         "Bayer Leverkusen": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=H7124DPsEsI",
+          "title": "What A Comeback! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | Matchday 11 – Bundesliga",
+          "publisher": "Bundesliga 官方频道",
+          "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+          "published": "2026-11-29T15:00:04-08:00"
+        }
+      ],
       "standings": [
         "Borussia Dortmund：24分，第1名，已赛11场，距本组榜首0分。",
         "Bayer Leverkusen：22分，第5名，已赛11场，距本组榜首2分。"
@@ -1762,14 +1934,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401884727-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876389",
@@ -1849,12 +2017,28 @@
           "text": "Goal! Lyon 1, Monaco 3. Folarin Balogun (Monaco) left footed shot from the centre of the box to the centre of the goal. Assisted by Flávio Nazinho following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "credit": "AS Monaco",
+          "source": "https://www.asmonaco.com/en/news/as-monaco-come-from-behind-to-beat-lyon-and-close-in-on-the-top-three",
+          "url": "https://www.asmonaco.com/media/2026/11/celebration_lyon.jpg",
+          "caption": "Lyon 1–3 AS Monaco",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Lyon": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
         "AS Monaco": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=jO49ygaBpMI",
+          "title": "Lyon vs AS Monaco | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
+          "publisher": "beIN SPORTS USA（官方转播方）",
+          "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+          "published": "2026-11-29T14:00:43-08:00"
+        }
+      ],
       "standings": [
         "Lyon：20分，第7名，已赛12场，距本组榜首9分。",
         "AS Monaco：20分，第8名，已赛12场，距本组榜首9分。"
@@ -1871,14 +2055,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401876389-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401874994",
@@ -1958,12 +2138,28 @@
           "text": "Goal! Como 3, Juventus 0. Tasos Douvikas (Como) left footed shot from the centre of the box to the bottom right corner. Assisted by Nico Paz with a headed pass."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/cnirhwkjlavcxuwowmkf",
+          "caption": "Como-Juventus 3-0, lariani al quarto posto | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/como-juventus-2026-2027-3-0-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Como": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
         "Juventus": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=2anjAgq_ajE",
+          "title": "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+          "publisher": "Serie A 官方频道",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-11-29T14:25:12-08:00"
+        }
+      ],
       "standings": [
         "Como：29分，第4名，已赛13场，距本组榜首6分。",
         "Juventus：21分，第7名，已赛13场，距本组榜首14分。"
@@ -1980,14 +2176,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401874994-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882788",
@@ -2120,12 +2312,28 @@
           "text": "Goal! Real Sociedad 2, Sevilla 4. Isaac Romero (Sevilla) left footed shot from the left side of the box to the top right corner. Assisted by Peque Fernández following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://cdn.realsociedad.eus//Uploads/contenidos/thumbs/_0_img_6460_338_.jpg?v=870420065",
+          "caption": "El día cruzado",
+          "credit": "Real Sociedad",
+          "source": "https://www.realsociedad.eus/es/noticias/detalle/el-dia-cruzado-1",
+          "kind": "match_photo"
+        }
+      ],
       "team_logos": {
         "Real Sociedad": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "Sevilla": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=rr2jU3wKMsA",
+          "title": "REAL SOCIEDAD 2 - 4 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-11-29T14:13:07-08:00"
+        }
+      ],
       "standings": [
         "Real Sociedad：22分，第6名，已赛14场，距本组榜首17分。",
         "Sevilla：22分，第5名，已赛14场，距本组榜首17分。"
@@ -2142,29 +2350,13 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/401882788-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     }
   ],
-  "errors": [
-    "独立赛果源有记录但主清单未匹配：Fulham 1–2 Bournemouth（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Brighton 0–1 Newcastle（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：C Palace 2–3 Hull（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Sunderland 0–2 Tottenham（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Roma 4–0 Monza（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Freiburg 2–2 RB Leipzig（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Hoffenheim 0–4 Augsburg（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：B Dortmund 1–2 B Leverkusen（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Auxerre 0–2 Marseille（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Toulouse 3–2 Rennes（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：Lyon 1–3 Monaco（可能漏报或队名别名缺失）"
-  ],
+  "errors": [],
   "scans": [
     {
       "league": "afc.asian.cup",
@@ -2500,19 +2692,7 @@
   "audit": {
     "url": "https://www.soccerbase.com/matches/results.sd?date=2026-11-29",
     "expected": 20,
-    "findings": [
-      "独立赛果源有记录但主清单未匹配：Fulham 1–2 Bournemouth（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Brighton 0–1 Newcastle（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：C Palace 2–3 Hull（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Sunderland 0–2 Tottenham（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Roma 4–0 Monza（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Freiburg 2–2 RB Leipzig（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Hoffenheim 0–4 Augsburg（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：B Dortmund 1–2 B Leverkusen（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Auxerre 0–2 Marseille（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Toulouse 3–2 Rennes（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：Lyon 1–3 Monaco（可能漏报或队名别名缺失）"
-    ],
+    "findings": [],
     "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
   },
   "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
@@ -4412,5 +4592,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-11-29/football-2026-11-29-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
