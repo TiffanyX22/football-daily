@@ -115,6 +115,13 @@ jobs:
           else
             python agent.py --date "$REPORT_DATE"
           fi
+      - name: Notify missing materials once per reporting day
+        if: always() && env.REPORT_DATE != '' && inputs.partial_day != true
+        env:
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
+        run: python delay_notice.py --date "$REPORT_DATE"
       - name: Preserve daily history
         if: env.REPORT_DATE != ''
         run: |

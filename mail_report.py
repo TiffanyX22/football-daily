@@ -142,14 +142,18 @@ def main():
     if missing_names(report):
         if not args.dry_run:
             waiting(report['day'], strict=True)
+            from delay_notice import notify
+            notify(report['day'], report)
         print('Email held: waiting for Chinese player names; this is not a transport failure')
         return
     require_names(report)
     strict = True  # User requires real photos and official highlights before every delivery.
     if not args.dry_run:
         state = load()
-        if missing_media(report):
+        if missing_media(report) or report.get('errors'):
             waiting(report['day'], strict=True)
+            from delay_notice import notify
+            notify(report['day'], report)
             print('Email held: waiting for all real match photos and official highlights')
             return
         if args.correction:

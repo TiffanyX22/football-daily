@@ -39,15 +39,8 @@ function dispatch(workflow, inputs, now) {
 }
 
 function lateNotice(day, entry, now) {
-  const local = Utilities.formatDate(now, FOOTBALL_ZONE, 'yyyy-MM-dd HH:mm');
-  if (day !== local.slice(0, 10) || local.slice(11) < '16:20' || Number(entry.accepted || 0) > 0) return;
-  const props = PropertiesService.getScriptProperties();
-  if (props.getProperty('late_notice') === day) return;
-  const recipient = props.getProperty('REPORT_EMAIL') || Session.getEffectiveUser().getEmail();
-  if (!recipient) throw new Error('Configure REPORT_EMAIL in Script Properties for late-delivery alerts.');
-  MailApp.sendEmail(recipient, '足球日报延迟提醒 ' + day,
-    '截至洛杉矶时间 ' + local + '，尚未确认今天日报邮件已发送。独立定时器已尝试补跑。\n查看运行：https://github.com/' + FOOTBALL_REPO + '/actions\n请勿把本提醒当作报告已生成。');
-  props.setProperty('late_notice', day);
+  // GitHub sends one detailed, durably deduplicated missing-material notice.
+  // Keep this hook as a no-op so the independent timer never sends a second email.
 }
 
 function resolveNameRequests(now) {

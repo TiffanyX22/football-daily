@@ -565,8 +565,11 @@ def main():
                       'photos': sum(len(m['photos']) for m in matches),
                       'official_highlights': sum(bool(m['highlights']) for m in matches),
                       'errors': errors}, ensure_ascii=False))
-    # Transport/data failure must fail CI, rather than notify a false success.
-    return 2 if errors and not args.refresh_media else 0
+    # A generated report with explicit missing data stays queued; it is not a job crash.
+    # Unexpected exceptions still fail CI normally.
+    if errors:
+        print('::warning::Report awaiting data verification; complete email held')
+    return 0
 
 
 if __name__ == '__main__':
