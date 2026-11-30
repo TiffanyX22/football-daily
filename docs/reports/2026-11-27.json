@@ -3,7 +3,7 @@
   "start": "2026-11-26T16:00:00-08:00",
   "end": "2026-11-27T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-29T20:04:13.530833-08:00",
+  "generated": "2026-11-29T20:34:26.942760-08:00",
   "matches": [
     {
       "id": "401884720",
@@ -494,10 +494,7 @@
       ]
     }
   ],
-  "errors": [
-    "独立赛果源有记录但主清单未匹配：Nottm Forest 3–2 Chelsea（可能漏报或队名别名缺失）",
-    "独立赛果源有记录但主清单未匹配：W Bremen 3–3 B M'gladbach（可能漏报或队名别名缺失）"
-  ],
+  "errors": [],
   "scans": [
     {
       "league": "afc.asian.cup",
@@ -833,10 +830,7 @@
   "audit": {
     "url": "https://www.soccerbase.com/matches/results.sd?date=2026-11-27",
     "expected": 5,
-    "findings": [
-      "独立赛果源有记录但主清单未匹配：Nottm Forest 3–2 Chelsea（可能漏报或队名别名缺失）",
-      "独立赛果源有记录但主清单未匹配：W Bremen 3–3 B M'gladbach（可能漏报或队名别名缺失）"
-    ],
+    "findings": [],
     "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
   },
   "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
