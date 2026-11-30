@@ -3,7 +3,7 @@
   "start": "2026-11-28T16:00:00-08:00",
   "end": "2026-11-29T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-29T16:03:18.473035-08:00",
+  "generated": "2026-11-29T16:18:19.234044-08:00",
   "matches": [
     {
       "id": "401875031",
@@ -23,14 +23,16 @@
           "player": {
             "id": "219725",
             "name": "Sandi Lovric",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "桑迪·洛夫里克",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "251388",
             "name": "Nicolò Zaniolo",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "尼科洛·扎尼奥洛",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Udinese 1, Fiorentina 0. Sandi Lovric (Udinese) right footed shot from the right side of the box to the bottom left corner. Assisted by Nicolò Zaniolo."
@@ -104,8 +106,9 @@
           "player": {
             "id": "281119",
             "name": "Jeremie Frimpong",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "杰里米·弗林蓬",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -166,8 +169,9 @@
           "player": {
             "id": "178328",
             "name": "Rubén García",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "鲁本·加西亚",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "303906",
@@ -185,14 +189,16 @@
           "player": {
             "id": "267477",
             "name": "Hugo Duro",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雨果·杜罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "377768",
             "name": "David Otorbi",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "大卫·奥托比",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Valencia 1, Osasuna 1. Hugo Duro (Valencia) header from the centre of the box to the top right corner. Assisted by David Otorbi with a cross."
@@ -247,14 +253,16 @@
           "player": {
             "id": "259743",
             "name": "Amine Gouiri",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "阿米娜·古伊里",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "238917",
             "name": "Amine Harit",
-            "name_zh": "",
-            "number": "77"
+            "name_zh": "阿明·哈里特",
+            "number": "77",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Auxerre 0, Marseille 1. Amine Gouiri (Marseille) right footed shot from the right side of the box to the bottom left corner. Assisted by Amine Harit."
@@ -266,8 +274,9 @@
           "player": {
             "id": "229524",
             "name": "Axel Tuanzebe",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "阿克塞尔·图安泽贝",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -280,8 +289,9 @@
           "player": {
             "id": "289114",
             "name": "Igor Paixão",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "伊戈尔·派桑",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -379,8 +389,9 @@
           "player": {
             "id": "166473",
             "name": "Thomas Meunier",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "托马斯·梅尼耶",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -393,14 +404,16 @@
           "player": {
             "id": "194450",
             "name": "James Maddison",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "詹姆斯·麦迪逊",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "104943",
             "name": "Andy Robertson",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "安迪·罗伯逊",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sunderland 0, Tottenham Hotspur 1. James Maddison (Tottenham Hotspur) right footed shot from the left side of the six yard box to the top left corner. Assisted by Andy Robertson."
@@ -412,8 +425,9 @@
           "player": {
             "id": "194450",
             "name": "James Maddison",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "詹姆斯·麦迪逊",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -474,14 +488,16 @@
           "player": {
             "id": "243364",
             "name": "Marcus Tavernier",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "马库斯·塔弗尼尔",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "102368",
             "name": "Evanilson",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "埃瓦尼尔森",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fulham 0, Bournemouth 1. Marcus Tavernier (Bournemouth) left footed shot from the centre of the box to the centre of the goal. Assisted by Evanilson."
@@ -493,8 +509,9 @@
           "player": {
             "id": "301525",
             "name": "Rodrigo Muniz",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗德里戈·穆尼兹",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -507,14 +524,16 @@
           "player": {
             "id": "245916",
             "name": "Justin Kluivert",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "贾斯汀·克鲁伊维特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "314790",
             "name": "Alex Scott",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "亚历克斯·斯科特",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fulham 1, Bournemouth 2. Justin Kluivert (Bournemouth) right footed shot from very close range to the centre of the goal. Assisted by Alex Scott."
@@ -526,8 +545,9 @@
           "player": {
             "id": "245916",
             "name": "Justin Kluivert",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "贾斯汀·克鲁伊维特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -588,14 +608,16 @@
           "player": {
             "id": "193010",
             "name": "Oliver McBurnie",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "奥利弗·麦克伯尼",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "249851",
             "name": "Regan Slater",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "雷根·斯莱特",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Crystal Palace 0, Hull City 1. Oliver McBurnie (Hull City) header from the right side of the six yard box to the bottom left corner. Assisted by Regan Slater with a cross following a corner."
@@ -607,8 +629,9 @@
           "player": {
             "id": "250478",
             "name": "Sorba Thomas",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "索尔巴·托马斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -621,14 +644,16 @@
           "player": {
             "id": "249851",
             "name": "Regan Slater",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "雷根·斯莱特",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "193010",
             "name": "Oliver McBurnie",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "奥利弗·麦克伯尼",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Crystal Palace 0, Hull City 3. Regan Slater (Hull City) right footed shot from outside the box to the bottom right corner. Assisted by Oliver McBurnie."
@@ -640,14 +665,16 @@
           "player": {
             "id": "252747",
             "name": "Jørgen Strand Larsen",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "约尔根·斯特兰德·拉森",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "282230",
             "name": "Quinten Timber",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "昆汀·汀布莱克",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Crystal Palace 1, Hull City 3. Jørgen Strand Larsen (Crystal Palace) right footed shot from outside the box to the bottom right corner. Assisted by Quinten Timber."
@@ -659,8 +686,9 @@
           "player": {
             "id": "333419",
             "name": "Adam Wharton",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "亚当·沃顿",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -721,8 +749,9 @@
           "player": {
             "id": "243386",
             "name": "Harvey Barnes",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "哈维·巴恩斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -783,14 +812,16 @@
           "player": {
             "id": "310883",
             "name": "Igor Matanovic",
-            "name_zh": "",
-            "number": "31"
+            "name_zh": "伊戈尔·马塔诺维奇",
+            "number": "31",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "346619",
             "name": "Derry Scherhant",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "德里·舍汉特",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Freiburg 1, RB Leipzig 0. Igor Matanovic (Freiburg) header from very close range to the high centre of the goal. Assisted by Derry Scherhant with a cross."
@@ -802,8 +833,9 @@
           "player": {
             "id": "214203",
             "name": "Maximilian Eggestein",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "马克西米利安·埃格斯坦",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -830,14 +862,16 @@
           "player": {
             "id": "274897",
             "name": "Christoph Baumgartner",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "克里斯托夫·鲍姆加特纳",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "366911",
             "name": "Tidiam Gomis",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "蒂迪亚姆·戈米斯",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Freiburg 2, RB Leipzig 2. Christoph Baumgartner (RB Leipzig) right footed shot from the centre of the box to the centre of the goal. Assisted by Tidiam Gomis with a headed pass."
@@ -892,8 +926,9 @@
           "player": {
             "id": "362150",
             "name": "Lamine Yamal",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "拉明·亚马尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "250465",
@@ -911,8 +946,9 @@
           "player": {
             "id": "122260",
             "name": "Pierre-Emerick Aubameyang",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "皮埃尔-埃梅里克·奥巴梅扬",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -925,8 +961,9 @@
           "player": {
             "id": "227765",
             "name": "Dani Olmo",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "丹尼·奥尔莫",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "268782",
@@ -944,14 +981,16 @@
           "player": {
             "id": "231050",
             "name": "Raphinha",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "拉菲尼亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "362150",
             "name": "Lamine Yamal",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "拉明·亚马尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Deportivo de A Coruña 1, Barcelona 3. Raphinha (Barcelona) header from the centre of the box to the bottom left corner. Assisted by Lamine Yamal with a cross."
@@ -963,8 +1002,9 @@
           "player": {
             "id": "231050",
             "name": "Raphinha",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "拉菲尼亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -977,14 +1017,16 @@
           "player": {
             "id": "231050",
             "name": "Raphinha",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "拉菲尼亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "362150",
             "name": "Lamine Yamal",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "拉明·亚马尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Deportivo de A Coruña 1, Barcelona 5. Raphinha (Barcelona) left footed shot from very close range to the bottom left corner. Assisted by Lamine Yamal."
@@ -1044,8 +1086,9 @@
           "player": {
             "id": "399428",
             "name": "Sion Oppong",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "锡安·奥蓬",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1058,8 +1101,9 @@
           "player": {
             "id": "306664",
             "name": "Casper Tengstedt",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "卡斯帕·滕斯泰特",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1072,14 +1116,16 @@
           "player": {
             "id": "362777",
             "name": "Thomas Jørgensen",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "托马斯·约根森",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "306664",
             "name": "Casper Tengstedt",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "卡斯帕·滕斯泰特",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Toulouse 3, Rennes 0. Thomas Jørgensen (Toulouse) left footed shot from the centre of the box to the bottom right corner. Assisted by Casper Tengstedt following a fast break."
@@ -1091,14 +1137,16 @@
           "player": {
             "id": "323850",
             "name": "Esteban Lepaul",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "埃斯特班·勒保罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "207136",
             "name": "Valentin Rongier",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "瓦伦丁·荣吉尔",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Toulouse 3, Rennes 1. Estéban Lepaul (Rennes) left footed shot from outside the box to the bottom right corner. Assisted by Valentin Rongier."
@@ -1110,8 +1158,9 @@
           "player": {
             "id": "323850",
             "name": "Esteban Lepaul",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "埃斯特班·勒保罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1167,14 +1216,16 @@
           "player": {
             "id": "253989",
             "name": "Erling Haaland",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "埃尔林·哈兰德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "299910",
             "name": "Josko Gvardiol",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "约斯科·格瓦尔迪奥尔",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arsenal 0, Manchester City 1. Erling Haaland (Manchester City) right footed shot from the centre of the box to the bottom right corner. Assisted by Josko Gvardiol."
@@ -1186,14 +1237,16 @@
           "player": {
             "id": "231182",
             "name": "Kai Havertz",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "凯·哈弗茨",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "209581",
             "name": "Mikel Merino",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "米克尔·梅里诺",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arsenal 1, Manchester City 1. Kai Havertz (Arsenal) header from very close range to the high centre of the goal. Assisted by Mikel Merino with a headed pass."
@@ -1205,8 +1258,9 @@
           "player": {
             "id": "285450",
             "name": "Enzo Fernández",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "恩佐·费尔南德斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "373927",
@@ -1224,8 +1278,9 @@
           "player": {
             "id": "282716",
             "name": "Jurriën Timber",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "尤里恩木材",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1281,14 +1336,16 @@
           "player": {
             "id": "266657",
             "name": "Yannik Keitel",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "扬尼克·凯特尔",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "308908",
             "name": "Fabian Rieder",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "法比安·里德尔",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hoffenheim 0, Augsburg 1. Yannik Keitel (Augsburg) header from the centre of the box to the centre of the goal. Assisted by Fabian Rieder with a cross following a corner."
@@ -1300,8 +1357,9 @@
           "player": {
             "id": "359744",
             "name": "Mats Rots",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "垫子腐烂",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1314,8 +1372,9 @@
           "player": {
             "id": "308908",
             "name": "Fabian Rieder",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "法比安·里德尔",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1328,8 +1387,9 @@
           "player": {
             "id": "207623",
             "name": "Marius Wolf",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "马里乌斯·沃尔夫",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1342,14 +1402,16 @@
           "player": {
             "id": "370703",
             "name": "Juma Bah",
-            "name_zh": "",
-            "number": "35"
+            "name_zh": "朱玛巴",
+            "number": "35",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "228503",
             "name": "Alexis Claude-Maurice",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "亚历克西斯·克劳德-莫里斯",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hoffenheim 0, Augsburg 4. Juma Bah (Augsburg) header from the right side of the six yard box to the centre of the goal. Assisted by Alexis Claude-Maurice with a cross following a set piece situation.Goal confirmed following VAR Review."
@@ -1410,8 +1472,9 @@
           "assist": {
             "id": "387204",
             "name": "Rodrigo Mora",
-            "name_zh": "",
-            "number": "86"
+            "name_zh": "罗德里戈·莫拉",
+            "number": "86",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Roma 1, Monza 0. Donyell Malen (Roma) right footed shot from the right side of the box to the bottom left corner. Assisted by Rodrigo Mora following a fast break."
@@ -1423,8 +1486,9 @@
           "player": {
             "id": "323974",
             "name": "Matìas Soulè",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "马蒂亚斯·苏莱",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "259481",
@@ -1442,14 +1506,16 @@
           "player": {
             "id": "323974",
             "name": "Matìas Soulè",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "马蒂亚斯·苏莱",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "285226",
             "name": "Manu Koné",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "马努·科内",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Roma 3, Monza 0. Matías Soulé (Roma) left footed shot from outside the box to the top left corner. Assisted by Manu Koné."
@@ -1461,14 +1527,16 @@
           "player": {
             "id": "250284",
             "name": "Santiago Castro",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "圣地亚哥·卡斯特罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "340705",
             "name": "Daniele Ghilardi",
-            "name_zh": "",
-            "number": "87"
+            "name_zh": "丹尼尔·吉拉尔迪",
+            "number": "87",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Roma 4, Monza 0. Santiago Castro (Roma) right footed shot from the centre of the box to the bottom right corner. Assisted by Daniele Ghilardi."
@@ -1537,14 +1605,16 @@
           "player": {
             "id": "279904",
             "name": "Ferran Jutglà",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "费兰·尤特格拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "322652",
             "name": "Williot Swedberg",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "威利奥特·斯韦德伯格",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Celta Vigo 1, Villarreal 1. Ferran Jutglà (Celta Vigo) right footed shot from the centre of the box to the bottom right corner. Assisted by Williot Swedberg."
@@ -1562,8 +1632,9 @@
           "assist": {
             "id": "240623",
             "name": "Santi Comesaña",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "桑蒂·科梅萨尼亚",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Celta Vigo 1, Villarreal 2. Georges Mikautadze (Villarreal) right footed shot from the centre of the box to the centre of the goal. Assisted by Santi Comesaña with a through ball."
@@ -1618,14 +1689,16 @@
           "player": {
             "id": "281122",
             "name": "Felix Nmecha",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "费利克斯·恩梅查",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "357801",
             "name": "Konstantinos Karetsas",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "康斯坦丁诺斯·卡雷察斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Borussia Dortmund 1, Bayer 04 Leverkusen 0. Felix Nmecha (Borussia Dortmund) right footed shot from the centre of the box to the bottom left corner. Assisted by Konstantinos Karetsas."
@@ -1637,14 +1710,16 @@
           "player": {
             "id": "212330",
             "name": "Patrik Schick",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "帕特里克·希克",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "219294",
             "name": "Aleix García",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "阿莱克斯·加西亚",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Borussia Dortmund 1, Bayer 04 Leverkusen 1. Patrik Schick (Bayer 04 Leverkusen) header from the centre of the box to the bottom left corner. Assisted by Aleix García with a cross following a corner."
@@ -1656,8 +1731,9 @@
           "player": {
             "id": "364080",
             "name": "Ezequiel Fernández",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "埃泽基尔·费尔南德斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1713,14 +1789,16 @@
           "player": {
             "id": "265953",
             "name": "Keito Nakamura",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "中村庆人",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "285088",
             "name": "Abner",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿布纳",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Lyon 1, Monaco 0. Keito Nakamura (Lyon) right footed shot from the centre of the box to the bottom left corner. Assisted by Abner Vinícius."
@@ -1732,8 +1810,9 @@
           "player": {
             "id": "318389",
             "name": "Matthis Abline",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马蒂斯·阿布林",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1746,8 +1825,9 @@
           "player": {
             "id": "310640",
             "name": "Vanderson",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "范德森",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1760,8 +1840,9 @@
           "player": {
             "id": "282643",
             "name": "Folarin Balogun",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "福拉林·巴洛贡",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1817,8 +1898,9 @@
           "player": {
             "id": "252971",
             "name": "Randal Kolo Muani",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "兰德尔·科洛·穆阿尼",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1831,8 +1913,9 @@
           "player": {
             "id": "337970",
             "name": "Nico Paz",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "尼科·帕兹",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1845,8 +1928,9 @@
           "player": {
             "id": "262071",
             "name": "Tasos Douvikas",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "塔索斯·杜维卡斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1859,14 +1943,16 @@
           "player": {
             "id": "262071",
             "name": "Tasos Douvikas",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "塔索斯·杜维卡斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "337970",
             "name": "Nico Paz",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "尼科·帕兹",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Como 3, Juventus 0. Tasos Douvikas (Como) left footed shot from the centre of the box to the bottom right corner. Assisted by Nico Paz with a headed pass."
@@ -1935,14 +2021,16 @@
           "player": {
             "id": "259513",
             "name": "Rubén Vargas",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "鲁本·巴尔加斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "279738",
             "name": "Juan Iglesias",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "胡安·伊格莱西亚斯",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 0, Sevilla 2. Rubén Vargas (Sevilla) header from the centre of the box to the bottom right corner. Assisted by Juan Iglesias with a cross."
@@ -1954,14 +2042,16 @@
           "player": {
             "id": "306263",
             "name": "Luka Sucic",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "卢卡·苏契奇",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "229018",
             "name": "Mikel Oyarzabal",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "米克尔·奥亚尔萨瓦尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 1, Sevilla 2. Luka Sucic (Real Sociedad) left footed shot from the centre of the box to the high centre of the goal. Assisted by Mikel Oyarzabal with a headed pass."
@@ -1973,14 +2063,16 @@
           "player": {
             "id": "277307",
             "name": "Youssouf Fofana",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "尤素夫·福法纳",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "282289",
             "name": "Lucien Agoumé",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "吕西安·阿古梅",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 1, Sevilla 3. Youssouf Fofana (Sevilla) right footed shot from the centre of the box to the centre of the goal. Assisted by Lucien Agoumé."
@@ -1992,14 +2084,16 @@
           "player": {
             "id": "387496",
             "name": "Daniel Díaz",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "丹尼尔·迪亚兹",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "229018",
             "name": "Mikel Oyarzabal",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "米克尔·奥亚尔萨瓦尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 2, Sevilla 3. Dani Díaz (Real Sociedad) right footed shot from the right side of the six yard box to the centre of the goal. Assisted by Mikel Oyarzabal with a cross."
@@ -2011,14 +2105,16 @@
           "player": {
             "id": "365821",
             "name": "Isaac Romero",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "艾萨克·罗梅罗",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "347359",
             "name": "Peque",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "佩克",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 2, Sevilla 4. Isaac Romero (Sevilla) left footed shot from the left side of the box to the top right corner. Assisted by Peque Fernández following a fast break."
