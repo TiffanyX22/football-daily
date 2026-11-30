@@ -703,5 +703,25 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-11-29T00:09:24.947254+00:00"
+  },
+  "300002": {
+    "english": "Georges Mikautadze",
+    "chinese": "喬治·米考塔澤",
+    "source": "https://www.wikidata.org/wiki/Q78541955"
+  },
+  "288900": {
+    "english": "Felix Correia",
+    "chinese": "菲歷士·哥利亞",
+    "source": "https://www.wikidata.org/wiki/Q66058411"
+  },
+  "250465": {
+    "english": "Pedri",
+    "chinese": "佩德里",
+    "source": "https://www.wikidata.org/wiki/Q66606355"
+  },
+  "303906": {
+    "english": "Raúl Moro",
+    "chinese": "劳尔·莫罗",
+    "source": "https://www.wikidata.org/wiki/Q97573236"
   }
 }
