@@ -6,6 +6,7 @@ import json
 import re
 import unicodedata
 from urllib.parse import urlencode
+from xml.etree import ElementTree
 
 
 def key(value):
@@ -186,6 +187,44 @@ VIDEO_NAMES = {
 }
 
 
+@functools.lru_cache(maxsize=32)
+def channel_feed(channel_id, fetch):
+    root = ElementTree.fromstring(fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + channel_id))
+    if root.findtext('{*}channelId') not in (channel_id, channel_id.removeprefix('UC')):
+        return []
+    return [(item.findtext('{*}videoId'), item.findtext('{*}title', ''), item.findtext('{*}published', ''))
+            for item in root.findall('{*}entry') if item.findtext('{*}channelId') == channel_id]
+
+
+def feed_highlight(channel_id, handle, publisher, kickoff, matches_title, fetch):
+    """Cross-check a timestamped official channel entry against YouTube's public video embed."""
+    try:
+        entries = channel_feed(channel_id, fetch)
+    except (OSError, ValueError, ElementTree.ParseError):
+        return []
+    for video_id, title, timestamp in entries:
+        if not matches_title(title) or not re.search(r'highlights|resumen|résumé|zusammenfassung|sintesi|özet|Week \d+ - Ligue 1', title, re.I):
+            continue
+        if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video_id or ''):
+            continue
+        try:
+            published = dt.datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
+            if not kickoff <= published <= kickoff + dt.timedelta(days=2):
+                continue
+            url = 'https://www.youtube.com/watch?v=' + video_id
+            metadata = json.loads(fetch('https://www.youtube.com/oembed?' + urlencode({'url': url, 'format': 'json'})))
+            authors = {f'https://www.youtube.com/@{handle}'.casefold(), f'https://www.youtube.com/channel/{channel_id}'.casefold()}
+            if metadata.get('type') != 'video' or metadata.get('author_url', '').rstrip('/').casefold() not in authors:
+                continue
+            if html.unescape(metadata.get('title', '')) != html.unescape(title):
+                continue
+            return [{'url': url, 'title': title, 'publisher': publisher,
+                     'channel_id': channel_id, 'published': published.isoformat()}]
+        except (OSError, ValueError, TypeError):
+            continue
+    return []
+
+
 def league_highlights(home, away, kickoff, fetch, slug):
     terms = [{key_spaced(name) for name in [team, ALIASES.get(team, team), *VIDEO_NAMES.get(team, [])]}
              for team in (home, away)]
@@ -199,6 +238,9 @@ def league_highlights(home, away, kickoff, fetch, slug):
     for handle, channel_id, publisher in LEAGUE_CHANNELS.get(slug, []):
         if handle == 'realmadrid' and 'Real Madrid' not in (home, away):
             continue
+        clip = feed_highlight(channel_id, handle, publisher, kickoff, matches_title, fetch)
+        if clip:
+            return clip
         seen = set()
         # A stale or unplayable front-page candidate must not suppress the match search.
         for query in (None, home + ' ' + away):

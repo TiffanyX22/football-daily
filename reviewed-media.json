@@ -829,5 +829,96 @@
         "kind": "match_photo"
       }
     ]
+  },
+  "401884720": {
+    "verified_photos": [
+      {
+        "url": "https://assets.bundesliga.com/contender/2026/10/GettyImages-2307171864.jpg?crop=0px%2C255px%2C4914px%2C2764px",
+        "caption": "Niclas Füllkrug scored a late equaliser in Bremen's 3-3 draw with Gladbach, equalling a club record held by Miroslav Klose in the process.",
+        "credit": "Stuart Franklin / Bundesliga",
+        "source": "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-borussia-monchengladbach-match-report-highlights-matchday-11-40169",
+        "kind": "match_photo"
+      }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=hPq2fZNXbuc",
+        "title": "Füllkrug Does It AGAIN! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
+        "publisher": "Bundesliga 官方频道",
+        "channel_id": "UC6UL29enLNe4mqwTfAyeNuw",
+        "published": "2026-11-27T13:43:57-08:00"
+      }
+    ]
+  },
+  "401876392": {
+    "verified_photos": [
+      {
+        "url": "https://parisfc.fr/wp-content/uploads/2026/11/home-lr-psd-6-scaled.jpg",
+        "caption": "Le Paris FC bute sur Brest - Paris FC",
+        "credit": "Paris FC",
+        "source": "https://parisfc.fr/equipe-pro/le-paris-fc-bute-sur-brest/",
+        "kind": "match_photo"
+      }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=eUyKCn7IjZU",
+        "title": "Stade Brest vs Paris FC | HIGHLIGHTS | Ligue 1 | 11/27/2026 | beIN SPORTS USA",
+        "publisher": "beIN SPORTS USA（官方转播方）",
+        "channel_id": "UC0YatYmg5JRYzXJPxIdRd8g",
+        "published": "2026-11-27T14:13:32-08:00"
+      }
+    ]
+  },
+  "401875004": {
+    "verified_photos": [
+      {
+        "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/h9tvywg5ncc8rpkjwwhp",
+        "caption": "Venezia-Bologna 0-0, Stankovic e Skorupski protagonisti | Serie A Enilive | Lega Serie A",
+        "credit": "Lega Serie A",
+        "source": "https://www.legaseriea.it/serie-a/news/venezia-bologna-2026-2027-0-0-cronaca-risultato-gol",
+        "kind": "match_photo"
+      }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=2EyNu576Bc0",
+        "title": "The Goalies Decide It All | VENEZIA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+        "publisher": "Serie A 官方频道",
+        "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+        "published": "2026-11-27T14:48:43-08:00"
+      }
+    ]
+  },
+  "401882791": {
+    "verified_photos": [
+      {
+        "url": "https://statics-maker.llt-services.com/lev/images/2026/11/27/large/bcee5492-0c58-4a8f-ad00-aede432da1af-184.jpg",
+        "caption": "El Levante UD se queda sin recompensa ante el Real Racing Club",
+        "credit": "Levante UD",
+        "source": "https://www.levanteud.com/noticias/el-levante-ud-se-queda-sin-recompensa-ante-el-real-racing-club",
+        "kind": "match_photo"
+      }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=bpCtUyLXPuc",
+        "title": "LEVANTE UD 1 - 3 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+        "publisher": "LALIGA 官方频道",
+        "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+        "published": "2026-11-27T14:06:42-08:00"
+      }
+    ]
+  },
+  "401879225": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=SqIUZDGAvXM",
+        "title": "Nottingham Forest v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 11/27/2026",
+        "publisher": "NBC Sports（官方转播方）",
+        "channel_id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+        "published": "2026-11-27T14:44:02-08:00"
+      }
+    ]
   }
 }

@@ -76,3 +76,20 @@ class HighlightDiscoveryTests(unittest.TestCase):
         with patch('media.channel_highlight_catalog', side_effect=catalog):
             clips = league_highlights('Paris Saint-Germain', 'AS Roma', kickoff, fetch, 'uefa.champions')
         self.assertTrue(clips[0]['url'].endswith('new'))
+
+    def test_feed_and_public_embed_verify_without_watch_metadata(self):
+        from media import feed_highlight
+        from unittest.mock import patch
+        kickoff = dt.datetime(2026, 11, 27, 19, tzinfo=dt.timezone.utc)
+        title = 'Bremen vs Gladbach | Highlights'
+        item = ('fixture001x', title, '2026-11-27T21:50:00Z')
+        meta = {'title': title, 'type': 'video', 'author_url': 'https://www.youtube.com/@bundesliga'}
+        def check(items):
+            with patch('media.channel_feed', return_value=items):
+                return feed_highlight('UCofficial', 'bundesliga', 'Bundesliga', kickoff,
+                                      lambda t: 'Bremen' in t and 'Gladbach' in t, lambda url: json.dumps(meta))
+        self.assertEqual(check([item])[0]['channel_id'], 'UCofficial')
+        self.assertEqual(check([(item[0], title, '2025-11-27T21:50:00Z')]), [])
+        self.assertEqual(check([(item[0], 'Bremen vs Gladbach interviews', item[2])]), [])
+        meta['author_url'] = 'https://www.youtube.com/@unrelated'
+        self.assertEqual(check([item]), [])
