@@ -38,6 +38,43 @@
     "status": "waiting",
     "strict": true,
     "attempts": 6,
-    "last_attempt": "2026-11-29T19:24:54.970366-08:00"
+    "last_attempt": "2026-11-29T19:24:54.970366-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-11-29T19:25:36.479757-08:00",
+      "missing": [
+        "乌迪内斯 / Udinese vs 佛罗伦萨 / Fiorentina：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "埃弗顿 / Everton vs 利物浦 / Liverpool：缺官方集锦",
+        "瓦伦西亚 / Valencia vs 奥萨苏纳 / Osasuna：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "欧塞尔 / AJ Auxerre vs 马赛 / Marseille：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "萨索洛 / Sassuolo vs 那不勒斯 / Napoli：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "桑德兰 / Sunderland vs 托特纳姆热刺 / Tottenham Hotspur：缺官方集锦",
+        "富勒姆 / Fulham vs 伯恩茅斯 / AFC Bournemouth：缺官方集锦",
+        "水晶宫 / Crystal Palace vs 赫尔城 / Hull City：缺官方集锦",
+        "布莱顿 / Brighton & Hove Albion vs 纽卡斯尔联 / Newcastle United：缺官方集锦",
+        "弗赖堡 / SC Freiburg vs RB莱比锡 / RB Leipzig：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "拉科鲁尼亚 / Deportivo vs 巴塞罗那 / Barcelona：缺官方集锦",
+        "图卢兹 / Toulouse vs 雷恩 / Stade Rennais：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "阿森纳 / Arsenal vs 曼城 / Manchester City：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "霍芬海姆 / TSG Hoffenheim vs 奥格斯堡 / FC Augsburg：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "罗马 / AS Roma vs 蒙扎 / Monza：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "塞尔塔 / Celta Vigo vs 比利亚雷亚尔 / Villarreal：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "多特蒙德 / Borussia Dortmund vs 勒沃库森 / Bayer Leverkusen：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "里昂 / Lyon vs 摩纳哥 / AS Monaco：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "科莫 / Como vs 尤文图斯 / Juventus：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "皇家社会 / Real Sociedad vs 塞维利亚 / Sevilla：缺已核实配图；缺官方集锦；海报未嵌入图片",
+        "数据核对：独立赛果源有记录但主清单未匹配：Fulham 1–2 Bournemouth（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Brighton 0–1 Newcastle（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：C Palace 2–3 Hull（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Sunderland 0–2 Tottenham（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Roma 4–0 Monza（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Freiburg 2–2 RB Leipzig（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Hoffenheim 0–4 Augsburg（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：B Dortmund 1–2 B Leverkusen（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Auxerre 0–2 Marseille（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Toulouse 3–2 Rennes（可能漏报或队名别名缺失）",
+        "数据核对：独立赛果源有记录但主清单未匹配：Lyon 1–3 Monaco（可能漏报或队名别名缺失）"
+      ]
+    }
   }
 }
