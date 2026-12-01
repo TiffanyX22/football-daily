@@ -3,6 +3,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import html
+import functools
 import json
 import os
 from pathlib import Path
@@ -260,6 +261,73 @@ def photos(summary, event_id, limit=2):
     return result
 
 
+@functools.lru_cache(maxsize=4)
+def recap_links(index, path, fetcher):
+    links = []
+    for href in re.findall(r'<a\b[^>]*\bhref="([^"]+)"', fetcher(index), re.I):
+        url = urllib.parse.urljoin(index, html.unescape(href))
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme == 'https' and parsed.netloc == urllib.parse.urlsplit(index).netloc and parsed.path.startswith(path):
+            links.append(url)
+    return list(dict.fromkeys(links))
+
+
+def official_recap_photo(slug, home, away, score, finished, fetcher):
+    """Look for a dated, scored first-team recap in the publisher's own news index."""
+    from media import key_spaced
+    italian = slug == 'ita.1'
+    if italian:
+        index, path, credit = 'https://www.legaseriea.it/serie-a/news', '/serie-a/news/', 'Lega Serie A'
+        names = [{'AC Milan': 'Milan', 'Internazionale': 'Inter', 'AS Roma': 'Roma'}.get(t, t) for t in (home, away)]
+    elif slug == 'esp.1' and 'Espanyol' in (home, away):
+        index, path, credit = 'https://www.rcdespanyol.com/es/noticias/primer-equipo/2', '/es/noticia/', 'RCD Espanyol'
+        names = [away if home == 'Espanyol' else home]
+    else:
+        return []
+    try:
+        links = recap_links(index, path, fetcher)
+    except (ValueError, OSError):
+        return []
+    score = score.replace('–', '-')
+    for url in links:
+        words = key_spaced(urllib.parse.unquote(urllib.parse.urlsplit(url).path)).split()
+        if not all(set(key_spaced(n).split()) <= set(words) for n in names):
+            continue
+        try:
+            body = fetcher(url)
+            parser = MetaParser()
+            parser.feed(body)
+            meta = parser.meta
+            title, image = meta.get('og:title', ''), meta.get('og:image', '')
+            if not re.search(r'(?<!\d)' + re.escape(score) + r'(?!\d)', title.replace('–', '-')):
+                continue
+            if italian:
+                pair = ' '.join(key_spaced(n) for n in names)
+                if not key_spaced(title).startswith(pair + ' ') or meta.get('og:type') != 'article':
+                    continue
+                published = instant(meta['article:published_time'])
+                if not finished <= published <= finished + dt.timedelta(days=2):
+                    continue
+                if not image.startswith('https://images.legaseriea.it/image/private/') or '/prd/assets/' in image:
+                    continue
+            else:
+                article_id = urllib.parse.urlsplit(url).path.rstrip('/').split('/')[-1]
+                published = re.search(r'<span class="dia">([^<]+)</span>\s*<span class="hora">([^<]+)</span>', body)
+                if not published or not article_id.isdigit() or f' {key_spaced(names[0])} ' not in f' {key_spaced(title)} ':
+                    continue
+                date = dt.datetime.strptime(' '.join(published.groups()), '%d/%m/%Y %H:%M:%S').replace(tzinfo=ZoneInfo('Europe/Madrid'))
+                if not finished <= date <= finished + dt.timedelta(days=1):
+                    continue
+                if not image.startswith(f'https://www.rcdespanyol.com/uploads/_images/news/{article_id}/') or 'backendGallery.jpg' not in body:
+                    continue
+            _, mime = fetcher(image, binary=True)
+            if mime.startswith('image/'):
+                return [dict(url=image, caption=title, credit=credit, source=url, kind='match_photo')]
+        except (KeyError, ValueError, OSError, TypeError):
+            continue
+    return []
+
+
 def official_highlights(home, away, day, rules, slug):
     """Search discovered URLs, never fabricate paths. Verify publisher and metadata.
 
@@ -317,7 +385,7 @@ def standings(summary, competitors):
     return result
 
 
-def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None):
+def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None):
     from media import uefa_photos, first_side, league_highlights
     pictures = photos(summary, event['id'], photo_limit)
     if focus:
@@ -328,6 +396,8 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         pictures += uefa_photos(home, away, instant(event['date']), finished, fetch, reviewed.get('uefa_url'), photo_limit, focus)
     reviewed_images, reviewed_videos = curated_assets(event['id'], home, away)
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
+    if not pictures and score and not focus and photo_limit <= 2:
+        pictures = official_recap_photo(slug, home, away, score, finished, fetch)
     clips = reviewed_videos
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
@@ -356,7 +426,7 @@ def refresh_media(report, rules, already_checked=()):
         try:
             event = {'id': match['id'], 'date': match['kickoff']}
             pictures, clips = discover_media(summary, event, match['slug'], match['home'],
-                                              match['away'], instant(match['finished']), rules)
+                                              match['away'], instant(match['finished']), rules, score=match['score'])
             if pictures:
                 old = match.get('photos', [])
                 match['photos'] = pictures + [p for p in old if p['url'] not in {x['url'] for x in pictures}]
@@ -408,7 +478,7 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
                 own += ['Real Madrid', 'Madrid', 'Los Blancos', 'Merengues']
             focus = (focus_terms(own), focus_terms(other))
     try:
-        pictures, clips = discover_media(summary, event, slug, home, away, finished, rules, photo_limit, focus)
+        pictures, clips = discover_media(summary, event, slug, home, away, finished, rules, photo_limit, focus, score='–'.join(scores))
     except Exception as exc:
         print(f"Media discovery {event['id']}: {type(exc).__name__}")
         if focus_team_id:

@@ -23,6 +23,47 @@ class OfficialMediaTests(unittest.TestCase):
         self.assertIn('current-match', result[0]['url'])
 
 
+class OfficialRecapTests(unittest.TestCase):
+    def test_news_index_selects_exact_scored_first_team_report_after_full_time(self):
+        from agent import official_recap_photo
+        finished = dt.datetime(2026, 11, 30, 19, 33, tzinfo=dt.timezone.utc)
+        url = 'https://www.legaseriea.it/serie-a/news/lecce-atalanta-report'
+        image = 'https://images.legaseriea.it/image/private/prd/photo'
+        def lookup(title, date):
+            def fetch(link, binary=False):
+                if link == image and binary:
+                    return b'image', 'image/jpeg'
+                if link == url:
+                    return (f'<meta property="og:title" content="{title}"><meta property="og:type" content="article">'
+                            f'<meta property="article:published_time" content="{date}"><meta property="og:image" content="{image}">')
+                return f'<a href="{url}">Report</a>'
+            return official_recap_photo('ita.1', 'Lecce', 'Atalanta', '1–2', finished, fetch)
+        self.assertEqual(lookup('Lecce-Atalanta 1-2', '2026-11-30T21:05:00Z')[0]['url'], image)
+        self.assertEqual(lookup('Lecce-Atalanta 1-2', '2026-11-29T21:05:00Z'), [])
+        self.assertEqual(lookup('Lecce-Atalanta 2-1', '2026-11-30T21:05:00Z'), [])
+        self.assertEqual(lookup('Primavera: Lecce-Atalanta 1-2', '2026-11-30T21:05:00Z'), [])
+
+    def test_espanyol_photo_must_come_from_same_post_match_gallery(self):
+        from agent import official_recap_photo
+        finished = dt.datetime(2026, 11, 30, 21, 55, tzinfo=dt.timezone.utc)
+        base = 'https://www.rcdespanyol.com'
+        page = '/es/noticia/poco-premio-ante-el-getafe/21114'
+        def lookup(image_id, time):
+            image = base + '/uploads/_images/news/' + image_id + '/resized/158647_socialmedia.jpg'
+            def fetch(link, binary=False):
+                if link == image and binary:
+                    return b'image', 'image/jpeg'
+                if link.endswith(page):
+                    return (f'<span class="dia">30/11/2026</span><span class="hora">{time}</span>'
+                            f'<meta property="og:title" content="0-0: Poco premio ante el Getafe">'
+                            f'<meta property="og:image" content="{image}"><img src="158647_backendGallery.jpg">')
+                return f'<a href="{page}">Report</a>'
+            return official_recap_photo('esp.1', 'Espanyol', 'Getafe', '0–0', finished, fetch)
+        self.assertEqual(len(lookup('21114', '23:00:00')), 1)
+        self.assertEqual(lookup('21108', '23:00:00'), [])
+        self.assertEqual(lookup('21114', '20:00:00'), [])
+
+
 class OfficialVideoPageTests(unittest.TestCase):
     def test_video_metadata_required_and_exact_title_checked(self):
         page = {'url': 'https://sport.sky.it/calcio/video/2026/11/28/highlights',
@@ -57,6 +98,17 @@ class OfficialVideoPageTests(unittest.TestCase):
 
 
 class HighlightDiscoveryTests(unittest.TestCase):
+    def test_short_milan_name_does_not_accept_an_inter_milan_highlight(self):
+        from media import league_highlights
+        from unittest.mock import patch
+        kickoff = dt.datetime(2026, 11, 30, 19, 45, tzinfo=dt.timezone.utc)
+        def check(channel_id, handle, publisher, kickoff, matches_title, fetch):
+            self.assertTrue(matches_title('CAGLIARI-MILAN | HIGHLIGHTS'))
+            self.assertFalse(matches_title('Cagliari vs Inter Milan | Highlights'))
+            return [{'url': 'checked'}]
+        with patch('media.feed_highlight', side_effect=check):
+            self.assertEqual(league_highlights('Cagliari', 'AC Milan', kickoff, None, 'ita.1'), [{'url':'checked'}])
+
     def test_verified_channel_and_date_gate_rejects_older_match(self):
         from media import league_highlights, channel_highlight_catalog
         from unittest.mock import patch

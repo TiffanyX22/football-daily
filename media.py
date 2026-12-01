@@ -173,7 +173,7 @@ def channel_highlight_catalog(handle, fetch, query=None):
 
 
 VIDEO_NAMES = {
-    'Internazionale': ['Inter', 'Inter Milan'], 'SC Paderborn 07': ['Paderborn'],
+    'AC Milan': ['Milan'], 'Internazionale': ['Inter', 'Inter Milan'], 'SC Paderborn 07': ['Paderborn'],
     'Hamburg SV': ['Hamburger SV'], 'Bayern Munich': ['Bayern', 'FC Bayern'],
     'FC Cologne': ['Köln'], '1. FC Union Berlin': ['Union Berlin'],
     'Le Havre AC': ['Le Havre'], 'Borussia Mönchengladbach': ["M'gladbach", 'Gladbach'],
@@ -233,7 +233,11 @@ def league_highlights(home, away, kickoff, fetch, slug):
         if re.search(r"women|u[- ]?(?:17|19|21|23)\b|youth|féminin|frauen|classic|throwback", title, re.I):
             return False
         words = ' ' + key_spaced(title) + ' '
-        return all(any(f' {name} ' in words for name in names) for names in terms)
+        for team, names in zip((home, away), terms):
+            team_words = words.replace(' inter milan ', ' ') if team == 'AC Milan' else words
+            if not any(f' {name} ' in team_words for name in names):
+                return False
+        return True
 
     for handle, channel_id, publisher in LEAGUE_CHANNELS.get(slug, []):
         if handle == 'realmadrid' and 'Real Madrid' not in (home, away):
