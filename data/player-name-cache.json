@@ -1310,5 +1310,12 @@
     "english": "Nikola Krstovic",
     "chinese": "尼古拉·克爾斯托維奇",
     "source": "https://www.wikidata.org/wiki/Q28099191"
+  },
+  "341756": {
+    "english": "Medon Berisha",
+    "chinese": "梅东·贝里沙",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-01T00:07:58.865213+00:00"
   }
 }
