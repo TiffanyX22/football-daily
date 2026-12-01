@@ -3,7 +3,7 @@
   "start": "2026-11-24T16:00:00-08:00",
   "end": "2026-11-25T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-11-30T23:45:42.868873-08:00",
+  "generated": "2026-12-01T00:52:16.077762-08:00",
   "matches": [
     {
       "id": "401915293",
@@ -36,12 +36,28 @@
           "text": "Goal! Slavia Prague 0, Villarreal 1. Tajon Buchanan (Villarreal) left footed shot from the centre of the box to the bottom right corner. Assisted by Ayoze Pérez."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228529ba283-7052f18aa592-1000/sk_slavia_praha_v_villarreal_cf_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Slavia Prague vs Villarreal · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049641/#02a8-22284eee5c42-6168bbf947af-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T19:39:42+00:00"
+        }
+      ],
       "team_logos": {
         "Slavia Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
         "Villarreal": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-22286ec0a31e-a65ed22a0fd7-1000--champions-league-highlights-slavia-praha-0-1-villarreal/",
+          "title": "Champions League highlights: Slavia Praha 0-1 Villarreal",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-25T23:00:00+00:00"
+        }
+      ],
       "standings": [
         "Slavia Prague：1分，第35名，已赛5场，距本组榜首14分。",
         "Villarreal：6分，第24名，已赛5场，距本组榜首9分。"
@@ -58,14 +74,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-25/401915293-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915378",
@@ -165,13 +177,36 @@
           "caption": "Anthony Gordon of FC Barcelona celebrates scoring his teamâs second goal during the UEFA Champions League 2026/27 League Phase MD5 match between Sabah FC and FC Barcelona at Tofig Bahramov Stadium on November 25, 2026 in Baku, Azerbaijan.",
           "credit": "Aziz Karimov - UEFA/UEFA via Getty Images",
           "source": "https://www.espn.com/soccer/report/_/gameId/401915378"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228661de46d-0b1fe0d19c10-1000/sabah_fc_v_fc_barcelona_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Sabah FK vs Barcelona · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049642/#02ab-2228661dda7e-5287739d28fd-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T20:42:07+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-22284d4d45c5-f08a46446af7-1000/sabah_fc_v_fc_barcelona_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Sabah FK vs Barcelona · 本场赛中照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049642/#02ab-22284d4d384e-e9a849e0c145-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T19:27:41+00:00"
         }
       ],
       "team_logos": {
         "Sabah FK": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
         "Barcelona": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-222871ca3407-ab3f8f54d19d-1000--champions-league-highlights-sabah-1-4-barcelona/",
+          "title": "Champions League highlights: Sabah 1-4 Barcelona",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-25T23:00:00+00:00"
+        }
+      ],
       "standings": [
         "Sabah FK：3分，第33名，已赛5场，距本组榜首12分。",
         "Barcelona：12分，第4名，已赛5场，距本组榜首3分。"
@@ -191,9 +226,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915291",
@@ -254,12 +287,28 @@
           "text": "Henrik Falchener (Viking) is shown the red card."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-222878fd939d-498837c510ba-1000/gettyimages-2306301995-594x594.jpeg",
+          "caption": "Atlético Madrid vs Viking FK · 本场赛中照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049636/#02ab-222878fd886f-3ae347d68be0-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T21:33:22+00:00"
+        }
+      ],
       "team_logos": {
         "Atlético Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
         "Viking FK": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228b06054ea-ad0f4fda8792-1000--champions-league-highlights-atleti-2-0-viking/",
+          "title": "Champions League highlights: Atleti 2-0 Viking",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-26T00:12:10+00:00"
+        }
+      ],
       "standings": [
         "Atlético Madrid：7分，第18名，已赛5场，距本组榜首8分。",
         "Viking FK：4分，第27名，已赛5场，距本组榜首11分。"
@@ -276,14 +325,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-25/401915291-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915292",
@@ -362,6 +407,22 @@
           "source": "https://www.espn.com/soccer/report/_/gameId/401915292"
         },
         {
+          "url": "https://editorial.uefa.com/resources/02ab-22289cfbedb8-cef2514f26ae-1000/club_brugge_kv_v_liverpool_fc_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Club Brugge vs Liverpool · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049638/#02a8-22289ca4c4fe-7c27bd91adc7-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:17:00+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-22289ce764af-4e8b58727e1e-1000/club_brugge_kv_v_liverpool_fc_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Club Brugge vs Liverpool · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049638/#02a8-22289c0f7f30-845b2bd745be-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:15:22+00:00"
+        },
+        {
           "url": "https://editorial.uefa.com/resources/02ab-2228772ccaa6-881064e6a850-1000/matchday_live_20261125223213.jpeg",
           "caption": "Club Brugge vs Liverpool · 本场赛中照片",
           "credit": "UEFA 官方比赛中心 / 原摄影机构",
@@ -382,7 +443,14 @@
         "Club Brugge": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
         "Liverpool": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228b380a58f-fe0d5fa65428-1000--champions-league-highlights-club-brugge-0-3-liverpool/",
+          "title": "Champions League highlights: Club Brugge 0-3 Liverpool",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-26T00:20:55+00:00"
+        }
+      ],
       "standings": [
         "Club Brugge：9分，第13名，已赛5场，距本组榜首6分。",
         "Liverpool：12分，第5名，已赛5场，距本组榜首3分。"
@@ -402,9 +470,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915373",
@@ -505,7 +571,14 @@
         "Sporting CP": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
         "Manchester United": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228babfaa22-73eee0c64012-1000--champions-league-highlights-sporting-cp-2-2-man-utd/",
+          "title": "Champions League highlights: Sporting CP 2-2 Man Utd",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-26T00:41:10+00:00"
+        }
+      ],
       "standings": [
         "Sporting CP：10分，第9名，已赛5场，距本组榜首5分。",
         "Manchester United：7分，第19名，已赛5场，距本组榜首8分。"
@@ -525,9 +598,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915374",
@@ -608,13 +679,36 @@
           "caption": "PSG v Roma [1296x729]",
           "credit": "Photo by YOAN VALAT/EPA/Shutterstock",
           "source": "https://www.espn.com/soccer/report/_/gameId/401915374"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-222890df1b25-b6f53308dc88-1000/paris_saint-germain_v_as_roma_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Paris Saint-Germain vs AS Roma · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049634/#02ab-2228972aac17-055ebf145fe8-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T22:38:51+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-222895a24724-772cc002cedf-1000/paris_saint-germain_v_as_roma_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Paris Saint-Germain vs AS Roma · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049634/#02ab-222895a23f6c-5b81f9495189-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T22:53:59+00:00"
         }
       ],
       "team_logos": {
         "Paris Saint-Germain": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
         "AS Roma": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228984630a6-db8bc83542cb-1000--champions-league-highlights-paris-2-2-roma/",
+          "title": "Champions League highlights: Paris 2-2 Roma",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-25T23:04:46+00:00"
+        }
+      ],
       "standings": [
         "Paris Saint-Germain：13分，第2名，已赛5场，距本组榜首2分。",
         "AS Roma：5分，第25名，已赛5场，距本组榜首10分。"
@@ -634,9 +728,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915375",
@@ -664,12 +756,36 @@
           "text": "Goal! Shakhtar Donetsk 0, Fenerbahce 1. Vedat Muriqi (Fenerbahce) left footed shot from very close range to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228a2e33471-f48b16be5dfd-1000/fc_shakhtar_donetsk_v_fenerbahce_sk_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Shakhtar Donetsk vs Fenerbahce · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049640/#02ab-2228a2e32b2e-094d64d289a9-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:29:03+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-22289ac4c8ce-98df38128b71-1000/fc_shakhtar_donetsk_v_fenerbahce_sk_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Shakhtar Donetsk vs Fenerbahce · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049640/#02ab-22289ac4bea3-24d446156a16-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:11:45+00:00"
+        }
+      ],
       "team_logos": {
         "Shakhtar Donetsk": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
         "Fenerbahce": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228b585da05-4849ca11d35a-1000--champions-league-highlights-shakhtar-0-1-fenerbahce/",
+          "title": "Champions League highlights: Shakhtar  0-1 Fenerbahçe",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-25T23:00:00+00:00"
+        }
+      ],
       "standings": [
         "Shakhtar Donetsk：4分，第26名，已赛5场，距本组榜首11分。",
         "Fenerbahce：8分，第16名，已赛5场，距本组榜首7分。"
@@ -686,14 +802,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-25/401915375-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915376",
@@ -740,12 +852,36 @@
           "text": "Goal! Inter Milan 2, Stuttgart 0. Lautaro Martínez (Inter Milan) right footed shot from the centre of the box to the bottom left corner. Assisted by Federico Dimarco."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-222887161646-ca00bff9597a-1000/fc_internazionale_milano_v_vfb_stuttgart_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Internazionale vs VfB Stuttgart · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049635/#02ab-222887160cf0-8bacb3a400c6-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T22:16:42+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228911c5306-84f9c2185209-1000/fbl-eur-c1-inter_milan-stuttgart.jpeg",
+          "caption": "Internazionale vs VfB Stuttgart · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049635/#02ab-2228911c4825-ac45eca72804-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T22:44:44+00:00"
+        }
+      ],
       "team_logos": {
         "Internazionale": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
         "VfB Stuttgart": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228bc00c56a-d1df30a90905-1000--champions-league-highlights-inter-2-0-stuttgart/",
+          "title": "Champions League highlights: Inter 2-0 Stuttgart",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-25T23:00:00+00:00"
+        }
+      ],
       "standings": [
         "Internazionale：9分，第12名，已赛5场，距本组榜首6分。",
         "VfB Stuttgart：7分，第17名，已赛5场，距本组榜首8分。"
@@ -762,14 +898,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-11-25/401915376-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401915377",
@@ -841,13 +973,36 @@
           "caption": "25 November 2026, France, Lille: Soccer, Men: Champions League, OSC Lille vs. Bayern Munich, Group Stage, Matchday 5; Jamal Musiala (FC Bayern Munich) and Konrad Laimer (FC Bayern Munich) leave the field after the game",
           "credit": "Sven Hoppe/picture alliance via Getty Images",
           "source": "https://www.espn.com/soccer/report/_/gameId/401915377"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228a48e417c-4f26305fd908-1000/losc_lille_v_fc_bayern_munchen_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Lille vs Bayern Munich · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049639/#02ab-2228a48e3859-f531ae788f93-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:39:06+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ab-2228a4158f54-d072ee17b76b-1000/losc_lille_v_fc_bayern_munchen_-_uefa_champions_league_2026_27_league_phase_md5.jpeg",
+          "caption": "Lille vs Bayern Munich · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049639/#02ab-2228a4158494-951142f711c3-10ff",
+          "kind": "match-photo",
+          "published": "2026-11-25T23:37:47+00:00"
         }
       ],
       "team_logos": {
         "Lille": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
         "Bayern Munich": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/video/highlights/02ab-2228b69684ab-a8fcc3561a52-1000--champions-league-highlights-lille-2-1-bayern-munchen/",
+          "title": "Champions League highlights: Lille 2-1 Bayern München",
+          "publisher": "UEFA 官方集锦",
+          "published": "2026-11-26T00:29:32+00:00"
+        }
+      ],
       "standings": [
         "Lille：4分，第29名，已赛5场，距本组榜首11分。",
         "Bayern Munich：8分，第15名，已赛5场，距本组榜首7分。"
@@ -867,9 +1022,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     }
   ],
   "errors": [],
@@ -1924,5 +2077,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-11-25/football-2026-11-25-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
