@@ -1,11 +1,11 @@
 {
   "2026-11-25": {
-    "status": "pending",
+    "status": "reserved",
     "attempts": 41,
     "strict": false,
-    "phase": "correction",
+    "phase": "supplement",
     "total": 1,
-    "accepted": 1,
+    "accepted": 0,
     "last_attempt": "2026-12-01T00:50:43.870066-08:00"
   },
   "2026-11-26": {
