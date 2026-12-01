@@ -1290,5 +1290,25 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-11-30T00:09:28.250736+00:00"
+  },
+  "288488": {
+    "english": "Nicola Zalewski",
+    "chinese": "尼科拉·扎勒维斯基",
+    "source": "https://www.wikidata.org/wiki/Q64031898"
+  },
+  "176203": {
+    "english": "Adrien Rabiot",
+    "chinese": "阿德里安·拉比奥",
+    "source": "https://www.wikidata.org/wiki/Q18962"
+  },
+  "237435": {
+    "english": "Eljif Elmas",
+    "chinese": "埃利夫·埃尔马斯",
+    "source": "https://www.wikidata.org/wiki/Q25409292"
+  },
+  "258158": {
+    "english": "Nikola Krstovic",
+    "chinese": "尼古拉·克爾斯托維奇",
+    "source": "https://www.wikidata.org/wiki/Q28099191"
   }
 }
