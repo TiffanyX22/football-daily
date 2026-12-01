@@ -42,6 +42,19 @@ class OfficialVideoPageTests(unittest.TestCase):
         entry['uploadDate'] = '2025-11-28T19:19:47+01:00'
         self.assertEqual(official_video_pages([page], fetch), [])
 
+    def test_milan_club_highlights_require_official_page_date_and_video_embed(self):
+        page = {'url': 'https://www.acmilan.com/it/news/videos/highlights/2026-11-30/cagliari-milan',
+                'title': 'Cagliari-Milan, Serie A 2026/27: gli highlights', 'publisher': 'AC Milan'}
+        entry = {'@type': 'VideoObject', 'name': page['title'], 'uploadDate': '2026-11-30T21:00:00Z',
+                 'embedUrl': 'https://www.dailymotion.com/embed/video/xc1b5na'}
+        def fetch(url):
+            return '<script type="application/ld+json">' + json.dumps(entry) + '</script>'
+        self.assertEqual(len(official_video_pages([page], fetch)), 1)
+        entry['embedUrl'] = 'https://www.dailymotion.com/playlist/unrelated'
+        self.assertEqual(official_video_pages([page], fetch), [])
+        entry['embedUrl'] = 'https://unrelated.example/embed/video/xc1b5na'
+        self.assertEqual(official_video_pages([page], fetch), [])
+
 
 class HighlightDiscoveryTests(unittest.TestCase):
     def test_verified_channel_and_date_gate_rejects_older_match(self):

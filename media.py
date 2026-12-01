@@ -278,8 +278,13 @@ def official_video_pages(pages, fetch):
     """
     from urllib.parse import urlsplit
     clips = []
+    publishers = {
+        'sport.sky.it': ('player.sky.it', '/%Y/%m/%d/'),
+        'www.acmilan.com': ('www.dailymotion.com', '/%Y-%m-%d/'),
+    }
     for page in pages:
-        if urlsplit(page['url']).hostname != 'sport.sky.it':
+        publisher = urlsplit(page['url'])
+        if publisher.scheme != 'https' or publisher.hostname not in publishers:
             continue
         try:
             body = fetch(page['url'])
@@ -289,10 +294,14 @@ def official_video_pages(pages, fetch):
                 for entry in entries:
                     if entry.get('@type') != 'VideoObject' or entry.get('name') != page['title']:
                         continue
-                    if urlsplit(entry.get('embedUrl', '')).hostname != 'player.sky.it':
+                    host, date_format = publishers[publisher.hostname]
+                    embed = urlsplit(entry.get('embedUrl', ''))
+                    if embed.scheme != 'https' or embed.hostname != host:
+                        continue
+                    if publisher.hostname == 'www.acmilan.com' and not re.fullmatch(r'/embed/video/[A-Za-z0-9]+', embed.path):
                         continue
                     published = dt.datetime.fromisoformat(entry['uploadDate'])
-                    if published.strftime('/%Y/%m/%d/') not in page['url']:
+                    if published.strftime(date_format) not in publisher.path:
                         continue
                     clips.append(dict(page, published=published.isoformat(), embed_url=entry['embedUrl']))
         except Exception:
