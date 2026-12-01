@@ -79,10 +79,12 @@ def retry_due(entry, now=None):
     return now - previous >= retry_interval(entry.get('attempts', 0))
 
 
-def next_pending(state, now=None, latest_due=None):
+def next_pending(state, now=None, latest_due=None, materials_changed=False):
     candidates = []
     for day, entry in state.items():
-        if day < FIRST_DAY or (latest_due and day > str(latest_due)) or not retry_due(entry, now):
+        if entry.get('status') not in ('waiting', 'pending') or day < FIRST_DAY or (latest_due and day > str(latest_due)):
+            continue
+        if not materials_changed and not retry_due(entry, now):
             continue
         last = dt.datetime.fromisoformat(entry.get('last_attempt') or '1970-01-01')
         if last.tzinfo is None:
@@ -91,10 +93,10 @@ def next_pending(state, now=None, latest_due=None):
     return min(candidates)[2] if candidates else ''
 
 
-def next_scheduled_report(state, latest_due, reports=Path('docs/reports'), now=None):
+def next_scheduled_report(state, latest_due, reports=Path('docs/reports'), now=None, materials_changed=False):
     """Pick one missing edition before using a backup slot for media retries."""
     latest = state.get(str(latest_due), {})
-    if latest.get('status') == 'waiting' and retry_due(latest, now):
+    if latest.get('status') == 'waiting' and (materials_changed or retry_due(latest, now)):
         return str(latest_due), True
     day = latest_due
     first = dt.date.fromisoformat(FIRST_DAY)
@@ -103,7 +105,7 @@ def next_scheduled_report(state, latest_due, reports=Path('docs/reports'), now=N
         if key not in state:
             return key, False
         day -= dt.timedelta(days=1)
-    pending = next_pending(state, now, latest_due)
+    pending = next_pending(state, now, latest_due, materials_changed)
     return pending, bool(pending)
 
 

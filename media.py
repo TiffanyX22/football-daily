@@ -32,6 +32,83 @@ def uefa_match_urls(fetch):
                              re.findall(r'(/uefachampionsleague/match/\d+--[a-z0-9-]+/)', body)))
 
 
+UEFA_BASE = 'https://www.uefa.com/uefachampionsleague/'
+
+
+@functools.lru_cache(maxsize=8)
+def uefa_fixture_list(day, fetch):
+    params = {'competitionId': 1, 'seasonYear': day.year + (day.month >= 7),
+              'fromDate': day.isoformat(), 'toDate': day.isoformat(), 'limit': 100, 'offset': 0}
+    return json.loads(fetch('https://match.uefa.com/v5/matches?' + urlencode(params)))
+
+
+def uefa_fixture(home, away, kickoff, score, fetch):
+    """Join the official men's UCL fixture to the saved opponents, kickoff and score."""
+    def same_team(name, team):
+        translations = team.get('translations', {})
+        official = [team.get('internationalName', '')]
+        official.extend(translations.get(k, {}).get('EN', '') for k in ('displayName', 'displayOfficialName'))
+        known = [name, ALIASES.get(name, name), *VIDEO_NAMES.get(name, [])]
+        return bool({key(n) for n in known} & {key(n) for n in official if n})
+
+    try:
+        day = kickoff.astimezone(dt.timezone.utc).date()
+        for match in uefa_fixture_list(day, fetch):
+            if match.get('status') != 'FINISHED' or str(match['competition']['id']) != '1':
+                continue
+            start = dt.datetime.fromisoformat(match['kickOffTime']['dateTime'].replace('Z', '+00:00'))
+            goals = match['score']['total']
+            if start != kickoff or f"{goals['home']}–{goals['away']}" != score or not str(match['id']).isdigit():
+                continue
+            if same_team(home, match['homeTeam']) and same_team(away, match['awayTeam']):
+                return match
+    except (KeyError, ValueError, TypeError, OSError):
+        pass
+    return None
+
+
+@functools.lru_cache(maxsize=6)
+def uefa_video_cards(index, fetch):
+    cards = []
+    for path, card in re.findall(r'<a\b[^>]*\bhref="(/uefachampionsleague/video/(?:highlights/)?[a-z0-9-]+/)"[^>]*>(.*?)</a>',
+                                 fetch(index), re.S | re.I):
+        stamp = re.search(r'"targetDate"\s*:\s*"([^"]+)"', html.unescape(card))
+        if stamp and '--champions-league-highlights-' in path:
+            cards.append((path, stamp[1]))
+    return cards
+
+
+def uefa_highlights(fixture, finished, score, fetch):
+    sides = [fixture[side]['internationalName'] for side in ('homeTeam', 'awayTeam')]
+    expected = key('Champions League highlights ' + score.join(sides))
+    for index in (UEFA_BASE, UEFA_BASE + 'video/highlights/'):
+        try:
+            cards = uefa_video_cards(index, fetch)
+        except (OSError, ValueError):
+            continue
+        for path, stamp in cards:
+            video_id, slug = path.rstrip('/').rsplit('/', 1)[-1].split('--', 1)
+            if key(slug) != expected:
+                continue
+            try:
+                published = dt.datetime.fromisoformat(stamp.replace('Z', '+00:00'))
+                if not finished <= published <= finished + dt.timedelta(days=3):
+                    continue
+                url = 'https://www.uefa.com' + path
+                page = fetch(url)
+                for raw in re.findall(r'\btrackVars\s*=\s*({[^;]+?});', page):
+                    video = json.loads(raw)
+                    title = re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m[1], 16)), video.get('videoTitle', ''))
+                    if video.get('videoID') != video_id or key(title) != expected:
+                        continue
+                    if int(video.get('videoLength', 0)) > 0 and f'"selectedVideoId":"{video_id}--' in html.unescape(page):
+                        return [{'url': url, 'title': title, 'publisher': 'UEFA 官方集锦',
+                                 'published': published.isoformat()}]
+            except (OSError, ValueError, TypeError):
+                continue
+    return []
+
+
 POST_MATCH = dt.timedelta(hours=3)
 
 
@@ -87,13 +164,14 @@ def image_urls(value):
     return []
 
 
-def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2, focus=None):
+def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2, focus=None, fixture=None):
     try:
         names = [key(ALIASES.get(n, n)) for n in (home, away)]
         url = reviewed_url or next((u for u in uefa_match_urls(fetch) if all(n in key(u.split('--')[-1]) for n in names)), None)
         if not url:
             return []
         body = fetch(url)
+        official_sides = [fixture[side]['internationalName'] for side in ('homeTeam', 'awayTeam')] if fixture else []
         photos = []
         for raw in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', body, re.S):
             try:
@@ -102,7 +180,19 @@ def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2
                 continue
             if data.get('@type') != 'LiveBlogPosting':
                 continue
-            for post in data.get('liveBlogUpdate', []):
+            if fixture and not re.search(r'/match/' + str(fixture['id']) + r'(?:/|--)', data.get('mainEntity', {}).get('url', '')):
+                continue
+            posts = data.get('liveBlogUpdate', [])
+            if fixture and not focus:
+                # Prefer agency photographs explicitly naming the current season and matchday.
+                md = fixture.get('matchday', {}).get('name', '').lower()
+                season = int(fixture['seasonYear'])
+                season_tag = f'{season - 1}_{str(season)[-2:]}'
+                def current_fixture_photo(post):
+                    return any(shows_match(image, *official_sides) and season_tag in image and md in image.lower()
+                               for image in image_urls(post.get('image')))
+                posts = sorted(posts, key=current_fixture_photo, reverse=True)
+            for post in posts:
                 for image in image_urls(post.get('image')):
                     if not image.startswith('https://editorial.uefa.com/resources/'):
                         continue
@@ -111,7 +201,13 @@ def uefa_photos(home, away, kickoff, finished, fetch, reviewed_url=None, limit=2
                         continue
                     published = dt.datetime.fromisoformat(post['datePublished'].replace('Z', '+00:00'))
                     # Gallery mode (limit > 2) also keeps full-time celebrations posted soon after the whistle.
-                    if not kickoff <= published <= finished + (POST_MATCH if limit > 2 else dt.timedelta(0)):
+                    exact_file = bool(fixture and shows_match(image, *official_sides))
+                    if fixture and not focus and not exact_file:
+                        caption = ' ' + key_spaced(html.unescape(post_text(post))) + ' '
+                        if not re.search(r'/gettyimages-\d+', image, re.I) or not any(
+                                ' ' + key_spaced(n) + ' ' in caption for n in official_sides + [home, away]):
+                            continue
+                    if not kickoff <= published <= finished + (POST_MATCH if limit > 2 or exact_file else dt.timedelta(0)):
                         continue
                     if limit > 2 and not (shows_match(image, home, away) or (focus and re.search(r'gettyimages-\d+', image))):
                         continue
@@ -173,11 +269,12 @@ def channel_highlight_catalog(handle, fetch, query=None):
 
 
 VIDEO_NAMES = {
+    'Atlético Madrid': ['Atleti'], 'Paris Saint-Germain': ['PSG', 'Paris'],
     'AC Milan': ['Milan'], 'Internazionale': ['Inter', 'Inter Milan'], 'SC Paderborn 07': ['Paderborn'],
-    'Hamburg SV': ['Hamburger SV'], 'Bayern Munich': ['Bayern', 'FC Bayern'],
+    'Hamburg SV': ['Hamburger SV'], 'Bayern Munich': ['Bayern', 'FC Bayern', 'Bayern München'],
     'FC Cologne': ['Köln'], '1. FC Union Berlin': ['Union Berlin'],
     'Le Havre AC': ['Le Havre'], 'Borussia Mönchengladbach': ["M'gladbach", 'Gladbach'],
-    'Paris Saint-Germain': ['PSG'], 'AS Roma': ['Roma'], 'Manchester United': ['Man United', 'Man Utd'],
+    'AS Roma': ['Roma'], 'Manchester United': ['Man United', 'Man Utd'],
     'Manchester City': ['Man City'], 'Sporting CP': ['Sporting Lisbon', 'Sporting CP'],
     'Slavia Prague': ['Slavia Praha'], 'Shakhtar Donetsk': ['Shakhtar'],
     'AFC Bournemouth': ['Bournemouth'], 'Brighton & Hove Albion': ['Brighton'],

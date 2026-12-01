@@ -30,3 +30,10 @@ class WatchdogTests(unittest.TestCase):
         next_day = now + dt.timedelta(days=1)
         state['2026-11-26'] = {'status': 'complete'}
         self.assertEqual(target(state, next_day), '2026-11-25')
+
+    def test_successful_check_of_another_day_does_not_block_backlog(self):
+        now = dt.datetime(2026, 12, 1, 8, 5, tzinfo=dt.timezone.utc)
+        run = {'created_at': '2026-12-01T08:04:00Z', 'status': 'completed',
+               'display_title': 'Football report · 2026-11-30', 'conclusion': 'success'}
+        self.assertTrue(should_dispatch('2026-11-25', [run], now))
+        self.assertFalse(should_dispatch('2026-11-30', [run], now))

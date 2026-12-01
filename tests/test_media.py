@@ -158,3 +158,35 @@ class HighlightDiscoveryTests(unittest.TestCase):
         self.assertEqual(check([(item[0], 'Bremen vs Gladbach interviews', item[2])]), [])
         meta['author_url'] = 'https://www.youtube.com/@unrelated'
         self.assertEqual(check([item]), [])
+
+
+class UefaArchiveTests(unittest.TestCase):
+    def test_fixture_requires_both_opponents_date_and_score(self):
+        from media import uefa_fixture
+        kickoff = dt.datetime(2026, 11, 25, 20, tzinfo=dt.timezone.utc)
+        game = {'id': '2049635', 'competition': {'id': '1'}, 'status': 'FINISHED',
+                'homeTeam': {'internationalName': 'Inter'}, 'awayTeam': {'internationalName': 'Stuttgart'},
+                'kickOffTime': {'dateTime': kickoff.isoformat()}, 'score': {'total': {'home': 2, 'away': 0}}}
+        def fetch(url):
+            self.assertIn('fromDate=2026-11-25', url)
+            return json.dumps([game])
+        self.assertEqual(uefa_fixture('Internazionale', 'VfB Stuttgart', kickoff, '2–0', fetch), game)
+        self.assertIsNone(uefa_fixture('Internazionale', 'VfB Stuttgart', kickoff, '1–0', fetch))
+        self.assertIsNone(uefa_fixture('AC Milan', 'VfB Stuttgart', kickoff, '2–0', fetch))
+
+    def test_video_requires_edition_date_and_matching_uefa_player(self):
+        from media import uefa_highlights, UEFA_BASE
+        finished = dt.datetime(2026, 11, 25, 22, tzinfo=dt.timezone.utc)
+        fixture = {'homeTeam': {'internationalName': 'Lille'}, 'awayTeam': {'internationalName': 'Bayern München'}}
+        path = '/uefachampionsleague/video/highlights/a-b-c--champions-league-highlights-lille-2-1-bayern-munchen/'
+        def check(stamp, selected):
+            def fetch(url):
+                if url == 'https://www.uefa.com' + path:
+                    meta = {'videoID': 'a-b-c', 'videoLength': '120', 'videoTitle': r'Champions League highlights: Lille 2-1 Bayern M\u00FCnchen'}
+                    return 'var trackVars = ' + json.dumps(meta) + '; ' + json.dumps({'selectedVideoId': selected}, separators=(',', ':'))
+                self.assertTrue(url.startswith(UEFA_BASE))
+                return '<a href="' + path + '"><span data-options="{&quot;targetDate&quot;:&quot;' + stamp + '&quot;}"></span></a>'
+            return uefa_highlights(fixture, finished, '2–1', fetch)
+        self.assertTrue(check('2026-11-25T23:00:00Z', 'a-b-c--champions-league-highlights'))
+        self.assertFalse(check('2025-11-25T23:00:00Z', 'a-b-c--champions-league-highlights'))
+        self.assertFalse(check('2026-11-25T23:00:00Z', 'different'))

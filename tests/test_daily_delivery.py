@@ -228,3 +228,17 @@ class DailyDeliveryTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class MaterialUpdateTests(unittest.TestCase):
+    def test_materials_wake_cooling_old_report_while_delivered_days_stay_closed(self):
+        now = dt.datetime(2026, 11, 27, 3, tzinfo=dt.timezone.utc)
+        cutoff = dt.date(2026, 11, 26)
+        state = {'2026-11-25': {'status': 'pending', 'attempts': 40, 'last_attempt': now.isoformat()},
+                 '2026-11-26': {'status': 'complete', 'accepted': 1}}
+        self.assertEqual(delivery.next_scheduled_report(state, cutoff, now=now), ('', False))
+        self.assertEqual(delivery.next_scheduled_report(state, cutoff, now=now, materials_changed=True),
+                         ('2026-11-25', True))
+        for status in ('complete', 'needs_review', 'reserved'):
+            state['2026-11-25']['status'] = status
+            self.assertEqual(delivery.next_scheduled_report(state, cutoff, now=now, materials_changed=True), ('', False))

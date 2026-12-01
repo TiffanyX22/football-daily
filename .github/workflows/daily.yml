@@ -1,12 +1,22 @@
 name: Daily men's football
 run-name: ${{ inputs.report_date && format('Football report · {0}', inputs.report_date) || 'Football report · scheduled cutoff or recovery' }}
 on:
+  push:
+    branches: [main]
+    paths:
+      - reviewed-media.json
+      - player-names.json
+      - team-names.json
+      - publishers.json
+      - media.py
+      - agent.py
+      - player_name_lookup.py
   schedule:
     - cron: '0 16 * * *'
       timezone: America/Los_Angeles
     - cron: '7,22,37,52 16-23 * * *'
       timezone: America/Los_Angeles
-    - cron: '17 9,13 * * *'
+    - cron: '17 0-15 * * *'
       timezone: America/Los_Angeles
   workflow_dispatch:
     inputs:
@@ -60,7 +70,7 @@ jobs:
           python-version: '3.12'
       - name: Lock report date and build timestamp
         env:
-          RETRY_SCHEDULE: ${{ github.event_name == 'schedule' && github.event.schedule != '0 16 * * *' }}
+          MATERIALS_CHANGED: ${{ github.event_name == 'push' }}
           REQUESTED_DATE: ${{ inputs.report_date }}
           PREVIEW: ${{ inputs.partial_day }}
           CORRECTION: ${{ inputs.correction }}
@@ -74,12 +84,13 @@ jobs:
           requested = os.environ.get('REQUESTED_DATE')
           day = dt.date.fromisoformat(requested) if requested else now.date() - dt.timedelta(days=now.hour < 16)
           state = load()
+          materials_changed = os.environ.get('MATERIALS_CHANGED') == 'true'
           if os.environ.get('REQUESTED_DATE', '') == '' and os.environ.get('PREVIEW') != 'true':
-              day, retry = next_scheduled_report(state, day)
+              day, retry = next_scheduled_report(state, day, now=now, materials_changed=materials_changed)
           else:
               retry = os.environ.get('PREVIEW') != 'true' and state.get(str(day), {}).get('status') in ('pending', 'waiting')
           entry = state.get(str(day), {})
-          if day and entry.get('status') in ('waiting', 'pending') and os.environ.get('CORRECTION') != 'true' and os.environ.get('FORCE_RETRY') != 'true' and not retry_due(entry, now):
+          if day and entry.get('status') in ('waiting', 'pending') and os.environ.get('CORRECTION') != 'true' and os.environ.get('FORCE_RETRY') != 'true' and not materials_changed and not retry_due(entry, now):
               print('Material retry is cooling down; no work or duplicate notification.')
               day, retry = '', False
           from pathlib import Path

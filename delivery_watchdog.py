@@ -25,8 +25,10 @@ def should_dispatch(day, runs, now):
     if any(r.get('status') in ACTIVE for r in runs):
         return False
     # Failed runs back off to prevent immediate workflow_run loops.
-    if runs:
-        latest = max(runs, key=lambda r: r['created_at'])
+    relevant = [run for run in runs if day in run.get('display_title', '')
+                or (not run.get('display_title') or run.get('conclusion') in ('failure', 'timed_out'))]
+    if relevant:
+        latest = max(relevant, key=lambda r: r['created_at'])
         created = dt.datetime.fromisoformat(latest['created_at'].replace('Z', '+00:00'))
         if (now - created).total_seconds() < 600:
             return False

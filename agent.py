@@ -386,14 +386,17 @@ def standings(summary, competitors):
 
 
 def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None):
-    from media import uefa_photos, first_side, league_highlights
+    from media import UEFA_BASE, uefa_fixture, uefa_photos, uefa_highlights, first_side, league_highlights
     pictures = photos(summary, event['id'], photo_limit)
     if focus:
         # Recap photos: drop any whose caption is about the opponent.
         pictures = [p for p in pictures if first_side(p.get('caption', ''), *focus) != 'other']
+    fixture = None
     if slug == 'uefa.champions':
+        fixture = uefa_fixture(home, away, instant(event['date']), score, fetch) if score else None
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
-        pictures += uefa_photos(home, away, instant(event['date']), finished, fetch, reviewed.get('uefa_url'), photo_limit, focus)
+        url = (UEFA_BASE + 'match/' + str(fixture['id']) + '/') if fixture else reviewed.get('uefa_url')
+        pictures += uefa_photos(home, away, instant(event['date']), finished, fetch, url, photo_limit, focus, fixture)
     reviewed_images, reviewed_videos = curated_assets(event['id'], home, away)
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
     if not pictures and score and not focus and photo_limit <= 2:
@@ -406,6 +409,8 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         clips = [v for v in reviewed.get('verified_highlights', [])
                  if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
                  and v.get('channel_id') in channels]
+    if not clips and fixture:
+        clips = uefa_highlights(fixture, finished, score, fetch)
     if not clips:
         clips = league_highlights(home, away, instant(event['date']), fetch, slug)
     if not clips:
