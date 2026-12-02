@@ -1807,5 +1807,12 @@
     "english": "Antonio Rüdiger",
     "chinese": "安东尼奥·吕迪格",
     "source": "https://www.wikidata.org/wiki/Q96755"
+  },
+  "402479": {
+    "english": "Yan Diomande",
+    "chinese": "扬·迪奥曼德",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-02T20:18:04.046053+00:00"
   }
 }
