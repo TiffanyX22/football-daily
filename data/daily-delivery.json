@@ -99,5 +99,11 @@
     "phase": "initial",
     "total": 1,
     "accepted": 1
+  },
+  "2026-12-01": {
+    "status": "waiting",
+    "strict": true,
+    "attempts": 1,
+    "last_attempt": "2026-12-01T16:03:02.876800-08:00"
   }
 }
