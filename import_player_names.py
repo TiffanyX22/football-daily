@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+from publish_commit import push
 
 
 def merge(requests, cache, entries):
@@ -43,7 +44,7 @@ def main():
     if changed:
         subprocess.run(['git', '-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
                         'commit', '-m', 'Cache automatically transliterated football player names'], check=True)
-        subprocess.run(['git', 'push'], check=True)
+        push()
     for request in complete:
         if request['kind'] == 'daily':
             args = ['gh', 'workflow', 'run', 'daily.yml', '-f', 'report_date=' + request['day'], '-f', 'force_retry=true']

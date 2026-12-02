@@ -3,6 +3,7 @@ import datetime as dt
 import json
 from pathlib import Path
 import subprocess
+from publish_commit import push
 
 STATE = Path('data/daily-delivery.json')
 FIRST_DAY = '2026-11-25'
@@ -42,7 +43,7 @@ def save(state):
     # The shared workflow concurrency group serializes writers. Persist before SMTP.
     subprocess.run(['git', 'add', str(STATE)], check=True)
     subprocess.run(['git', 'commit', '-m', 'Record daily email delivery state'], check=True)
-    subprocess.run(['git', 'push'], check=True)
+    push()
 
 
 def phase(report, state, strict=False):

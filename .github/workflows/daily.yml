@@ -161,7 +161,7 @@ jobs:
           if [ -f data/player-name-cache.json ]; then git add data/player-name-cache.json; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Publish daily football report'
-            git push
+            python publish_commit.py
           fi
       - name: Queue delivery before Pages deployment
         if: env.REPORT_DATE != '' && inputs.partial_day != true

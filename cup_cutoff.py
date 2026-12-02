@@ -6,6 +6,7 @@ import subprocess
 
 from agent import BASE, LA, UTC, get_json, instant, window
 from domestic_cups import CUTOFF_ROOT, NAMES
+from publish_commit import push
 
 
 def observed_final(event, slug, observed, start, end):
@@ -49,7 +50,7 @@ def main():
         subprocess.run(['git', '-c', 'user.name=github-actions[bot]', '-c',
                         'user.email=41898282+github-actions[bot]@users.noreply.github.com',
                         'commit', '-m', 'Save completed cup results before the LA cutoff'], check=True)
-        subprocess.run(['git', 'push'], check=True)
+        push()
 
 
 if __name__ == '__main__':
