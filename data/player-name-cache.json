@@ -1322,5 +1322,12 @@
     "english": "Brandon Thomas-Asante",
     "chinese": "布蘭登·托馬斯-阿桑特",
     "source": "https://www.wikidata.org/wiki/Q26251815"
+  },
+  "286967": {
+    "english": "Jack Rudoni",
+    "chinese": "杰克·鲁多尼",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-02T00:08:02.298364+00:00"
   }
 }
