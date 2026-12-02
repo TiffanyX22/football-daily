@@ -1317,5 +1317,10 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-01T00:07:58.865213+00:00"
+  },
+  "240495": {
+    "english": "Brandon Thomas-Asante",
+    "chinese": "布蘭登·托馬斯-阿桑特",
+    "source": "https://www.wikidata.org/wiki/Q26251815"
   }
 }
