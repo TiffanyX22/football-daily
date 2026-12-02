@@ -7,6 +7,7 @@ import re
 import unicodedata
 from urllib.parse import urlencode
 from xml.etree import ElementTree
+from zoneinfo import ZoneInfo
 
 
 def key(value):
@@ -345,6 +346,45 @@ def feed_highlight(channel_id, handle, publisher, kickoff, matches_title, fetch)
     return []
 
 
+@functools.lru_cache(maxsize=16)
+def rfef_round_tables(day, fetch):
+    base = 'https://rfef.es'
+    index = fetch(base + '/es/noticias/competiciones-masculinas/copa-del-rey')
+    links = dict.fromkeys(re.findall(r'href="(/es/noticias/[a-z0-9-]+)"', index))
+    tables = []
+    for path in [p for p in links if any(w in p for w in ('resumen', 'eliminatoria', 'copa-'))][:12]:
+        page = fetch(base + path)
+        stamp = re.search(r'\b(\d\d/\d\d/\d{4})\s*-\s*\d\d:\d\d', page)
+        if not stamp or abs((dt.datetime.strptime(stamp[1], '%d/%m/%Y').date() - day).days) > 3:
+            continue
+        tables.extend((base + path, row) for row in re.findall(r'<tr\b[^>]*>.*?</tr>', page, re.I | re.S))
+    return tables
+
+
+def rfef_highlight(kickoff, matches_title, fetch):
+    day = kickoff.astimezone(ZoneInfo('Europe/Madrid')).date()
+    months = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+    day_text = rf'\b0?{day.day} de {months[day.month - 1]}\b'
+    for article, row in rfef_round_tables(day, fetch):
+        cells = re.findall(r'<td\b[^>]*>(.*?)</td>', row, re.I | re.S)
+        if len(cells) != 3:
+            continue
+        date, game = [html.unescape(re.sub('<[^>]+>', ' ', cell)) for cell in cells[:2]]
+        if not re.search(day_text, date, re.I) or not matches_title('Copa del Rey ' + game):
+            continue
+        video = re.search(r'href="https://(?:youtu\.be/|www\.youtube\.com/watch\?v=)([\w-]{11})[?&"]', cells[2])
+        if not video:
+            continue
+        url = 'https://www.youtube.com/watch?v=' + video[1]
+        meta = json.loads(fetch('https://www.youtube.com/oembed?' + urlencode({'url': url, 'format': 'json'})))
+        title = html.unescape(meta.get('title', ''))
+        author = meta.get('author_url', '').rstrip('/').lower()
+        if (meta.get('type') == 'video' and author in {f'https://www.youtube.com/@{RFEF[0]}'.lower(),
+                f'https://www.youtube.com/channel/{RFEF[1]}'.lower()} and 'resumen' in title.lower() and matches_title(title)):
+            return [{'url': url, 'title': title, 'publisher': RFEF[2], 'channel_id': RFEF[1], 'source': article}]
+    return []
+
+
 def league_highlights(home, away, kickoff, fetch, slug):
     terms = [{key_spaced(name) for name in [team, ALIASES.get(team, team), *VIDEO_NAMES.get(team, [])]}
              for team in (home, away)]
@@ -395,6 +435,11 @@ def league_highlights(home, away, kickoff, fetch, slug):
                              'channel_id': channel_id, 'published': published.isoformat()}]
                 except (OSError, ValueError, TypeError) as exc:
                     print(f'Highlight verification {handle}/{video_id}: {type(exc).__name__}')
+    if slug == 'esp.copa_del_rey':
+        try:
+            return rfef_highlight(kickoff, matches_title, fetch)
+        except (OSError, ValueError, TypeError) as exc:
+            print(f'RFEF official highlights: {type(exc).__name__}')
     return []
 
 

@@ -17,6 +17,8 @@ on:
       timezone: America/Los_Angeles
     - cron: '7,22,37,52 16-23 * * *'
       timezone: America/Los_Angeles
+    - cron: '35,50,57 15 * * *'
+      timezone: America/Los_Angeles
     - cron: '17 0-15 * * *'
       timezone: America/Los_Angeles
   workflow_dispatch:
@@ -69,6 +71,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Observe completed cups before the LA cutoff
+        if: github.event_name == 'schedule'
+        run: python cup_cutoff.py
       - name: Lock report date and build timestamp
         env:
           MATERIALS_CHANGED: ${{ github.event_name == 'push' }}

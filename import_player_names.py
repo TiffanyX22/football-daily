@@ -45,7 +45,10 @@ def main():
                         'commit', '-m', 'Cache automatically transliterated football player names'], check=True)
         subprocess.run(['git', 'push'], check=True)
     for request in complete:
-        args = ['gh', 'workflow', 'run', 'daily.yml', '-f', 'report_date=' + request['day']] if request['kind'] == 'daily' else ['gh', 'workflow', 'run', 'real-madrid.yml']
+        if request['kind'] == 'daily':
+            args = ['gh', 'workflow', 'run', 'daily.yml', '-f', 'report_date=' + request['day'], '-f', 'force_retry=true']
+        else:
+            args = ['gh', 'workflow', 'run', 'real-madrid.yml']
         subprocess.run(args, check=True)
 
 

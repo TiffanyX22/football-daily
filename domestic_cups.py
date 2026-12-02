@@ -1,5 +1,8 @@
 """Senior men's domestic knockout competitions covered alongside the five leagues."""
 import datetime as dt
+from pathlib import Path
+
+CUTOFF_ROOT = Path('data/cup-cutoffs')
 
 
 NAMES = {
@@ -49,6 +52,7 @@ def terminal_time(summary, competition):
 
 def outcome(slug, event, competition, sides):
     stage = event.get('season', {}).get('slug', '')
+    stage = {'finals': 'final', 'quarter-finals': 'quarterfinals', 'semi-finals': 'semifinals'}.get(stage, stage)
     details = competition.get('altGameNote', '')
     stage_zh, stage_en = STAGES.get(stage, ('', details or stage.replace('-', ' ')))
     stage_label = ' / '.join(x for x in (stage_zh, stage_en) if x)
@@ -66,7 +70,8 @@ def outcome(slug, event, competition, sides):
     two_legged = (semifinal and slug in ('eng.league_cup', 'esp.copa_del_rey', 'ita.coppa_italia')
                   or any(word in context for word in (' leg', '-leg', 'aggregate')))
     winner = next((s['team']['displayName'] for s in sides if s.get('winner') is True), '')
-    is_final = stage == 'final' or slug in ('eng.charity', 'ger.super_cup', 'fra.super_cup')
+    is_final = (stage == 'final' or details.lower().rsplit(' - ', 1)[-1].strip() == 'final'
+                or slug in ('eng.charity', 'ger.super_cup', 'fra.super_cup'))
     if two_legged:
         impact = notes or '两回合按总比分决定晋级 / Decided on aggregate'
     elif winner and is_final:

@@ -455,6 +455,14 @@ def cup_completion(slug, event, summary, start, end):
     kickoff = instant(event['date'])
     record = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(str(event['id']), {})
     sources = []
+    sides = sorted(event['competitions'][0]['competitors'], key=lambda s: s['homeAway'] != 'home')
+    scores = [str(side['score']) for side in sides]
+    for report_day in {start.astimezone(LA).date(), end.astimezone(LA).date()}:
+        observed_file = domestic_cups.CUTOFF_ROOT / (report_day.isoformat() + '.json')
+        observed = json.loads(observed_file.read_text()).get(str(event['id']), {}) if observed_file.exists() else {}
+        if (observed.get('slug') == slug and observed.get('score') == scores
+                and observed.get('kickoff') and instant(observed['kickoff']) == kickoff):
+            sources.append((instant(observed['at']), observed['source']))
     evidence = record.get('completion', {})
     if evidence.get('at') and evidence.get('source', '').startswith('https://'):
         when = instant(evidence['at'])
@@ -468,7 +476,6 @@ def cup_completion(slug, event, summary, start, end):
     channels = {cid for _, cid, _ in LEAGUE_CHANNELS.get(slug, [])}
     clips = [v for v in record.get('verified_highlights', []) if v.get('channel_id') in channels]
     if not sources and not clips:
-        sides = sorted(event['competitions'][0]['competitors'], key=lambda s: s['homeAway'] != 'home')
         clips = league_highlights(*(s['team']['displayName'] for s in sides), kickoff, fetch, slug)
     for clip in clips:
         if clip.get('published') and clip.get('url'):
