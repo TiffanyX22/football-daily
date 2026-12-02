@@ -1,8 +1,8 @@
 {
   "day": "2026-12-02",
   "start": "2026-11-24T00:00:00-08:00",
-  "end": "2026-12-02T12:13:21.898680-08:00",
-  "generated": "2026-12-02T12:13:21.898680-08:00",
+  "end": "2026-12-02T12:18:41.387316-08:00",
+  "generated": "2026-12-02T12:18:41.387316-08:00",
   "matches": [
     {
       "id": "401882698",
@@ -28,8 +28,9 @@
           "assist": {
             "id": "402479",
             "name": "Yan Diomande",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "扬·迪奥曼德",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 0, Real Madrid 1. Eduardo Camavinga (Real Madrid) left footed shot from the centre of the box to the top right corner. Assisted by Yan Diomande with a cross."
@@ -87,7 +88,20 @@
           "text": "Goal! Real Sociedad 0, Real Madrid 4. Vinícius Júnior (Real Madrid) right footed shot from the centre of the box to the bottom left corner. Assisted by Arda Güler following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV16630?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV20739?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Real Sociedad",
@@ -102,19 +116,78 @@
         "Real Sociedad": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=11YDVphjAog",
+          "title": "REAL SOCIEDAD 0 - 4 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-12-02T20:05:44+00:00"
+        }
+      ],
       "standings": [
         "Real Sociedad：22分，第6名，已赛15场，距本组榜首17分。",
         "Real Madrid：36分，第2名，已赛15场，距本组榜首3分。"
       ],
       "impact": "Real Sociedad本场获得0分，Real Madrid获得3分。",
-      "gallery": [],
+      "gallery": [
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV16630?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV20739?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV16988-1?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV20783?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV15516?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV21131?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/_AV16738?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        },
+        {
+          "url": "https://assets.realmadrid.com/is/image/realmadrid/11_AV30067?wid=1200",
+          "caption": "皇马官方比赛图集",
+          "credit": "Real Madrid",
+          "source": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026"
+        }
+      ],
+      "club_album": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-sociedad-real-madrid-02-12-2026",
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882698-gallery.html",
       "poster": {
         "filename": "madrid-401882698-zh-en.png",
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/madrid-401882698-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       }
     }

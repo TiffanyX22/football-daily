@@ -12,15 +12,9 @@
       "sent_at": "2026-11-28T22:23:53.271130+00:00"
     },
     "401882698": {
-      "status": "waiting_materials",
-      "missing": [
-        "中文名",
-        "缺已核实配图",
-        "缺官方集锦",
-        "海报未嵌入图片"
-      ],
-      "last_attempt": "2026-12-02T20:13:21.898680+00:00",
-      "match": "Real Sociedad vs Real Madrid"
+      "status": "reserved",
+      "reserved_at": "2026-12-02T20:18:41.387316+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
