@@ -1276,6 +1276,15 @@
         "credit": "Diario AS",
         "kind": "match_photo"
       }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=qysVB1b7ovs",
+        "title": "Resumen #CopaDelReyMAPFRE | CE Europa 4-4 Rayo Vallecano | Segunda eliminatoria | Temp. 2026/27",
+        "publisher": "西班牙足协 RFEF",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T16:37:18-08:00"
+      }
     ]
   }
 }
