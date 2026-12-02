@@ -57,7 +57,7 @@ def build_messages(report, folder, sender, recipient):
             msg.replace_header('Subject', str(msg['Subject']) + ' · 提前试跑')
         msg['From'], msg['To'] = sender, recipient
         msg['Date'], msg['Message-ID'] = formatdate(localtime=False), make_msgid()
-        summary = '\n'.join(f"{m['league']}：{m['home']} {m['score']} {m['away']}" for m in report['matches'])
+        summary = '\n'.join((f"{m['league']}：{m['home']} {m['score']} {m['away']} " + m.get('decision', '')).rstrip() for m in report['matches'])
         text = f'本期图文已生成。附件包含可直接保存的1080×1312 竖版PNG，以及同批图片ZIP。\n\n{summary}\n\n'
         if report.get('standings_charts'):
             text += '积分榜图片也已附在邮件和 ZIP 中，按赛事列出积分、排名、场次和净胜球。\n'
@@ -169,6 +169,8 @@ def main():
             print('No new email delivery eligible')
             return
         report['delivery_phase'] = selected
+        if selected == 'supplement' and state[report['day']].get('supplement_reason') == 'domestic_cups':
+            report['email_subject'] = f"男足图文日报 {report['day']} · 国内杯赛增补完整版"
         if selected == 'correction':
             report['email_subject'] = f"男足图文日报 {report['day']} · 球员中文名补正版"
         waiting(report['day'], strict=strict)

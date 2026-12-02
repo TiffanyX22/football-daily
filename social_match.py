@@ -1,5 +1,6 @@
 """A complete match report on one fixed-size portrait card."""
 import io
+import domestic_cups
 from PIL import Image, ImageDraw, ImageOps
 import qrcode
 from poster import WIDTH, BG, FG, MUTED, ACCENT, font, TEAM_NAMES, translated
@@ -13,7 +14,10 @@ def draw_match(match, day, path, fetch, public_base):
         while font(size).getlength(value) > width and size > 10:
             size -= 1
         draw.text((x, y), value, font=font(size), fill=color)
-    text(day + ' · ' + match['league'] + ' / FULL TIME', 52, 24, 25, ACCENT)
+    league = match['league']
+    if match.get('slug') in domestic_cups.NAMES:
+        league += ' / ' + domestic_cups.NAMES[match['slug']][1]
+    text(day + ' · ' + league + ' / FULL TIME', 52, 24, 25, ACCENT)
     crests = 0
     for side, x in [('home', 52), ('away', 642)]:
         name = match[side]
@@ -66,7 +70,12 @@ def draw_match(match, day, path, fetch, public_base):
     if not events:
         text('关键事件资料暂缺 / Event details unavailable', 52, y, 24, MUTED)
     draw.line((52, 1054, 1028, 1054), fill='#3c5145', width=2)
-    text('积分与排名 / POINTS & RANK', 52, 1066, 25, ACCENT)
+    if match.get('slug') in domestic_cups.NAMES:
+        text('杯赛 / CUP · ' + match.get('cup_stage', ''), 52, 1066, 25, ACCENT)
+        if match.get('decision'):
+            text(match['decision'], 52, 1140, 20, MUTED)
+    else:
+        text('积分与排名 / POINTS & RANK', 52, 1066, 25, ACCENT)
     for index, row in enumerate(match.get('standings', [])[:2]):
         text(translated(row), 52, 1110 + index * 34, 21, FG, 976)
     if not match.get('standings'):

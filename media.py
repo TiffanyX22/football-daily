@@ -244,6 +244,28 @@ LEAGUE_CHANNELS = {
 }
 
 
+RFEF = ('RFEFutbol', 'UCQBxzdEPXjy05MtpfbdtMxQ', '西班牙足协 RFEF')
+DFB = ('GermanFootball', 'UC7am34-1rGU_ky1vWYnoOJQ', '德国足协 German Football')
+FA = ('TheFACup', 'UCChcWqwYXCEs657MQ00qVWA', 'The Emirates FA Cup')
+FFF = ('FFF', 'UCeJlXGyEl7kBgQJKADAHM3A', '法国足协 FFF')
+LEAGUE_CHANNELS.update({
+    'eng.fa': [FA], 'eng.charity': [FA],
+    'eng.league_cup': [('theEFL', 'UCCmo_NIuQR5eU4AvBa6sEQQ', 'English Football League')],
+    'ger.dfb_pokal': [DFB, ('fcbayern', 'UCZkcxFIsqW5htimoUQKA0iA', 'FC Bayern 官方频道')],
+    'ger.super_cup': LEAGUE_CHANNELS['ger.1'],
+    'ita.coppa_italia': LEAGUE_CHANNELS['ita.1'], 'ita.super_cup': LEAGUE_CHANNELS['ita.1'],
+    'esp.copa_del_rey': [RFEF], 'esp.super_cup': [RFEF],
+    'fra.coupe_de_france': [FFF], 'fra.super_cup': LEAGUE_CHANNELS['fra.1'],
+})
+CUP_VIDEO_TITLES = {
+    'eng.fa': ('facup',), 'eng.charity': ('communityshield',), 'eng.league_cup': ('carabaocup', 'leaguecup'),
+    'ger.dfb_pokal': ('dfbpokal', 'germancup'), 'ger.super_cup': ('supercup', 'superpokal'),
+    'ita.coppa_italia': ('coppaitalia',), 'ita.super_cup': ('supercoppa',),
+    'esp.copa_del_rey': ('copadelrey',), 'esp.super_cup': ('supercopa',),
+    'fra.coupe_de_france': ('coupedefrance',), 'fra.super_cup': ('tropheedeschampions',),
+}
+
+
 @functools.lru_cache(maxsize=128)
 def channel_highlight_catalog(handle, fetch, query=None):
     suffix = '/search?' + urlencode({'query': query}) if query else '/videos'
@@ -270,6 +292,7 @@ def channel_highlight_catalog(handle, fetch, query=None):
 
 VIDEO_NAMES = {
     'Atlético Madrid': ['Atleti'], 'Paris Saint-Germain': ['PSG', 'Paris'],
+    'Hertha Berlin': ['Hertha BSC'], 'Gimnástica Torrelavega': ['RS Gimnástica'],
     'AC Milan': ['Milan'], 'Internazionale': ['Inter', 'Inter Milan'], 'SC Paderborn 07': ['Paderborn'],
     'Hamburg SV': ['Hamburger SV'], 'Bayern Munich': ['Bayern', 'FC Bayern', 'Bayern München'],
     'FC Cologne': ['Köln'], '1. FC Union Berlin': ['Union Berlin'],
@@ -327,6 +350,9 @@ def league_highlights(home, away, kickoff, fetch, slug):
              for team in (home, away)]
 
     def matches_title(title):
+        cup = CUP_VIDEO_TITLES.get(slug)
+        if cup and not any(term in key(title) for term in cup):
+            return False
         if re.search(r"women|u[- ]?(?:17|19|21|23)\b|youth|féminin|frauen|classic|throwback", title, re.I):
             return False
         words = ' ' + key_spaced(title) + ' '

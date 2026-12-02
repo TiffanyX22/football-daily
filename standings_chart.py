@@ -5,6 +5,7 @@ from pathlib import Path
 import datetime as dt
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageOps
+import domestic_cups
 from poster import WIDTH, PAD, BG, FG, MUTED, ACCENT, font
 
 
@@ -34,6 +35,8 @@ def tables(payload):
 def export_tables(report, out, fetch, prefix, folder, snapshots=None):
     assets = []
     for slug, league in sorted({(m['slug'], m['league']) for m in report['matches']}):
+        if slug in domestic_cups.NAMES:
+            continue
         source = f'https://site.web.api.espn.com/apis/v2/sports/soccer/{slug}/standings'
         saved = [chart for chart in snapshots or [] if chart['league'] == league]
         try:

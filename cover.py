@@ -55,6 +55,9 @@ def draw_covers(report, folder, fetch, prefix):
                         pass
             score = match['score'].replace('–', '-')
             draw.text(((WIDTH - font(36).getlength(score))/2, y + 22), score, font=font(36), fill='#d5f48f')
+            if match.get('decision'):
+                detail = match['decision']
+                draw.text(((WIDTH - font(16).getlength(detail))/2, y + 57), detail, font=font(16), fill='#d5f48f')
             if len({m['league'] for m in matches}) > 1:
                 draw.text(((WIDTH - font(15).getlength(match['league']))/2, y + 70), match['league'], font=font(15), fill='#b0c1b4')
             y += row_h
@@ -110,7 +113,7 @@ def draw_compact_cover(report, folder, fetch, prefix):
             text(name,label_x,y+40,13,label_w,'#b0c1b4','right' if home else 'left')
         score=match['score'].replace('–','-')
         text(score,x+w*0.445,y+13,27,w*0.145,'#d5f48f')
-        text(match['league'],x+w*0.40,y+52,13,w*0.24,'#b0c1b4')
+        text(match.get('decision') or match['league'],x+w*0.40,y+52,13,w*0.24,'#b0c1b4')
     draw.text((56,1242),f"{len(matches)}场 / matches · LA {report['end'][11:16]} · 单张全览 / All results",font=font(22),fill='#b0c1b4')
     path=folder/f"cover-{report['day']}-social-1.png"
     path.parent.mkdir(parents=True,exist_ok=True)

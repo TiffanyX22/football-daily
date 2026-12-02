@@ -101,7 +101,7 @@
     "accepted": 1
   },
   "2026-12-01": {
-    "status": "complete",
+    "status": "pending",
     "strict": true,
     "attempts": 2,
     "last_attempt": "2026-12-01T16:18:06.631411-08:00",
@@ -115,6 +115,7 @@
     },
     "phase": "initial",
     "total": 1,
-    "accepted": 1
+    "accepted": 1,
+    "supplement_reason": "domestic_cups"
   }
 }

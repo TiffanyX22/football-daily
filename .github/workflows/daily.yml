@@ -9,6 +9,7 @@ on:
       - team-names.json
       - publishers.json
       - media.py
+      - domestic_cups.py
       - agent.py
       - player_name_lookup.py
   schedule:

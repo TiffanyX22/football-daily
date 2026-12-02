@@ -14,11 +14,13 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
+import domestic_cups
 
 LA = ZoneInfo('America/Los_Angeles')
 UTC = dt.timezone.utc
 BASE = 'https://site.api.espn.com/apis/site/v2/sports/soccer/'
 LEAGUES = {
+    **{slug: names[0] for slug, names in domestic_cups.NAMES.items()},
     'eng.1': '英超', 'esp.1': '西甲', 'fra.1': '法甲', 'ita.1': '意甲',
     'ger.1': '德甲', 'uefa.champions': '欧冠', 'fifa.world': '世界杯',
     'fifa.worldq.uefa': '世预赛欧洲', 'fifa.worldq.conmebol': '世预赛南美',
@@ -30,7 +32,9 @@ LEAGUES = {
     'afc.asian.cup': '亚洲杯', 'fifa.confederations': '联合会杯',
     'fifa.friendly': '成年男足友谊赛',
 }
-LEAGUE_DOMAINS = {'eng.1': ['premierleague.com'], 'esp.1': ['laliga.com'],
+LEAGUE_DOMAINS = {**{slug: (['efl.com'] if slug == 'eng.league_cup' else domestic_cups.DOMAINS[slug.split('.')[0]])
+                     for slug in domestic_cups.NAMES},
+                 'eng.1': ['premierleague.com'], 'esp.1': ['laliga.com'],
                   'ita.1': ['legaseriea.it'], 'ger.1': ['bundesliga.com'],
                   'fra.1': ['ligue1.com'], 'uefa.champions': ['uefa.com']}
 
@@ -445,6 +449,41 @@ def refresh_media(report, rules, already_checked=()):
     return report
 
 
+def cup_completion(slug, event, summary, start, end):
+    """Use an exact reviewed whistle or a timestamped final result wholly inside the window."""
+    from media import league_highlights, LEAGUE_CHANNELS
+    kickoff = instant(event['date'])
+    record = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(str(event['id']), {})
+    sources = []
+    evidence = record.get('completion', {})
+    if evidence.get('at') and evidence.get('source', '').startswith('https://'):
+        when = instant(evidence['at'])
+        if when >= kickoff:
+            if evidence.get('kind') == 'whistle':
+                return when, evidence
+            sources.append((when, evidence['source']))
+    article = summary.get('article') or {}
+    if str(article.get('gameId')) == str(event['id']) and article.get('type') == 'Recap' and article.get('published'):
+        sources.append((instant(article['published']), source_url(event)))
+    channels = {cid for _, cid, _ in LEAGUE_CHANNELS.get(slug, [])}
+    clips = [v for v in record.get('verified_highlights', []) if v.get('channel_id') in channels]
+    if not sources and not clips:
+        sides = sorted(event['competitions'][0]['competitors'], key=lambda s: s['homeAway'] != 'home')
+        clips = league_highlights(*(s['team']['displayName'] for s in sides), kickoff, fetch, slug)
+    for clip in clips:
+        if clip.get('published') and clip.get('url'):
+            sources.append((instant(clip['published']), clip['url']))
+    sources.append((dt.datetime.now(UTC), source_url(event)))
+    last_live = max([kickoff] + [instant(p['wallclock']) for p in summary.get('keyEvents', [])
+                                if p.get('wallclock') and p.get('type', {}).get('type') not in ('end-match', 'end-shootout')])
+    for when, url in sorted(sources):
+        if when < last_live:
+            continue
+        if when < start or last_live >= end or (last_live >= start and when < end):
+            return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': url}
+    return None, {}
+
+
 def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None):
     """photo_limit > 2 also returns a verified per-match photo `gallery` (Real Madrid job).
 
@@ -453,7 +492,13 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
     if not competition.get('status', {}).get('type', {}).get('completed'):
         return None
     summary = get_json(BASE + slug + '/summary?event=' + event['id'])
-    finished = final_time(summary)
+    evidence = {}
+    if slug in domestic_cups.NAMES:
+        finished = domestic_cups.terminal_time(summary, competition)
+        if finished is None:
+            finished, evidence = cup_completion(slug, event, summary, start, end)
+    else:
+        finished = final_time(summary)
     if finished is None:
         # Do not substitute kickoff or guessed end time for confirmed completion.
         raise ValueError('FT但缺少终场时间，无法核实所属窗口：' + event['name'])
@@ -498,6 +543,14 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
             'team_logos': {s['team']['displayName']: s['team'].get('logo') or next((l['href'] for l in s['team'].get('logos', []) if l.get('href', '').startswith('https://')), '') for s in sides},
             'highlights': clips,
             'standings': standings(summary, sides), 'impact': impact}
+    if slug in domestic_cups.NAMES:
+        extra_logos = domestic_cups.CREST_FALLBACKS
+        for team, logo in match['team_logos'].items():
+            if not logo and team in extra_logos:
+                match['team_logos'][team] = extra_logos[team]
+        match.update(domestic_cups.outcome(slug, event, competition, sides))
+        if evidence:
+            match['completion_evidence'] = evidence
     if photo_limit > 2:
         match['gallery'] = pictures[:photo_limit]
     return match
@@ -535,7 +588,8 @@ body{{margin:0;background:#101715;color:#edf5ed;font:17px/1.7 system-ui,sans-ser
     if not matches:
         parts.append('<p>此窗口未取得已核实完赛记录。若上方存在数据源错误，这不代表休赛。</p>')
     for m in matches:
-        parts.append(f'<article id="{esc(m["id"])}"><p class="eyebrow">{esc(m["league"])}</p><h2>{esc(m["home"])} vs {esc(m["away"])}</h2><div class="score">{esc(m["score"])}</div><p class="muted">开球 {esc(m["kickoff"])} · 终场 {esc(m["finished"])}</p>')
+        clock_label = '已确认完场，最迟' if m.get('completion_evidence', {}).get('kind') == 'confirmed_by' else '终场'
+        parts.append(f'<article id="{esc(m["id"])}"><p class="eyebrow">{esc(m["league"])}</p><h2>{esc(m["home"])} vs {esc(m["away"])}</h2><div class="score">{esc(m["score"])} {esc(m.get("decision", ""))}</div><p class="muted">开球 {esc(m["kickoff"])} · {clock_label} {esc(m["finished"])}</p>')
         if m.get('poster'):
             parts.append(f'<p><a download href="{esc(m["poster"]["url"])}">下载本场图文 · PNG · 1080×1312</a> · <a href="{esc(m["poster"]["url"])}" target="_blank" rel="noopener">打开图片 / 手机长按保存</a></p>')
         for page in m.get('poster_pages', [])[1:]:
@@ -551,9 +605,9 @@ body{{margin:0;background:#101715;color:#edf5ed;font:17px/1.7 system-ui,sans-ser
             parts.append(f'<li><b>{esc(e["minute"])}</b> {esc(e["type"])} · {esc(__import__("players").label(e["player"]) if e.get("player") else e["players"])}</li>')
             if __import__('players').show_assist(e):
                 parts.append('<li>助攻：' + esc(__import__('players').label(e['assist']) if e.get('assist') else '数据源未记录') + '</li>')
-        parts.append('</ul><h3>积分与排名影响</h3><p>' + esc(m['impact']) + '</p>')
+        parts.append('</ul><h3>' + ('杯赛晋级 · ' + esc(m.get('cup_stage', '')) if m['slug'] in domestic_cups.NAMES else '积分与排名影响') + '</h3><p>' + esc(m['impact']) + '</p>')
         parts.extend('<p>' + esc(s) + '</p>' for s in m['standings'])
-        if not m['standings']:
+        if not m['standings'] and m['slug'] not in domestic_cups.NAMES:
             parts.append('<p class="missing">积分表数据暂缺。</p>')
         parts.append('<nav><a href="' + esc(m['source']) + '">赛果及事件来源</a>')
         if m.get('gallery_url'):
@@ -606,7 +660,8 @@ def refresh_data(report, day, start, end, rules, leagues):
 
     audit, unavailable = audit_scores()
     changed = set()
-    if errors or (not unavailable and audit['findings']):
+    expanded_scope = 'scans' in report and set(leagues) - {scan['league'] for scan in report['scans']}
+    if errors or expanded_scope or (not unavailable and audit['findings']):
         print('Retrying primary score sources for the original report window')
         fresh, errors, scans = collect_matches(day, start, end, rules, leagues)
         previous = {match['id']: match for match in matches}

@@ -951,5 +951,331 @@
         "publisher": "AC Milan 官方网站"
       }
     ]
+  },
+  "401932915": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=dThY0dJe5hg",
+        "publisher": "German Football",
+        "title": "HUGE UPSET against Diks & Co.! | Borussia M'gladbach vs SV Darmstadt 98 | Highlights | DFB-Pokal",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "published": "2026-12-01T15:16:14-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/12bd1468-3606-4dbe-91d9-b6ac7ac45603/AAABojOC7VE/AAABnSSvrFg/16x9-big/gladbach-darmstadt-106.jpg?width=1280",
+        "caption": "DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach ",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/darmstadt-wirft-moenchengladbach-aus-dem-pokal,spielbericht-dfb-pokal-borussia-moenchengladbach-sv-darmstadt-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T22:39:00+01:00",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102630/borussia-moenchengladbach_sv-darmstadt-98/liveticker",
+      "kind": "whistle"
+    }
+  },
+  "401932919": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=iiG-2AKTmsc",
+        "publisher": "German Football",
+        "title": "2nd tier insanity & a hat-trick! | Holstein Kiel vs 1. FC Köln | Highlights | DFB-Pokal round of 16",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "published": "2026-12-01T15:00:16-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/a28458af-3bc9-4262-a19a-cf15dafb24ad/AAABojLbcvU/AAABnSSvrFg/16x9-big/kiel-koeln-110.jpg?width=1280",
+        "caption": "DFB-Pokal: Holstein Kiel nimmt 1. FC Köln auseinander",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T19:59:00+01:00",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102636/holstein-kiel_1-fc-koeln/liveticker",
+      "kind": "whistle"
+    }
+  },
+  "401932935": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=7g3gpqTYLVg",
+        "publisher": "FC Bayern München",
+        "title": "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights",
+        "channel_id": "UCZkcxFIsqW5htimoUQKA0iA",
+        "published": "2026-12-01T15:07:31-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/c90b1e17-447c-468c-877e-58fc2d9498c8/AAABojN9A0Q/AAABnSSvrFg/16x9-big/bayern-hertha-140.jpg?width=1280",
+        "caption": "DFB-Pokal: Bayern meldet sich mit Gala-Fußball gegen Hertha zurück",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/fc-bayern-meldet-sich-mit-gala-fussball-zurueck,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T22:39:00+01:00",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102627/bayern-muenchen_hertha-bsc/liveticker",
+      "kind": "whistle"
+    }
+  },
+  "401932937": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=VlDnQRYutCI",
+        "publisher": "German Football",
+        "title": "El Khannouss seals the deal! | VfB Stuttgart vs Dynamo Dresden | Highlights | DFB-Pokal round of 16",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "published": "2026-12-01T15:00:39-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/9e3b7e69-5959-4d2a-bdc5-b987f5443f2c/AAABojLScro/AAABnSSvrFg/16x9-big/stuttgart-dresden-108.jpg?width=1280",
+        "caption": "VfB Stuttgart zeigt gegen Dynamo Dresden sein Pokalgesicht",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/vfb-stuttgart-zeigt-gegen-dresden-sein-pokalgesicht,spielbericht-dfb-pokal-vfb-stuttgart-dynamo-dresden-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T19:55:00+01:00",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102621/vfb-stuttgart_dynamo-dresden/liveticker",
+      "kind": "whistle"
+    }
+  },
+  "401912257": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=-PD5geqXFzI",
+        "publisher": "Serie A",
+        "title": "Provedel Hero in Stoppage Time | INTER-GENOA | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+        "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+        "published": "2026-12-01T14:44:49-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://sport.sky.it/assets/images/686b23cb75aedd9737ba337f8c8843d047f97d84/skysport/it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/live/content/pavard_ansa.jpg?im=Resize,width=1218",
+        "source": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol",
+        "caption": "Provedel super, gol di Pavard: Inter-Genoa 1-0",
+        "credit": "ANSA / Sky Sport Italia",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936401": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=WQrRF0raxds",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "Resumen #CopaDelReyMapfre | Reus FC Reddis 3-1 R. Racing Club | Segunda eliminatoria | Temp. 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T14:16:46-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/LWVN5D3HEVGTVOV37DH4MMSIPA.jpg?auth=dbaf59e3baa2894aa362e1e1e09d563a10349737e1f32c240f71e97d93f56e57&width=1472&height=828&smart=true",
+        "caption": "El Reus se pasea ante un chollo",
+        "source": "https://as.com/futbol/el-reus-se-pasea-ante-un-chollo-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936411": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=pZK9q5sVirA",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "Resumen #CopaDelReyMapfre | Antequera CF 2-0 Levante UD | Segunda eliminatoria | Temp. 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T14:14:15-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/ZRLROOD5YRLQZNRE5UQSP6OPM4.jpg?auth=dba9e3622745534721cb425008bf03060840e49a4e350415cd8e6cc42d7c919f&width=1472&height=828&focal=1185%2C497",
+        "caption": "El Antequera se merienda al Levante",
+        "source": "https://as.com/futbol/el-antequera-se-merienda-al-levante-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936417": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=wNjcho4PRAo",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "Resumen #CopaDelReyMapfre | SD Huesca 2-3 Girona FC | Segunda eliminatoria | Temp. 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T14:06:41-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/YOKVBKFUJJFTHNUTBEMOENCXAU.jpg?auth=71cce7be7d6154e795f359fa9930c141050bb3889aa3475ee44fc8e745e1866e&width=1472&height=828&focal=1541%2C241",
+        "caption": "Pyshchur deja con la miel en los labios a El Alcoraz",
+        "source": "https://as.com/futbol/copa_del_rey/pyshchur-deja-con-la-miel-en-los-labios-a-el-alcoraz-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T21:43:04+01:00",
+      "source": "https://as.com/futbol/copa_del_rey/pyshchur-deja-con-la-miel-en-los-labios-a-el-alcoraz-f202612-n/",
+      "kind": "confirmed_by"
+    }
+  },
+  "401936422": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=oWGXnUYrymU",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "RESUMEN | #CopaDelReyMapfre | SD Ponferradina 1-2 FC Andorra | Segunda Eliminatoria | 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T15:16:20-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/Y5JHHMMZJJC4NMVC6JEUCIL6SA.png?auth=12b6631d2c8daf3097e4886313da42991e9885b895c88d77d33c13def754798e&width=1472&height=828&focal=361%2C100",
+        "caption": "Sidibe evita la sorpresa en El Toralín ",
+        "source": "https://as.com/futbol/primera-rfef/sidibe-evita-la-sorpresa-en-el-toralin-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T22:50:25+01:00",
+      "source": "https://as.com/futbol/primera-rfef/sidibe-evita-la-sorpresa-en-el-toralin-f202612-n/",
+      "kind": "confirmed_by"
+    }
+  },
+  "401936424": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=riPT0d0fN5o",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "RESUMEN | #CopaDelReyMapfre | Albacete BP 2-1 UD Las Palmas | Segunda Eliminatoria | 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T15:42:06-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/W3VTHT4U3NHAXJLDJUV7EGDAR4.jpeg?auth=8165713902e2dd1c870ecbfaf1d6cff42b4a8e52f4c95088fd4707c669a0619c&width=1472&height=828&focal=861%2C587",
+        "caption": "Descaro y resistencia manchega para tumbar a Las Palmas",
+        "source": "https://as.com/futbol/copa_del_rey/descaro-y-resistencia-manchega-para-tumbar-a-las-palmas-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-01T22:11:43+01:00",
+      "source": "https://as.com/futbol/copa_del_rey/descaro-y-resistencia-manchega-para-tumbar-a-las-palmas-f202612-n/",
+      "kind": "confirmed_by"
+    }
+  },
+  "401936397": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=7eF_bIW4mQE",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "Resumen #CopaDelReyMapfre | RS Gimnástica 0-2 Deportivo Alavés | Segunda eliminatoria | T. 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T15:12:38-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/5ZHLYPL4XFMK5MGVUDPWTR4KWM.jpg?auth=5cd9d4b59df88c529e8b7bad7ee1e7444928e0882d9d2b83282f158d44817fb7&width=1472&height=828&focal=2907%2C1649",
+        "caption": "El Alavés no está para sorpresas ",
+        "source": "https://as.com/futbol/el-alaves-no-esta-para-sorpresas-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936406": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=P9FxoYNB-8Y",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "RESUMEN | #CopaDelReyMapfre | CD Extremadura 1-3 Real Betis | Segunda Eliminatoria | 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T15:21:40-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/KDQODCCHZZIV7CFT3ZT5J7IPJE.jpg?auth=1b97431ebbfe1f8e523ebe0e589903c992641db05493e2ff4d1145bfe78f26d1&width=1472&height=828&focal=2193%2C845",
+        "caption": "El Betis renace a tiempo",
+        "source": "https://as.com/futbol/copa_del_rey/el-betis-renace-a-tiempo-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936399": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=B-YiSCGCFRM",
+        "publisher": "Real Federación Española Fútbol",
+        "title": "Resumen #CopaDelReyMapfre | CD Numancia 0-2 Athletic Club | Segunda eliminatoria | Temp. 2026/27",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T14:58:29-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/HDWS56QBPZDOZPNRLVWVYBBFEM.jpg?auth=694b33423a940efb51ebc964ede8ac599d92a184682b4cb48a69ec81433bdb63&width=1472&height=828&focal=1009%2C572",
+        "caption": "Un trámite sin sudores para el Athletic ",
+        "source": "https://as.com/futbol/el-athletic-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936408": {
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=F6YO4bbCJkk",
+        "title": "Resumen #CopaDelReyMAPFRE | FC Cartagena 4-3 Elche CF | Segunda eliminatoria | Temp. 2026/27",
+        "publisher": "西班牙足协 RFEF",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "published": "2026-12-01T16:21:26-08:00"
+      }
+    ],
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/JXWPBPN3AZHS3KVAXPRVF7VAVA.jpeg?auth=985d785cdbbaf0854c5e78721bb5596859c9b88e1bfc4ef01da7a283b334d70f&width=1472&height=828&focal=728%2C394",
+        "caption": "El Cartagena ridiculiza al Elche y deja tocado a Anselmi",
+        "source": "https://as.com/futbol/el-cartagena-ridiculiza-al-elche-y-deja-tocado-a-anselmi-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936400": {
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/T66WYLSXFREUTMHADWIDT24BRY.JPG?auth=0ae9ef8c208f04b7fd2809e64f3b0b66a045aca16779c637849e2ea4122c5b31&width=1472&height=828&focal=3422%2C1716",
+        "caption": "Khalid y los penaltis son los rayos de luz de un Europa histórico",
+        "source": "https://as.com/futbol/copa_del_rey/khalid-y-los-penaltis-son-los-rayos-de-luz-de-un-europa-historico-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo"
+      }
+    ]
   }
 }
