@@ -12,9 +12,8 @@
       "sent_at": "2026-11-28T22:23:53.271130+00:00"
     },
     "401882698": {
-      "status": "reserved",
-      "reserved_at": "2026-12-02T20:18:41.387316+00:00",
-      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
+      "status": "sent",
+      "sent_at": "2026-12-02T20:18:56.642313+00:00"
     }
   }
 }
