@@ -1797,5 +1797,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-02T00:39:12.483776+00:00"
+  },
+  "285150": {
+    "english": "Eduardo Camavinga",
+    "chinese": "爱德华多·卡马文加",
+    "source": "https://www.wikidata.org/wiki/Q62960177"
+  },
+  "169438": {
+    "english": "Antonio Rüdiger",
+    "chinese": "安东尼奥·吕迪格",
+    "source": "https://www.wikidata.org/wiki/Q96755"
   }
 }
