@@ -101,7 +101,7 @@
     "accepted": 1
   },
   "2026-12-01": {
-    "status": "pending",
+    "status": "reserved",
     "strict": true,
     "attempts": 5,
     "last_attempt": "2026-12-01T16:45:04.093544-08:00",
@@ -113,9 +113,9 @@
       ],
       "sent_at": "2026-12-01T16:03:26.624197-08:00"
     },
-    "phase": "initial",
-    "total": 1,
-    "accepted": 1,
+    "phase": "supplement",
+    "total": 2,
+    "accepted": 0,
     "supplement_reason": "domestic_cups"
   }
 }
