@@ -101,7 +101,7 @@
     "accepted": 1
   },
   "2026-12-01": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": true,
     "attempts": 2,
     "last_attempt": "2026-12-01T16:18:06.631411-08:00",
@@ -112,6 +112,9 @@
         "考文垂 / Coventry City vs 伊普斯维奇 / Ipswich Town：缺球员中文名：Jack Rudoni"
       ],
       "sent_at": "2026-12-01T16:03:26.624197-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   }
 }
