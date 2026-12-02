@@ -3,7 +3,7 @@
   "start": "2026-11-30T16:00:00-08:00",
   "end": "2026-12-01T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-01T16:37:21.386424-08:00",
+  "generated": "2026-12-01T16:45:18.697558-08:00",
   "matches": [
     {
       "id": "401932919",
@@ -23,8 +23,9 @@
           "player": {
             "id": "332656",
             "name": "Gyan De Regt",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "吉安·德雷格特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,8 +38,9 @@
           "player": {
             "id": "343805",
             "name": "Jonas Therkelsen",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "乔纳斯·瑟克尔森",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -66,8 +68,9 @@
           "player": {
             "id": "231173",
             "name": "Linton Maina",
-            "name_zh": "",
-            "number": "37"
+            "name_zh": "林顿·迈纳",
+            "number": "37",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -80,8 +83,9 @@
           "player": {
             "id": "332656",
             "name": "Gyan De Regt",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "吉安·德雷格特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -94,8 +98,9 @@
           "player": {
             "id": "332656",
             "name": "Gyan De Regt",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "吉安·德雷格特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -108,8 +113,9 @@
           "player": {
             "id": "321202",
             "name": "Phil Harres",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "菲尔·哈里斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -191,7 +197,7 @@
           "player": {
             "id": "268951",
             "name": "Chris Führich",
-            "name_zh": "",
+            "name_zh": "克里斯·菲里希",
             "number": "10"
           },
           "assist": null,
@@ -205,8 +211,9 @@
           "player": {
             "id": "291737",
             "name": "Thomas Keller",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "托马斯·凯勒",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -219,7 +226,7 @@
           "player": {
             "id": "336595",
             "name": "Bilal El Khannouss",
-            "name_zh": "",
+            "name_zh": "比拉尔·汉努斯",
             "number": "11"
           },
           "assist": null,
@@ -302,8 +309,9 @@
           "player": {
             "id": "124413",
             "name": "Ricardo Vaz",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "里卡多·瓦兹",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -316,8 +324,9 @@
           "player": {
             "id": "124413",
             "name": "Ricardo Vaz",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "里卡多·瓦兹",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -330,14 +339,16 @@
           "player": {
             "id": "412849",
             "name": "Andy Alarcón",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "安迪·阿拉尔孔",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "412846",
             "name": "Xavi Jaime",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "哈维·海梅",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reddis 3, Racing de Santander 0. Andy Alarcón (Reddis) header from the centre of the box to the top right corner. Assisted by Xavi Jaime with a cross following a corner."
@@ -355,8 +366,9 @@
           "assist": {
             "id": "330545",
             "name": "Iván Martín",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "伊万·马丁",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reddis 3, Racing de Santander 1. André Almeida (Racing de Santander) right footed shot from outside the box to the bottom left corner. Assisted by Iván Martín."
@@ -432,8 +444,9 @@
           "player": {
             "id": "264150",
             "name": "Adrià Gené",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿德里亚·热内",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -446,8 +459,9 @@
           "player": {
             "id": "375404",
             "name": "Destiny Ilahude",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "德斯蒂尼·伊拉胡德",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -538,8 +552,9 @@
           "player": {
             "id": "232556",
             "name": "Mohamed Djetei",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "穆罕默德·杰泰",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -552,8 +567,9 @@
           "player": {
             "id": "215717",
             "name": "Donny van de Beek",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "唐尼·范德贝克",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -566,8 +582,9 @@
           "player": {
             "id": "343632",
             "name": "Diego Collado",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "迭戈·科拉多",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -580,8 +597,9 @@
           "player": {
             "id": "406305",
             "name": "Oleksandr Pishchur",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "奥列克桑德·皮什丘尔",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "311056",
@@ -668,8 +686,9 @@
           "player": {
             "id": "208010",
             "name": "Fede San Emeterio",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "费德·圣埃梅特里奥",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -682,8 +701,9 @@
           "player": {
             "id": "331382",
             "name": "Moró Sidibe",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "莫罗·西迪贝",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -696,8 +716,9 @@
           "player": {
             "id": "344667",
             "name": "Julian Rijkhoff",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "朱利安·里杰霍夫",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -710,14 +731,16 @@
           "player": {
             "id": "264219",
             "name": "David Andújar",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "大卫·安杜哈尔",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "384167",
             "name": "Koke",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "科克",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Ponferradina 1, FC Andorra 2. David Andújar (Ponferradina) header from the centre of the box to the bottom right corner. Assisted by Koke Iglesias."
@@ -729,8 +752,9 @@
           "player": {
             "id": "402041",
             "name": "Lucas Macazaga",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "卢卡斯·马卡扎加",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -812,8 +836,9 @@
           "player": {
             "id": "381354",
             "name": "Agustín Albarracín",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "阿古斯丁·阿尔瓦拉辛",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -826,8 +851,9 @@
           "player": {
             "id": "375419",
             "name": "Álex Rubio",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "亚历克斯·鲁比奥",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -840,8 +866,9 @@
           "player": {
             "id": "403331",
             "name": "Daniel Bernabeu",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "丹尼尔·伯纳乌",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -854,8 +881,9 @@
           "player": {
             "id": "184759",
             "name": "Sergio Ruiz",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "塞尔吉奥·鲁伊斯",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -868,8 +896,9 @@
           "player": {
             "id": "380670",
             "name": "Jeremía Recoba",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "杰里米亚·雷科巴",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -951,8 +980,9 @@
           "player": {
             "id": "338861",
             "name": "Milan Smit",
-            "name_zh": "",
-            "number": "36"
+            "name_zh": "米兰·史密特",
+            "number": "36",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -965,8 +995,9 @@
           "player": {
             "id": "238033",
             "name": "Kou Itakura",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "板仓光",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -979,8 +1010,9 @@
           "player": {
             "id": "306758",
             "name": "Fynn-Luca Lakenmacher",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "芬-卢卡·拉肯马赫",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1062,7 +1094,7 @@
           "player": {
             "id": "286831",
             "name": "Michael Olise",
-            "name_zh": "",
+            "name_zh": "迈克尔·奥利塞",
             "number": "17"
           },
           "assist": null,
@@ -1105,8 +1137,9 @@
           "player": {
             "id": "271855",
             "name": "Kevin Sessa",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "凯文·塞萨",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1334,14 +1367,16 @@
           "player": {
             "id": "163068",
             "name": "Denis Suárez",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "丹尼斯·苏亚雷斯",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "260256",
             "name": "Ander Guevara",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "安德·格瓦拉",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Gimnástica Torrelavega 0, Alaves 1. Denis Suárez (Alaves) left footed shot from the centre of the box to the bottom right corner. Assisted by Ander Guevara."
@@ -1353,14 +1388,16 @@
           "player": {
             "id": "207236",
             "name": "Lucas Boyé",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "卢卡斯·博耶",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "345991",
             "name": "Abde Rebbach",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "阿布德·雷巴赫",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Gimnástica Torrelavega 0, Alaves 2. Lucas Boyé (Alaves) right footed shot from the centre of the box to the bottom right corner. Assisted by Abde Rebbach."
@@ -1436,14 +1473,16 @@
           "player": {
             "id": "323971",
             "name": "Nico Serrano",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "尼科·塞拉诺",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276996",
             "name": "Robert Navarro",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "罗伯特·纳瓦罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Numancia 0, Athletic Club 1. Nico Serrano (Athletic Club) left footed shot from the centre of the box to the centre of the goal. Assisted by Robert Navarro."
@@ -1455,8 +1494,9 @@
           "player": {
             "id": "377792",
             "name": "Mikel Jauregizar",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "米克尔·豪雷吉扎尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1533,14 +1573,16 @@
           "player": {
             "id": "276847",
             "name": "Randy Nteka",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "兰迪·恩特卡",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "264217",
             "name": "Óscar Valentín",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "奥斯卡·瓦伦丁",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! CE Europa 0, Rayo Vallecano 1. Randy Nteka (Rayo Vallecano) left footed shot from the left side of the six yard box to the centre of the goal. Assisted by Óscar Valentín."
@@ -1552,8 +1594,9 @@
           "player": {
             "id": "313024",
             "name": "Alexandre Alemão",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "亚历山大·阿莱芒",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1566,8 +1609,9 @@
           "player": {
             "id": "332257",
             "name": "Teto",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "特托",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1580,14 +1624,16 @@
           "player": {
             "id": "265996",
             "name": "Mujaid Sadick",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "穆贾伊德·萨迪克",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276067",
             "name": "Giorgi Tsitaishvili",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "乔治·齐泰什维利",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! CE Europa 1, Rayo Vallecano 3. Mujaid Sadick (Rayo Vallecano) header from the centre of the box to the centre of the goal. Assisted by Giorgi Tsitaishvili following a corner."
@@ -1599,8 +1645,9 @@
           "player": {
             "id": "353692",
             "name": "Khalid Noureddine",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "哈立德·努尔丁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1613,14 +1660,16 @@
           "player": {
             "id": "353692",
             "name": "Khalid Noureddine",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "哈立德·努尔丁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "332257",
             "name": "Teto",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "特托",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! CE Europa 3, Rayo Vallecano 3. Khalid Noureddine (CE Europa) right footed shot from the centre of the box to the top right corner. Assisted by Teto Martín."
@@ -1632,8 +1681,9 @@
           "player": {
             "id": "353692",
             "name": "Khalid Noureddine",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "哈立德·努尔丁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1646,8 +1696,9 @@
           "player": {
             "id": "261403",
             "name": "Marash Kumbulla",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "马拉什·库姆布拉",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "264197",
@@ -1683,7 +1734,15 @@
         "CE Europa": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/654.png?width=44&height=44",
         "Rayo Vallecano": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=qysVB1b7ovs",
+          "title": "Resumen #CopaDelReyMAPFRE | CE Europa 4-4 Rayo Vallecano | Segunda eliminatoria | Temp. 2026/27",
+          "publisher": "西班牙足协 RFEF",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T16:37:18-08:00"
+        }
+      ],
       "standings": [],
       "impact": "CE Europa 晋级 / Advance",
       "cup_stage": "第二轮 / Second round",
@@ -1702,9 +1761,7 @@
         "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺官方集锦"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936406",
@@ -1724,13 +1781,14 @@
           "player": {
             "id": "70224",
             "name": "Rodrigo Riquelme",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "罗德里戈·里克尔梅",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "279790",
             "name": "Troy Parrott",
-            "name_zh": "",
+            "name_zh": "特洛伊·柏洛特",
             "number": "19"
           },
           "scoring": true,
@@ -1743,14 +1801,16 @@
           "player": {
             "id": "224099",
             "name": "Jorge Giovanni Zarfino",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "豪尔赫·乔瓦尼·扎尔菲诺",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "354339",
             "name": "Alex Macías",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "亚历克斯·马西亚斯",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Extremadura 1, Real Betis 1. Giovanni Zarfino (Extremadura) header from the centre of the box to the bottom left corner. Assisted by Alex Macías with a cross."
@@ -1762,14 +1822,16 @@
           "player": {
             "id": "269655",
             "name": "Junior Firpo",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "小菲尔波",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "322908",
             "name": "Nelson Deossa",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "纳尔逊·迪奥萨",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Extremadura 1, Real Betis 2. Junior Firpo (Real Betis) left footed shot from very close range to the centre of the goal. Assisted by Nelson Deossa with a through ball."
@@ -1781,14 +1843,16 @@
           "player": {
             "id": "322908",
             "name": "Nelson Deossa",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "纳尔逊·迪奥萨",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "227714",
             "name": "Pablo Fornals",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "巴勃罗·福纳尔斯",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Extremadura 1, Real Betis 3. Nelson Deossa (Real Betis) left footed shot from the centre of the box to the bottom left corner. Assisted by Pablo Fornals."
@@ -1864,14 +1928,16 @@
           "player": {
             "id": "259916",
             "name": "José Antonio Morente",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "何塞·安东尼奥·莫伦特",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "389448",
             "name": "Matia Barzic",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "马蒂亚·巴尔齐奇",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cartagena 0, Elche 1. Tete Morente (Elche) left footed shot from outside the box to the bottom left corner. Assisted by Matia Barzic following a corner."
@@ -1883,8 +1949,9 @@
           "player": {
             "id": "194553",
             "name": "Ezequiel Ponce",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "埃泽基尔·庞塞",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1897,8 +1964,9 @@
           "player": {
             "id": "242739",
             "name": "Grady Diangana",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "格雷迪·迪安加纳",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1911,14 +1979,16 @@
           "player": {
             "id": "321191",
             "name": "Marcelo dos Santos",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "马塞洛·多斯桑托斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "325551",
             "name": "Marc Jurado",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "马克·胡拉多",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cartagena 1, Elche 3. Marcelo dos Santos (Cartagena) right footed shot from the centre of the box to the bottom left corner. Assisted by Marc Jurado."
@@ -1930,8 +2000,9 @@
           "player": {
             "id": "395605",
             "name": "Ibán",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "伊班",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1944,8 +2015,9 @@
           "player": {
             "id": "318284",
             "name": "Facundo Buonanotte",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "法昆多·布奥纳诺特",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1958,8 +2030,9 @@
           "player": {
             "id": "347436",
             "name": "Imanol Baz",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "伊曼诺尔·巴兹",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1972,8 +2045,9 @@
           "player": {
             "id": "395605",
             "name": "Ibán",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "伊班",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1986,8 +2060,9 @@
           "player": {
             "id": "251637",
             "name": "Rubén Serrano",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "鲁本·塞拉诺",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2064,14 +2139,16 @@
           "player": {
             "id": "215378",
             "name": "Benjamin Pavard",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "本杰明·帕瓦尔",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "147625",
             "name": "Henrikh Mkhitaryan",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "亨里克·姆希塔良",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Inter Milan 1, Genoa 0. Benjamin Pavard (Inter Milan) header from very close range to the top left corner. Assisted by Henrikh Mkhitaryan with a cross following a corner."
@@ -3043,5 +3120,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/football-2026-12-01-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
