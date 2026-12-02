@@ -1329,5 +1329,10 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-02T00:08:02.298364+00:00"
+  },
+  "311056": {
+    "english": "Yáser Asprilla",
+    "chinese": "亞塞爾·阿斯普里拉",
+    "source": "https://www.wikidata.org/wiki/Q108922253"
   }
 }

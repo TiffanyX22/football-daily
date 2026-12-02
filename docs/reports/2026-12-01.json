@@ -3,8 +3,1221 @@
   "start": "2026-11-30T16:00:00-08:00",
   "end": "2026-12-01T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-01T16:18:29.675701-08:00",
+  "generated": "2026-12-01T16:37:21.386424-08:00",
   "matches": [
+    {
+      "id": "401932919",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Holstein Kiel",
+      "away": "FC Cologne",
+      "score": "5–2",
+      "kickoff": "2026-12-01T09:00:00-08:00",
+      "finished": "2026-12-01T10:59:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932919/fc-cologne-holstein-kiel",
+      "timeline": [
+        {
+          "minute": "7'",
+          "type": "Goal",
+          "players": "Gyan De Regt",
+          "player": {
+            "id": "332656",
+            "name": "Gyan De Regt",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Gyan De Regt (Holstein Kiel) Goal at 7'"
+        },
+        {
+          "minute": "9'",
+          "type": "Goal",
+          "players": "Jonas Therkelsen",
+          "player": {
+            "id": "343805",
+            "name": "Jonas Therkelsen",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jonas Therkelsen (Holstein Kiel) Goal at 9'"
+        },
+        {
+          "minute": "17'",
+          "type": "Penalty - Scored",
+          "players": "Said El Mala",
+          "player": {
+            "id": "380795",
+            "name": "Said El Mala",
+            "name_zh": "赛义德·埃尔·马拉",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Said El Mala (FC Cologne) Penalty - Scored at 17'"
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Linton Maina",
+          "player": {
+            "id": "231173",
+            "name": "Linton Maina",
+            "name_zh": "",
+            "number": "37"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Linton Maina (FC Cologne) Goal at 50'"
+        },
+        {
+          "minute": "63'",
+          "type": "Goal",
+          "players": "Gyan De Regt",
+          "player": {
+            "id": "332656",
+            "name": "Gyan De Regt",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Gyan De Regt (Holstein Kiel) Goal at 63'"
+        },
+        {
+          "minute": "68'",
+          "type": "Goal",
+          "players": "Gyan De Regt",
+          "player": {
+            "id": "332656",
+            "name": "Gyan De Regt",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Gyan De Regt (Holstein Kiel) Goal at 68'"
+        },
+        {
+          "minute": "87'",
+          "type": "Penalty - Scored",
+          "players": "Phil Harres",
+          "player": {
+            "id": "321202",
+            "name": "Phil Harres",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Phil Harres (Holstein Kiel) Penalty - Scored at 87'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/a28458af-3bc9-4262-a19a-cf15dafb24ad/AAABojLbcvU/AAABnSSvrFg/16x9-big/kiel-koeln-110.jpg?width=1280",
+          "caption": "DFB-Pokal: Holstein Kiel nimmt 1. FC Köln auseinander",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Holstein Kiel",
+          "KSV"
+        ],
+        "away": [
+          "Cologne",
+          "KOE"
+        ]
+      },
+      "team_logos": {
+        "Holstein Kiel": "https://a.espncdn.com/i/teamlogos/soccer/500/7884.png",
+        "FC Cologne": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=iiG-2AKTmsc",
+          "publisher": "German Football",
+          "title": "2nd tier insanity & a hat-trick! | Holstein Kiel vs 1. FC Köln | Highlights | DFB-Pokal round of 16",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "published": "2026-12-01T15:00:16-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Holstein Kiel 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-01T19:59:00+01:00",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102636/holstein-kiel_1-fc-koeln/liveticker",
+        "kind": "whistle"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932919-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932919-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932919-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932919-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401932937",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "VfB Stuttgart",
+      "away": "Dynamo Dresden",
+      "score": "2–1",
+      "kickoff": "2026-12-01T09:00:00-08:00",
+      "finished": "2026-12-01T10:55:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart",
+      "timeline": [
+        {
+          "minute": "22'",
+          "type": "Goal",
+          "players": "Chris Führich",
+          "player": {
+            "id": "268951",
+            "name": "Chris Führich",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Chris Führich (VfB Stuttgart) Goal at 22'"
+        },
+        {
+          "minute": "45'+2'",
+          "type": "Penalty - Scored",
+          "players": "Thomas Keller",
+          "player": {
+            "id": "291737",
+            "name": "Thomas Keller",
+            "name_zh": "",
+            "number": "39"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Thomas Keller (Dynamo Dresden) Penalty - Scored at 45'+2'"
+        },
+        {
+          "minute": "53'",
+          "type": "Goal",
+          "players": "Bilal El Khannouss",
+          "player": {
+            "id": "336595",
+            "name": "Bilal El Khannouss",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Bilal El Khannouss (VfB Stuttgart) Goal at 53'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/9e3b7e69-5959-4d2a-bdc5-b987f5443f2c/AAABojLScro/AAABnSSvrFg/16x9-big/stuttgart-dresden-108.jpg?width=1280",
+          "caption": "VfB Stuttgart zeigt gegen Dynamo Dresden sein Pokalgesicht",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/vfb-stuttgart-zeigt-gegen-dresden-sein-pokalgesicht,spielbericht-dfb-pokal-vfb-stuttgart-dynamo-dresden-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Stuttgart",
+          "VFB"
+        ],
+        "away": [
+          "D Dresden",
+          "SGD"
+        ]
+      },
+      "team_logos": {
+        "VfB Stuttgart": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "Dynamo Dresden": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=VlDnQRYutCI",
+          "publisher": "German Football",
+          "title": "El Khannouss seals the deal! | VfB Stuttgart vs Dynamo Dresden | Highlights | DFB-Pokal round of 16",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "published": "2026-12-01T15:00:39-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "VfB Stuttgart 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-01T19:55:00+01:00",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102621/vfb-stuttgart_dynamo-dresden/liveticker",
+        "kind": "whistle"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932937-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932937-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932937-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932937-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936401",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Reus FC Reddis",
+      "away": "Racing Santander",
+      "score": "3–1",
+      "kickoff": "2026-12-01T10:00:00-08:00",
+      "finished": "2026-12-01T11:54:18-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936401/racing-santander-reus-fc-reddis",
+      "timeline": [
+        {
+          "minute": "23'",
+          "type": "Goal - Free-kick",
+          "players": "Ricardo Vaz",
+          "player": {
+            "id": "124413",
+            "name": "Ricardo Vaz",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Reddis 1, Racing de Santander 0. Ricardo Vaz (Reddis) from a free kick with a right footed shot to the top left corner."
+        },
+        {
+          "minute": "28'",
+          "type": "Penalty - Scored",
+          "players": "Ricardo Vaz",
+          "player": {
+            "id": "124413",
+            "name": "Ricardo Vaz",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Reddis 2, Racing de Santander 0. Ricardo Vaz (Reddis) converts the penalty with a right footed shot to the top right corner."
+        },
+        {
+          "minute": "55'",
+          "type": "Goal - Header",
+          "players": "Andy Alarcón",
+          "player": {
+            "id": "412849",
+            "name": "Andy Alarcón",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": {
+            "id": "412846",
+            "name": "Xavi Jaime",
+            "name_zh": "",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Reddis 3, Racing de Santander 0. Andy Alarcón (Reddis) header from the centre of the box to the top right corner. Assisted by Xavi Jaime with a cross following a corner."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "André Almeida",
+          "player": {
+            "id": "286604",
+            "name": "André Almeida",
+            "name_zh": "安德烈·阿尔梅达",
+            "number": "8"
+          },
+          "assist": {
+            "id": "330545",
+            "name": "Iván Martín",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! Reddis 3, Racing de Santander 1. André Almeida (Racing de Santander) right footed shot from outside the box to the bottom left corner. Assisted by Iván Martín."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/LWVN5D3HEVGTVOV37DH4MMSIPA.jpg?auth=dbaf59e3baa2894aa362e1e1e09d563a10349737e1f32c240f71e97d93f56e57&width=1472&height=828&smart=true",
+          "caption": "El Reus se pasea ante un chollo",
+          "source": "https://as.com/futbol/el-reus-se-pasea-ante-un-chollo-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Reus FCR",
+          "REUS"
+        ],
+        "away": [
+          "Racing",
+          "RAC"
+        ]
+      },
+      "team_logos": {
+        "Reus FC Reddis": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/68832506cd3df64.png?width=44&height=44",
+        "Racing Santander": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=WQrRF0raxds",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "Resumen #CopaDelReyMapfre | Reus FC Reddis 3-1 R. Racing Club | Segunda eliminatoria | Temp. 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T14:16:46-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Reus FC Reddis 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401936401-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936401-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936401-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936401-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936411",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Antequera CF",
+      "away": "Levante",
+      "score": "2–0",
+      "kickoff": "2026-12-01T10:00:00-08:00",
+      "finished": "2026-12-01T11:51:51-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936411/levante-antequera-cf",
+      "timeline": [
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Adrià Gené",
+          "player": {
+            "id": "264150",
+            "name": "Adrià Gené",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Antequera 1, Levante 0. Adrià Gené (Antequera) right footed shot from the centre of the box to the bottom left corner following a fast break."
+        },
+        {
+          "minute": "72'",
+          "type": "Goal",
+          "players": "Destiny Ilahude",
+          "player": {
+            "id": "375404",
+            "name": "Destiny Ilahude",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Antequera 2, Levante 0. Destiny (Antequera) right footed shot from the centre of the box to the bottom left corner. Assisted by Agüero."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/ZRLROOD5YRLQZNRE5UQSP6OPM4.jpg?auth=dba9e3622745534721cb425008bf03060840e49a4e350415cd8e6cc42d7c919f&width=1472&height=828&focal=1185%2C497",
+          "caption": "El Antequera se merienda al Levante",
+          "source": "https://as.com/futbol/el-antequera-se-merienda-al-levante-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Antequera CF",
+          "ANT"
+        ],
+        "away": [
+          "Levante",
+          "LEV"
+        ]
+      },
+      "team_logos": {
+        "Antequera CF": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/735.png?width=44&height=44",
+        "Levante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=pZK9q5sVirA",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "Resumen #CopaDelReyMapfre | Antequera CF 2-0 Levante UD | Segunda eliminatoria | Temp. 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T14:14:15-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Antequera CF 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401936411-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936411-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936411-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936411-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936417",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Huesca",
+      "away": "Girona",
+      "score": "2–3",
+      "kickoff": "2026-12-01T10:30:00-08:00",
+      "finished": "2026-12-01T12:43:04-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936417/girona-huesca",
+      "timeline": [
+        {
+          "minute": "26'",
+          "type": "Goal",
+          "players": "Yáser Asprilla",
+          "player": {
+            "id": "311056",
+            "name": "Yáser Asprilla",
+            "name_zh": "亞塞爾·阿斯普里拉",
+            "number": "22"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Huesca 0, Girona 1. Yáser Asprilla (Girona) from a free kick with a left footed shot to the centre of the goal."
+        },
+        {
+          "minute": "28'",
+          "type": "Goal",
+          "players": "Mohamed Djetei",
+          "player": {
+            "id": "232556",
+            "name": "Mohamed Djetei",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Huesca 1, Girona 1. Mohamed Djetei (Huesca) header from the centre of the box to the high centre of the goal. Assisted by Óscar Sielva following a set piece situation."
+        },
+        {
+          "minute": "41'",
+          "type": "Goal",
+          "players": "Donny van de Beek",
+          "player": {
+            "id": "215717",
+            "name": "Donny van de Beek",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Huesca 1, Girona 2. Donny van de Beek (Girona) right footed shot from the centre of the box to the high centre of the goal. Assisted by Guillem Badía."
+        },
+        {
+          "minute": "57'",
+          "type": "Goal",
+          "players": "Diego Collado",
+          "player": {
+            "id": "343632",
+            "name": "Diego Collado",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Huesca 2, Girona 2. Diego Collado (Huesca) right footed shot from the centre of the box to the high centre of the goal. Assisted by Luismi Redondo."
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal",
+          "players": "Oleksandr Pishchur",
+          "player": {
+            "id": "406305",
+            "name": "Oleksandr Pishchur",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": {
+            "id": "311056",
+            "name": "Yáser Asprilla",
+            "name_zh": "亞塞爾·阿斯普里拉",
+            "number": "22"
+          },
+          "scoring": true,
+          "text": "Goal! Huesca 2, Girona 3. Oleksandr Pyshchur (Girona) right footed shot from the centre of the box to the high centre of the goal. Assisted by Yáser Asprilla."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/YOKVBKFUJJFTHNUTBEMOENCXAU.jpg?auth=71cce7be7d6154e795f359fa9930c141050bb3889aa3475ee44fc8e745e1866e&width=1472&height=828&focal=1541%2C241",
+          "caption": "Pyshchur deja con la miel en los labios a El Alcoraz",
+          "source": "https://as.com/futbol/copa_del_rey/pyshchur-deja-con-la-miel-en-los-labios-a-el-alcoraz-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Huesca",
+          "HUE"
+        ],
+        "away": [
+          "Girona",
+          "GIR"
+        ]
+      },
+      "team_logos": {
+        "Huesca": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
+        "Girona": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=wNjcho4PRAo",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "Resumen #CopaDelReyMapfre | SD Huesca 2-3 Girona FC | Segunda eliminatoria | Temp. 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T14:06:41-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Girona 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-01T21:43:04+01:00",
+        "source": "https://as.com/futbol/copa_del_rey/pyshchur-deja-con-la-miel-en-los-labios-a-el-alcoraz-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936417-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936417-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936417-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936417-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936422",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Ponferradina",
+      "away": "FC Andorra",
+      "score": "1–2",
+      "kickoff": "2026-12-01T11:00:00-08:00",
+      "finished": "2026-12-01T13:50:25-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936422/fc-andorra-ponferradina",
+      "timeline": [
+        {
+          "minute": "59'",
+          "type": "Red Card",
+          "players": "Fede San Emeterio",
+          "player": {
+            "id": "208010",
+            "name": "Fede San Emeterio",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Federico San Emeterio (Ponferradina) is shown the red card for violent conduct."
+        },
+        {
+          "minute": "92'",
+          "type": "Goal",
+          "players": "Moró Sidibe",
+          "player": {
+            "id": "331382",
+            "name": "Moró Sidibe",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Ponferradina 0, FC Andorra 1. Moró Sidibe (FC Andorra) right footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "99'",
+          "type": "Goal",
+          "players": "Julian Rijkhoff",
+          "player": {
+            "id": "344667",
+            "name": "Julian Rijkhoff",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Ponferradina 0, FC Andorra 2. Julian Rijkhoff (FC Andorra) left footed shot from outside the box to the top right corner."
+        },
+        {
+          "minute": "113'",
+          "type": "Goal",
+          "players": "David Andújar",
+          "player": {
+            "id": "264219",
+            "name": "David Andújar",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": {
+            "id": "384167",
+            "name": "Koke",
+            "name_zh": "",
+            "number": "24"
+          },
+          "scoring": true,
+          "text": "Goal! Ponferradina 1, FC Andorra 2. David Andújar (Ponferradina) header from the centre of the box to the bottom right corner. Assisted by Koke Iglesias."
+        },
+        {
+          "minute": "120'+1'",
+          "type": "Red Card",
+          "players": "Lucas Macazaga",
+          "player": {
+            "id": "402041",
+            "name": "Lucas Macazaga",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Lucas Macazaga (Ponferradina) is shown the red card."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/Y5JHHMMZJJC4NMVC6JEUCIL6SA.png?auth=12b6631d2c8daf3097e4886313da42991e9885b895c88d77d33c13def754798e&width=1472&height=828&focal=361%2C100",
+          "caption": "Sidibe evita la sorpresa en El Toralín ",
+          "source": "https://as.com/futbol/primera-rfef/sidibe-evita-la-sorpresa-en-el-toralin-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Ponferradina",
+          "PON"
+        ],
+        "away": [
+          "FC Andorra",
+          "AND"
+        ]
+      },
+      "team_logos": {
+        "Ponferradina": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png",
+        "FC Andorra": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=oWGXnUYrymU",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "RESUMEN | #CopaDelReyMapfre | SD Ponferradina 1-2 FC Andorra | Segunda Eliminatoria | 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T15:16:20-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "FC Andorra 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "加时 / AET",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-01T22:50:25+01:00",
+        "source": "https://as.com/futbol/primera-rfef/sidibe-evita-la-sorpresa-en-el-toralin-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936422-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936422-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936422-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936422-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936424",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Albacete",
+      "away": "Las Palmas",
+      "score": "2–1",
+      "kickoff": "2026-12-01T11:00:00-08:00",
+      "finished": "2026-12-01T13:11:43-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936424/las-palmas-albacete",
+      "timeline": [
+        {
+          "minute": "23'",
+          "type": "Goal",
+          "players": "Agustín Albarracín",
+          "player": {
+            "id": "381354",
+            "name": "Agustín Albarracín",
+            "name_zh": "",
+            "number": "32"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Albacete 1, Las Palmas 0. Agustín Albarracín (Albacete) right footed shot from the centre of the box to the high centre of the goal."
+        },
+        {
+          "minute": "44'",
+          "type": "Goal",
+          "players": "Álex Rubio",
+          "player": {
+            "id": "375419",
+            "name": "Álex Rubio",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Albacete 2, Las Palmas 0. Álex Rubio (Albacete) right footed shot from the centre of the box to the centre of the goal."
+        },
+        {
+          "minute": "52'",
+          "type": "Red Card",
+          "players": "Daniel Bernabeu",
+          "player": {
+            "id": "403331",
+            "name": "Daniel Bernabeu",
+            "name_zh": "",
+            "number": "27"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Daniel Bernabéu (Albacete) is shown the red card."
+        },
+        {
+          "minute": "84'",
+          "type": "Goal",
+          "players": "Sergio Ruiz",
+          "player": {
+            "id": "184759",
+            "name": "Sergio Ruiz",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Albacete 2, Las Palmas 1. Sergio Ruiz (Las Palmas) right footed shot from the centre of the box to the high centre of the goal."
+        },
+        {
+          "minute": "90'+6'",
+          "type": "Red Card",
+          "players": "Jeremía Recoba",
+          "player": {
+            "id": "380670",
+            "name": "Jeremía Recoba",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Jeremía Recoba (Las Palmas)."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/W3VTHT4U3NHAXJLDJUV7EGDAR4.jpeg?auth=8165713902e2dd1c870ecbfaf1d6cff42b4a8e52f4c95088fd4707c669a0619c&width=1472&height=828&focal=861%2C587",
+          "caption": "Descaro y resistencia manchega para tumbar a Las Palmas",
+          "source": "https://as.com/futbol/copa_del_rey/descaro-y-resistencia-manchega-para-tumbar-a-las-palmas-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Albacete",
+          "ALB"
+        ],
+        "away": [
+          "Las Palmas",
+          "LPA"
+        ]
+      },
+      "team_logos": {
+        "Albacete": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+        "Las Palmas": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=riPT0d0fN5o",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "RESUMEN | #CopaDelReyMapfre | Albacete BP 2-1 UD Las Palmas | Segunda Eliminatoria | 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T15:42:06-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Albacete 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-01T22:11:43+01:00",
+        "source": "https://as.com/futbol/copa_del_rey/descaro-y-resistencia-manchega-para-tumbar-a-las-palmas-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936424-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936424-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936424-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936424-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401932915",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Borussia Mönchengladbach",
+      "away": "SV Darmstadt 98",
+      "score": "1–2",
+      "kickoff": "2026-12-01T11:45:00-08:00",
+      "finished": "2026-12-01T13:39:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932915/sv-darmstadt-98-borussia-monchengladbach",
+      "timeline": [
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Milan Smit",
+          "player": {
+            "id": "338861",
+            "name": "Milan Smit",
+            "name_zh": "",
+            "number": "36"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Milan Smit (SV Darmstadt 98) Goal at 50'"
+        },
+        {
+          "minute": "59'",
+          "type": "Goal",
+          "players": "Kou Itakura",
+          "player": {
+            "id": "238033",
+            "name": "Kou Itakura",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kou Itakura (Borussia Mönchengladbach) Goal at 59'"
+        },
+        {
+          "minute": "83'",
+          "type": "Goal",
+          "players": "Fynn-Luca Lakenmacher",
+          "player": {
+            "id": "306758",
+            "name": "Fynn-Luca Lakenmacher",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Fynn-Luca Lakenmacher (SV Darmstadt 98) Goal at 83'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/12bd1468-3606-4dbe-91d9-b6ac7ac45603/AAABojOC7VE/AAABnSSvrFg/16x9-big/gladbach-darmstadt-106.jpg?width=1280",
+          "caption": "DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach ",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/darmstadt-wirft-moenchengladbach-aus-dem-pokal,spielbericht-dfb-pokal-borussia-moenchengladbach-sv-darmstadt-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Gladbach",
+          "BMG"
+        ],
+        "away": [
+          "Darmstadt",
+          "SVD"
+        ]
+      },
+      "team_logos": {
+        "Borussia Mönchengladbach": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "SV Darmstadt 98": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=dThY0dJe5hg",
+          "publisher": "German Football",
+          "title": "HUGE UPSET against Diks & Co.! | Borussia M'gladbach vs SV Darmstadt 98 | Highlights | DFB-Pokal",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "published": "2026-12-01T15:16:14-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "SV Darmstadt 98 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-01T22:39:00+01:00",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102630/borussia-moenchengladbach_sv-darmstadt-98/liveticker",
+        "kind": "whistle"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932915-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932915-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932915-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932915-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401932935",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Bayern Munich",
+      "away": "Hertha Berlin",
+      "score": "6–1",
+      "kickoff": "2026-12-01T11:45:00-08:00",
+      "finished": "2026-12-01T13:39:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932935/hertha-berlin-bayern-munich",
+      "timeline": [
+        {
+          "minute": "2'",
+          "type": "Goal",
+          "players": "Michael Olise",
+          "player": {
+            "id": "286831",
+            "name": "Michael Olise",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Michael Olise (Bayern Munich) Goal at 2'"
+        },
+        {
+          "minute": "12'",
+          "type": "Goal",
+          "players": "Joshua Kimmich",
+          "player": {
+            "id": "190161",
+            "name": "Joshua Kimmich",
+            "name_zh": "约书亚·基米希",
+            "number": "6",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Joshua Kimmich (Bayern Munich) Goal at 12'"
+        },
+        {
+          "minute": "22'",
+          "type": "Goal",
+          "players": "Aleksandar Pavlovic",
+          "player": {
+            "id": "359370",
+            "name": "Aleksandar Pavlovic",
+            "name_zh": "亚历山大·帕夫洛维奇",
+            "number": "45"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Aleksandar Pavlovic (Bayern Munich) Goal at 22'"
+        },
+        {
+          "minute": "45'",
+          "type": "Goal",
+          "players": "Kevin Sessa",
+          "player": {
+            "id": "271855",
+            "name": "Kevin Sessa",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kevin Sessa (Hertha Berlin) Goal at 45'"
+        },
+        {
+          "minute": "67'",
+          "type": "Goal",
+          "players": "Dayot Upamecano",
+          "player": {
+            "id": "222793",
+            "name": "Dayot Upamecano",
+            "name_zh": "达约·于帕梅卡诺",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Dayot Upamecano (Bayern Munich) Goal at 67'"
+        },
+        {
+          "minute": "82'",
+          "type": "Goal",
+          "players": "Aleksandar Pavlovic",
+          "player": {
+            "id": "359370",
+            "name": "Aleksandar Pavlovic",
+            "name_zh": "亚历山大·帕夫洛维奇",
+            "number": "45"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Aleksandar Pavlovic (Bayern Munich) Goal at 82'"
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Goal",
+          "players": "Aleksandar Pavlovic",
+          "player": {
+            "id": "359370",
+            "name": "Aleksandar Pavlovic",
+            "name_zh": "亚历山大·帕夫洛维奇",
+            "number": "45"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Aleksandar Pavlovic (Bayern Munich) Goal at 90'+1'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1201/r1754225_1296x729_16-9.jpg",
+          "caption": "Aleksander Pavlovic of FC Bayern Munich celebrates scoring his team's sixth goal during the DFB Cup 2026/27 round of 16 match between FC Bayern Munich and Hertha BSC at Allianz Arena",
+          "credit": "(Photo by S. Stingl/FC Bayern via Getty Images)",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401932935"
+        },
+        {
+          "url": "https://images.sportschau.de/image/c90b1e17-447c-468c-877e-58fc2d9498c8/AAABojN9A0Q/AAABnSSvrFg/16x9-big/bayern-hertha-140.jpg?width=1280",
+          "caption": "DFB-Pokal: Bayern meldet sich mit Gala-Fußball gegen Hertha zurück",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/fc-bayern-meldet-sich-mit-gala-fussball-zurueck,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Bayern",
+          "MUN"
+        ],
+        "away": [
+          "Hertha",
+          "BSC"
+        ]
+      },
+      "team_logos": {
+        "Bayern Munich": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+        "Hertha Berlin": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=7g3gpqTYLVg",
+          "publisher": "FC Bayern München",
+          "title": "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights",
+          "channel_id": "UCZkcxFIsqW5htimoUQKA0iA",
+          "published": "2026-12-01T15:07:31-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Bayern Munich 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-01T22:39:00+01:00",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102627/bayern-muenchen_hertha-bsc/liveticker",
+        "kind": "whistle"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932935-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932935-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932935-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401932935-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
     {
       "id": "401879221",
       "league": "英超",
@@ -96,6 +1309,819 @@
       "poster": {
         "filename": "401879221-zh-en.png",
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401879221-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936397",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Gimnástica Torrelavega",
+      "away": "Alavés",
+      "score": "0–2",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T13:57:28-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936397/alaves-gimnastica-torrelavega",
+      "timeline": [
+        {
+          "minute": "35'",
+          "type": "Goal",
+          "players": "Denis Suárez",
+          "player": {
+            "id": "163068",
+            "name": "Denis Suárez",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": {
+            "id": "260256",
+            "name": "Ander Guevara",
+            "name_zh": "",
+            "number": "6"
+          },
+          "scoring": true,
+          "text": "Goal! Gimnástica Torrelavega 0, Alaves 1. Denis Suárez (Alaves) left footed shot from the centre of the box to the bottom right corner. Assisted by Ander Guevara."
+        },
+        {
+          "minute": "66'",
+          "type": "Goal",
+          "players": "Lucas Boyé",
+          "player": {
+            "id": "207236",
+            "name": "Lucas Boyé",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": {
+            "id": "345991",
+            "name": "Abde Rebbach",
+            "name_zh": "",
+            "number": "21"
+          },
+          "scoring": true,
+          "text": "Goal! Gimnástica Torrelavega 0, Alaves 2. Lucas Boyé (Alaves) right footed shot from the centre of the box to the bottom right corner. Assisted by Abde Rebbach."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/5ZHLYPL4XFMK5MGVUDPWTR4KWM.jpg?auth=5cd9d4b59df88c529e8b7bad7ee1e7444928e0882d9d2b83282f158d44817fb7&width=1472&height=828&focal=2907%2C1649",
+          "caption": "El Alavés no está para sorpresas ",
+          "source": "https://as.com/futbol/el-alaves-no-esta-para-sorpresas-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Gim. Torrelavega",
+          "TOR"
+        ],
+        "away": [
+          "Alavés",
+          "ALA"
+        ]
+      },
+      "team_logos": {
+        "Gimnástica Torrelavega": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/493.png?width=44&height=44",
+        "Alavés": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=7eF_bIW4mQE",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "Resumen #CopaDelReyMapfre | RS Gimnástica 0-2 Deportivo Alavés | Segunda eliminatoria | T. 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T15:12:38-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Alavés 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401936397-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936397-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936397-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936397-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936399",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Numancia",
+      "away": "Athletic Club",
+      "score": "0–2",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T13:59:23-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936399/athletic-club-numancia",
+      "timeline": [
+        {
+          "minute": "41'",
+          "type": "Goal",
+          "players": "Nico Serrano",
+          "player": {
+            "id": "323971",
+            "name": "Nico Serrano",
+            "name_zh": "",
+            "number": "22"
+          },
+          "assist": {
+            "id": "276996",
+            "name": "Robert Navarro",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! Numancia 0, Athletic Club 1. Nico Serrano (Athletic Club) left footed shot from the centre of the box to the centre of the goal. Assisted by Robert Navarro."
+        },
+        {
+          "minute": "81'",
+          "type": "Goal",
+          "players": "Mikel Jauregizar",
+          "player": {
+            "id": "377792",
+            "name": "Mikel Jauregizar",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Numancia 0, Athletic Club 2. Mikel Jauregizar (Athletic Club) left footed shot from the centre of the box to the bottom left corner following a fast break."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/HDWS56QBPZDOZPNRLVWVYBBFEM.jpg?auth=694b33423a940efb51ebc964ede8ac599d92a184682b4cb48a69ec81433bdb63&width=1472&height=828&focal=1009%2C572",
+          "caption": "Un trámite sin sudores para el Athletic ",
+          "source": "https://as.com/futbol/el-athletic-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Numancia",
+          "NUM"
+        ],
+        "away": [
+          "Athletic",
+          "ATH"
+        ]
+      },
+      "team_logos": {
+        "Numancia": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
+        "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=B-YiSCGCFRM",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "Resumen #CopaDelReyMapfre | CD Numancia 0-2 Athletic Club | Segunda eliminatoria | Temp. 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T14:58:29-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Athletic Club 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401936399-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936399-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936399-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936399-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936400",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "CE Europa",
+      "away": "Rayo Vallecano",
+      "score": "4–4",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T14:50:20-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936400/rayo-vallecano-ce-europa",
+      "timeline": [
+        {
+          "minute": "20'",
+          "type": "Goal",
+          "players": "Randy Nteka",
+          "player": {
+            "id": "276847",
+            "name": "Randy Nteka",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": {
+            "id": "264217",
+            "name": "Óscar Valentín",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! CE Europa 0, Rayo Vallecano 1. Randy Nteka (Rayo Vallecano) left footed shot from the left side of the six yard box to the centre of the goal. Assisted by Óscar Valentín."
+        },
+        {
+          "minute": "32'",
+          "type": "Goal",
+          "players": "Alexandre Alemão",
+          "player": {
+            "id": "313024",
+            "name": "Alexandre Alemão",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! CE Europa 0, Rayo Vallecano 2. Alemão (Rayo Vallecano) right footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "34'",
+          "type": "Goal",
+          "players": "Teto",
+          "player": {
+            "id": "332257",
+            "name": "Teto",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! CE Europa 1, Rayo Vallecano 2. Teto Martín (CE Europa) left footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "57'",
+          "type": "Goal - Header",
+          "players": "Mujaid Sadick",
+          "player": {
+            "id": "265996",
+            "name": "Mujaid Sadick",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": {
+            "id": "276067",
+            "name": "Giorgi Tsitaishvili",
+            "name_zh": "",
+            "number": "14"
+          },
+          "scoring": true,
+          "text": "Goal! CE Europa 1, Rayo Vallecano 3. Mujaid Sadick (Rayo Vallecano) header from the centre of the box to the centre of the goal. Assisted by Giorgi Tsitaishvili following a corner."
+        },
+        {
+          "minute": "60'",
+          "type": "Goal - Header",
+          "players": "Khalid Noureddine",
+          "player": {
+            "id": "353692",
+            "name": "Khalid Noureddine",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! CE Europa 2, Rayo Vallecano 3. Khalid Noureddine (CE Europa) header from the centre of the box to the bottom left corner. Assisted by Álex Cano with a cross."
+        },
+        {
+          "minute": "77'",
+          "type": "Goal",
+          "players": "Khalid Noureddine",
+          "player": {
+            "id": "353692",
+            "name": "Khalid Noureddine",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": {
+            "id": "332257",
+            "name": "Teto",
+            "name_zh": "",
+            "number": "18"
+          },
+          "scoring": true,
+          "text": "Goal! CE Europa 3, Rayo Vallecano 3. Khalid Noureddine (CE Europa) right footed shot from the centre of the box to the top right corner. Assisted by Teto Martín."
+        },
+        {
+          "minute": "88'",
+          "type": "Goal - Header",
+          "players": "Khalid Noureddine",
+          "player": {
+            "id": "353692",
+            "name": "Khalid Noureddine",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! CE Europa 4, Rayo Vallecano 3. Khalid Noureddine (CE Europa) header from the centre of the box to the bottom left corner. Assisted by Adrià Padillo with a cross."
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Goal - Header",
+          "players": "Marash Kumbulla",
+          "player": {
+            "id": "261403",
+            "name": "Marash Kumbulla",
+            "name_zh": "",
+            "number": "3"
+          },
+          "assist": {
+            "id": "264197",
+            "name": "Isi Palazón",
+            "name_zh": "伊西·帕拉松",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! CE Europa 4, Rayo Vallecano 4. Marash Kumbulla (Rayo Vallecano) header from very close range to the top right corner. Assisted by Isi Palazón with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/T66WYLSXFREUTMHADWIDT24BRY.JPG?auth=0ae9ef8c208f04b7fd2809e64f3b0b66a045aca16779c637849e2ea4122c5b31&width=1472&height=828&focal=3422%2C1716",
+          "caption": "Khalid y los penaltis son los rayos de luz de un Europa histórico",
+          "source": "https://as.com/futbol/copa_del_rey/khalid-y-los-penaltis-son-los-rayos-de-luz-de-un-europa-historico-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Europa",
+          "CEE"
+        ],
+        "away": [
+          "Rayo",
+          "RAY"
+        ]
+      },
+      "team_logos": {
+        "CE Europa": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/654.png?width=44&height=44",
+        "Rayo Vallecano": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "CE Europa 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "点球 / Pens 4–3",
+      "poster_pages": [
+        {
+          "filename": "401936400-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936400-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936400-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936400-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺官方集锦"
+      ]
+    },
+    {
+      "id": "401936406",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "CD Extremadura",
+      "away": "Real Betis",
+      "score": "1–3",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T13:52:47-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936406/real-betis-cd-extremadura",
+      "timeline": [
+        {
+          "minute": "14'",
+          "type": "Goal",
+          "players": "Rodrigo Riquelme",
+          "player": {
+            "id": "70224",
+            "name": "Rodrigo Riquelme",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": {
+            "id": "279790",
+            "name": "Troy Parrott",
+            "name_zh": "",
+            "number": "19"
+          },
+          "scoring": true,
+          "text": "Goal! Extremadura 0, Real Betis 1. Rodrigo Riquelme (Real Betis) right footed shot from the centre of the box to the centre of the goal. Assisted by Troy Parrott."
+        },
+        {
+          "minute": "22'",
+          "type": "Goal - Header",
+          "players": "Jorge Giovanni Zarfino",
+          "player": {
+            "id": "224099",
+            "name": "Jorge Giovanni Zarfino",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": {
+            "id": "354339",
+            "name": "Alex Macías",
+            "name_zh": "",
+            "number": "21"
+          },
+          "scoring": true,
+          "text": "Goal! Extremadura 1, Real Betis 1. Giovanni Zarfino (Extremadura) header from the centre of the box to the bottom left corner. Assisted by Alex Macías with a cross."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Junior Firpo",
+          "player": {
+            "id": "269655",
+            "name": "Junior Firpo",
+            "name_zh": "",
+            "number": "23"
+          },
+          "assist": {
+            "id": "322908",
+            "name": "Nelson Deossa",
+            "name_zh": "",
+            "number": "18"
+          },
+          "scoring": true,
+          "text": "Goal! Extremadura 1, Real Betis 2. Junior Firpo (Real Betis) left footed shot from very close range to the centre of the goal. Assisted by Nelson Deossa with a through ball."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Nelson Deossa",
+          "player": {
+            "id": "322908",
+            "name": "Nelson Deossa",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": {
+            "id": "227714",
+            "name": "Pablo Fornals",
+            "name_zh": "",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Extremadura 1, Real Betis 3. Nelson Deossa (Real Betis) left footed shot from the centre of the box to the bottom left corner. Assisted by Pablo Fornals."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/KDQODCCHZZIV7CFT3ZT5J7IPJE.jpg?auth=1b97431ebbfe1f8e523ebe0e589903c992641db05493e2ff4d1145bfe78f26d1&width=1472&height=828&focal=2193%2C845",
+          "caption": "El Betis renace a tiempo",
+          "source": "https://as.com/futbol/copa_del_rey/el-betis-renace-a-tiempo-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Extremadura",
+          "EXT"
+        ],
+        "away": [
+          "Betis",
+          "BET"
+        ]
+      },
+      "team_logos": {
+        "CD Extremadura": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/6193.png?width=44&height=44",
+        "Real Betis": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=P9FxoYNB-8Y",
+          "publisher": "Real Federación Española Fútbol",
+          "title": "RESUMEN | #CopaDelReyMapfre | CD Extremadura 1-3 Real Betis | Segunda Eliminatoria | 2026/27",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T15:21:40-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Real Betis 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401936406-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936406-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936406-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936406-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936408",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "FC Cartagena",
+      "away": "Elche",
+      "score": "4–3",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T14:38:41-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936408/elche-fc-cartagena",
+      "timeline": [
+        {
+          "minute": "9'",
+          "type": "Goal",
+          "players": "José Antonio Morente",
+          "player": {
+            "id": "259916",
+            "name": "José Antonio Morente",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": {
+            "id": "389448",
+            "name": "Matia Barzic",
+            "name_zh": "",
+            "number": "26"
+          },
+          "scoring": true,
+          "text": "Goal! Cartagena 0, Elche 1. Tete Morente (Elche) left footed shot from outside the box to the bottom left corner. Assisted by Matia Barzic following a corner."
+        },
+        {
+          "minute": "35'",
+          "type": "Penalty - Scored",
+          "players": "Ezequiel Ponce",
+          "player": {
+            "id": "194553",
+            "name": "Ezequiel Ponce",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cartagena 0, Elche 2. Ezequiel Ponce (Elche) converts the penalty with a right footed shot to the bottom left corner."
+        },
+        {
+          "minute": "40'",
+          "type": "Goal",
+          "players": "Grady Diangana",
+          "player": {
+            "id": "242739",
+            "name": "Grady Diangana",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cartagena 0, Elche 3. Grady Diangana (Elche) left footed shot from the left side of the box to the bottom left corner. Assisted by Tete Morente."
+        },
+        {
+          "minute": "42'",
+          "type": "Goal",
+          "players": "Marcelo dos Santos",
+          "player": {
+            "id": "321191",
+            "name": "Marcelo dos Santos",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": {
+            "id": "325551",
+            "name": "Marc Jurado",
+            "name_zh": "",
+            "number": "2"
+          },
+          "scoring": true,
+          "text": "Goal! Cartagena 1, Elche 3. Marcelo dos Santos (Cartagena) right footed shot from the centre of the box to the bottom left corner. Assisted by Marc Jurado."
+        },
+        {
+          "minute": "79'",
+          "type": "Penalty - Scored",
+          "players": "Ibán",
+          "player": {
+            "id": "395605",
+            "name": "Ibán",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cartagena 2, Elche 3. Ibán Ribeiro (Cartagena) converts the penalty with a right footed shot to the bottom right corner."
+        },
+        {
+          "minute": "89'",
+          "type": "Red Card",
+          "players": "Facundo Buonanotte",
+          "player": {
+            "id": "318284",
+            "name": "Facundo Buonanotte",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Facundo Buonanotte (Elche) is shown the red card."
+        },
+        {
+          "minute": "90'+6'",
+          "type": "Goal - Header",
+          "players": "Imanol Baz",
+          "player": {
+            "id": "347436",
+            "name": "Imanol Baz",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cartagena 3, Elche 3. Imanol Baz (Cartagena) header from the centre of the box to the bottom left corner. Assisted by Dani Perejón with a cross following a corner."
+        },
+        {
+          "minute": "108'",
+          "type": "Penalty - Scored",
+          "players": "Ibán",
+          "player": {
+            "id": "395605",
+            "name": "Ibán",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cartagena 4, Elche 3. Ibán Ribeiro (Cartagena) converts the penalty with a right footed shot to the bottom left corner."
+        },
+        {
+          "minute": "118'",
+          "type": "Red Card",
+          "players": "Rubén Serrano",
+          "player": {
+            "id": "251637",
+            "name": "Rubén Serrano",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Rubén Serrano (Cartagena) for a bad foul."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/JXWPBPN3AZHS3KVAXPRVF7VAVA.jpeg?auth=985d785cdbbaf0854c5e78721bb5596859c9b88e1bfc4ef01da7a283b334d70f&width=1472&height=828&focal=728%2C394",
+          "caption": "El Cartagena ridiculiza al Elche y deja tocado a Anselmi",
+          "source": "https://as.com/futbol/el-cartagena-ridiculiza-al-elche-y-deja-tocado-a-anselmi-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "FC Cartagena",
+          "CAR"
+        ],
+        "away": [
+          "Elche",
+          "ELC"
+        ]
+      },
+      "team_logos": {
+        "FC Cartagena": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+        "Elche": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=F6YO4bbCJkk",
+          "title": "Resumen #CopaDelReyMAPFRE | FC Cartagena 4-3 Elche CF | Segunda eliminatoria | Temp. 2026/27",
+          "publisher": "西班牙足协 RFEF",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-01T16:21:26-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "FC Cartagena 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "加时 / AET",
+      "poster_pages": [
+        {
+          "filename": "401936408-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936408-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936408-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401936408-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401912257",
+      "league": "意大利杯",
+      "slug": "ita.coppa_italia",
+      "home": "Internazionale",
+      "away": "Genoa",
+      "score": "1–0",
+      "kickoff": "2026-12-01T12:00:00-08:00",
+      "finished": "2026-12-01T13:55:47-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401912257/genoa-internazionale",
+      "timeline": [
+        {
+          "minute": "33'",
+          "type": "Goal - Header",
+          "players": "Benjamin Pavard",
+          "player": {
+            "id": "215378",
+            "name": "Benjamin Pavard",
+            "name_zh": "",
+            "number": "28"
+          },
+          "assist": {
+            "id": "147625",
+            "name": "Henrikh Mkhitaryan",
+            "name_zh": "",
+            "number": "22"
+          },
+          "scoring": true,
+          "text": "Goal! Inter Milan 1, Genoa 0. Benjamin Pavard (Inter Milan) header from very close range to the top left corner. Assisted by Henrikh Mkhitaryan with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://sport.sky.it/assets/images/686b23cb75aedd9737ba337f8c8843d047f97d84/skysport/it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/live/content/pavard_ansa.jpg?im=Resize,width=1218",
+          "source": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/inter-genoa/risultato-gol",
+          "caption": "Provedel super, gol di Pavard: Inter-Genoa 1-0",
+          "credit": "ANSA / Sky Sport Italia",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Inter Milan",
+          "INT"
+        ],
+        "away": [
+          "Genoa",
+          "GEN"
+        ]
+      },
+      "team_logos": {
+        "Internazionale": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "Genoa": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=-PD5geqXFzI",
+          "publisher": "Serie A",
+          "title": "Provedel Hero in Stoppage Time | INTER-GENOA | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+          "channel_id": "UCBJeMCIeLQos7wacox4hmLQ",
+          "published": "2026-12-01T14:44:49-08:00"
+        }
+      ],
+      "standings": [],
+      "impact": "Internazionale 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401912257-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401912257-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401912257-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/401912257-zh-en.png",
         "width": 1080,
         "height": 1312,
         "image_embedded": true,
@@ -197,6 +2223,51 @@
       "count": 8
     },
     {
+      "league": "eng.charity",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261202",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261202",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261202",
+      "count": 0
+    },
+    {
       "league": "esp.1",
       "date": "20261130",
       "count": 1
@@ -212,6 +2283,36 @@
       "count": 2
     },
     {
+      "league": "esp.copa_del_rey",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261201",
+      "count": 10
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261202",
+      "count": 12
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261202",
+      "count": 0
+    },
+    {
       "league": "fifa.confederations",
       "date": "20261130",
       "count": 0
@@ -362,6 +2463,36 @@
       "count": 0
     },
     {
+      "league": "fra.coupe_de_france",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261202",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261202",
+      "count": 0
+    },
+    {
       "league": "ger.1",
       "date": "20261130",
       "count": 0
@@ -373,6 +2504,36 @@
     },
     {
       "league": "ger.1",
+      "date": "20261202",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261201",
+      "count": 4
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261202",
+      "count": 4
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
       "date": "20261202",
       "count": 0
     },
@@ -388,6 +2549,36 @@
     },
     {
       "league": "ita.1",
+      "date": "20261202",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261201",
+      "count": 1
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261202",
+      "count": 1
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261130",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261201",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
       "date": "20261202",
       "count": 0
     },
@@ -448,15 +2639,15 @@
     {
       "filename": "cover-2026-12-01-social-1.png",
       "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/cover-2026-12-01-social-1.png",
-      "matches": 1,
-      "team_crests_embedded": 2
+      "matches": 16,
+      "team_crests_embedded": 32
     }
   ],
   "cover": {
     "filename": "cover-2026-12-01-social-1.png",
     "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/cover-2026-12-01-social-1.png",
-    "matches": 1,
-    "team_crests_embedded": 2
+    "matches": 16,
+    "team_crests_embedded": 32
   },
   "standings_charts": [
     {
@@ -852,5 +3043,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-01/football-2026-12-01-social.zip",
-  "media_status": "complete"
+  "media_status": "pending"
 }
