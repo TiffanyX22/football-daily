@@ -124,7 +124,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-02T16:03:09.677027-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-02T16:04:05.238944-08:00",
       "missing": [
         "Ceuta / Ceuta vs Cádiz / Cádiz：缺已核实配图；海报未嵌入图片；缺球员中文名：Omar Sadik、Cedric Teguia、Urko Izeta、Umaru、Vladyslav Kopotun、Sergio Arribas",
@@ -151,7 +151,8 @@
         "数据核对：SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
         "数据核对：Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
         "数据核对：FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
-      ]
+      ],
+      "sent_at": "2026-12-02T16:04:08.752643-08:00"
     }
   }
 }
