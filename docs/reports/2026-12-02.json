@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-02T16:09:29.962513-08:00",
+  "generated": "2026-12-02T16:33:22.839067-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -1376,7 +1376,15 @@
         "Sestao": "",
         "Villarreal": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=BcIuulfT6PE",
+          "title": "Resumen #CopaDelReyMapfre | Sestao River Club 1-2 Villarreal CF | Segunda eliminatoria | Temp. 26/27",
+          "publisher": "西班牙足协 RFEF",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "published": "2026-12-03T00:06:47+00:00"
+        }
+      ],
       "standings": [],
       "impact": "Villarreal 晋级 / Advance",
       "cup_stage": "第二轮 / Second round",
@@ -1397,7 +1405,6 @@
       },
       "media_missing": [
         "缺已核实配图",
-        "缺官方集锦",
         "海报未嵌入图片"
       ]
     },
@@ -2109,14 +2116,14 @@
     }
   ],
   "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
-    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
-    "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
+    "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum",
+    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt"
   ],
   "scans": [
     {
