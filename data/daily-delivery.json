@@ -122,6 +122,36 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-02T16:03:09.677027-08:00"
+    "last_attempt": "2026-12-02T16:03:09.677027-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-02T16:04:05.238944-08:00",
+      "missing": [
+        "Ceuta / Ceuta vs Cádiz / Cádiz：缺已核实配图；海报未嵌入图片；缺球员中文名：Omar Sadik、Cedric Teguia、Urko Izeta、Umaru、Vladyslav Kopotun、Sergio Arribas",
+        "Portugalete / Portugalete vs 拉科鲁尼亚 / Deportivo：缺已核实配图；海报未嵌入图片；缺球员中文名：Riki Rodríguez、Aimar Barrera、Lucas Noubi、Angeliño、Zakaria Eddahchouri",
+        "Sant Andreu / Sant Andreu vs Eibar / Eibar：缺已核实配图；海报未嵌入图片；缺球员中文名：Pablo Agudín、Carles Garrido、Sergi Serrano、Alexis García、Pau Darbra",
+        "Zamora CF / Zamora CF vs 巴拉多利德 / Real Valladolid：缺已核实配图；海报未嵌入图片；缺球员中文名：Juanje",
+        "Almería / Almería vs Granada / Granada：缺已核实配图；海报未嵌入图片",
+        "Eldense / Eldense vs Tenerife / Tenerife：缺已核实配图；海报未嵌入图片；缺球员中文名：Marc Mateu、Noel López、Anes Krdzalic、Juan Larios、Aingeru Olabarrieta、Carlos Guirao",
+        "利物浦 / Liverpool vs 桑德兰 / Sunderland：缺球员中文名：Víctor Muñoz、Wilson Isidor、Trai Hume、Bradley Barcola",
+        "赫尔城 / Hull City vs 诺丁汉森林 / Nottingham Forest：缺球员中文名：Ryan Yates",
+        "切尔西 / Chelsea vs 水晶宫 / Crystal Palace：缺球员中文名：Jean-Philippe Mateta、Levi Colwill、Josh Acheampong、Estêvão、Valentín Barco",
+        "Sestao / Sestao vs 比利亚雷亚尔 / Villarreal：缺已核实配图；缺官方集锦；海报未嵌入图片；缺球员中文名：Gerard Moreno、Paulino Miguélez",
+        "Arosa / Arosa vs 塞尔塔 / Celta Vigo：缺已核实配图；海报未嵌入图片；缺球员中文名：Altay Bayindir、Lucas Castro Vilas、Carlos Torrado",
+        "科莫 / Como vs 克雷莫纳 / Cremonese：缺已核实配图；海报未嵌入图片；缺球员中文名：Fellipe Jack、Tommaso Berti",
+        "布伦特福德 / Brentford vs 阿森纳 / Arsenal：缺球员中文名：Eberechi Eze、Fábio Carvalho",
+        "阿斯顿维拉 / Aston Villa vs 埃弗顿 / Everton：缺已核实配图；海报未嵌入图片；缺球员中文名：Jake O'Brien、Thierno Barry、Brian Madjo、Emiliano Buendía",
+        "纽卡斯尔联 / Newcastle United vs 曼联 / Manchester United：缺球员中文名：Malick Thiaw、Anthony Elanga、Luke Shaw、Bryan Mbeumo",
+        "巴塞罗那 / Barcelona vs 马德里竞技 / Atlético Madrid：缺球员中文名：Jonathan David",
+        "数据核对：Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+        "数据核对：Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+        "数据核对：Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
+        "数据核对：Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
+        "数据核对：RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
+        "数据核对：SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
+        "数据核对：Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
+        "数据核对：FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
+      ]
+    }
   }
 }
