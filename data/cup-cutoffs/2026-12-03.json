@@ -1,0 +1,72 @@
+{
+  "401912261": {
+    "at": "2026-12-03T22:15:01.572087+00:00",
+    "kickoff": "2026-12-03T20:00Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "ita.coppa_italia",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/summary?event=401912261"
+  },
+  "401936407": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T20:00Z",
+    "score": [
+      "0",
+      "2"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936407"
+  },
+  "401936409": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T18:00Z",
+    "score": [
+      "1",
+      "8"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936409"
+  },
+  "401936410": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T20:00Z",
+    "score": [
+      "0",
+      "2"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936410"
+  },
+  "401936418": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T20:00Z",
+    "score": [
+      "0",
+      "3"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936418"
+  },
+  "401936419": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T20:00Z",
+    "score": [
+      "5",
+      "0"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936419"
+  },
+  "401936420": {
+    "at": "2026-12-03T22:15:01.527466+00:00",
+    "kickoff": "2026-12-03T18:00Z",
+    "score": [
+      "1",
+      "0"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936420"
+  }
+}
