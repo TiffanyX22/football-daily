@@ -1814,5 +1814,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-02T20:18:04.046053+00:00"
+  },
+  "157568": {
+    "english": "Ximo Navarro",
+    "chinese": "西莫·拿華羅",
+    "source": "https://www.wikidata.org/wiki/Q8044465"
+  },
+  "229522": {
+    "english": "José Arnaiz",
+    "chinese": "荷西·阿奈斯",
+    "source": "https://www.wikidata.org/wiki/Q21621620"
   }
 }
