@@ -117,5 +117,11 @@
     "total": 2,
     "accepted": 2,
     "supplement_reason": "domestic_cups"
+  },
+  "2026-12-02": {
+    "status": "waiting",
+    "strict": true,
+    "attempts": 1,
+    "last_attempt": "2026-12-02T16:03:09.677027-08:00"
   }
 }
