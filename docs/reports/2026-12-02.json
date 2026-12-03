@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-02T16:03:35.385979-08:00",
+  "generated": "2026-12-02T16:09:29.962513-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -23,14 +23,16 @@
           "player": {
             "id": "376041",
             "name": "Omar Sadik",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "奥马尔·萨迪克",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276645",
             "name": "Cedric Teguia",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "塞德里克·特吉亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Ceuta 1, Cadiz 0. Omar Sadik (Ceuta) right footed shot from the centre of the box to the centre of the goal. Assisted by Cedric Teguia."
@@ -42,8 +44,9 @@
           "player": {
             "id": "354205",
             "name": "Urko Izeta",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "乌尔科·伊泽塔",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -56,8 +59,9 @@
           "player": {
             "id": "402185",
             "name": "Umaru",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "小埋",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -70,14 +74,16 @@
           "player": {
             "id": "394420",
             "name": "Vladyslav Kopotun",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "弗拉迪斯拉夫·科波顿",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "399240",
             "name": "Sergio Arribas",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "塞尔吉奥·阿里巴斯",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Ceuta 1, Cadiz 2. Vladyslav Kopotun (Cadiz) right footed shot from the centre of the box to the centre of the goal. Assisted by Sergio Arribas."
@@ -289,8 +295,9 @@
           "player": {
             "id": "279609",
             "name": "Riki Rodríguez",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "里基·罗德里格斯",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "157568",
@@ -308,8 +315,9 @@
           "player": {
             "id": "411967",
             "name": "Aimar Barrera",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "艾玛·巴雷拉",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -322,8 +330,9 @@
           "player": {
             "id": "321112",
             "name": "Lucas Noubi",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "卢卡斯·努比",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -336,14 +345,16 @@
           "player": {
             "id": "214319",
             "name": "Angeliño",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "安吉利诺",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "286769",
             "name": "Zakaria Eddahchouri",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "扎卡里亚·埃达赫乔里",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Portugalete 2, Deportivo de A Coruña 2. Angeliño (Deportivo de A Coruña) left footed shot from the left side of the box to the top left corner. Assisted by Zakaria Eddahchouri."
@@ -355,8 +366,9 @@
           "player": {
             "id": "286769",
             "name": "Zakaria Eddahchouri",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "扎卡里亚·埃达赫乔里",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -428,14 +440,16 @@
           "player": {
             "id": "414050",
             "name": "Pablo Agudín",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "巴勃罗·阿古丁",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "384040",
             "name": "Carles Garrido",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卡莱斯·加里多",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sant Andreu 1, Eibar 0. Pablo Agudín (Sant Andreu) right footed shot from the centre of the box to the centre of the goal. Assisted by Carles Garrido."
@@ -447,14 +461,16 @@
           "player": {
             "id": "384040",
             "name": "Carles Garrido",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卡莱斯·加里多",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "310870",
             "name": "Sergi Serrano",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "塞尔吉·塞拉诺",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sant Andreu 2, Eibar 0. Carles Garrido (Sant Andreu) right footed shot from the centre of the box to the centre of the goal. Assisted by Sergi Serrano."
@@ -466,14 +482,16 @@
           "player": {
             "id": "412021",
             "name": "Alexis García",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "阿莱克西斯·加西亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "353687",
             "name": "Pau Darbra",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "保罗·达布拉",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sant Andreu 3, Eibar 0. Alexis García (Sant Andreu) right footed shot from the centre of the box to the high centre of the goal. Assisted by Pau Darbra."
@@ -549,8 +567,9 @@
           "player": {
             "id": "375803",
             "name": "Juanje",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "胡安赫",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -719,8 +738,9 @@
           "player": {
             "id": "130137",
             "name": "Marc Mateu",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "马克·马特乌",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -733,14 +753,16 @@
           "player": {
             "id": "331987",
             "name": "Noel López",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "诺埃尔·洛佩兹",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "363722",
             "name": "Anes Krdzalic",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "阿内斯·克尔扎利奇",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Eldense 0, Tenerife 2. Noel López (Tenerife) right footed shot from the centre of the box to the high centre of the goal. Assisted by Anes Krdzalic."
@@ -752,8 +774,9 @@
           "player": {
             "id": "325545",
             "name": "Juan Larios",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "胡安·拉里奥斯",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -766,14 +789,16 @@
           "player": {
             "id": "377833",
             "name": "Aingeru Olabarrieta",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "艾因格鲁·奥拉巴列塔",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "389266",
             "name": "Carlos Guirao",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "卡洛斯·吉朗",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Eldense 1, Tenerife 2. Aingeru Olabarrieta (Eldense) left footed shot from the centre of the box to the high centre of the goal. Assisted by Carlos Guirao."
@@ -959,8 +984,9 @@
           "assist": {
             "id": "397545",
             "name": "Víctor Muñoz",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "维克托·穆尼奥斯",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Liverpool 1, Sunderland 0. Florian Wirtz (Liverpool) right footed shot from the right side of the box to the bottom left corner. Assisted by Víctor Muñoz.Goal confirmed following VAR Review."
@@ -972,14 +998,16 @@
           "player": {
             "id": "265915",
             "name": "Wilson Isidor",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "威尔逊·伊西多尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290207",
             "name": "Trai Hume",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "特莱·休谟",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Liverpool 1, Sunderland 1. Wilson Isidor (Sunderland) right footed shot from the left side of the box to the bottom left corner. Assisted by Trai Hume."
@@ -991,8 +1019,9 @@
           "player": {
             "id": "328238",
             "name": "Bradley Barcola",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "布拉德利·巴科拉",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1069,8 +1098,9 @@
           "player": {
             "id": "241253",
             "name": "Ryan Yates",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "瑞安·耶茨",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "243396",
@@ -1167,8 +1197,9 @@
           "player": {
             "id": "241187",
             "name": "Jean-Philippe Mateta",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "让-菲利普·马泰塔",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1181,14 +1212,16 @@
           "player": {
             "id": "296410",
             "name": "Levi Colwill",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "利维·科尔威尔",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "368317",
             "name": "Josh Acheampong",
-            "name_zh": "",
-            "number": "34"
+            "name_zh": "乔什·阿切安蓬",
+            "number": "34",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Chelsea 1, Crystal Palace 1. Levi Colwill (Chelsea) right footed shot from the centre of the box to the bottom left corner. Assisted by Josh Acheampong."
@@ -1200,14 +1233,16 @@
           "player": {
             "id": "376481",
             "name": "Estêvão",
-            "name_zh": "",
-            "number": "41"
+            "name_zh": "埃斯特旺",
+            "number": "41",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "320760",
             "name": "Valentín Barco",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "瓦伦丁·巴尔科",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Chelsea 2, Crystal Palace 1. Estêvão (Chelsea) right footed shot from a difficult angle on the right to the bottom right corner. Assisted by Valentín Barco."
@@ -1303,8 +1338,9 @@
           "assist": {
             "id": "156172",
             "name": "Gerard Moreno",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "杰拉德·莫雷诺",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sestao River 0, Villarreal 2. Ayoze Pérez (Villarreal) right footed shot from the centre of the box to the centre of the goal. Assisted by Gerard Moreno."
@@ -1316,8 +1352,9 @@
           "player": {
             "id": "307912",
             "name": "Paulino Miguélez",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "保利诺·米格莱斯",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1382,8 +1419,9 @@
           "player": {
             "id": "274272",
             "name": "Altay Bayindir",
-            "name_zh": "",
-            "number": "1"
+            "name_zh": "阿尔泰·巴因迪尔",
+            "number": "1",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1396,14 +1434,16 @@
           "player": {
             "id": "3119365",
             "name": "Lucas Castro Vilas",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "卢卡斯·卡斯特罗·维拉斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "300457",
             "name": "Carlos Torrado",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "卡洛斯·托拉多",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arosa 1, Celta Vigo 0. Lucas Castro (Arosa) right footed shot from the centre of the box to the top left corner. Assisted by Carlos Torrado following a fast break."
@@ -1474,8 +1514,9 @@
           "player": {
             "id": "384367",
             "name": "Fellipe Jack",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "费利佩·杰克",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1488,8 +1529,9 @@
           "player": {
             "id": "323983",
             "name": "Tommaso Berti",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "托马索·贝尔蒂",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1561,8 +1603,9 @@
           "player": {
             "id": "251400",
             "name": "Eberechi Eze",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "埃贝雷奇·埃泽",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1582,8 +1625,9 @@
           "assist": {
             "id": "231049",
             "name": "Fábio Carvalho",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "法比奥·卡瓦略",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brentford 1, Arsenal 1. Dango Ouattara (Brentford) left footed shot from the left side of the box to the bottom right corner. Assisted by Fábio Carvalho with a through ball."
@@ -1659,14 +1703,16 @@
           "player": {
             "id": "283586",
             "name": "Jake O'Brien",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "杰克·奥布莱恩",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "301166",
             "name": "Thierno Barry",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "蒂埃诺·巴里",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 0, Everton 1. Jake O'Brien (Everton) header from very close range to the top left corner. Assisted by Thierno Barry following a corner.Goal confirmed following VAR Review."
@@ -1693,14 +1739,16 @@
           "player": {
             "id": "401451",
             "name": "Brian Madjo",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "布莱恩·马乔",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "214375",
             "name": "Emiliano Buendía",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "埃米利亚诺·布恩迪亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 2, Everton 1. Brian Madjo (Aston Villa) left footed shot from very close range to the centre of the goal. Assisted by Emiliano Buendía following a corner."
@@ -1779,8 +1827,9 @@
           "assist": {
             "id": "303444",
             "name": "Malick Thiaw",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "马利克·蒂奥",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Newcastle United 1, Manchester United 0. Harvey Barnes (Newcastle United) right footed shot from the centre of the box to the bottom right corner. Assisted by Malick Thiaw with a through ball following a fast break."
@@ -1799,8 +1848,9 @@
           "assist": {
             "id": "296622",
             "name": "Anthony Elanga",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "安东尼·埃兰加",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Newcastle United 2, Manchester United 0. Harvey Barnes (Newcastle United) right footed shot from the centre of the box to the bottom right corner. Assisted by Anthony Elanga."
@@ -1812,14 +1862,16 @@
           "player": {
             "id": "167127",
             "name": "Luke Shaw",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "卢克·肖",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "271170",
             "name": "Bryan Mbeumo",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "布莱恩·姆贝莫",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Newcastle United 2, Manchester United 1. Luke Shaw (Manchester United) header from very close range to the bottom right corner. Assisted by Bryan Mbeumo with a cross."
@@ -1994,8 +2046,9 @@
           "player": {
             "id": "273499",
             "name": "Jonathan David",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "乔纳森·戴维",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2056,9 +2109,9 @@
     }
   ],
   "errors": [
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
