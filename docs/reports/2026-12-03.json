@@ -3,7 +3,7 @@
   "start": "2026-12-02T16:00:00-08:00",
   "end": "2026-12-03T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T11:34:00.132040-08:00",
+  "generated": "2026-12-04T11:59:13.686456-08:00",
   "matches": [
     {
       "id": "401936409",
@@ -183,7 +183,14 @@
           "text": "Goal! Atlético Paso 1, Sevilla 8. Tamiou Kpebane (Sevilla) left footed shot from very close range to the top left corner. Assisted by Arouna Sangante following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://mediaverse.sevillafc.hiway.media/image/2026/12/03/6b11b137/WhatsApp-Image-2026-12-03-at-19.03.20.jpeg",
+          "caption": "帕索竞技 1–8 塞维利亚：塞维利亚球员庆祝（塞维利亚官网）",
+          "credit": "Sevilla FC",
+          "source": "https://sevillafc.es/actualidad/noticias/match-report-atletico-paso-2627"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Atl Paso",
@@ -222,13 +229,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936409-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936420",
@@ -262,7 +266,14 @@
           "text": "Goal! Real Ávila 1, Getafe 0. Moha Ndiaye (Real Ávila) right footed shot from the centre of the box to the bottom left corner. Assisted by Mamadou Sarr with a headed pass."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.elgoldigital.com/wp-content/uploads/2026/12/real-avila-getafe-copa-del-rey-adolfo-suarez-remate-2026-12-03-gvv2bs.webp",
+          "caption": "阿维拉 1–0 赫塔费：阿维拉球员门前射门",
+          "credit": "El Gol Digital",
+          "source": "https://www.elgoldigital.com/futbol/copa-del-rey/real-avila-getafe-copa-del-rey-ndiaye-eliminado"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Real Ávila",
@@ -301,13 +312,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936420-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401878749",
@@ -460,7 +468,14 @@
           "text": "Goal! Coria 0, Malaga 2. Juani (Malaga) right footed shot from the centre of the box to the centre of the goal. Assisted by Dani Lorenzo with a through ball."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.radiointerior.es/images/showid/8258535",
+          "caption": "科里亚 0–2 马拉加：科里亚赛前合影",
+          "credit": "Radio Interior",
+          "source": "https://www.radiointerior.es/texto-diario/mostrar/6120550/cd-coria-cae-honores-2-0-ante-malaga-cf-copa-rey"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Coria",
@@ -499,13 +514,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936407-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936410",
@@ -555,7 +567,14 @@
           "text": "Own Goal by Jaume Pol, Real Jaén. Real Jaén 0, Valencia 2."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.valenciacf.com/public/Image/2026/12/20261203megajaen-vcfcopa001.jpg",
+          "caption": "哈恩 0–2 瓦伦西亚：瓦伦西亚球员庆祝进球（瓦伦西亚官网）",
+          "credit": "Valencia CF",
+          "source": "https://www.valenciacf.com/match-report-valencia-cf-real-jaen-victory-to-advance-copa-del-rey"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Real Jaen CF",
@@ -586,13 +605,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936410-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936418",
@@ -661,7 +677,14 @@
           "text": "Goal! Amorebieta 0, Osasuna 3. Raúl García (Osasuna) right footed shot from the centre of the box to the bottom right corner. Assisted by Asier Osambela with a headed pass."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://navarra.okdiario.com/media/navarra/images/2026/12/03/2026120322273877883.jpg",
+          "caption": "阿莫雷别塔 0–3 奥萨苏纳：奥萨苏纳门前射门",
+          "credit": "OKDIARIO Navarra",
+          "source": "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-copa-rey-amorebieta-osasuna-campo-urritxe/20261203194507669977.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Amorebieta",
@@ -700,13 +723,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936418-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936419",
@@ -813,7 +833,14 @@
           "text": "Goal! Real Zaragoza 5, Burgos 0. Edu Espiau (Real Zaragoza) right footed shot from the centre of the box to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://s1.ppllstatics.com/burgosconecta/www/multimedia/burgoscf/2026/12/03/20261203_CGR_0757_ZARAGOZA-BURGOS_CarlosGil-Roig_FACTORIA9-U301979823685v5B-U40707444453s8E-1200x840@Burgosconecta.jpg",
+          "caption": "萨拉戈萨 5–0 布尔戈斯：布尔戈斯球员失球后",
+          "credit": "Burgos Conecta",
+          "source": "https://www.burgosconecta.es/burgoscf/copa-rey-real-zaragoza-burgos-directo-20261203210043-di.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Real Zaragoza",
@@ -857,13 +884,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401936419-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401912261",
@@ -928,7 +952,14 @@
           "text": "Goal! Juventus 2, Sassuolo 1. Randal Kolo Muani (Juventus) converts the penalty with a right footed shot to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://tg24.sky.it/assets/images/f9921ce2dd82453b12cb6911554f221411502ae4/skytg24/it/sport/2026/12/03/juventus-sassuolo-risultato-gol-coppa-italia/01_ansa_coppa_italia_juve_sass_3_dic_26.JPG?im=Resize,width=1218",
+          "caption": "尤文图斯 2–1 萨索洛：尤文主罚点球",
+          "credit": "Sky TG24",
+          "source": "https://tg24.sky.it/sport/2026/12/03/juventus-sassuolo-risultato-gol-coppa-italia"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Juventus",
@@ -967,13 +998,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/401912261-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     }
   ],
   "errors": [
@@ -1891,5 +1919,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-03/football-2026-12-03-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
