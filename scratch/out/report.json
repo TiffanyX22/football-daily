@@ -1,731 +1,86 @@
 {
- "401936412": [
-  {
-   "url": "https://www.ceutatv.com/ad-ceuta-fc/a/20261202205718262937.html",
-   "og_image": "https://www.ceutatv.com/media/ceutatv/images/2026/12/02/2026120220165764280.jpg",
-   "og_image_alt": "",
-   "og_title": "Eliminación inmerecida: un Ceuta superior cae ante el Cádiz en la Copa del Rey",
-   "published": "2026-12-02T20:57:18+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026/12/02",
-    "2026/12/03",
-    "20261202",
-    "20261203",
-    "December 2, 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    853
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.rtvce.es/deportes/ceuta-tampoco-sonrie-copa-1-2/20261202211315105483.html",
-   "og_image": "https://i.ytimg.com/vi/4yk-fdAZFlI/hqdefault.jpg",
-   "og_image_alt": "",
-   "og_title": "El Ceuta tampoco puede sonreír en la Copa (1-2)",
-   "published": "2026-12-02T21:13:15+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026-12-03",
-    "20261202",
-    "20261203"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    480,
-    360
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.elperiodicodeceuta.es/un-gol-en-el-tramo-final-de-la-prorroga-apea-a-la-ad-ceuta-de-la-copa-del-rey-ante-el-cadiz-cf-1-2/",
-   "og_image": "https://www.elperiodicodeceuta.es/wp-content/uploads/2026/12/ceuta-1200x628-1.jpg",
-   "og_image_alt": "",
-   "og_title": "Un gol en el tramo final de la prórroga apea a la AD Ceuta de la Copa del Rey ante el Cádiz CF (1-2)",
-   "published": "2026-12-03T08:33:52+00:00",
-   "dates_found": [
-    "02/12/2026",
-    "03/12/2026",
-    "2 de diciembre de 2026",
-    "2026-12-03",
-    "3 de diciembre de 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    628
-   ],
-   "thumb": 2
-  },
-  {
-   "url": "https://www.cadizcf.com/noticias/1-2-or-el-cadiz-cf-remonta-en-ceuta-y-avanza-en-la-copa-del-rey",
-   "og_image": "https://statics-maker.llt-services.com/cad/images/2026/12/02/large/7b04ac08-c579-4c40-8441-3f1745ad160e-503.jpeg",
-   "og_image_alt": "",
-   "og_title": "1-2 | El Cádiz CF remonta en Ceuta y avanza en la Copa del Rey",
-   "published": "",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    800
-   ],
-   "thumb": 3
-  }
- ],
- "401936415": [
-  {
-   "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html",
-   "og_image": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106e8235d43.r_d.1410-861-5769.JPG",
-   "og_image_alt": "",
-   "og_title": "Crónica | El Dépor sufre, pero avanza en Portugalete (2-3)",
-   "published": "",
-   "dates_found": [
-    "02/12/2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    630
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://minutonoventa.com/portugalete-deportivo-2-3-cronica-copa-rey-2026/",
-   "og_image": "https://minutonoventa.com/wp-content/uploads/2026/07/zakaria-eddahchouri-deportivo.jpg",
-   "og_image_alt": "Zakaria Eddahchouri, delantero del RC Deportivo",
-   "og_title": "Portugalete 2-3 Deportivo: sufrimiento y pase en Copa",
-   "published": "2026-12-02T22:43:19+01:00",
-   "dates_found": [
-    "02/12/2026",
-    "2026-12-02",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.enportugalete.com/deportes/portugalete-despide-copa-rey-cabeza-alta/20261203094526018755.html",
-   "og_image": "https://www.enportugalete.com/media/enportugalete/images/2026/12/03/2026120309450897230.jpg",
-   "og_image_alt": "",
-   "og_title": "El Portugalete se despide de la Copa del Rey con la cabeza bien alta",
-   "published": "2026-12-03T09:45:26+01:00",
-   "dates_found": [
-    "2026-12-03",
-    "2026/12/03",
-    "20261203"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    671
-   ],
-   "thumb": 2
-  }
- ],
- "401936423": [
-  {
-   "url": "https://beteve.cat/esports/sant-andreu-eibar-narcis-sala-copa-rei-2026-directe/",
-   "og_image": "https://img.beteve.cat/wp-content/uploads/2026/12/ue-sant-andreu-2026-12-02.jpg",
-   "og_image_alt": "UE Sant Andreu",
-   "og_title": "Solvència espectacular del Sant Andreu a la Copa del Rei contra un Segona Divisió: 3 a 0 a l'Eibar i festa grossa al Narcís Sala",
-   "published": "2026-12-02T21:09:13+01:00",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.3cat.cat/esport3/en-directe-sant-andreu-eibar-el-narcis-sala-tambe-vol-una-nit-epica-a-esport3/noticia/3443167/",
-   "og_image": "https://img.3cat.cat/multimedia/jpg/5/7/1796242248575.jpg?strip=e3-1200x628",
-   "og_image_alt": "",
-   "og_title": "El Sant Andreu elimina l'Eibar i també serà als setzens de la Copa",
-   "published": "2026-12-02T12:59:58+02:00",
-   "dates_found": [
-    "02/12/2026",
-    "03/12/2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "December 2, 2026"
-   ],
-   "mime": "image/png",
-   "size": [
-    1200,
-    628
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://nekodeportes.com/el-pueblo-de-sant-andreu-vuelve-a-vivir-una-noche-magica-de-copa-del-rey-y-quiere-mas-que-venga-el-madrid-que-venga/",
-   "og_image": "https://nekodeportes.com/wp-content/uploads/2026/12/dale-uesa-e1796247819879.jpg",
-   "og_image_alt": "",
-   "og_title": "El pueblo de Sant Andreu vuelve a vivir una noche mágica de Copa del Rey y quiere más: \"Que venga el Madrid, que venga...\" - NEKO Deportes",
-   "published": "2026-12-03T09:00:00+00:00",
-   "dates_found": [
-    "2026-12-03",
-    "2026-12-04",
-    "December 2, 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    679,
-    383
-   ],
-   "thumb": 2
-  }
- ],
- "401936404": [
-  {
-   "url": "https://www.realvalladolid.es/noticias/cronica-zamora-real-valladolid-copa-26-27",
-   "og_image": "https://statics-maker.llt-services.com/vll/images/2026/12/02/large/d8dc4787-a141-4d65-ab28-9cfc6c5e848a-155.jpg",
-   "og_image_alt": "",
-   "og_title": "1-0: Apeados de la Copa",
-   "published": "",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://zamora3punto0.com/el-zamora-cf-derrota-al-real-valladolid-y-desata-la-locura-en-el-ruta-de-la-plata/",
-   "og_image": "https://zamora3punto0.com/wp-content/uploads/zacf-valladolid-dos.jpg",
-   "og_image_alt": "",
-   "og_title": "El Zamora CF derrota al Real Valladolid y desata la locura en el Ruta de la Plata - Zamora3punto0",
-   "published": "2026-12-02T21:55:16+00:00",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1400,
-    767
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.elgoldigital.com/futbol/copa-del-rey/zamora-valladolid-resultado-juanje-prorroga-copa-del-rey/",
-   "og_image": "https://www.elgoldigital.com/wp-content/uploads/2026/12/zamora-valladolid-copa-ruta-de-la-plata-2026-12-02-nv2tb1.webp",
-   "og_image_alt": "Iago Indias, con el 18 del Zamora de rojiblanco, de espaldas ante jugadores del Valladolid de blanquivioleta en el Ruta de la Plata",
-   "og_title": "Un suplente del Zamora marca en la prórroga y el Valladolid vuelve a caer ante un modesto en la Copa",
-   "published": "2026-12-02T22:38:37+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02"
-   ],
-   "mime": "image/webp",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 2
-  },
-  {
-   "url": "https://www.zamora24horas.com/deportes/zamora-cf-gana-elimina-real-valladolid",
-   "og_image": "https://statics.zamora24horas.com/a23152e0-4137-49ac-970d-9765c80d4f87.jpg?format=jpeg&width=1200&quality=75",
-   "og_image_alt": "Zamora CF - Real Valladolid CF , Copa del Rey | SOFÍA REVENGA",
-   "og_title": "El Zamora CF compite, gana y elimina al Real Valladolid de Copa del Rey ",
-   "published": "",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    800
-   ],
-   "thumb": 3
-  }
- ],
- "401936425": [
-  {
-   "url": "https://www.vavel.com/es/futbol/2026/12/02/granada-cf/1281889-jose-arnaiz-elimina-a-la-ud-almeria-de-la-copa-del-rey.html",
-   "og_image": "https://img.vavel.com/c169_1200_jornada-1-1796246593533-g5fqzv.jpg",
-   "og_image_alt": "",
-   "og_title": "Jose Arnaiz elimina a la UD Almería de la Copa del Rey",
-   "published": "2026-12-02T22:34:00+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.vavel.com/es/futbol/2026/12/02/1281805-almeria-vs-granada-en-vivo-y-en-directo-resultado-goles-y-minuto-a-minuto-en-copa-del-rey.html",
-   "og_image": "https://img.vavel.com/c169_discover-recap-1281805-1796245821322-rq14h1.jpg",
-   "og_image_alt": "",
-   "og_title": "La ráfaga de José Manuel Arnáiz que castigó al Almería y lanzó al Granada en Copa",
-   "published": "2026-12-02T17:00:00+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    720
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.noticiasdealmeria.com/noticia/243637/deportes/el-granada-elimina-al-almeria-de-la-copa-del-rey-0-2.html",
-   "og_image": "https://www.noticiasdealmeria.com/fotos/2919/c0926ae3-6a7a-464e-a04d-d3c2c8183c53-455-ba43327e941d.jpg",
-   "og_image_alt": "",
-   "og_title": "El Granada elimina al Almería de la Copa del Rey (0-2)",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "20261203",
-    "3 de diciembre de 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    2500,
-    1480
-   ],
-   "thumb": 2
-  }
- ],
- "401936433": [
-  {
-   "url": "https://diariodeavisos.elespanol.com/2026/12/en-directo-eldense-cd-tenerife/",
-   "og_image": "https://cdn.diariodeavisos.com/wp-content/uploads/2026/12/CD-Tenerife-1.jpeg",
-   "og_image_alt": "El CD Tenerife sufre para clasificarse ante el Eldense (1-2)",
-   "og_title": "El CD Tenerife sufre para clasificarse ante el Eldense (1-2)",
-   "published": "2026-12-02T18:25:00+00:00",
-   "dates_found": [
-    "02/12/2026",
-    "2026-12-02",
-    "2026-12-03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    763
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://lalagunaahora.com/el-tenerife-resiste-en-elda-y-sigue-vivo-en-la-copa-1-2/",
-   "og_image": "https://lalagunaahora.com/wp-content/uploads/2026/12/tete.png",
-   "og_image_alt": "",
-   "og_title": "El Tenerife resiste en Elda y sigue vivo en la Copa (1-2) - La Laguna Ahora",
-   "published": "2026-12-02T21:29:26+00:00",
-   "dates_found": [
-    "2026-12-02"
-   ],
-   "mime": "image/png",
-   "size": [
-    720,
-    354
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://radiomarcatenerife.com/2026/12/lacronica-el-tenerife-se-impone-al-eldense-y-avanza-en-la-copa-del-rey-1-2/",
-   "og_image": "https://radiomarcatenerife.com/wp-content/uploads/2026/12/5A092F0B-C330-4230-86C7-F30EF65BB362-1024x683.jpeg",
-   "og_image_alt": "",
-   "og_title": "#LaCrónica | El Tenerife se impone al Eldense y avanza en la Copa del Rey (1-2) | Radio Marca Tenerife",
-   "published": "2026-12-02T21:13:54Z",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1024,
-    683
-   ],
-   "thumb": 2
-  },
-  {
-   "url": "https://www.elgoldigital.com/futbol/copa-del-rey/eldense-tenerife-resultado-noel-lopez-copa-del-rey",
-   "og_image": "https://www.elgoldigital.com/wp-content/uploads/2026/12/eldense-tenerife-duelo-copa-pepico-amat-2026-12-02-u7axbl.webp",
-   "og_image_alt": "Un jugador del Eldense, de azulgrana, disputa el balón con uno del Tenerife, de verde, en el Nuevo Pepico Amat",
-   "og_title": "El Tenerife gana en Elda el primer asalto del doble duelo y el Eldense acaba con diez",
-   "published": "2026-12-02T22:06:52+01:00",
-   "dates_found": [
-    "2 de diciembre de 2026",
-    "2026-12-02"
-   ],
-   "mime": "image/webp",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 3
-  }
- ],
- "401932918": [
-  {
-   "url": "https://www.sportschau.de/fussball/dfbpokal/augsburg-dreht-spiel-in-bochum,spielbericht-dfb-pokal-bochum-augsburg-100.html",
-   "og_image": "https://images.sportschau.de/image/28d98ba7-b5e4-44f7-8207-6702e2eefc1b/AAABoji0w48/AAABnSSvrFg/16x9-big/augsburg-260.jpg?width=1280",
-   "og_image_alt": "",
-   "og_title": "DFB-Pokal: Augsburg dreht das Spiel in Bochum",
-   "published": "",
-   "dates_found": [
-    "02.12.2026",
-    "03.12.2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    720
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.kicker.de/bochum-gegen-augsburg-2026-dfb-pokal-5275755/spielbericht",
-   "og_image": "",
-   "og_image_alt": "",
-   "og_title": "",
-   "published": "",
-   "dates_found": []
-  }
- ],
- "401936398": [
-  {
-   "url": "https://www.vavel.com/es/futbol/2026/12/03/1281871-cronica-sestao-vs-villarreal-copa-del-rey-2026-27.html",
-   "og_image": "https://img.vavel.com/c169_img-1869-1796255576045-nfl0uc.jpg",
-   "og_image_alt": "",
-   "og_title": "Dos zarpazos de Ayoze dan el pase al Villarreal en Sestao",
-   "published": "2026-12-03T00:55:34+01:00",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03",
-    "3 de diciembre de 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    720
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://nekodeportes.com/sestao-river-villarreal-copa-del-rey-cronica/",
-   "og_image": "https://nekodeportes.com/wp-content/uploads/2026/12/Viax@VillarealCF-1.jpg",
-   "og_image_alt": "",
-   "og_title": "Sestao River 1-2 Villarreal: doblete de Ayoze en la Copa",
-   "published": "2026-12-02T22:16:36+00:00",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-04",
-    "December 2, 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.cope.es/emisoras/pais-vasco/deportes-vizcaya/noticias/villarreal-deportivo-sufren-eliminar-sestao-portugalete-copa-rey-20261203_3487383.html",
-   "og_image": "https://www.cope.es/files/og_thumbnail/uploads/2026/12/03/6b11324da6a77.jpeg",
-   "og_image_alt": "",
-   "og_title": "Villarreal y Deportivo sufren para eliminar a Sestao y Portugalete de la Copa del Rey",
-   "published": "2026-12-03T10:15:27+01:00",
-   "dates_found": [
-    "2026-12-03",
-    "2026/12/03",
-    "20261203"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 2
-  }
- ],
- "401936416": [
-  {
-   "url": "https://diariodearousa.elidealgallego.com/deportes/arosa/2026-12-03/el-arosa-escribe-la-pagina-mas-memorable-de-su-historia-en-copa-894659.html",
-   "og_image": "https://diariodearousa-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b10ae59461b9.jpg",
-   "og_image_alt": "",
-   "og_title": "El Arosa escribe la página más memorable de su historia en Copa",
-   "published": "",
-   "dates_found": [
-    "03/12/2026",
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    630
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://minutonoventa.com/arosa-celta-1-0-cronica-lucas-castro-copa-rey-2026/",
-   "og_image": "https://minutonoventa.com/wp-content/uploads/2026/09/arosa-sc-regreso-segunda-federacion-a-lomba.jpg",
-   "og_image_alt": "La plantilla del Arosa SC posa en el césped de A Lomba tras el ascenso",
-   "og_title": "Arosa 1-0 Celta: Lucas Castro firma una gesta histórica",
-   "published": "2026-12-02T23:27:10+01:00",
-   "dates_found": [
-    "02/12/2026",
-    "2 de diciembre de 2026",
-    "2026-12-02",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    732
-   ],
-   "thumb": 1
-  }
- ],
- "401912495": [
-  {
-   "url": "https://tg24.sky.it/sport/2026/12/02/como-cremonese-risultato-gol-coppa-italia",
-   "og_image": "https://tg24.sky.it/assets/images/0a5db63d58988a89c5921c6562c218440ef5dde4/skytg24/it/sport/2026/12/02/como-cremonese-risultato-gol-coppa-italia/37244E5B1BED67B28813950F0DAF6B45.JPG?im=Resize,width=1218",
-   "og_image_alt": "",
-   "og_title": "Coppa Italia, Como-Cremonese 0-2: grigiorossi ai quarti",
-   "published": "",
-   "dates_found": [
-    "02/12/2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1218,
-    812
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/como-cremonese/risultato-gol",
-   "og_image": "https://sport.sky.it/assets/images/77bc93fe86d19086b93a98fdf5dd741f54c4afac/skysport/it/calcio/coppa-italia/partite/2026/ottavi/como-cremonese/live/content/ramon_getty.jpg?im=Resize,width=1218",
-   "og_image_alt": "",
-   "og_title": "Colpo Cremonese, vince 2-0 a Como e vola ai quarti",
-   "published": "",
-   "dates_found": [
-    "02/12/2026",
-    "2 dicembre 2026",
-    "2026-12-02",
-    "2026-12-03",
-    "2026/12/02"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1218,
-    762
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://comozero.it/sport/como-cremonese-la-cronaca-in-diretta-della-gara-di-coppa-italia/",
-   "og_image": "https://comozero.it/wp-content/uploads/2026/10/1792333042224.jpg",
-   "og_image_alt": "",
-   "og_title": "Disastro Como in Coppa Italia: la Cremonese vince 2-0 al Sinigaglia ed elimina i lariani - ComoZero",
-   "published": "2026-12-02T19:14:12+00:00",
-   "dates_found": [
-    "02/12/2026",
-    "2026-12-02",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1215,
-    880
-   ],
-   "thumb": 2
-  },
-  {
-   "url": "https://www.eurosport.it/calcio/coppa-italia/2026-2027/como-cremonese-0-2-fellipe-jack-segna-dalla-propria-meta-campo-e-berti-raddoppia-i-grigiorossi-fanno-il-colpo-e-volano-ai-quarti_sto23360902/story.shtml",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  }
- ],
- "401878751": [
-  {
-   "url": "https://www.avfc.co.uk/news/2026/december/03/postmatch-gallery-back-to-winning-ways-at-vp/",
-   "og_image": "https://images.gc.avfcservices.co.uk/fit-in/800x800/2c89c730-ef38-11f1-8dc4-2322716665b0.jpg",
-   "og_image_alt": "João Gomes and Matty Cash celebrate the former's goal against Everton at Villa Park in a 2-1 win for Aston Villa",
-   "og_title": "Back to winning ways at Villa Park",
-   "published": "",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03",
-    "20261202",
-    "december/02",
-    "december/03"
-   ],
-   "mime": "image/jpg",
-   "size": [
-    800,
-    450
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.avfc.co.uk/news/2026/december/02/report-aston-villa-everton/",
-   "og_image": "https://images.gc.avfcservices.co.uk/fit-in/800x800/f74d35d0-ee9b-11f1-bbf8-d944d5e11c8d.jpg",
-   "og_image_alt": "Social sharing image",
-   "og_title": "Aston Villa 2-1 Everton",
-   "published": "",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03",
-    "20261202",
-    "december/02",
-    "december/03"
-   ],
-   "mime": "image/jpg",
-   "size": [
-    800,
-    450
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.skysports.com/football/aston-villa-vs-everton/5020318906729917232",
-   "og_image": "https://e0.365dm.com/26/12/1600x900/skysports-brian-madjo-aston-villa_7422854.jpg?20261202221315&outputformat=webp",
-   "og_image_alt": "",
-   "og_title": "Aston Villa 2-1 Everton: Incredible Brian Madjo strike ends Villa's winless run with Premier League victory",
-   "published": "",
-   "dates_found": [
-    "2 December 2026",
-    "2026-12-02",
-    "20261202"
-   ],
-   "mime": "image/webp",
-   "size": [
-    1600,
-    900
-   ],
-   "thumb": 2
-  }
- ],
- "401936409": [
-  {
-   "url": "https://sevillafc.es/actualidad/noticias/partido-directo-atletico-paso-sevilla-fc-copa-del-rey-2026-2027",
-   "og_image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/03/6b11b137/WhatsApp-Image-2026-12-03-at-19.03.20.jpeg",
-   "og_image_alt": "",
-   "og_title": "1-8: NO DIO OPCIÓN A LA SORPRESA ANTE EL ATLÉTICO PASO",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    5120,
-    3414
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://sevillafc.es/actualidad/noticias/match-report-atletico-paso-2627",
-   "og_image": "https://mediaverse.sevillafc.hiway.media/image/2026/12/03/6b11b137/WhatsApp-Image-2026-12-03-at-19.03.20.jpeg",
-   "og_image_alt": "",
-   "og_title": "1-8: A CONVINCING WIN IN THE COPA DEL REY",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    5120,
-    3414
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.101tv.es/sevillafc/atletico-paso-sevilla-copa-del-rey-directo-resultado-resumen/",
-   "og_image": "https://files-101tv-londres.s3-accelerate.amazonaws.com/2026/12/manu-bueno-y-ejuke.jpg",
-   "og_image_alt": "",
-   "og_title": "La ‘unidad B’ del Sevilla supera con nota el trámite copero ante el Atlético Paso (1-8)",
-   "published": "2026-12-04T07:41:00+00:00",
-   "dates_found": [
-    "03.12.2026",
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 2
-  }
- ],
  "401936420": [
   {
-   "url": "https://www.vavel.com/es/futbol/2026/12/03/1281980-real-avila-vs-getafe-en-vivo-y-en-directo-resultado-goles-y-minuto-a-minuto-en-copa-del-rey.html",
-   "og_image": "https://img.vavel.com/c169_discover-recap-1281980-1796328647961-vs9hqa.jpg",
-   "og_image_alt": "",
-   "og_title": "El zarpazo de Moha Ndiaye que dejó sin respuesta al Getafe en la Copa del Rey",
-   "published": "2026-12-03T16:00:00+01:00",
+   "url": "https://www.tribunaavila.com/noticias/469261/moha-se-paga-otra-ronda-en-la-copa-del-rey",
+   "og_image": "https://www.tribunaavila.com/uploads/imagenes/images/2026/12/03/469261/20261204010342_caratula.jpg",
+   "og_image_alt": "Moha se paga otra ronda en la Copa del Rey",
+   "og_title": "Moha se paga otra ronda en la Copa del Rey",
+   "published": "2026-12-03T22:14:00+01:00",
    "dates_found": [
     "2026-12-03",
+    "2026-12-04",
     "2026/12/03",
+    "20261202",
+    "20261203"
+   ],
+   "mime": "image/jpeg",
+   "size": [
+    1250,
+    709
+   ],
+   "thumb": 0
+  },
+  {
+   "url": "https://avilared.com/art/96154/real-avila-elimina-getafe-avanza-tercera-ronda-copa-del-rey",
+   "og_image": "https://avilared.com/upload/images/12_2026/6939_real_avila_dic26.jpg",
+   "og_image_alt": "Ávilared | Noticias de Ávila",
+   "og_title": "El Real Ávila hace historia al eliminar al Getafe y avanza a la tercera ronda de la Copa del Rey ",
+   "published": "2026-12-03T22:30:29+01:00",
+   "dates_found": [
+    "2026-12-03",
+    "December 3, 2026"
+   ],
+   "mime": "image/jpeg",
+   "size": [
+    1200,
+    673
+   ],
+   "thumb": 1
+  },
+  {
+   "url": "https://www.elgoldigital.com/futbol/copa-del-rey/real-avila-getafe-copa-del-rey-ndiaye-eliminado",
+   "og_image": "https://www.elgoldigital.com/wp-content/uploads/2026/12/real-avila-getafe-copa-del-rey-adolfo-suarez-remate-2026-12-03-gvv2bs.webp",
+   "og_image_alt": "Molina, del Real Ávila de rojo, remata ante el Getafe mientras Sazonov y otro defensa azulón intentan taparle en el Adolfo Suárez",
+   "og_title": "El Real Ávila elimina al Getafe a la tercera tras caer en la prórroga ante el Valladolid y el Rayo",
+   "published": "2026-12-03T21:06:11+01:00",
+   "dates_found": [
+    "2026-12-02",
+    "2026-12-03",
+    "3 de diciembre de 2026"
+   ],
+   "mime": "image/webp",
+   "size": [
+    1200,
+    675
+   ],
+   "thumb": 2
+  },
+  {
+   "url": "https://fomoera.com/real-avila-elimina-getafe-copa-del-rey/",
+   "og_image": "https://fomoera.com/content/images/2026/12/fomoera-el-real-avila-elimina-al-getafe-de-la-copa-del-rey-con-un-gol-de-moha-ndiaye-ca1ebe45-16x9-v2-1200x675.webp",
+   "og_image_alt": "",
+   "og_title": "El Real Ávila elimina al Getafe de la Copa del Rey con un gol de Moha Ndiaye",
+   "published": "2026-12-03T20:15:17.000Z",
+   "dates_found": [
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "mime": "image/webp",
+   "size": [
+    1200,
+    675
+   ],
+   "thumb": 3
+  },
+  {
+   "url": "https://latingoles.com/batacazo-copero-el-real-avila-elimina-al-getafe-con-un-gol-del-espanol-ndiaye/",
+   "og_image": "https://media.latingoles.com/payload/REAL%20AVILA-1280x720.jpg",
+   "og_image_alt": "El español Moha Ndiaye, delantero del Real Ávila, durante el encuentro frente al Getafe por la Copa del Rey.",
+   "og_title": "Real Ávila elimina al Getafe de la Copa del Rey",
+   "published": "2026-12-03T23:19:22.912Z",
+   "dates_found": [
+    "2026-12-03",
+    "2026-12-04",
     "3 de diciembre de 2026"
    ],
    "mime": "image/jpeg",
@@ -733,287 +88,62 @@
     1280,
     720
    ],
-   "thumb": 0
-  },
-  {
-   "url": "https://elcomentario.ucol.mx/?p=373142",
-   "error": "HTTPError: HTTP Error 468: "
-  }
- ],
- "401936407": [
-  {
-   "url": "https://www.elespanol.com/malaga/deporte/malaga-c-f/20261203/cd-coria-vs-malaga-cf-copa-rey-directo-minuto-alineaciones-goles-estadisticas/1003744483219_10.html",
-   "og_image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11417447.jpg?p=f:jpeg/w:1706/h:960&h=d61TbfqC",
-   "og_image_alt": "",
-   "og_title": "Así te hemos contado en directo el CD Coria vs. Málaga CF de la Copa del Rey (0-2)",
-   "published": "2026-12-03T19:44:28+01:00",
-   "dates_found": [
-    "2026-12-03",
-    "20261202",
-    "20261203"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    675
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://www.101tv.es/malagacf/sigue-en-directo-el-cd-coria-malaga-cf-de-segunda-ronda-de-la-copa-del-rey/",
-   "og_image": "https://files-101tv-londres.s3-accelerate.amazonaws.com/2026/12/Campo-CD-Coria.jpg",
-   "og_image_alt": "",
-   "og_title": "Así contamos la victoria del Málaga CF en Copa del Rey ante el CD Coria (0-2)",
-   "published": "2026-12-03T21:59:00+00:00",
-   "dates_found": [
-    "03.12.2026",
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.radiointerior.es/texto-diario/mostrar/6120550/cd-coria-cae-honores-2-0-ante-malaga-cf-copa-rey",
-   "og_image": "https://www.radiointerior.es/images/showid/8258535",
-   "og_image_alt": "",
-   "og_title": "El CD Coria cae con honores por 0-2 ante el Málaga CF en la Copa del Rey",
-   "published": "",
-   "dates_found": [
-    "2026-12-03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    2048,
-    1366
-   ],
-   "thumb": 2
-  }
- ],
- "401936410": [
-  {
-   "url": "https://www.valenciacf.com/match-report-valencia-cf-real-jaen-victory-to-advance-copa-del-rey",
-   "og_image": "https://www.valenciacf.com/public/Image/2026/12/20261203megajaen-vcfcopa001.jpg",
-   "og_image_alt": "",
-   "og_title": "MATCH REPORT | Valencia CF advance in Copa del Rey with 0-2 win over Real Jaén CF  - Valencia CF",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "2026/12/03",
-    "20261203",
-    "3 December 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1920,
-    1080
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://lacontradejaen.eldiario.es/real-jaen-valencia-cronica-copa-del-rey/",
-   "og_image": "https://lacontradejaen.eldiario.es/img/galeria/2026/12/realjaen_siverio_valencia-18.jpeg",
-   "og_image_alt": "",
-   "og_title": "CRÓNICA I El Valencia vence al Real Jaén con más puntería que juego",
-   "published": "2026-12-03T21:00:31+01:00",
-   "dates_found": [
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1620,
-    1080
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.horajaen.com/2026/12/03/real-jaen-cae-con-honores-valencia-copa-del-rey/",
-   "og_image": "https://www.horajaen.com/wp-content/uploads/2026/12/real-jaen-valencia-copa-rey-cronica.jpg",
-   "og_image_alt": "",
-   "og_title": "El Real Jaén cae con honores ante el Valencia (0-2)",
-   "published": "2026-12-03T22:06:40+00:00",
-   "dates_found": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026/12/02",
-    "2026/12/03",
-    "20261203"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    2048,
-    1366
-   ],
-   "thumb": 2
+   "thumb": 4
   }
  ],
  "401936418": [
   {
-   "url": "https://www.osasuna.es/copa-del-rey-2026-amorebieta-vs-osasuna",
-   "og_image": "",
+   "url": "https://www.osasuna.es/en/amorebieta-osasuna-recap-2627",
+   "og_image": "https://www.osasuna.es/public/Image/2026/12/r1jp28561_jpg.webp",
    "og_image_alt": "",
-   "og_title": "Amorebieta vs Osasuna - Osasuna",
+   "og_title": "Osasuna advances in Copa del Rey with 3-0 win at Amorebieta - Osasuna",
    "published": "",
-   "dates_found": []
+   "dates_found": [],
+   "mime": "image/webp",
+   "size": [
+    5152,
+    3440
+   ],
+   "thumb": 0
   },
   {
-   "url": "https://www.ceroacero.es/noticias/osasuna-gana-y-elimina-sd-amorebieta/1277420",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "url": "https://www.vavel.com/es/futbol/2026/12/03/1281989-amorebieta-vs-osasuna-en-vivo-y-en-directo-resultado-goles-y-minuto-a-minuto-en-copa-del-rey.html",
-   "og_image": "https://img.vavel.com/c169_discover-recap-1281989-1796335633916-80jrzb.jpg",
+   "url": "https://www.durangon.com/el-osasuna-se-impone-en-urritxe-y-elimina-al-amorebieta-de-la-copa/",
+   "og_image": "https://www.durangon.com/wp-content/uploads/2026/12/Amorebieta-cae-en-Copa-1024x563.jpg",
    "og_image_alt": "",
-   "og_title": "La definición de Romain Del Castillo que desató a Osasuna en Urritxe",
-   "published": "2026-12-03T18:00:00+01:00",
+   "og_title": "El Osasuna se impone en Urritxe y elimina al Amorebieta de la Copa - durangon.com",
+   "published": "2026-12-04T09:59:57+00:00",
    "dates_found": [
+    "2026-12-02",
     "2026-12-03",
-    "2026/12/03",
-    "3 de diciembre de 2026"
+    "2026-12-04"
    ],
    "mime": "image/jpeg",
    "size": [
-    1280,
-    720
+    1024,
+    563
    ],
-   "thumb": 0
-  }
- ],
- "401936419": [
+   "thumb": 1
+  },
   {
-   "url": "https://www.burgosconecta.es/burgoscf/copa-rey-real-zaragoza-burgos-directo-20261203210043-di.html",
-   "og_image": "https://s1.ppllstatics.com/burgosconecta/www/multimedia/burgoscf/2026/12/03/20261203_CGR_0757_ZARAGOZA-BURGOS_CarlosGil-Roig_FACTORIA9-U301979823685v5B-U40707444453s8E-1200x840@Burgosconecta.jpg",
+   "url": "https://navarra.okdiario.com/deportes/osasuna/sigue-directo-partido-copa-rey-amorebieta-osasuna-campo-urritxe/20261203194507669977.html",
+   "og_image": "https://navarra.okdiario.com/media/navarra/images/2026/12/03/2026120322273877883.jpg",
    "og_image_alt": "",
-   "og_title": "Así te hemos contado el Real Zaragoza - Burgos CF | BURGOSconecta",
-   "published": "2026-12-03T21:00:43+01:00",
+   "og_title": "Así les hemos contado en directo el partido de Copa del Rey entre el Amorebieta y Osasuna desde Urritxe",
+   "published": "2026-12-03T19:45:07+01:00",
    "dates_found": [
-    "03/12/2026",
     "2026-12-03",
     "2026-12-04",
+    "2026/12/02",
     "2026/12/03",
     "20261202",
     "20261203"
    ],
    "mime": "image/jpeg",
    "size": [
-    1200,
-    840
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://diariodezaragoza.es/real-zaragoza-burgos-copa-del-rey-goleada/",
-   "og_image": "https://diariodezaragoza.es/wp-content/uploads/2026/12/estadio-la-romareda-zaragoza-exterior.jpg",
-   "og_image_alt": "",
-   "og_title": "El Real Zaragoza golea 5-0 al Burgos y espera rival de Primera en la Copa del Rey - Diario de zaragoza",
-   "published": "2026-12-04T08:11:48+00:00",
-   "dates_found": [
-    "2026-12-04"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1280,
-    960
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.burgosdeporte.com/?p=163127",
-   "og_image": "https://www.burgosdeporte.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-03-234453_261203234502.webp",
-   "og_image_alt": "Real Zaragoza Burgos Copa del Rey",
-   "og_title": "El Zaragoza golea 5-0 al Burgos y lo elimina de la Copa",
-   "published": "2026-12-04T00:27:36+01:00",
-   "dates_found": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "mime": "image/webp",
-   "size": [
-    1304,
-    776
-   ],
-   "thumb": 2
-  }
- ],
- "401912261": [
-  {
-   "url": "https://tg24.sky.it/sport/2026/12/03/juventus-sassuolo-risultato-gol-coppa-italia",
-   "og_image": "https://tg24.sky.it/assets/images/f9921ce2dd82453b12cb6911554f221411502ae4/skytg24/it/sport/2026/12/03/juventus-sassuolo-risultato-gol-coppa-italia/01_ansa_coppa_italia_juve_sass_3_dic_26.JPG?im=Resize,width=1218",
-   "og_image_alt": "",
-   "og_title": "Coppa Italia, ottavi di finale: la Juventus batte il Sassuolo 2-1",
-   "published": "",
-   "dates_found": [
-    "03/12/2026",
-    "2026-12-03",
-    "2026/12/02",
-    "2026/12/03"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1218,
-    762
-   ],
-   "thumb": 0
-  },
-  {
-   "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/juventus-sassuolo/risultato-gol",
-   "og_image": "https://sport.sky.it/assets/images/d365e9a6f181eb9cbc2a90899b65a724e26f2f2f/skysport/it/calcio/coppa-italia/partite/2026/ottavi/juventus-sassuolo/live/content/kolo_muani_esulta_ansa_1.jpg?im=Resize,width=1218",
-   "og_image_alt": "",
-   "og_title": "Kolo si riscatta, la Juve passa: Sassuolo ko 2-1",
-   "published": "",
-   "dates_found": [
-    "03/12/2026",
-    "2026-12-03",
-    "2026/12/02",
-    "2026/12/03",
-    "3 dicembre 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1218,
-    762
-   ],
-   "thumb": 1
-  },
-  {
-   "url": "https://www.juventus.com/it/news/articoli/coppa-italia-juventus-sassuolo-la-partita",
-   "og_image": "https://www.juventus.com/images/image/private/t_editorial_landscape_12_desktop/v1796335351/dev/rgzsawqg81lgmedzklbo.jpg",
-   "og_image_alt": "",
-   "og_title": "Coppa Italia | Juventus-Sassuolo | La partita - Juventus",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "3 dicembre 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
     1280,
     720
    ],
    "thumb": 2
-  },
-  {
-   "url": "https://www.sassuolonews.net/news/juventus-sassuolo-sintesi-cronaca-riassunto-marcatori-coppa-italia-26-27-67412",
-   "og_image": "https://net-storage-auto.tcccdn.com/storage/sassuolonews.net/img_notizie/thumb3/67/674c12ad71759405ebab68d584aa44a6-62313-oooz0000.jpeg",
-   "og_image_alt": "",
-   "og_title": "Sassuolo, una sconfitta che lascia rimpianti: la Juventus vince 2-1 e passa ai quarti di Coppa Italia",
-   "published": "",
-   "dates_found": [
-    "2026-12-03",
-    "3 dicembre 2026"
-   ],
-   "mime": "image/jpeg",
-   "size": [
-    1200,
-    674
-   ],
-   "thumb": 3
   }
  ]
 }
