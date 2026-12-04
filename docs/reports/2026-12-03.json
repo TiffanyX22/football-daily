@@ -3,7 +3,7 @@
   "start": "2026-12-02T16:00:00-08:00",
   "end": "2026-12-03T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-03T20:08:19.748735-08:00",
+  "generated": "2026-12-03T21:13:21.647169-08:00",
   "matches": [
     {
       "id": "401936409",
@@ -978,13 +978,13 @@
     }
   ],
   "errors": [
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
-    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
     "Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
     "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
+    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
+    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
     "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
