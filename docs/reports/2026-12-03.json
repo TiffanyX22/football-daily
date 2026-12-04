@@ -3,7 +3,7 @@
   "start": "2026-12-02T16:00:00-08:00",
   "end": "2026-12-03T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-03T16:08:52.073097-08:00",
+  "generated": "2026-12-03T16:14:14.274799-08:00",
   "matches": [
     {
       "id": "401936409",
@@ -49,8 +49,9 @@
           "assist": {
             "id": "322993",
             "name": "Robbie Ure",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗比·尤尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Atlético Paso 0, Sevilla 2. Isaac Romero (Sevilla) right footed shot from the centre of the box to the bottom left corner. Assisted by Robbie Ure with a cross."
@@ -62,8 +63,9 @@
           "player": {
             "id": "322993",
             "name": "Robbie Ure",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗比·尤尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "254270",
@@ -81,8 +83,9 @@
           "player": {
             "id": "5326290",
             "name": "Matías Pezzolesi",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "马蒂亚斯·佩佐莱西",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -130,8 +133,9 @@
           "player": {
             "id": "322993",
             "name": "Robbie Ure",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗比·尤尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "254270",
@@ -149,8 +153,9 @@
           "player": {
             "id": "322993",
             "name": "Robbie Ure",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗比·尤尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -163,14 +168,16 @@
           "player": {
             "id": "5334100",
             "name": "Tamiou Miguel Kpebane",
-            "name_zh": "",
-            "number": "45"
+            "name_zh": "塔米乌·米格尔·克佩巴内",
+            "number": "45",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "304213",
             "name": "Arouna Sangante",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "阿鲁纳·桑甘特",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Atlético Paso 1, Sevilla 8. Tamiou Kpebane (Sevilla) left footed shot from very close range to the top left corner. Assisted by Arouna Sangante following a corner."
@@ -241,8 +248,9 @@
           "player": {
             "id": "3138609",
             "name": "Mouhamed Ndiaye Sarr",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "穆罕默德·恩迪亚耶·萨尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "355433",
@@ -422,8 +430,9 @@
           "player": {
             "id": "3110513",
             "name": "Juani",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "胡阿尼",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "297828",
@@ -442,8 +451,9 @@
           "player": {
             "id": "3110513",
             "name": "Juani",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "胡阿尼",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -515,14 +525,16 @@
           "player": {
             "id": "280806",
             "name": "Harvey Elliott",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "哈维·艾略特",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "264177",
             "name": "Luis Rioja",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "路易斯·里奥哈",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Jaén 0, Valencia 1. Harvey Elliott (Valencia) left footed shot from outside the box to the bottom right corner. Assisted by Luis Rioja."
@@ -534,8 +546,9 @@
           "player": {
             "id": "323836",
             "name": "Jaume Pol",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "豪梅·波尔",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -614,8 +627,9 @@
           "player": {
             "id": "170154",
             "name": "Lucas Torró",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "卢卡斯·托罗",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "230896",
@@ -633,14 +647,16 @@
           "player": {
             "id": "296163",
             "name": "Raúl García",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "劳尔·加西亚",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "381628",
             "name": "Asier Osambela",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "阿西尔·奥桑贝拉",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Amorebieta 0, Osasuna 3. Raúl García (Osasuna) right footed shot from the centre of the box to the bottom right corner. Assisted by Asier Osambela with a headed pass."
@@ -711,14 +727,16 @@
           "player": {
             "id": "401044",
             "name": "Yussif Saidu",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "尤西夫·赛杜",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "331737",
             "name": "Marcos Cuenca",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "马科斯·昆卡",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Zaragoza 1, Burgos 0. Yussif Saidu (Real Zaragoza) right footed shot from the centre of the box to the centre of the goal. Assisted by Marcos Cuenca."
@@ -730,14 +748,16 @@
           "player": {
             "id": "359149",
             "name": "Pau Sans",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "保罗·桑斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "331737",
             "name": "Marcos Cuenca",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "马科斯·昆卡",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Zaragoza 2, Burgos 0. Pau Sans (Real Zaragoza) right footed shot from the centre of the box to the centre of the goal. Assisted by Marcos Cuenca."
@@ -749,8 +769,9 @@
           "player": {
             "id": "359149",
             "name": "Pau Sans",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "保罗·桑斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -763,14 +784,16 @@
           "player": {
             "id": "401044",
             "name": "Yussif Saidu",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "尤西夫·赛杜",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "404653",
             "name": "Hugo Pinilla",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "雨果·皮尼利亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Zaragoza 4, Burgos 0. Yussif Saidu (Real Zaragoza) right footed shot from the centre of the box to the centre of the goal. Assisted by Hugo Pinilla."
@@ -782,8 +805,9 @@
           "player": {
             "id": "277723",
             "name": "Edu Espiau",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "埃杜·埃斯皮奥",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -860,14 +884,16 @@
           "player": {
             "id": "320074",
             "name": "Douglas Luiz",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "道格拉斯·路易斯",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "206153",
             "name": "Jérémie Boga",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "杰里米·博加",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Juventus 1, Sassuolo 0. Douglas Luiz (Juventus) right footed shot from outside the box to the top right corner. Assisted by Jérémie Boga."
@@ -879,8 +905,9 @@
           "player": {
             "id": "24412",
             "name": "Juan Cabal",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "胡安·卡瓦尔",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -951,12 +978,12 @@
     }
   ],
   "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
     "Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
