@@ -159,6 +159,30 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-03T16:08:05.944684-08:00"
+    "last_attempt": "2026-12-03T16:08:05.944684-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-03T16:09:12.001575-08:00",
+      "missing": [
+        "Atlético Paso / Atlético Paso vs 塞维利亚 / Sevilla：缺已核实配图；海报未嵌入图片；缺球员中文名：Robbie Ure、Matías Pezzolesi、Tamiou Miguel Kpebane、Arouna Sangante",
+        "Real Ávila / Real Ávila vs 赫塔费 / Getafe：缺已核实配图；海报未嵌入图片；缺球员中文名：Mouhamed Ndiaye Sarr",
+        "Coria / Coria vs 马拉加 / Málaga：缺已核实配图；海报未嵌入图片；缺球员中文名：Juani",
+        "Real Jaen CF / Real Jaen CF vs 瓦伦西亚 / Valencia：缺已核实配图；缺官方集锦；海报未嵌入图片；缺球员中文名：Harvey Elliott、Luis Rioja、Jaume Pol",
+        "Amorebieta / Amorebieta vs 奥萨苏纳 / Osasuna：缺已核实配图；海报未嵌入图片；缺球员中文名：Lucas Torró、Raúl García、Asier Osambela",
+        "Real Zaragoza / Real Zaragoza vs Burgos / Burgos：缺已核实配图；海报未嵌入图片；缺球员中文名：Yussif Saidu、Marcos Cuenca、Pau Sans、Hugo Pinilla、Edu Espiau",
+        "尤文图斯 / Juventus vs 萨索洛 / Sassuolo：缺已核实配图；海报未嵌入图片；缺球员中文名：Douglas Luiz、Jérémie Boga、Juan Cabal",
+        "数据核对：Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
+        "数据核对：Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+        "数据核对：Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+        "数据核对：Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
+        "数据核对：Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
+        "数据核对：Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
+        "数据核对：Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
+        "数据核对：RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
+        "数据核对：Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
+        "数据核对：SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
+        "数据核对：FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
+      ]
+    }
   }
 }
