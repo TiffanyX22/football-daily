@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T05:34:28.599479-08:00",
+  "generated": "2026-12-04T06:50:20.029472-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -2231,25 +2231,24 @@
   ],
   "errors": [
     "Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
+    "Granada at Almería: ValueError: FT但缺少终场时间，无法核实所属窗口：Granada at Almería",
+    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
-    "Granada at Almería: ValueError: FT但缺少终场时间，无法核实所属窗口：Granada at Almería",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
     "Real Valladolid at Zamora CF: ValueError: FT但缺少终场时间，无法核实所属窗口：Real Valladolid at Zamora CF",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
-    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
     "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum",
+    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
     "主源尚未重新确认已保存比赛：401932918",
     "主源尚未重新确认已保存比赛：401936404",
     "主源尚未重新确认已保存比赛：401936412",
     "主源尚未重新确认已保存比赛：401936423",
     "主源尚未重新确认已保存比赛：401936425",
-    "主源尚未重新确认已保存比赛：401936433",
-    "独立赛果源有记录但主清单未匹配：N'castle 2–1 Man Utd（可能漏报或队名别名缺失）"
+    "主源尚未重新确认已保存比赛：401936433"
   ],
   "scans": [
     {
@@ -2751,9 +2750,7 @@
   "audit": {
     "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-02",
     "expected": 10,
-    "findings": [
-      "独立赛果源有记录但主清单未匹配：N'castle 2–1 Man Utd（可能漏报或队名别名缺失）"
-    ],
+    "findings": [],
     "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
   },
   "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
