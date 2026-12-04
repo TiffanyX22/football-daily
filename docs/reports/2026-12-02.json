@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T03:29:13.879730-08:00",
+  "generated": "2026-12-04T04:34:04.429277-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -396,7 +396,7 @@
           "title": "Resumen #CopaDelReyMapfre | Portugalete 2-3 RC Deportivo | Segunda eliminatoria | Temp. 2026/27",
           "publisher": "西班牙足协 RFEF",
           "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
-          "published": "2026-12-02T23:17:01+00:00"
+          "source": "https://rfef.es/es/noticias/la-copa-reivindica-la-grandeza-de-lo-imprevisible"
         }
       ],
       "standings": [],
@@ -1577,7 +1577,7 @@
           "title": "Resumen #CopaDelReyMapfre | Arosa SC 1-0 RC Celta de Vigo | Segunda eliminatoria | Temp. 2026/27",
           "publisher": "西班牙足协 RFEF",
           "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
-          "published": "2026-12-02T23:17:53+00:00"
+          "source": "https://rfef.es/es/noticias/la-copa-reivindica-la-grandeza-de-lo-imprevisible"
         }
       ],
       "standings": [],
@@ -2230,20 +2230,24 @@
     }
   ],
   "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
-    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
     "Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
+    "Granada at Almería: ValueError: FT但缺少终场时间，无法核实所属窗口：Granada at Almería",
+    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
+    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
+    "Real Valladolid at Zamora CF: ValueError: FT但缺少终场时间，无法核实所属窗口：Real Valladolid at Zamora CF",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
-    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
     "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum",
+    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
     "主源尚未重新确认已保存比赛：401932918",
+    "主源尚未重新确认已保存比赛：401936404",
     "主源尚未重新确认已保存比赛：401936412",
     "主源尚未重新确认已保存比赛：401936423",
+    "主源尚未重新确认已保存比赛：401936425",
     "主源尚未重新确认已保存比赛：401936433",
     "独立赛果源有记录但主清单未匹配：N'castle 2–1 Man Utd（可能漏报或队名别名缺失）"
   ],
