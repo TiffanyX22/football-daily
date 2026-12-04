@@ -3,7 +3,7 @@
   "start": "2026-12-02T16:00:00-08:00",
   "end": "2026-12-03T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-03T18:56:37.132947-08:00",
+  "generated": "2026-12-03T20:08:19.748735-08:00",
   "matches": [
     {
       "id": "401936409",
@@ -978,17 +978,17 @@
     }
   ],
   "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
-    "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
     "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Cádiz at Ceuta: ValueError: FT但缺少终场时间，无法核实所属窗口：Cádiz at Ceuta",
-    "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
+    "Eibar at Sant Andreu: ValueError: FT但缺少终场时间，无法核实所属窗口：Eibar at Sant Andreu",
+    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "Tenerife at Eldense: ValueError: FT但缺少终场时间，无法核实所属窗口：Tenerife at Eldense",
+    "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
-    "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum",
-    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt"
+    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt",
+    "FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
   ],
   "scans": [
     {
