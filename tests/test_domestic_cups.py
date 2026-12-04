@@ -63,6 +63,46 @@ class DomesticCupTests(unittest.TestCase):
         event['competitions'][0]['status']['type']['completed'] = False
         self.assertIsNone(observed_final(event, 'ger.dfb_pokal', before, start, cutoff))
 
+    def test_retry_reuses_completion_already_verified_in_a_saved_report(self):
+        import json
+        sides = [{'homeAway': 'home', 'score': '2', 'team': {'displayName': 'Ceuta'}},
+                 {'homeAway': 'away', 'score': '1', 'team': {'displayName': 'Cádiz'}}]
+        event = {'id': '7', 'date': '2026-12-02T19:00:00Z', 'competitions': [
+            {'competitors': sides, 'status': {'type': {'completed': True}}}]}
+        proof = {'kind': 'confirmed_by', 'at': '2026-12-02T21:52:08+00:00',
+                 'source': 'https://www.youtube.com/watch?v=abcdefghijk'}
+        saved = {'matches': [{'id': '7', 'score': '2–1', 'kickoff': '2026-12-02T11:00:00-08:00',
+                              'finished': '2026-12-02T13:52:08-08:00', 'completion_evidence': proof}]}
+        with TemporaryDirectory() as reports, TemporaryDirectory() as cutoffs, \
+                patch.object(agent, 'REPORT_ROOT', Path(reports)), \
+                patch.object(domestic_cups, 'CUTOFF_ROOT', Path(cutoffs)), \
+                patch('media.league_highlights', return_value=[]) as discover:
+            Path(reports, '2026-12-02.json').write_text(json.dumps(saved))
+            same_day = agent.window(dt.date(2026, 12, 2))
+            when, evidence = agent.cup_completion('esp.copa_del_rey', event, {}, *same_day)
+            self.assertEqual(when, agent.instant(proof['at']))
+            self.assertEqual(evidence['source'], proof['source'])
+            next_day = agent.window(dt.date(2026, 12, 3))
+            when, _ = agent.cup_completion('esp.copa_del_rey', event, {}, *next_day)
+            self.assertLess(when, next_day[0])
+            discover.assert_not_called()
+            sides[0]['score'] = '3'
+            self.assertEqual(agent.cup_completion('esp.copa_del_rey', event, {}, *same_day), (None, {}))
+
+    def test_unproven_finish_only_blocks_editions_it_could_belong_to(self):
+        sides = [{'homeAway': 'home', 'score': '0', 'team': {'displayName': 'Leverkusen'}},
+                 {'homeAway': 'away', 'score': '1', 'team': {'displayName': 'Leipzig'}}]
+        event = {'id': '5', 'name': 'RB Leipzig at Bayer Leverkusen', 'date': '2026-12-02T17:00:00Z',
+                 'competitions': [{'competitors': sides, 'status': {'type': {'completed': True}}}]}
+        with patch('agent.get_json', return_value={}), \
+                patch('agent.cup_completion', return_value=(None, {})):
+            with self.assertRaises(ValueError):
+                agent.make_match('ger.dfb_pokal', event, *agent.window(dt.date(2026, 12, 2)), {})
+            self.assertIsNone(agent.make_match('ger.dfb_pokal', event, *agent.window(dt.date(2026, 12, 3)), {}))
+            event['date'] = '2026-12-02T21:00:00Z'
+            with self.assertRaises(ValueError):
+                agent.make_match('ger.dfb_pokal', event, *agent.window(dt.date(2026, 12, 3)), {})
+
     def test_federation_table_requires_dated_fixture_link_and_official_video(self):
         import json
         kickoff = agent.instant('2026-12-01T20:00:00Z')

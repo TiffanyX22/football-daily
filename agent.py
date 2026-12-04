@@ -19,6 +19,10 @@ import domestic_cups
 LA = ZoneInfo('America/Los_Angeles')
 UTC = dt.timezone.utc
 BASE = 'https://site.api.espn.com/apis/site/v2/sports/soccer/'
+REPORT_ROOT = Path('docs/reports')
+# Longest a match can run from kickoff to its last whistle (extra time, penalties and stoppages).
+# Used only to rule a fixture out of a later edition, never to publish a finishing time.
+MAX_MATCH_SPAN = dt.timedelta(hours=4)
 LEAGUES = {
     **{slug: names[0] for slug, names in domestic_cups.NAMES.items()},
     'eng.1': '英超', 'esp.1': '西甲', 'fra.1': '法甲', 'ita.1': '意甲',
@@ -449,6 +453,25 @@ def refresh_media(report, rules, already_checked=()):
     return report
 
 
+def saved_completion(event_id, kickoff, score, root=None):
+    """Completion proof an earlier run already accepted for this exact fixture, kickoff and score."""
+    root = REPORT_ROOT if root is None else Path(root)
+    if not root.exists():
+        return None, {}
+    for path in sorted(root.glob('*.json')):
+        try:
+            saved = json.loads(path.read_text())
+        except (OSError, ValueError):
+            continue
+        for match in saved.get('matches', []):
+            evidence = match.get('completion_evidence') or {}
+            if (str(match.get('id')) == str(event_id) and match.get('score') == score
+                    and match.get('kickoff') and instant(match['kickoff']) == kickoff
+                    and evidence.get('at') and evidence.get('source', '').startswith('https://')):
+                return instant(evidence['at']), evidence
+    return None, {}
+
+
 def cup_completion(slug, event, summary, start, end):
     """Use an exact reviewed whistle or a timestamped final result wholly inside the window."""
     from media import league_highlights, LEAGUE_CHANNELS
@@ -470,6 +493,12 @@ def cup_completion(slug, event, summary, start, end):
             if evidence.get('kind') == 'whistle':
                 return when, evidence
             sources.append((when, evidence['source']))
+    # Retries rebuild the window from scratch; keep proof that an earlier run already verified.
+    saved_at, saved = saved_completion(event['id'], kickoff, '–'.join(scores))
+    if saved_at and saved_at >= kickoff:
+        if saved.get('kind') == 'whistle':
+            return saved_at, saved
+        sources.append((saved_at, saved['source']))
     article = summary.get('article') or {}
     if str(article.get('gameId')) == str(event['id']) and article.get('type') == 'Recap' and article.get('published'):
         sources.append((instant(article['published']), source_url(event)))
@@ -507,6 +536,9 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
     else:
         finished = final_time(summary)
     if finished is None:
+        if instant(event['date']) + MAX_MATCH_SPAN < start.astimezone(UTC):
+            # It cannot have ended inside this window: the edition it belongs to reports the gap.
+            return None
         # Do not substitute kickoff or guessed end time for confirmed completion.
         raise ValueError('FT但缺少终场时间，无法核实所属窗口：' + event['name'])
     if not (start.astimezone(UTC) <= finished < end.astimezone(UTC)):
