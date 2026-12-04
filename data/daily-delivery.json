@@ -121,8 +121,8 @@
   "2026-12-02": {
     "status": "waiting",
     "strict": true,
-    "attempts": 29,
-    "last_attempt": "2026-12-03T21:58:57.165185-08:00",
+    "attempts": 30,
+    "last_attempt": "2026-12-03T23:03:44.996084-08:00",
     "delay_notice": {
       "status": "sent",
       "reserved_at": "2026-12-02T16:04:05.238944-08:00",
