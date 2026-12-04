@@ -34,8 +34,15 @@ class DailyDeliveryTests(unittest.TestCase):
         self.assertEqual(set(delivery.annotate(report)), {'8'})
         self.assertEqual(len(report['matches']), 9)
         self.assertEqual(report['media_status'], 'pending')
-        self.assertEqual(len(report['matches'][8]['media_missing']), 3)
+        self.assertEqual(report['matches'][8]['media_missing'], ['缺已核实配图', '海报未嵌入图片'])
         self.assertEqual(delivery.phase(report, {}), 'initial')
+
+    def test_highlights_hold_only_the_real_madrid_report(self):
+        report = fixture(missing=False)
+        report['matches'][0]['highlights'] = []
+        self.assertEqual(delivery.missing_media(report), {})
+        self.assertEqual(delivery.phase(report, {}, True), 'initial')
+        self.assertEqual(delivery.missing_media(report, require_highlights=True), {'0': ['缺官方集锦']})
 
     def test_empty_schedule_is_not_missing_media(self):
         report = fixture()

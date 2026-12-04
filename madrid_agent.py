@@ -117,7 +117,7 @@ def main():
         enrich_report(report)
         missing_names = queue_missing(report, 'madrid')
         from daily_delivery import missing_media
-        media_gaps = missing_media(report).get(str(match['id']), [])
+        media_gaps = missing_media(report, require_highlights=True).get(str(match['id']), [])
         if missing_names or media_gaps:
             if args.send:
                 state['deliveries'][str(match['id'])] = {'status': 'waiting_materials',
