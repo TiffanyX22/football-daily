@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T11:14:37.350630-08:00",
+  "generated": "2026-12-04T12:30:38.274555-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -89,7 +89,14 @@
           "text": "Goal! Ceuta 1, Cadiz 2. Vladyslav Kopotun (Cadiz) right footed shot from the centre of the box to the centre of the goal. Assisted by Sergio Arribas."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://statics-maker.llt-services.com/cad/images/2026/12/02/large/7b04ac08-c579-4c40-8441-3f1745ad160e-503.jpeg",
+          "caption": "休达 1–2 加的斯：国王杯第二轮现场（加的斯官网）",
+          "credit": "Cádiz CF",
+          "source": "https://www.cadizcf.com/noticias/1-2-or-el-cadiz-cf-remonta-en-ceuta-y-avanza-en-la-copa-del-rey"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Ceuta",
@@ -133,13 +140,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936412-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882698",
@@ -375,7 +379,14 @@
           "text": "Goal! Portugalete 2, Deportivo de A Coruña 3. Zakaria Eddahchouri (Deportivo de A Coruña) converts the penalty with a right footed shot to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://dxtcampeon-imagenes.elidealgallego.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b106e8235d43.r_d.1410-861-5769.JPG",
+          "caption": "波图加莱特 2–3 拉科鲁尼亚：埃达乔里庆祝进球",
+          "credit": "DXT Campeón",
+          "source": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-02/cronica-el-depor-sufre-pero-avanza-en-portugalete-2-894539.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Portugalete",
@@ -414,13 +425,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936415-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936423",
@@ -497,7 +505,14 @@
           "text": "Goal! Sant Andreu 3, Eibar 0. Alexis García (Sant Andreu) right footed shot from the centre of the box to the high centre of the goal. Assisted by Pau Darbra."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://img.3cat.cat/multimedia/jpg/5/7/1796242248575.jpg?strip=e3-1200x628",
+          "caption": "圣安德鲁 3–0 埃瓦尔：圣安德鲁球员庆祝",
+          "credit": "Esport3",
+          "source": "https://www.3cat.cat/esport3/en-directe-sant-andreu-eibar-el-narcis-sala-tambe-vol-una-nit-epica-a-esport3/noticia/3443167/"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Sant Andreu",
@@ -541,13 +556,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936423-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936404",
@@ -576,7 +588,14 @@
           "text": "Goal! Zamora CF 1, Real Valladolid 0. Juanje Rodríguez (Zamora CF) right footed shot from the centre of the box to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://statics-maker.llt-services.com/vll/images/2026/12/02/large/d8dc4787-a141-4d65-ab28-9cfc6c5e848a-155.jpg",
+          "caption": "萨莫拉 1–0 巴拉多利德（加时）：比赛现场（巴拉多利德官网）",
+          "credit": "Real Valladolid",
+          "source": "https://www.realvalladolid.es/noticias/cronica-zamora-real-valladolid-copa-26-27"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Zamora CF",
@@ -620,13 +639,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936404-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936425",
@@ -668,7 +684,14 @@
           "text": "Goal! Almeria 0, Granada 2. José Arnáiz (Granada) right footed shot from the centre of the box to the centre of the goal. Assisted by Angelo García."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.noticiasdealmeria.com/fotos/2919/c0926ae3-6a7a-464e-a04d-d3c2c8183c53-455-ba43327e941d.jpg",
+          "caption": "阿尔梅里亚 0–2 格拉纳达：禁区内争顶",
+          "credit": "Noticias de Almería",
+          "source": "https://www.noticiasdealmeria.com/noticia/243637/deportes/el-granada-elimina-al-almeria-de-la-copa-del-rey-0-2.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Almería",
@@ -712,13 +735,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936425-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936433",
@@ -804,7 +824,14 @@
           "text": "Goal! Eldense 1, Tenerife 2. Aingeru Olabarrieta (Eldense) left footed shot from the centre of the box to the high centre of the goal. Assisted by Carlos Guirao."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://radiomarcatenerife.com/wp-content/uploads/2026/12/5A092F0B-C330-4230-86C7-F30EF65BB362-1024x683.jpeg",
+          "caption": "埃尔登塞 1–2 特内里费：特内里费赛前合影",
+          "credit": "Radio Marca Tenerife",
+          "source": "https://radiomarcatenerife.com/2026/12/lacronica-el-tenerife-se-impone-al-eldense-y-avanza-en-la-copa-del-rey-1-2/"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Eldense",
@@ -848,13 +875,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936433-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879218",
@@ -1355,7 +1379,14 @@
           "text": "Fabian Rieder (FC Augsburg) Penalty - Scored at 88'"
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/28d98ba7-b5e4-44f7-8207-6702e2eefc1b/AAABoji0w48/AAABnSSvrFg/16x9-big/augsburg-260.jpg?width=1280",
+          "caption": "波鸿 1–2 奥格斯堡：奥格斯堡球员庆祝进球",
+          "credit": "Sportschau",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/augsburg-dreht-spiel-in-bochum,spielbericht-dfb-pokal-bochum-augsburg-100.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Bochum",
@@ -1391,13 +1422,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932918-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936398",
@@ -1460,7 +1488,14 @@
           "text": "Goal! Sestao River 1, Villarreal 2. Paulino Miguélez (Sestao River) converts the penalty with a right footed shot to the centre of the goal."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://img.vavel.com/c169_img-1869-1796255576045-nfl0uc.jpg",
+          "caption": "塞斯陶 1–2 比利亚雷亚尔：拉斯利亚纳斯球场现场",
+          "credit": "VAVEL",
+          "source": "https://www.vavel.com/es/futbol/2026/12/03/1281871-cronica-sestao-vs-villarreal-copa-del-rey-2026-27.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Sestao",
@@ -1499,13 +1534,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936398-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936416",
@@ -1555,7 +1587,14 @@
           "text": "Goal! Arosa 1, Celta Vigo 0. Lucas Castro (Arosa) right footed shot from the centre of the box to the top left corner. Assisted by Carlos Torrado following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://diariodearousa-imagenes.elidealgallego.com/files/og_thumbnail/uploads/2026/12/03/6b10ae59461b9.jpg",
+          "caption": "阿罗萨 1–0 塞尔塔：阿罗萨球员赛后庆祝晋级",
+          "credit": "Diario de Arousa",
+          "source": "https://diariodearousa.elidealgallego.com/deportes/arosa/2026-12-03/el-arosa-escribe-la-pagina-mas-memorable-de-su-historia-en-copa-894659.html"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Arosa",
@@ -1594,13 +1633,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936416-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401912495",
@@ -1644,7 +1680,14 @@
           "text": "Goal! Como 0, Cremonese 2. Tommaso Berti (Cremonese) right footed shot from the centre of the box to the bottom right corner. Assisted by David Stückler following a fast break."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://tg24.sky.it/assets/images/0a5db63d58988a89c5921c6562c218440ef5dde4/skytg24/it/sport/2026/12/02/como-cremonese-risultato-gol-coppa-italia/37244E5B1BED67B28813950F0DAF6B45.JPG?im=Resize,width=1218",
+          "caption": "科莫 0–2 克雷莫纳：克雷莫纳球员跪地庆祝",
+          "credit": "Sky TG24",
+          "source": "https://tg24.sky.it/sport/2026/12/02/como-cremonese-risultato-gol-coppa-italia"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Como",
@@ -1683,13 +1726,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401912495-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401878750",
@@ -1867,7 +1907,14 @@
           "text": "Goal! Aston Villa 2, Everton 1. Brian Madjo (Aston Villa) left footed shot from very close range to the centre of the goal. Assisted by Emiliano Buendía following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://images.gc.avfcservices.co.uk/fit-in/800x800/2c89c730-ef38-11f1-8dc4-2322716665b0.jpg",
+          "caption": "阿斯顿维拉 2–1 埃弗顿：维拉球员庆祝进球（维拉官网赛后图集）",
+          "credit": "Aston Villa",
+          "source": "https://www.avfc.co.uk/news/2026/december/03/postmatch-gallery-back-to-winning-ways-at-vp/"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Aston Villa",
@@ -1914,13 +1961,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401878751-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401879217",
@@ -2229,9 +2273,9 @@
     }
   ],
   "errors": [
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
+    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
@@ -3540,5 +3584,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/football-2026-12-02-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
