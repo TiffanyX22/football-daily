@@ -2181,5 +2181,40 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-03T00:08:51.047551+00:00"
+  },
+  "254270": {
+    "english": "Chidera Ejuke",
+    "chinese": "奇德拉·埃朱克",
+    "source": "https://www.wikidata.org/wiki/Q37850911"
+  },
+  "230896": {
+    "english": "Romain Del Castillo",
+    "chinese": "羅曼·德爾·卡斯蒂略",
+    "source": "https://www.wikidata.org/wiki/Q21584345"
+  },
+  "355433": {
+    "english": "Mamadou Sarr",
+    "chinese": "馬馬杜·沙亞",
+    "source": "https://www.wikidata.org/wiki/Q108187024"
+  },
+  "356228": {
+    "english": "Manu Bueno",
+    "chinese": "马努·布埃诺",
+    "source": "https://www.wikidata.org/wiki/Q118744483"
+  },
+  "222396": {
+    "english": "Antonee Robinson",
+    "chinese": "安東尼·羅賓森",
+    "source": "https://www.wikidata.org/wiki/Q35778151"
+  },
+  "303745": {
+    "english": "Omar Marmoush",
+    "chinese": "奧馬爾·馬爾穆什",
+    "source": "https://www.wikidata.org/wiki/Q28065104"
+  },
+  "356379": {
+    "english": "Lucas Bergvall",
+    "chinese": "卢卡斯·贝里瓦尔",
+    "source": "https://www.wikidata.org/wiki/Q115371638"
   }
 }

@@ -1,1 +1,28 @@
-{}
+{
+  "daily:2026-12-03": {
+    "kind": "daily",
+    "day": "2026-12-03",
+    "players": {
+      "322993": "Robbie Ure",
+      "5326290": "Matías Pezzolesi",
+      "5334100": "Tamiou Miguel Kpebane",
+      "304213": "Arouna Sangante",
+      "3138609": "Mouhamed Ndiaye Sarr",
+      "3110513": "Juani",
+      "280806": "Harvey Elliott",
+      "264177": "Luis Rioja",
+      "323836": "Jaume Pol",
+      "170154": "Lucas Torró",
+      "296163": "Raúl García",
+      "381628": "Asier Osambela",
+      "401044": "Yussif Saidu",
+      "331737": "Marcos Cuenca",
+      "359149": "Pau Sans",
+      "404653": "Hugo Pinilla",
+      "277723": "Edu Espiau",
+      "320074": "Douglas Luiz",
+      "206153": "Jérémie Boga",
+      "24412": "Juan Cabal"
+    }
+  }
+}
