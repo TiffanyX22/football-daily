@@ -429,7 +429,7 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
 def refresh_media(report, rules, already_checked=()):
     """Only change missing media, never recalculate the historical match set."""
     from daily_delivery import missing_media
-    pending = missing_media(report)
+    pending = missing_media(report, require_highlights=True)
     def refresh(match):
         try:
             summary = get_json(BASE + match['slug'] + '/summary?event=' + match['id'])
@@ -751,7 +751,7 @@ def main():
             raise RuntimeError('Refusing to refresh a non-final report or mismatched window')
         from daily_delivery import missing_media
         rebuilt = refresh_data(report, day, start, end, rules, leagues)
-        refresh_ids = rebuilt.union(missing_media(report))
+        refresh_ids = rebuilt.union(missing_media(report, require_highlights=True))
         refresh_media(report, rules, already_checked=rebuilt)
         report['generated'] = now.isoformat()
         matches = report['matches']

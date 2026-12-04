@@ -34,8 +34,9 @@ class DelayNoticeTests(unittest.TestCase):
             def send(msg):
                 self.assertEqual(snapshots[-1][report['day']]['delay_notice']['status'],'reserved')
                 body=msg.get_body(('plain',)).get_content()
-                for word in ['皇家马德里 / Real Madrid','缺已核实配图','缺官方集锦','缺球员中文名：Test Player','自动发送完整日报']:
+                for word in ['皇家马德里 / Real Madrid','缺已核实配图','缺球员中文名：Test Player','自动发送完整日报']:
                     self.assertIn(word,body)
+                self.assertNotIn('缺官方集锦',body)
                 self.assertEqual(list(msg.iter_attachments()),[])
                 return {}
             smtp.send_message.side_effect=send

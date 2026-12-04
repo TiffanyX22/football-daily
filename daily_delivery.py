@@ -10,13 +10,15 @@ FIRST_DAY = '2026-11-25'
 SLOW_RETRY_AFTER = 192
 
 
-def missing_media(report):
+def missing_media(report, require_highlights=False):
+    """Daily editions need a real photo per match; official highlights are required only for the
+    Real Madrid post-match report (require_highlights=True)."""
     missing = {}
     for match in report['matches']:
         fields = []
         if not any(p.get('kind', '') not in ('video-cover', 'cover', 'logo') for p in match.get('photos', [])):
             fields.append('缺已核实配图')
-        if not match.get('highlights'):
+        if require_highlights and not match.get('highlights'):
             fields.append('缺官方集锦')
         if not match.get('poster', {}).get('image_embedded'):
             fields.append('海报未嵌入图片')
