@@ -2356,5 +2356,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-04T00:13:26.332062+00:00"
+  },
+  "195105": {
+    "english": "Koji Miyoshi",
+    "chinese": "三好康兒",
+    "source": "https://www.wikidata.org/wiki/Q18235659"
+  },
+  "146804": {
+    "english": "Michael Gregoritsch",
+    "chinese": "米夏埃尔·格雷戈里奇",
+    "source": "https://www.wikidata.org/wiki/Q699094"
   }
 }
