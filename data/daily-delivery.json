@@ -192,7 +192,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-04T16:03:06.613516-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-04T16:03:32.631221-08:00",
       "missing": [
         "Wimborne Town / Wimborne Town vs Bradford City / Bradford City：缺已核实配图；海报未嵌入图片；缺球员中文名：Nick Powell",
@@ -201,7 +201,8 @@
         "图卢兹 / Toulouse vs 巴黎圣日耳曼 / Paris Saint-Germain：缺球员中文名：Mark McKenzie、Ferran Torres、Nuno Mendes",
         "博洛尼亚 / Bologna vs 罗马 / AS Roma：缺球员中文名：Tommaso Pobega",
         "阿拉维斯 / Alavés vs 西班牙人 / Espanyol：缺已核实配图；海报未嵌入图片；缺球员中文名：Clemens Riedel、Pere Milla、Roberto Fernández、Omar El Hilali"
-      ]
+      ],
+      "sent_at": "2026-12-04T16:03:34.835250-08:00"
     }
   }
 }
