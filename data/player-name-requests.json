@@ -1,1 +1,20 @@
-{}
+{
+  "daily:2026-12-04": {
+    "kind": "daily",
+    "day": "2026-12-04",
+    "players": {
+      "150469": "Nick Powell",
+      "402841": "Lennart Karl",
+      "212351": "Aaron Collins",
+      "259479": "Cohen Bramall",
+      "77072": "Mark McKenzie",
+      "265869": "Ferran Torres",
+      "290591": "Nuno Mendes",
+      "276654": "Tommaso Pobega",
+      "323737": "Clemens Riedel",
+      "196914": "Pere Milla",
+      "318773": "Roberto Fernández",
+      "310682": "Omar El Hilali"
+    }
+  }
+}
