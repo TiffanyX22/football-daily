@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 import domestic_cups
+import fixture_recap
 
 LA = ZoneInfo('America/Los_Angeles')
 UTC = dt.timezone.utc
@@ -409,6 +410,14 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
     if not pictures and score and not focus and photo_limit <= 2:
         pictures = official_recap_photo(slug, home, away, score, finished, fetch)
+    if not pictures and score and not focus and photo_limit <= 2:
+        recap = fixture_recap.match_recap(slug, home, away, instant(event['date']), score, fetch)
+        if recap and recap['photo']:
+            try:
+                if fetch(recap['photo']['url'], binary=True)[1].startswith('image/'):
+                    pictures = [recap['photo']]
+            except (OSError, ValueError):
+                pass
     clips = reviewed_videos
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
@@ -517,6 +526,12 @@ def cup_completion(slug, event, summary, start, end):
             continue
         if when < start or last_live >= end or (last_live >= start and when < end):
             return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': url}
+    # The feed may publish highlights outside the window. Look up the original result card
+    # for both teams and the exact kickoff and score before leaving this edition blocked.
+    recap = fixture_recap.match_recap(slug, *(s['team']['displayName'] for s in sides), kickoff, '–'.join(scores), fetch)
+    if recap and last_live <= recap['at'] < end and (recap['at'] < start or last_live >= start):
+        when = recap['at']
+        return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': recap['url']}
     return None, {}
 
 
@@ -713,6 +728,12 @@ def refresh_data(report, day, start, end, rules, leagues):
                     match[field].extend(item for item in old[field] if item['url'] not in urls)
                 if old['score'] == match['score']:
                     match['standings'] = old['standings']
+                # A full score rescan can restore one fixture without invalidating all
+                # previously verified PNGs. Preserve the card only if every input agrees.
+                if (old.get('poster', {}).get('image_embedded') and old.get('poster_pages')
+                        and all(old.get(key) == value for key, value in match.items())):
+                    match['poster'], match['poster_pages'] = old['poster'], old['poster_pages']
+                    continue
             changed.add(str(match['id']))
         for match_id in sorted(previous.keys() - recovered):
             fresh.append(previous[match_id])

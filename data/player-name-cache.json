@@ -2465,5 +2465,226 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-05T00:08:09.985815+00:00"
+  },
+  "303031": {
+    "english": "Yuito Suzuki",
+    "chinese": "铃木唯人",
+    "source": "https://www.jleague.jp/special/sb/pride_2026/suzuki_yuito.html"
+  },
+  "372078": {
+    "english": "Ibrahim Kanate",
+    "chinese": "易卜拉欣·卡纳特",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "330233": {
+    "english": "Ezechiel Banzuzi",
+    "chinese": "埃泽基尔·班祖齐",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "298524": {
+    "english": "Jarell Quansah",
+    "chinese": "贾雷尔·宽萨",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "361212": {
+    "english": "Ibrahim Maza",
+    "chinese": "易卜拉欣·马扎",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "307364": {
+    "english": "Rocco Reitz",
+    "chinese": "罗科·赖茨",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "220711": {
+    "english": "Benjamin Henrichs",
+    "chinese": "本亚明·亨里希斯",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "398709": {
+    "english": "Christian Kofane",
+    "chinese": "克里斯蒂安·科法内",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "249663": {
+    "english": "Facundo Medina",
+    "chinese": "法昆多·梅迪纳",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "357683": {
+    "english": "Brajan Gruda",
+    "chinese": "布拉扬·格鲁达",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "217524": {
+    "english": "Emanuel Gularte",
+    "chinese": "埃马努埃尔·古拉特",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "206554": {
+    "english": "Juan Otero",
+    "chinese": "胡安·奥特罗",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "304369": {
+    "english": "Nikita Iosifov",
+    "chinese": "尼基塔·约西福夫",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "325005": {
+    "english": "Naim García",
+    "chinese": "纳伊姆·加西亚",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "317473": {
+    "english": "Ismaël Gharbi",
+    "chinese": "伊斯梅尔·加尔比",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "290824": {
+    "english": "Enric Franquesa",
+    "chinese": "恩里克·弗兰克萨",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "231405": {
+    "english": "Álvaro Tejero",
+    "chinese": "阿尔瓦罗·特赫罗",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "325008": {
+    "english": "Peru Rodríguez",
+    "chinese": "佩鲁·罗德里格斯",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "3101286": {
+    "english": "David De La Iglesia Rey",
+    "chinese": "大卫·德拉伊格莱西亚·雷伊",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "311365": {
+    "english": "Rodrigo Val",
+    "chinese": "罗德里戈·巴尔",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "374637": {
+    "english": "Iker Pedernales",
+    "chinese": "伊克尔·佩德纳莱斯",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "359373": {
+    "english": "Hodei Arrillaga",
+    "chinese": "奥代伊·阿里利亚加",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "251845": {
+    "english": "Josué Dorrio",
+    "chinese": "若苏埃·多里奥",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "154446": {
+    "english": "Álvaro Morata",
+    "chinese": "阿尔瓦罗·莫拉塔",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "354342": {
+    "english": "Álex Sancris",
+    "chinese": "亚历克斯·桑克里斯",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "409484": {
+    "english": "Marcos Gracia",
+    "chinese": "马科斯·格拉西亚",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "279571": {
+    "english": "Iker Unzueta",
+    "chinese": "伊克尔·温苏埃塔",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "405713": {
+    "english": "Matías Orozco",
+    "chinese": "马蒂亚斯·奥罗斯科",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "89223": {
+    "english": "Antonio Gala",
+    "chinese": "安东尼奥·加拉",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "311793": {
+    "english": "Varo",
+    "chinese": "巴罗",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "3125585": {
+    "english": "Óscar Albiol Giner",
+    "chinese": "奥斯卡·阿尔比奥尔·希内尔",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "153315": {
+    "english": "Federico Ceccherini",
+    "chinese": "费代里科·切凯里尼",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "231341": {
+    "english": "Róber",
+    "chinese": "罗贝尔",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "291629": {
+    "english": "Fábio Silva",
+    "chinese": "法比奥·席尔瓦",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "337306": {
+    "english": "Farès Chaïbi",
+    "chinese": "法雷斯·沙伊比",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "257211": {
+    "english": "Adam Buksa",
+    "chinese": "亚当·布克萨",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
+  },
+  "145336": {
+    "english": "Óscar Mesa",
+    "chinese": "奥斯卡·梅萨",
+    "kind": "transliteration",
+    "source": "Editorial transliteration"
   }
 }

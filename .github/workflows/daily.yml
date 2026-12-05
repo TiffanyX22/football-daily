@@ -9,6 +9,7 @@ on:
       - team-names.json
       - publishers.json
       - media.py
+      - fixture_recap.py
       - domestic_cups.py
       - agent.py
       - player_name_lookup.py
@@ -72,7 +73,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Observe completed cups before the LA cutoff
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.partial_day != true)
         run: python cup_cutoff.py
       - name: Lock report date and build timestamp
         env:

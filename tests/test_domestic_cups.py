@@ -87,7 +87,8 @@ class DomesticCupTests(unittest.TestCase):
             self.assertLess(when, next_day[0])
             discover.assert_not_called()
             sides[0]['score'] = '3'
-            self.assertEqual(agent.cup_completion('esp.copa_del_rey', event, {}, *same_day), (None, {}))
+            with patch('fixture_recap.match_recap', return_value=None):
+                self.assertEqual(agent.cup_completion('esp.copa_del_rey', event, {}, *same_day), (None, {}))
 
     def test_unproven_finish_only_blocks_editions_it_could_belong_to(self):
         sides = [{'homeAway': 'home', 'score': '0', 'team': {'displayName': 'Leverkusen'}},
