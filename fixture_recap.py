@@ -2,6 +2,7 @@
 import datetime as dt
 import functools
 import html
+import json
 import re
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
@@ -65,9 +66,13 @@ def match_recap(slug, home, away, kickoff, score, fetch):
         meta = parser.meta
         if meta.get('og:url') != url or meta.get('og:type') != 'article' or 'LiveBlogPosting' in page:
             return None
-        article_body = page.partition('<div class="a_c">')[2].split('</article>', 1)[0]
-        paragraphs = re.findall(r'<p(?:\s[^>]*)?>(.*?)</p>', article_body, re.S)[:8]
-        wording = key_spaced(meta.get('description', '') + ' ' + re.sub('<[^>]+>', ' ', ' '.join(paragraphs)))
+        story = meta.get('description', '')
+        for script in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S):
+            payload = json.loads(script)
+            for item in payload if isinstance(payload, list) else [payload]:
+                if isinstance(item, dict) and item.get('url') == url:
+                    story += ' ' + item.get('articleBody', '')
+        wording = key_spaced(story)
         if not re.search(r'\b(vencio|derroto|gano|empato|eliminado|elimino|clasificacion|se clasifico|'
                          r'lograr el pase|victoria|triunfo|tanda de penaltis|goleada|se impuso)\b', wording):
             return None
