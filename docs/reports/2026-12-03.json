@@ -3,7 +3,7 @@
   "start": "2026-12-02T16:00:00-08:00",
   "end": "2026-12-03T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-05T01:29:00.370489-08:00",
+  "generated": "2026-12-05T02:10:18.912498-08:00",
   "matches": [
     {
       "id": "401936409",
@@ -589,7 +589,15 @@
         "Real Jaen CF": "",
         "Valencia": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=8D20VVlv_70",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "publisher": "Real Federación Española Fútbol",
+          "published": "2026-12-03T15:05:06-08:00",
+          "title": "Resumen #CopaDelReyMapfre | Real Jaén 0-2 Valencia CF | Segunda eliminatoria | Temp. 2026/27"
+        }
+      ],
       "standings": [],
       "impact": "Valencia 晋级 / Advance",
       "cup_stage": "第二轮 / Second round",
@@ -1004,9 +1012,7 @@
       "media_missing": []
     }
   ],
-  "errors": [
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda"
-  ],
+  "errors": [],
   "scans": [
     {
       "league": "afc.asian.cup",
