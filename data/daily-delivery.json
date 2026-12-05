@@ -187,7 +187,7 @@
     }
   },
   "2026-12-04": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": true,
     "attempts": 12,
     "last_attempt": "2026-12-05T02:08:57.926525-08:00",
@@ -203,6 +203,9 @@
         "阿拉维斯 / Alavés vs 西班牙人 / Espanyol：缺已核实配图；海报未嵌入图片；缺球员中文名：Clemens Riedel、Pere Milla、Roberto Fernández、Omar El Hilali"
       ],
       "sent_at": "2026-12-04T16:03:34.835250-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   }
 }
