@@ -44,7 +44,7 @@ on:
         default: false
         type: boolean
       require_complete_media:
-        description: 'Compatibility input; every delivery requires complete real photos and official highlights'
+        description: 'Compatibility input; daily email requires one verified photo per match. Galleries and video are for the Madrid worker.'
         required: false
         default: false
         type: boolean

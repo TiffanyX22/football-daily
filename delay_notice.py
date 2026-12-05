@@ -50,7 +50,7 @@ def build_message(day, items, sender, recipient):
     msg['Date'], msg['Message-ID'] = formatdate(localtime=False), make_msgid()
     introduction = ('洛杉矶时间下午4点截稿的男足日报尚未齐全，完整日报暂缓发送。\n'
                     '目前缺项如下：\n\n')
-    ending = ('\n\n系统会继续自动查找、核对；全部齐全后会自动发送完整日报，附PNG、ZIP和官方集锦链接。'
+    ending = ('\n\n系统会继续自动查找、核对；全部齐全后会自动发送完整日报，附比分海报 PNG 和 ZIP。'
               '\n这封通知当天只发送一次，后续等待不会重复发提醒，也不会作为运行失败发送邮件。'
               '\n无需你手动补跑；预计完成时间取决于素材发布和核对进度。')
     body = introduction + '\n'.join('• ' + item for item in items) + ending

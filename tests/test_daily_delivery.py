@@ -44,6 +44,35 @@ class DailyDeliveryTests(unittest.TestCase):
         self.assertEqual(delivery.phase(report, {}, True), 'initial')
         self.assertEqual(delivery.missing_media(report, require_highlights=True), {'0': ['缺官方集锦']})
 
+    def test_daily_retry_skips_matches_missing_only_optional_video(self):
+        report = fixture(False)
+        report['matches'][0]['highlights'] = []
+        with patch('agent.get_json') as lookup:
+            agent.refresh_media(report, {})
+        lookup.assert_not_called()
+
+    def test_daily_discovery_returns_one_photo_and_skips_video_sources(self):
+        match = fixture(False)['matches'][0]
+        event = {'id': match['id'], 'date': match['kickoff']}
+        with patch('agent.photos', return_value=[{'url': 'first'}, {'url': 'second'}]), \
+                patch('match_photos.prepare', return_value=True), patch('media.league_highlights') as videos, \
+                patch('media.official_video_pages') as pages, patch('agent.official_highlights') as search:
+            assets, clips = agent.discover_media({}, event, 'eng.1', 'A', 'B', agent.instant(match['finished']), {}, score='1–0')
+            self.assertEqual((assets, clips), ([{'url': 'first'}], []))
+            for lookup in (videos, pages, search):
+                lookup.assert_not_called()
+
+    def test_madrid_waits_for_a_linked_gallery_and_video(self):
+        report = fixture(False)
+        match = report['matches'][0]
+        report['matches'] = [match]
+        match['highlights'] = []
+        gaps = delivery.missing_media(report, require_highlights=True, require_gallery=True)
+        self.assertEqual(gaps[match['id']], ['缺本场照片图集', '缺官方集锦'])
+        match.update(gallery=match['photos'], gallery_url='https://example.invalid/gallery',
+                     highlights=[{'url': 'https://example.invalid/video'}])
+        self.assertEqual(delivery.missing_media(report, require_highlights=True, require_gallery=True), {})
+
     def test_empty_schedule_is_not_missing_media(self):
         report = fixture()
         report['matches'] = []

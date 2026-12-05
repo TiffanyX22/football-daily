@@ -101,7 +101,7 @@ def main():
             match['gallery_url'] = f"{base}/real-madrid/{match['id']}-gallery.html"
         metadata = draw_match(match, day, path, fetch, base)
         match['poster'] = {'filename': path.name, 'url': f'{base}/posters/{day}/{path.name}', **metadata}
-        report = {'day': day, 'start': since.astimezone(LA).isoformat(), 'end': now.astimezone(LA).isoformat(),
+        report = {'kind': 'real_madrid', 'day': day, 'start': since.astimezone(LA).isoformat(), 'end': now.astimezone(LA).isoformat(),
                   'generated': now.astimezone(LA).isoformat(), 'matches': [match], 'errors': [], 'partial_day': False,
                   'coverage': '皇马男足赛后独立图文', 'email_subject': f"皇马赛后特辑 · {match['home']} {match['score']} {match['away']} · {day}"}
         dest = out / 'real-madrid'
@@ -117,7 +117,7 @@ def main():
         enrich_report(report)
         missing_names = queue_missing(report, 'madrid')
         from daily_delivery import missing_media
-        media_gaps = missing_media(report, require_highlights=True).get(str(match['id']), [])
+        media_gaps = missing_media(report, require_highlights=True, require_gallery=True).get(str(match['id']), [])
         if missing_names or media_gaps:
             if args.send:
                 state['deliveries'][str(match['id'])] = {'status': 'waiting_materials',

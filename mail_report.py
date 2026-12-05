@@ -38,6 +38,7 @@ def build_messages(report, folder, sender, recipient):
     missing = missing_media(report)
     media_notice = '\n'.join(f"{m['home']} vs {m['away']}：{'、'.join(missing[str(m['id'])])}"
                              for m in report['matches'] if str(m['id']) in missing)
+    linked_matches = report['matches'] if report.get('kind') == 'real_madrid' else []
     day = report['day']
     root = folder / 'posters' / day
     paths = [root / page['filename'] for m in report['matches'] for page in m.get('poster_pages', [m.get('poster', {'filename': m['id'] + '.png'})])]
@@ -48,7 +49,7 @@ def build_messages(report, folder, sender, recipient):
     messages = []
     for index, batch in enumerate(batches, 1):
         msg = EmailMessage()
-        msg['Subject'] = report.get('email_subject', f"男足图文日报 {day} · 社媒竖版封面与双语图集") + (f'（{index}/{len(batches)}）' if len(batches) > 1 else '')
+        msg['Subject'] = report.get('email_subject', f"男足图文日报 {day} · 双语比分海报与当日封面") + (f'（{index}/{len(batches)}）' if len(batches) > 1 else '')
         if media_notice:
             msg.replace_header('Subject', str(msg['Subject']) + ' · 媒体待补')
         if report.get('delivery_phase') == 'supplement':
@@ -63,11 +64,12 @@ def build_messages(report, folder, sender, recipient):
             text += '积分榜图片也已附在邮件和 ZIP 中，按赛事列出积分、排名、场次和净胜球。\n'
         if media_notice:
             text += '\n媒体待补（所有比赛仍保留）：\n' + media_notice + '\n\n'
-        text += '官方集锦链接（按比赛）：\n'
-        for match in report['matches']:
+        if linked_matches:
+            text += '皇马比赛图集与官方视频\n'
+        for match in linked_matches:
             text += f"\n{match['home']} vs {match['away']}（附件 {match.get('poster', {}).get('filename', match['id'] + '.png')}）\n"
             clips = match.get('highlights', [])
-            text += '\n'.join(f"{v['publisher']}：{v['url']}" for v in clips) if clips else '完整官方集锦暂缺'
+            text += '\n'.join(f"{v['publisher']}：{v['url']}" for v in clips)
             if match.get('gallery_url'):
                 text += f"\n比赛图集（{len(match.get('gallery', []))}张）：{match['gallery_url']}"
             text += '\n'
@@ -85,23 +87,23 @@ def build_messages(report, folder, sender, recipient):
             markup += '<p>另附积分榜 PNG：排名、积分、已赛场次与净胜球；浅绿标记本期参赛球队。积分为抓取时快照。</p>'
         if media_notice:
             markup += '<h3>媒体待补（所有比赛仍保留）</h3><p>' + html.escape(media_notice).replace('\n', '<br>') + '</p>'
-        markup += '<h3>官方集锦 · 点击观看</h3><ul>'
-        for match in report['matches']:
+        if linked_matches:
+            markup += '<h3>皇马比赛图集与官方视频</h3><ul>'
+        for match in linked_matches:
             markup += '<li><strong>' + html.escape(match['home'] + ' vs ' + match['away']) + '</strong><br>'
             clips = match.get('highlights', [])
             if clips:
                 markup += '<br>'.join('<a href="' + html.escape(v['url'], quote=True) + '">官方集锦 · ' + html.escape(v['publisher']) + '</a>' for v in clips)
-            else:
-                markup += '完整官方集锦暂缺'
             if match.get('gallery_url'):
                 markup += '<br><a href="' + html.escape(match['gallery_url'], quote=True) + '">比赛图集 · ' + str(len(match.get('gallery', []))) + '张照片</a>'
             markup += '<br><small>对应附件：' + html.escape(match.get('poster', {}).get('filename', match['id'] + '.png')) + '</small></li>'
-        markup += '</ul>'
+        if linked_matches:
+            markup += '</ul>'
         if batch:
             markup += '<p>本批首张预览：</p><img style="width:100%;max-width:540px;height:auto" src="cid:' + cid + '">'
         if report.get('errors'):
             markup += '<h3>本期资料缺项</h3><p>' + html.escape('\n'.join(report['errors'])).replace('\n', '<br>') + '</p>'
-        markup += '<p>配图为本场已核实现场照，版权归原作者。官方集锦见上方链接；完整图片请保存附件。</p></body></html>'
+        markup += '<p>配图为本场已核实现场照，版权归原作者。双语海报可直接从附件保存。</p></body></html>'
         msg.add_alternative(markup, subtype='html')
         if batch:
             with Image.open(batch[0]) as image:

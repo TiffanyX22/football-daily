@@ -58,7 +58,7 @@ class MetaParser(HTMLParser):
             self.meta[a.get('property', a.get('name', ''))] = a.get('content', '')
 
 
-def curated_assets(event_id, home, away):
+def curated_assets(event_id, home, away, include_highlights=True):
     """Reviewed exact-event URLs are supplemental, never a substitute for discovery."""
     path = Path(__file__).with_name('reviewed-media.json')
     item = json.loads(path.read_text()).get(str(event_id), {}) if path.exists() else {}
@@ -75,6 +75,8 @@ def curated_assets(event_id, home, away):
         except Exception:
             continue
     for page in item.get('pages', []):
+        if page.get('video') and not include_highlights:
+            continue
         try:
             body = fetch(page['url'])
             meta = MetaParser()
@@ -82,17 +84,18 @@ def curated_assets(event_id, home, away):
             if page['date'] not in body:
                 continue
             image = meta.meta.get('og:image', '')
-            if image.startswith('https://'):
+            if not page.get('video') and image.startswith('https://'):
                 _, mime = fetch(image, binary=True)
                 if mime.startswith('image/'):
                     images.append({'url': image, 'caption': page['caption'],
                                    'credit': page['publisher'], 'source': page['url']})
-            if page.get('video') and re.search(r'VideoObject|<video|<iframe|videoId|video-js|brightcove', body, re.I):
+            if include_highlights and page.get('video') and re.search(r'VideoObject|<video|<iframe|videoId|video-js|brightcove', body, re.I):
                 videos.append({'url': page['url'], 'title': page['caption'], 'publisher': page['publisher']})
         except Exception:
             continue
-    from media import official_video_pages
-    videos.extend(official_video_pages(item.get('official_video_pages', []), fetch))
+    if include_highlights:
+        from media import official_video_pages
+        videos.extend(official_video_pages(item.get('official_video_pages', []), fetch))
     return images, videos
 
 
@@ -418,10 +421,10 @@ def optional_source(lookup, *args):
 
 
 def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_failed):
-    primary = [p for p in pictures if match_photos.prepare(p, fetch)]
+    primary = next((p for p in pictures if match_photos.prepare(p, fetch)), None)
     if not score or (primary and not previous_failed):
-        return primary
-    tried = {p['url'] for p in primary}
+        return [primary] if primary else []
+    tried = {primary['url']} if primary else set()
     deferred = []
     args = (slug, home, away, kickoff, score, secondary_fetch)
     club = optional_source(official_recap_photo, slug, home, away, score, finished, secondary_fetch) or []
@@ -444,12 +447,12 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
         if url in previous_failed:
             deferred.append(photo)
         elif match_photos.prepare(photo, secondary_fetch):
-            return [photo, *primary]
+            return [photo]
     # Recheck old links only after giving new sources a chance.
     for photo in deferred:
         if match_photos.prepare(photo, secondary_fetch):
-            return [photo, *primary]
-    return primary
+            return [photo]
+    return [primary] if primary else []
 
 
 def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None,
@@ -464,10 +467,11 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
         url = (UEFA_BASE + 'match/' + str(fixture['id']) + '/') if fixture else reviewed.get('uefa_url')
         pictures += optional_source(uefa_photos, home, away, instant(event['date']), finished, fetch, url, photo_limit, focus, fixture) or []
-    reviewed_images, reviewed_videos = optional_source(curated_assets, event['id'], home, away) or ([], [])
+    gallery_requested = photo_limit > 2
+    reviewed_images, reviewed_videos = optional_source(curated_assets, event['id'], home, away, gallery_requested) or ([], [])
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
-    if not focus and photo_limit <= 2:
-        pictures = daily_photos(pictures, slug, home, away, instant(event['date']), score, finished, previous_failed)
+    if not gallery_requested:
+        return daily_photos(pictures, slug, home, away, instant(event['date']), score, finished, previous_failed), []
     clips = reviewed_videos
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
@@ -488,7 +492,7 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
 def refresh_media(report, rules, already_checked=()):
     """Only change missing media, never recalculate the historical match set."""
     from daily_delivery import missing_media
-    pending = missing_media(report, require_highlights=True)
+    pending = missing_media(report)
     def refresh(match):
         try:
             summary = get_json(BASE + match['slug'] + '/summary?event=' + match['id'])
@@ -498,13 +502,10 @@ def refresh_media(report, rules, already_checked=()):
         try:
             event = {'id': match['id'], 'date': match['kickoff']}
             failed = {p['url'] for p in match.get('photos', [])} if not match.get('poster', {}).get('image_embedded') else set()
-            pictures, clips = discover_media(summary, event, match['slug'], match['home'],
+            pictures, _ = discover_media(summary, event, match['slug'], match['home'],
                                               match['away'], instant(match['finished']), rules, score=match['score'], previous_failed=failed)
             if pictures:
-                old = match.get('photos', [])
-                match['photos'] = pictures + [p for p in old if p['url'] not in {x['url'] for x in pictures}]
-            if clips and not match.get('highlights'):
-                match['highlights'] = clips
+                match['photos'] = pictures[:1]
         except Exception as exc:
             print(f"Media retry {match['id']}: {type(exc).__name__}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
@@ -677,13 +678,12 @@ def esc(value):
 def render(report):
     matches = report['matches']
     photo_count = sum(bool(m['photos']) for m in matches)
-    video_count = sum(bool(m['highlights']) for m in matches)
     parts = [f'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>男足日报 · {esc(report['day'])}</title><style>
 body{{margin:0;background:#101715;color:#edf5ed;font:17px/1.7 system-ui,sans-serif}}main{{max-width:1000px;margin:auto;padding:36px 24px}}a{{color:#a8e5ba}}h1{{font-size:42px;line-height:1.2}}h2{{font-size:30px}}.eyebrow{{color:#a4cc70;letter-spacing:3px}}.muted,figcaption{{color:#a8b8ac;font-size:14px}}article{{border-top:1px solid #405046;padding:36px 0}}figure{{margin:24px 0}}img{{display:block;width:100%;height:auto;border-radius:12px}}.score{{font-size:52px;font-weight:800;color:#d8f59b}}.missing{{padding:12px 16px;background:#302b20;border-radius:8px;color:#edd9aa}}table{{width:100%;border-collapse:collapse}}td,th{{text-align:left;padding:10px;border-bottom:1px solid #405046}}nav{{display:flex;gap:12px;flex-wrap:wrap}}.error{{color:#ffc4ae}}li{{margin:8px 0}}
 </style><main><p class="eyebrow">FULL TIME / 男足图文日报</p><h1>{esc(report['day'])} 比赛特辑</h1>
 <p>{esc(report['start'])} 至 {esc(report['end'])} · 洛杉矶时间 · 按终场时间归档</p>
-<p>{len(matches)} 场已核实完赛 · {photo_count} 场有可加载配图（含注明的视频封面） · {video_count} 场找到官方集锦</p>
+<p>{len(matches)} 场已核实完赛 · {photo_count} 场有现场照</p>
 <p class="muted">自动模板生成，无付费AI。球队名保留数据源原文，避免误译。积分表是抓取时快照，非历史截稿复原；未核实名次升降不作推断。</p>''']
     if report['errors']:
         parts.append('<div class="missing"><b>本期资料不完整，不能声称零漏报。</b><ul>' + ''.join('<li>' + esc(e) + '</li>' for e in report['errors']) + '</ul></div>')
@@ -729,8 +729,6 @@ body{{margin:0;background:#101715;color:#edf5ed;font:17px/1.7 system-ui,sans-ser
         for v in m['highlights']:
             parts.append(f'<a href="{esc(v["url"])}">官方集锦 · {esc(v["publisher"])}</a>')
         parts.append('</nav>')
-        if not m['highlights']:
-            parts.append('<p class="missing">尚未检索核实本场官方集锦；不以搜索页代替。</p>')
         parts.append('</article>')
     parts.append('<footer class="muted">照片版权归原作者，仅嵌入原站公开图片；能加载不代表取得再分发许可。数据源可能缺项或更改接口，详见本期缺项。生成时间 ' + esc(report['generated']) + '</footer></main></html>')
     return ''.join(parts)
@@ -832,8 +830,15 @@ def main():
             raise RuntimeError('Refusing to refresh a non-final report or mismatched window')
         from daily_delivery import missing_media
         rebuilt = refresh_data(report, day, start, end, rules, leagues)
-        refresh_ids = rebuilt.union(missing_media(report, require_highlights=True))
+        refresh_ids = rebuilt.union(missing_media(report))
         refresh_media(report, rules, already_checked=rebuilt)
+        # Pending reports made by older versions can still have a video QR or several photos.
+        for match in report['matches']:
+            if match.get('highlights') or len(match.get('photos', [])) > 1:
+                match['highlights'] = []
+                photo = next((p for p in match['photos'] if match_photos.prepare(p, fetch)), None)
+                match['photos'] = [photo] if photo else []
+                refresh_ids.add(str(match['id']))
         report['generated'] = now.isoformat()
         matches = report['matches']
     else:
