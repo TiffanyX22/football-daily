@@ -156,7 +156,7 @@
     }
   },
   "2026-12-03": {
-    "status": "reserved",
+    "status": "complete",
     "strict": true,
     "attempts": 36,
     "last_attempt": "2026-12-05T02:10:01.713517-08:00",
