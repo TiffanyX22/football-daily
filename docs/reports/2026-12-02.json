@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T23:39:17.496510-08:00",
+  "generated": "2026-12-05T00:44:11.221994-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -140,12 +140,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936412-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882698",
@@ -641,12 +639,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936404-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936425",
@@ -2277,9 +2273,9 @@
     }
   ],
   "errors": [
+    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
     "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
-    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
     "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
@@ -3588,5 +3584,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/football-2026-12-02-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
