@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T18:04:27.544664-08:00",
+  "generated": "2026-12-04T19:09:13.761036-08:00",
   "matches": [
     {
       "id": "401936412",
@@ -2273,8 +2273,8 @@
     }
   ],
   "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
+    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
     "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
     "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
     "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
