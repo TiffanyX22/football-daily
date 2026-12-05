@@ -3,8 +3,344 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-05T01:49:07.564760-08:00",
+  "generated": "2026-12-05T02:12:12.349382-08:00",
   "matches": [
+    {
+      "id": "401932917",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Kaiserslautern",
+      "away": "SC Freiburg",
+      "score": "1–2",
+      "kickoff": "2026-12-02T09:00:00-08:00",
+      "finished": "2026-12-02T10:51:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932917/sc-freiburg-kaiserslautern",
+      "timeline": [
+        {
+          "minute": "42'",
+          "type": "Goal",
+          "players": "Yuito Suzuki",
+          "player": {
+            "id": "303031",
+            "name": "Yuito Suzuki",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Yuito Suzuki (SC Freiburg) Goal at 42'"
+        },
+        {
+          "minute": "54'",
+          "type": "Goal",
+          "players": "Ibrahim Kanate",
+          "player": {
+            "id": "372078",
+            "name": "Ibrahim Kanate",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ibrahim Kanate (Kaiserslautern) Goal at 54'"
+        },
+        {
+          "minute": "71'",
+          "type": "Goal",
+          "players": "Igor Matanovic",
+          "player": {
+            "id": "310883",
+            "name": "Igor Matanovic",
+            "name_zh": "伊戈尔·马塔诺维奇",
+            "number": "31",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Igor Matanovic (SC Freiburg) Goal at 71'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://fck.de/wp-content/uploads/2026/12/MSFO4059.jpg",
+          "source": "https://fck.de/blog/spielbericht-fckscf2627/",
+          "credit": "1. FC Kaiserslautern",
+          "kind": "match_photo",
+          "caption": "Pokal-Reise endet: FCK verliert 1:2 gegen den SC Freiburg - 1. FC Kaiserslautern"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Kaiserslautern",
+          "FCK"
+        ],
+        "away": [
+          "Freiburg",
+          "SCF"
+        ]
+      },
+      "team_logos": {
+        "Kaiserslautern": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
+        "SC Freiburg": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=iWbVeFMUL5g",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "publisher": "German Football",
+          "published": "2026-12-02T15:06:09-08:00",
+          "title": "Suzuki leads the way! | 1. FC Kaiserslautern vs SC Freiburg | Highlights | DFB-Pokal round of 16"
+        }
+      ],
+      "standings": [],
+      "impact": "SC Freiburg 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-02T19:51:00+01:00",
+        "kind": "whistle",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102633/1-fc-kaiserslautern_sc-freiburg/liveticker"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932917-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932917-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932917-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932917-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401932936",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "score": "4–5",
+      "kickoff": "2026-12-02T09:00:00-08:00",
+      "finished": "2026-12-02T11:36:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932936/rb-leipzig-bayer-leverkusen",
+      "timeline": [
+        {
+          "minute": "17'",
+          "type": "Goal",
+          "players": "Patrik Schick",
+          "player": {
+            "id": "212330",
+            "name": "Patrik Schick",
+            "name_zh": "帕特里克·希克",
+            "number": "14",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Patrik Schick (Bayer Leverkusen) Goal at 17'"
+        },
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "Antonio Nusa",
+          "player": {
+            "id": "319368",
+            "name": "Antonio Nusa",
+            "name_zh": "安东尼奥·努萨",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Antonio Nusa (RB Leipzig) Goal at 36'"
+        },
+        {
+          "minute": "38'",
+          "type": "Goal",
+          "players": "Ezechiel Banzuzi",
+          "player": {
+            "id": "330233",
+            "name": "Ezechiel Banzuzi",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ezechiel Banzuzi (RB Leipzig) Goal at 38'"
+        },
+        {
+          "minute": "53'",
+          "type": "Goal",
+          "players": "Jarell Quansah",
+          "player": {
+            "id": "298524",
+            "name": "Jarell Quansah",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jarell Quansah (Bayer Leverkusen) Goal at 53'"
+        },
+        {
+          "minute": "66'",
+          "type": "Goal",
+          "players": "Ibrahim Maza",
+          "player": {
+            "id": "361212",
+            "name": "Ibrahim Maza",
+            "name_zh": "",
+            "number": "30"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ibrahim Maza (Bayer Leverkusen) Goal at 66'"
+        },
+        {
+          "minute": "74'",
+          "type": "Goal",
+          "players": "Rocco Reitz",
+          "player": {
+            "id": "307364",
+            "name": "Rocco Reitz",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Rocco Reitz (RB Leipzig) Goal at 74'"
+        },
+        {
+          "minute": "105'",
+          "type": "Goal",
+          "players": "Benjamin Henrichs",
+          "player": {
+            "id": "220711",
+            "name": "Benjamin Henrichs",
+            "name_zh": "",
+            "number": "39"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Benjamin Henrichs (RB Leipzig) Goal at 105'"
+        },
+        {
+          "minute": "113'",
+          "type": "Goal",
+          "players": "Christian Kofane",
+          "player": {
+            "id": "398709",
+            "name": "Christian Kofane",
+            "name_zh": "",
+            "number": "35"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Christian Kofane (Bayer Leverkusen) Goal at 113'"
+        },
+        {
+          "minute": "119'",
+          "type": "Goal",
+          "players": "Christopher Nkunku",
+          "player": {
+            "id": "222176",
+            "name": "Christopher Nkunku",
+            "name_zh": "克里斯托弗·恩昆库",
+            "number": "28"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Christopher Nkunku (RB Leipzig) Goal at 119'"
+        },
+        {
+          "minute": "120'+1'",
+          "type": "Red Card",
+          "players": "Facundo Medina",
+          "player": {
+            "id": "249663",
+            "name": "Facundo Medina",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Facundo Medina (Bayer Leverkusen) Red Card at 120'+1'"
+        },
+        {
+          "minute": "120'+1'",
+          "type": "Red Card",
+          "players": "Brajan Gruda",
+          "player": {
+            "id": "357683",
+            "name": "Brajan Gruda",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Brajan Gruda (RB Leipzig) Red Card at 120'+1'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/062a295c-3a50-4909-bfe0-7b1005a45215/AAABojrYcak/AAABnSSvrFg/16x9-big/nkunku-146.jpg?width=1280",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo",
+          "caption": "Nkunku schießt RB Leipzig gegen Bayer Leverkusen ins Viertelfinale"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Leverkusen",
+          "B04"
+        ],
+        "away": [
+          "RB Leipzig",
+          "RBL"
+        ]
+      },
+      "team_logos": {
+        "Bayer Leverkusen": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+        "RB Leipzig": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=Go0ODS9NKxo",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "publisher": "German Football",
+          "published": "2026-12-02T15:00:06-08:00",
+          "title": "Nkunku ends 9 GOAL THRILLER! | Bayer 04 Leverkusen vs RB Leipzig | Highlights DFB-Pokal round of 16"
+        }
+      ],
+      "standings": [],
+      "impact": "RB Leipzig 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "加时 / AET",
+      "completion_evidence": {
+        "at": "2026-12-02T20:36:00+01:00",
+        "kind": "whistle",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102624/bayer-leverkusen_rb-leipzig/liveticker"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932936-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932936-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932936-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932936-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
     {
       "id": "401936412",
       "league": "西班牙国王杯",
@@ -562,6 +898,347 @@
       "media_missing": []
     },
     {
+      "id": "401936402",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "CD Sabadell",
+      "away": "Sporting Gijón",
+      "score": "0–3",
+      "kickoff": "2026-12-02T11:00:00-08:00",
+      "finished": "2026-12-02T13:26:06-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936402/sporting-gijon-cd-sabadell",
+      "timeline": [
+        {
+          "minute": "18'",
+          "type": "Goal",
+          "players": "Emanuel Gularte",
+          "player": {
+            "id": "217524",
+            "name": "Emanuel Gularte",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Sabadell 0, Sporting Gijon 1. Emanuel Gularte (Sporting Gijon) right footed shot from outside the box to the centre of the goal."
+        },
+        {
+          "minute": "70'",
+          "type": "Goal",
+          "players": "Juan Otero",
+          "player": {
+            "id": "206554",
+            "name": "Juan Otero",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Sabadell 0, Sporting Gijon 2. Juan Otero (Sporting Gijon) right footed shot from outside the box to the high centre of the goal."
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal",
+          "players": "Nikita Iosifov",
+          "player": {
+            "id": "304369",
+            "name": "Nikita Iosifov",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Sabadell 0, Sporting Gijon 3. Nikita Iosifov (Sporting Gijon) right footed shot from outside the box to the centre of the goal."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/SPA7IUGH5NA35MRWW5QCGS4D6M.JPG?auth=ebb5e0b02b73d9e6a7906643faaa3cf646e64626fb0af17e884b1a187d123655&width=1472&height=828&focal=648%2C676",
+          "source": "https://as.com/futbol/gularte-otero-y-iosifov-firman-un-triunfo-contundente-en-la-nova-creu-alta-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo",
+          "caption": "Gularte, Otero y Iosifov firman un triunfo contundente en la Nova Creu Alta"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "CD Sabadell",
+          "CDS"
+        ],
+        "away": [
+          "Gijón",
+          "RSG"
+        ]
+      },
+      "team_logos": {
+        "CD Sabadell": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+        "Sporting Gijón": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=V0nBcPy9Uvc",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "publisher": "Real Federación Española Fútbol",
+          "published": "2026-12-02T15:03:00-08:00",
+          "title": "Resumen #CopaDelReyMapfre | CE Sabadell FC 0-3 Real Sporting | Segunda eliminatoria | Temp. 2026/27"
+        }
+      ],
+      "standings": [],
+      "impact": "Sporting Gijón 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-02T22:26:06+01:00",
+        "source": "https://as.com/futbol/gularte-otero-y-iosifov-firman-un-triunfo-contundente-en-la-nova-creu-alta-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936402-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936402-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936402-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936402-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936403",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Mirandés",
+      "away": "Leganés",
+      "score": "5–4",
+      "kickoff": "2026-12-02T11:00:00-08:00",
+      "finished": "2026-12-02T13:54:48-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936403/leganes-mirandes",
+      "timeline": [
+        {
+          "minute": "4'",
+          "type": "Goal",
+          "players": "Naim García",
+          "player": {
+            "id": "325005",
+            "name": "Naim García",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Mirandes 0, Leganes 1. Naim García (Leganes) right footed shot from outside the box to the centre of the goal."
+        },
+        {
+          "minute": "23'",
+          "type": "Goal",
+          "players": "Ismaël Gharbi",
+          "player": {
+            "id": "317473",
+            "name": "Ismaël Gharbi",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": {
+            "id": "290824",
+            "name": "Enric Franquesa",
+            "name_zh": "",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 0, Leganes 2. Ismaël Gharbi (Leganes) left footed shot from the centre of the box to the top right corner. Assisted by Enric Franquesa following a fast break."
+        },
+        {
+          "minute": "28'",
+          "type": "Goal",
+          "players": "Álvaro Tejero",
+          "player": {
+            "id": "231405",
+            "name": "Álvaro Tejero",
+            "name_zh": "",
+            "number": "23"
+          },
+          "assist": {
+            "id": "325005",
+            "name": "Naim García",
+            "name_zh": "",
+            "number": "11"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 0, Leganes 3. Álvaro Tejero (Leganes) left footed shot from the centre of the box to the centre of the goal. Assisted by Naim García."
+        },
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "Peru Rodríguez",
+          "player": {
+            "id": "325008",
+            "name": "Peru Rodríguez",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Mirandes 1, Leganes 3. Peru Rodríguez (Mirandes) header from the centre of the box to the bottom left corner. Assisted by David Dela following a corner."
+        },
+        {
+          "minute": "46'",
+          "type": "Goal",
+          "players": "David De La Iglesia Rey",
+          "player": {
+            "id": "3101286",
+            "name": "David De La Iglesia Rey",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "311365",
+            "name": "Rodrigo Val",
+            "name_zh": "",
+            "number": "18"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 2, Leganes 3. David Dela (Mirandes) right footed shot from outside the box to the top right corner. Assisted by Rodrigo Val."
+        },
+        {
+          "minute": "58'",
+          "type": "Goal",
+          "players": "Iker Pedernales",
+          "player": {
+            "id": "374637",
+            "name": "Iker Pedernales",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": {
+            "id": "359373",
+            "name": "Hodei Arrillaga",
+            "name_zh": "",
+            "number": "3"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 3, Leganes 3. Iker Pedernales (Mirandes) header from the centre of the box to the top left corner. Assisted by Hodei Arrillaga."
+        },
+        {
+          "minute": "64'",
+          "type": "Goal",
+          "players": "Josué Dorrio",
+          "player": {
+            "id": "251845",
+            "name": "Josué Dorrio",
+            "name_zh": "",
+            "number": "23"
+          },
+          "assist": {
+            "id": "311365",
+            "name": "Rodrigo Val",
+            "name_zh": "",
+            "number": "18"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 4, Leganes 3. Josué Dorrio (Mirandes) right footed shot from the centre of the box to the centre of the goal. Assisted by Rodrigo Val."
+        },
+        {
+          "minute": "86'",
+          "type": "Goal",
+          "players": "Álvaro Morata",
+          "player": {
+            "id": "154446",
+            "name": "Álvaro Morata",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "354342",
+            "name": "Álex Sancris",
+            "name_zh": "",
+            "number": "22"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 4, Leganes 4. Álvaro Morata (Leganes) right footed shot from the centre of the box to the top right corner. Assisted by Álex Sancris."
+        },
+        {
+          "minute": "103'",
+          "type": "Goal",
+          "players": "Marcos Gracia",
+          "player": {
+            "id": "409484",
+            "name": "Marcos Gracia",
+            "name_zh": "",
+            "number": "36"
+          },
+          "assist": {
+            "id": "279571",
+            "name": "Iker Unzueta",
+            "name_zh": "",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 5, Leganes 4. Marcos Arriola (Mirandes) right footed shot from outside the box to the bottom right corner. Assisted by Iker Unzueta."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/GXEH3WV3GFOWTKZL2LCJVC7Q4M.jpg?auth=781d2c4ecdf6b891956cadc0dbcbf2853d672b83130bcc7ae9825d4a7436df28&width=1472&height=828&focal=2828%2C1665",
+          "source": "https://as.com/futbol/el-mirandes-se-toma-la-revancha-ante-el-leganes-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo",
+          "caption": "El Mirandés se toma la ‘revancha’ ante el Leganés"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Mirandés",
+          "MIR"
+        ],
+        "away": [
+          "Leganés",
+          "LEG"
+        ]
+      },
+      "team_logos": {
+        "Mirandés": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+        "Leganés": "https://a.espncdn.com/i/teamlogos/soccer/500/17534.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=AhPiWoDaKBI",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "publisher": "Real Federación Española Fútbol",
+          "published": "2026-12-02T16:05:48-08:00",
+          "title": "Resumen #CopaDelReyMapfre | CD Mirandés 5-4 CD Leganés | Segunda eliminatoria | Temp. 2026/27"
+        }
+      ],
+      "standings": [],
+      "impact": "Mirandés 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "加时 / AET",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-02T22:54:48+01:00",
+        "source": "https://as.com/futbol/el-mirandes-se-toma-la-revancha-ante-el-leganes-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936403-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936403-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936403-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936403-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
       "id": "401936404",
       "league": "西班牙国王杯",
       "slug": "esp.copa_del_rey",
@@ -641,6 +1318,141 @@
         "height": 1312,
         "image_embedded": true,
         "team_crests_embedded": 1
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936405",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Cultural Leonesa",
+      "away": "Castellón",
+      "score": "0–4",
+      "kickoff": "2026-12-02T11:00:00-08:00",
+      "finished": "2026-12-02T13:15:34-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936405/castellon-cultural-leonesa",
+      "timeline": [
+        {
+          "minute": "41'",
+          "type": "Goal",
+          "players": "Matías Orozco",
+          "player": {
+            "id": "405713",
+            "name": "Matías Orozco",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": {
+            "id": "89223",
+            "name": "Antonio Gala",
+            "name_zh": "",
+            "number": "27"
+          },
+          "scoring": true,
+          "text": "Goal! Cultural Leonesa 0, Castellón 1. Matías Orozco (Castellón) right footed shot from the centre of the box to the high centre of the goal. Assisted by Antonio Gala."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Varo",
+          "player": {
+            "id": "311793",
+            "name": "Varo",
+            "name_zh": "",
+            "number": "23"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cultural Leonesa 0, Castellón 2. Álvaro García (Castellón) right footed shot from the centre of the box to the centre of the goal."
+        },
+        {
+          "minute": "57'",
+          "type": "Goal",
+          "players": "Óscar Albiol Giner",
+          "player": {
+            "id": "3125585",
+            "name": "Óscar Albiol Giner",
+            "name_zh": "",
+            "number": "31"
+          },
+          "assist": {
+            "id": "153315",
+            "name": "Federico Ceccherini",
+            "name_zh": "",
+            "number": "11"
+          },
+          "scoring": true,
+          "text": "Goal! Cultural Leonesa 0, Castellón 3. Óscar Albiol (Castellón) right footed shot from the centre of the box to the centre of the goal. Assisted by Federico Ceccherini."
+        },
+        {
+          "minute": "69'",
+          "type": "Own Goal",
+          "players": "Róber",
+          "player": {
+            "id": "231341",
+            "name": "Róber",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Róber Pier, Cultural Leonesa. Cultural Leonesa 0, Castellón 4."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/5LR7QHUYTRE7HAWEALFGK4LF2Q.jpeg?auth=897fdb671167934f2dfbd1f5cdaa1b01b39779ea96a9acb04821dff3fffa83c8&width=1472&height=828&focal=523%2C184",
+          "source": "https://as.com/futbol/copa_del_rey/el-castellon-se-da-un-festin-en-la-copa-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo",
+          "caption": "El Castellón se da un festín en la Copa"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Leonesa",
+          "CLE"
+        ],
+        "away": [
+          "Castellón",
+          "CAS"
+        ]
+      },
+      "team_logos": {
+        "Cultural Leonesa": "https://a.espncdn.com/i/teamlogos/soccer/500/10629.png",
+        "Castellón": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=bPx5kDWV3KQ",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "publisher": "Real Federación Española Fútbol",
+          "published": "2026-12-02T14:30:14-08:00",
+          "title": "Resumen #CopaDelReyMapfre | CyD Leonesa 0-4 CD Castellón | Segunda eliminatoria | Temp. 2026/27"
+        }
+      ],
+      "standings": [],
+      "impact": "Castellón 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-02T22:15:34+01:00",
+        "source": "https://as.com/futbol/copa_del_rey/el-castellon-se-da-un-festin-en-la-copa-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936405-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936405-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936405-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936405-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
       },
       "media_missing": []
     },
@@ -1325,6 +2137,178 @@
       "media_missing": []
     },
     {
+      "id": "401932916",
+      "league": "德国杯",
+      "slug": "ger.dfb_pokal",
+      "home": "Eintracht Frankfurt",
+      "away": "Borussia Dortmund",
+      "score": "5–2",
+      "kickoff": "2026-12-02T11:45:00-08:00",
+      "finished": "2026-12-02T13:39:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932916/borussia-dortmund-eintracht-frankfurt",
+      "timeline": [
+        {
+          "minute": "15'",
+          "type": "Penalty - Scored",
+          "players": "Jonathan Burkardt",
+          "player": {
+            "id": "274887",
+            "name": "Jonathan Burkardt",
+            "name_zh": "乔纳森·伯克哈特",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jonathan Burkardt (Eintracht Frankfurt) Penalty - Scored at 15'"
+        },
+        {
+          "minute": "52'",
+          "type": "Goal",
+          "players": "Fábio Silva",
+          "player": {
+            "id": "291629",
+            "name": "Fábio Silva",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Fábio Silva (Borussia Dortmund) Goal at 52'"
+        },
+        {
+          "minute": "67'",
+          "type": "Goal",
+          "players": "Younes Ebnoutalib",
+          "player": {
+            "id": "359793",
+            "name": "Younes Ebnoutalib",
+            "name_zh": "尤尼斯·埃布努塔利布",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Younes Ebnoutalib (Eintracht Frankfurt) Goal at 67'"
+        },
+        {
+          "minute": "81'",
+          "type": "Goal",
+          "players": "Younes Ebnoutalib",
+          "player": {
+            "id": "359793",
+            "name": "Younes Ebnoutalib",
+            "name_zh": "尤尼斯·埃布努塔利布",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Younes Ebnoutalib (Eintracht Frankfurt) Goal at 81'"
+        },
+        {
+          "minute": "86'",
+          "type": "Goal",
+          "players": "Felix Nmecha",
+          "player": {
+            "id": "281122",
+            "name": "Felix Nmecha",
+            "name_zh": "费利克斯·恩梅查",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Felix Nmecha (Borussia Dortmund) Goal at 86'"
+        },
+        {
+          "minute": "90'+2'",
+          "type": "Goal",
+          "players": "Farès Chaïbi",
+          "player": {
+            "id": "337306",
+            "name": "Farès Chaïbi",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Farès Chaïbi (Eintracht Frankfurt) Goal at 90'+2'"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal",
+          "players": "Younes Ebnoutalib",
+          "player": {
+            "id": "359793",
+            "name": "Younes Ebnoutalib",
+            "name_zh": "尤尼斯·埃布努塔利布",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Younes Ebnoutalib (Eintracht Frankfurt) Goal at 90'+4'"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.sportschau.de/image/413792f8-3440-4cb6-8cc4-eb30b650a760/AAABojraWW4/AAABnSSvrFg/16x9-big/schlotterbeck-238.jpg?width=1280",
+          "source": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
+          "credit": "Sportschau / ARD",
+          "kind": "match_photo",
+          "caption": "DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Frankfurt",
+          "SGE"
+        ],
+        "away": [
+          "Dortmund",
+          "DOR"
+        ]
+      },
+      "team_logos": {
+        "Eintracht Frankfurt": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+        "Borussia Dortmund": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=SMtqquCUrEM",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "publisher": "German Football",
+          "published": "2026-12-02T15:00:32-08:00",
+          "title": "BVB-Hearts Broken By Hattrick! | Eintracht Frankfurt vs Borussia Dortmund | Highlights | DFB-Pokal"
+        }
+      ],
+      "standings": [],
+      "impact": "Eintracht Frankfurt 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "",
+      "completion_evidence": {
+        "at": "2026-12-02T22:39:00+01:00",
+        "kind": "whistle",
+        "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102618/eintracht-frankfurt_borussia-dortmund/liveticker"
+      },
+      "poster_pages": [
+        {
+          "filename": "401932916-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932916-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932916-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401932916-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
       "id": "401932918",
       "league": "德国杯",
       "slug": "ger.dfb_pokal",
@@ -1401,7 +2385,15 @@
         "VfL Bochum": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
         "FC Augsburg": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=poEQ1MIwY2w",
+          "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+          "publisher": "German Football",
+          "published": "2026-12-02T15:00:11-08:00",
+          "title": "VAR-DRAMA! | VfL Bochum 1848 vs FC Augsburg | Highlights | DFB-Pokal round of 16"
+        }
+      ],
       "standings": [],
       "impact": "FC Augsburg 晋级 / Advance",
       "cup_stage": "十六强 / Round of 16",
@@ -1534,10 +2526,12 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936398-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": true,
+        "image_embedded": false,
         "team_crests_embedded": 1
       },
-      "media_missing": []
+      "media_missing": [
+        "海报未嵌入图片"
+      ]
     },
     {
       "id": "401936416",
@@ -1635,6 +2629,103 @@
         "height": 1312,
         "image_embedded": true,
         "team_crests_embedded": 1
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401936421",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Rayo Majadahonda",
+      "away": "Mallorca",
+      "score": "1–1",
+      "kickoff": "2026-12-02T12:00:00-08:00",
+      "finished": "2026-12-02T15:17:12-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401936421/mallorca-rayo-majadahonda",
+      "timeline": [
+        {
+          "minute": "92'",
+          "type": "Goal",
+          "players": "Adam Buksa",
+          "player": {
+            "id": "257211",
+            "name": "Adam Buksa",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Majadahonda 0, Mallorca 1. Adam Buksa (Mallorca) right footed shot from the centre of the box to the high centre of the goal."
+        },
+        {
+          "minute": "117'",
+          "type": "Goal",
+          "players": "Óscar Mesa",
+          "player": {
+            "id": "145336",
+            "name": "Óscar Mesa",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Majadahonda 1, Mallorca 1. Óscar Mesa (Rayo Majadahonda) right footed shot from outside the box to the high centre of the goal."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/XLNM72XJWBNN5J26GXBHATAPOU.jpg?auth=74caa0557f93bd182eea6a16c526adff03e50cbeb74823b6d034877d3273934e&width=1472&height=828&focal=2814%2C1133",
+          "source": "https://as.com/futbol/fuidias-heroe-majariego-de-la-copa-del-rey-f202612-n/",
+          "credit": "Diario AS",
+          "kind": "match_photo",
+          "caption": "Fuidias, héroe majariego de la Copa del Rey"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Rayo Majadahonda",
+          "MAJ"
+        ],
+        "away": [
+          "Mallorca",
+          "MLL"
+        ]
+      },
+      "team_logos": {
+        "Rayo Majadahonda": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+        "Mallorca": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=fCzdF5iyAZY",
+          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+          "publisher": "Real Federación Española Fútbol",
+          "published": "2026-12-02T16:00:34-08:00",
+          "title": "Resumen #CopaDelReyMapfre | Rayo Majadahonda 1 (4)-(3) Mallorca | Segunda eliminatoria Temp. 2026/27"
+        }
+      ],
+      "standings": [],
+      "impact": "Rayo Majadahonda 晋级 / Advance",
+      "cup_stage": "第二轮 / Second round",
+      "decision": "点球 / Pens 4–3",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-03T00:17:12+01:00",
+        "source": "https://as.com/futbol/fuidias-heroe-majariego-de-la-copa-del-rey-f202612-n/"
+      },
+      "poster_pages": [
+        {
+          "filename": "401936421-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936421-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401936421-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936421-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
       },
       "media_missing": []
     },
@@ -2272,15 +3363,7 @@
       "media_missing": []
     }
   ],
-  "errors": [
-    "Sporting Gijón at CD Sabadell: ValueError: FT但缺少终场时间，无法核实所属窗口：Sporting Gijón at CD Sabadell",
-    "Leganés at Mirandés: ValueError: FT但缺少终场时间，无法核实所属窗口：Leganés at Mirandés",
-    "Castellón at Cultural Leonesa: ValueError: FT但缺少终场时间，无法核实所属窗口：Castellón at Cultural Leonesa",
-    "Mallorca at Rayo Majadahonda: ValueError: FT但缺少终场时间，无法核实所属窗口：Mallorca at Rayo Majadahonda",
-    "RB Leipzig at Bayer Leverkusen: ValueError: FT但缺少终场时间，无法核实所属窗口：RB Leipzig at Bayer Leverkusen",
-    "SC Freiburg at Kaiserslautern: ValueError: FT但缺少终场时间，无法核实所属窗口：SC Freiburg at Kaiserslautern",
-    "Borussia Dortmund at Eintracht Frankfurt: ValueError: FT但缺少终场时间，无法核实所属窗口：Borussia Dortmund at Eintracht Frankfurt"
-  ],
+  "errors": [],
   "scans": [
     {
       "league": "afc.asian.cup",
@@ -2789,15 +3872,15 @@
     {
       "filename": "cover-2026-12-02-social-1.png",
       "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/cover-2026-12-02-social-1.png",
-      "matches": 20,
-      "team_crests_embedded": 35
+      "matches": 27,
+      "team_crests_embedded": 49
     }
   ],
   "cover": {
     "filename": "cover-2026-12-02-social-1.png",
     "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/cover-2026-12-02-social-1.png",
-    "matches": 20,
-    "team_crests_embedded": 35
+    "matches": 27,
+    "team_crests_embedded": 49
   },
   "standings_charts": [
     {
@@ -3584,5 +4667,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/football-2026-12-02-social.zip",
-  "media_status": "complete"
+  "media_status": "pending"
 }

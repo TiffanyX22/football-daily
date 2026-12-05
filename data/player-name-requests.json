@@ -1,1 +1,45 @@
-{}
+{
+  "daily:2026-12-02": {
+    "kind": "daily",
+    "day": "2026-12-02",
+    "players": {
+      "303031": "Yuito Suzuki",
+      "372078": "Ibrahim Kanate",
+      "330233": "Ezechiel Banzuzi",
+      "298524": "Jarell Quansah",
+      "361212": "Ibrahim Maza",
+      "307364": "Rocco Reitz",
+      "220711": "Benjamin Henrichs",
+      "398709": "Christian Kofane",
+      "249663": "Facundo Medina",
+      "357683": "Brajan Gruda",
+      "217524": "Emanuel Gularte",
+      "206554": "Juan Otero",
+      "304369": "Nikita Iosifov",
+      "325005": "Naim García",
+      "317473": "Ismaël Gharbi",
+      "290824": "Enric Franquesa",
+      "231405": "Álvaro Tejero",
+      "325008": "Peru Rodríguez",
+      "3101286": "David De La Iglesia Rey",
+      "311365": "Rodrigo Val",
+      "374637": "Iker Pedernales",
+      "359373": "Hodei Arrillaga",
+      "251845": "Josué Dorrio",
+      "154446": "Álvaro Morata",
+      "354342": "Álex Sancris",
+      "409484": "Marcos Gracia",
+      "279571": "Iker Unzueta",
+      "405713": "Matías Orozco",
+      "89223": "Antonio Gala",
+      "311793": "Varo",
+      "3125585": "Óscar Albiol Giner",
+      "153315": "Federico Ceccherini",
+      "231341": "Róber",
+      "291629": "Fábio Silva",
+      "337306": "Farès Chaïbi",
+      "257211": "Adam Buksa",
+      "145336": "Óscar Mesa"
+    }
+  }
+}
