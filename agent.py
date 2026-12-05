@@ -3,6 +3,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import html
+import http.client
 import functools
 import json
 import os
@@ -16,6 +17,8 @@ from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 import domestic_cups
 import fixture_recap
+import broadcast_sources
+import match_photos
 
 LA = ZoneInfo('America/Los_Angeles')
 UTC = dt.timezone.utc
@@ -159,13 +162,13 @@ def reconcile(day, matches, leagues):
             'scope': '五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准'}
 
 
-def fetch(url, binary=False):
+def fetch(url, binary=False, *, attempts=3, timeout=20):
     if not url.startswith('https://'):
         raise ValueError('Only HTTPS sources allowed')
-    for attempt in range(3):
+    for attempt in range(attempts):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'FootballDigest/1.0 (personal noncommercial digest)'})
-            with urllib.request.urlopen(req, timeout=20) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 limit = 12_000_000 if binary else 4_000_000
                 data = r.read(limit + 1)
                 if len(data) > limit:
@@ -174,7 +177,7 @@ def fetch(url, binary=False):
                     return data, r.headers.get('Content-Type', '')
                 return data.decode('utf-8', errors='replace')
         except Exception:
-            if attempt == 2:
+            if attempt + 1 == attempts:
                 raise
             time.sleep(attempt + 1)
 
@@ -293,10 +296,12 @@ def official_recap_photo(slug, home, away, score, finished, fetcher):
         names = [away if home == 'Espanyol' else home]
     else:
         return []
-    try:
-        links = recap_links(index, path, fetcher)
-    except (ValueError, OSError):
-        return []
+    indexes = [(index, path)]
+    if not italian:
+        indexes.insert(0, ('https://www.rcdespanyol.com/en/', '/en/new/'))
+    links = []
+    for index, path in indexes:
+        links.extend(optional_source(recap_links, index, path, fetcher) or [])
     score = score.replace('–', '-')
     for url in links:
         words = key_spaced(urllib.parse.unquote(urllib.parse.urlsplit(url).path)).split()
@@ -325,7 +330,13 @@ def official_recap_photo(slug, home, away, score, finished, fetcher):
                 if not published or not article_id.isdigit() or f' {key_spaced(names[0])} ' not in f' {key_spaced(title)} ':
                     continue
                 date = dt.datetime.strptime(' '.join(published.groups()), '%d/%m/%Y %H:%M:%S').replace(tzinfo=ZoneInfo('Europe/Madrid'))
-                if not finished <= date <= finished + dt.timedelta(days=1):
+                # Some club recaps publish only the hour. Accept that hour for photos only
+                # when the title itself identifies both teams, the score and a match report.
+                earliest = finished
+                if ('match report' in title.lower() and 'espanyol' in title.lower()
+                        and date.minute == date.second == 0):
+                    earliest = finished.astimezone(date.tzinfo).replace(minute=0, second=0, microsecond=0)
+                if not earliest <= date <= finished + dt.timedelta(days=1):
                     continue
                 if not image.startswith(f'https://www.rcdespanyol.com/uploads/_images/news/{article_id}/') or 'backendGallery.jpg' not in body:
                     continue
@@ -394,30 +405,69 @@ def standings(summary, competitors):
     return result
 
 
-def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None):
+def secondary_fetch(url, binary=False):
+    return fetch(url, binary=binary, attempts=1, timeout=8)
+
+
+def optional_source(lookup, *args):
+    try:
+        return lookup(*args)
+    except (OSError, http.client.HTTPException, ValueError, TypeError, KeyError, IndexError, AttributeError, ET.ParseError) as error:
+        print(f"{getattr(lookup, '__name__', type(lookup).__name__)} unavailable: {type(error).__name__}")
+        return None
+
+
+def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_failed):
+    primary = [p for p in pictures if match_photos.prepare(p, fetch)]
+    if not score or (primary and not previous_failed):
+        return primary
+    tried = {p['url'] for p in primary}
+    deferred = []
+    args = (slug, home, away, kickoff, score, secondary_fetch)
+    club = optional_source(official_recap_photo, slug, home, away, score, finished, secondary_fetch) or []
+
+    def alternatives():
+        yield from club
+        recap = optional_source(fixture_recap.match_recap, *args)
+        if recap and recap.get('photo'):
+            yield recap['photo']
+        for lookup in (broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
+            photo = optional_source(lookup, *args)
+            if photo:
+                yield photo
+
+    for photo in alternatives():
+        url = photo['url']
+        if url in tried:
+            continue
+        tried.add(url)
+        if url in previous_failed:
+            deferred.append(photo)
+        elif match_photos.prepare(photo, secondary_fetch):
+            return [photo, *primary]
+    # Recheck old links only after giving new sources a chance.
+    for photo in deferred:
+        if match_photos.prepare(photo, secondary_fetch):
+            return [photo, *primary]
+    return primary
+
+
+def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None,
+                   previous_failed=frozenset()):
     from media import UEFA_BASE, uefa_fixture, uefa_photos, uefa_highlights, first_side, league_highlights
-    pictures = photos(summary, event['id'], photo_limit)
+    pictures = optional_source(photos, summary, event['id'], photo_limit) or []
     if focus:
-        # Recap photos: drop any whose caption is about the opponent.
         pictures = [p for p in pictures if first_side(p.get('caption', ''), *focus) != 'other']
     fixture = None
     if slug == 'uefa.champions':
-        fixture = uefa_fixture(home, away, instant(event['date']), score, fetch) if score else None
+        fixture = optional_source(uefa_fixture, home, away, instant(event['date']), score, fetch) if score else None
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
         url = (UEFA_BASE + 'match/' + str(fixture['id']) + '/') if fixture else reviewed.get('uefa_url')
-        pictures += uefa_photos(home, away, instant(event['date']), finished, fetch, url, photo_limit, focus, fixture)
-    reviewed_images, reviewed_videos = curated_assets(event['id'], home, away)
+        pictures += optional_source(uefa_photos, home, away, instant(event['date']), finished, fetch, url, photo_limit, focus, fixture) or []
+    reviewed_images, reviewed_videos = optional_source(curated_assets, event['id'], home, away) or ([], [])
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
-    if not pictures and score and not focus and photo_limit <= 2:
-        pictures = official_recap_photo(slug, home, away, score, finished, fetch)
-    if not pictures and score and not focus and photo_limit <= 2:
-        recap = fixture_recap.match_recap(slug, home, away, instant(event['date']), score, fetch)
-        if recap and recap['photo']:
-            try:
-                if fetch(recap['photo']['url'], binary=True)[1].startswith('image/'):
-                    pictures = [recap['photo']]
-            except (OSError, ValueError):
-                pass
+    if not focus and photo_limit <= 2:
+        pictures = daily_photos(pictures, slug, home, away, instant(event['date']), score, finished, previous_failed)
     clips = reviewed_videos
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
@@ -427,11 +477,11 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
                  if instant(event['date']) <= instant(v['published']) <= instant(event['date']) + dt.timedelta(days=2)
                  and v.get('channel_id') in channels]
     if not clips and fixture:
-        clips = uefa_highlights(fixture, finished, score, fetch)
+        clips = optional_source(uefa_highlights, fixture, finished, score, fetch) or []
     if not clips:
-        clips = league_highlights(home, away, instant(event['date']), fetch, slug)
+        clips = optional_source(league_highlights, home, away, instant(event['date']), fetch, slug) or []
     if not clips:
-        clips = official_highlights(home, away, instant(event['date']).astimezone(LA).date(), rules, slug)
+        clips = optional_source(official_highlights, home, away, instant(event['date']).astimezone(LA).date(), rules, slug) or []
     return pictures, clips
 
 
@@ -447,8 +497,9 @@ def refresh_media(report, rules, already_checked=()):
             summary = {}
         try:
             event = {'id': match['id'], 'date': match['kickoff']}
+            failed = {p['url'] for p in match.get('photos', [])} if not match.get('poster', {}).get('image_embedded') else set()
             pictures, clips = discover_media(summary, event, match['slug'], match['home'],
-                                              match['away'], instant(match['finished']), rules, score=match['score'])
+                                              match['away'], instant(match['finished']), rules, score=match['score'], previous_failed=failed)
             if pictures:
                 old = match.get('photos', [])
                 match['photos'] = pictures + [p for p in old if p['url'] not in {x['url'] for x in pictures}]
@@ -481,7 +532,7 @@ def saved_completion(event_id, kickoff, score, root=None):
     return None, {}
 
 
-def cup_completion(slug, event, summary, start, end):
+def recover_completion(slug, event, summary, start, end):
     """Use an exact reviewed whistle or a timestamped final result wholly inside the window."""
     from media import league_highlights, LEAGUE_CHANNELS
     kickoff = instant(event['date'])
@@ -513,8 +564,6 @@ def cup_completion(slug, event, summary, start, end):
         sources.append((instant(article['published']), source_url(event)))
     channels = {cid for _, cid, _ in LEAGUE_CHANNELS.get(slug, [])}
     clips = [v for v in record.get('verified_highlights', []) if v.get('channel_id') in channels]
-    if not sources and not clips:
-        clips = league_highlights(*(s['team']['displayName'] for s in sides), kickoff, fetch, slug)
     for clip in clips:
         if clip.get('published') and clip.get('url'):
             sources.append((instant(clip['published']), clip['url']))
@@ -526,12 +575,23 @@ def cup_completion(slug, event, summary, start, end):
             continue
         if when < start or last_live >= end or (last_live >= start and when < end):
             return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': url}
-    # The feed may publish highlights outside the window. Look up the original result card
-    # for both teams and the exact kickoff and score before leaving this edition blocked.
-    recap = fixture_recap.match_recap(slug, *(s['team']['displayName'] for s in sides), kickoff, '–'.join(scores), fetch)
+    home, away = (side['team']['displayName'] for side in sides)
+    result = '–'.join(scores)
+    args = (slug, home, away, kickoff, result, secondary_fetch)
+    for lookup in (broadcast_sources.ard_fixture, broadcast_sources.bbc_fixture):
+        proof = optional_source(lookup, *args)
+        if proof:
+            return proof['at'], {'kind': 'whistle', 'at': proof['at'].isoformat(), 'source': proof['url']}
+    recap = optional_source(fixture_recap.match_recap, *args)
     if recap and last_live <= recap['at'] < end and (recap['at'] < start or last_live >= start):
         when = recap['at']
         return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': recap['url']}
+    discovered = optional_source(league_highlights, home, away, kickoff, secondary_fetch, slug) or []
+    for clip in discovered:
+        if clip.get('published') and clip.get('url'):
+            when = instant(clip['published'])
+            if last_live <= when < end and (when < start or last_live >= start):
+                return when, {'kind': 'confirmed_by', 'at': when.isoformat(), 'source': clip['url']}
     return None, {}
 
 
@@ -544,12 +604,12 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
         return None
     summary = get_json(BASE + slug + '/summary?event=' + event['id'])
     evidence = {}
-    if slug in domestic_cups.NAMES:
+    if slug in domestic_cups.NAMES or competition['status']['type'].get('name') in ('STATUS_FINAL_PEN', 'STATUS_FINAL_AET'):
         finished = domestic_cups.terminal_time(summary, competition)
-        if finished is None:
-            finished, evidence = cup_completion(slug, event, summary, start, end)
     else:
         finished = final_time(summary)
+    if finished is None:
+        finished, evidence = recover_completion(slug, event, summary, start, end)
     if finished is None:
         if instant(event['date']) + MAX_MATCH_SPAN < start.astimezone(UTC):
             # It cannot have ended inside this window: the edition it belongs to reports the gap.
@@ -603,8 +663,8 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
             if not logo and team in extra_logos:
                 match['team_logos'][team] = extra_logos[team]
         match.update(domestic_cups.outcome(slug, event, competition, sides))
-        if evidence:
-            match['completion_evidence'] = evidence
+    if evidence:
+        match['completion_evidence'] = evidence
     if photo_limit > 2:
         match['gallery'] = pictures[:photo_limit]
     return match
@@ -798,9 +858,9 @@ def main():
     (out / 'reports').mkdir(parents=True, exist_ok=True)
     from poster import export
     if args.refresh_media:
-        export(report, out, fetch, refresh_ids=refresh_ids)
+        export(report, out, match_photos.for_export(fetch), refresh_ids=refresh_ids)
     else:
-        export(report, out, fetch)
+        export(report, out, match_photos.for_export(fetch))
     from daily_delivery import annotate
     annotate(report)
     payload = json.dumps(report, ensure_ascii=False, indent=2)

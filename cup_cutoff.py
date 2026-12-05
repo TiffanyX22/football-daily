@@ -2,10 +2,11 @@
 import concurrent.futures
 import datetime as dt
 import json
+import http.client
 import subprocess
 
-from agent import BASE, LA, UTC, get_json, instant, window
-from domestic_cups import CUTOFF_ROOT, NAMES
+from agent import BASE, LA, LEAGUES, UTC, instant, secondary_fetch, window
+from domestic_cups import CUTOFF_ROOT
 from publish_commit import push
 
 
@@ -31,15 +32,15 @@ def main():
     def sample(pair):
         slug, day = pair
         try:
-            data = get_json(BASE + slug + '/scoreboard?dates=' + day + '&limit=1000')
+            data = json.loads(secondary_fetch(BASE + slug + '/scoreboard?dates=' + day + '&limit=1000'))
             stamp = dt.datetime.now(UTC)
             return {e['id']: record for e in data['events'] if (record := observed_final(e, slug, stamp, start, end))}
-        except (OSError, ValueError, KeyError) as exc:
-            print('Cup cutoff observation deferred', slug, type(exc).__name__)
+        except (OSError, http.client.HTTPException, ValueError, KeyError) as exc:
+            print('Cutoff observation deferred', slug, type(exc).__name__)
             return {}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        for batch in pool.map(sample, [(slug, day) for slug in NAMES for day in dates]):
+        for batch in pool.map(sample, [(slug, day) for slug in LEAGUES for day in dates]):
             for key, record in batch.items():
                 if key not in records or records[key]['score'] != record['score']:
                     records[key] = record
@@ -49,7 +50,7 @@ def main():
         subprocess.run(['git', 'add', str(path)], check=True)
         subprocess.run(['git', '-c', 'user.name=github-actions[bot]', '-c',
                         'user.email=41898282+github-actions[bot]@users.noreply.github.com',
-                        'commit', '-m', 'Save completed cup results before the LA cutoff'], check=True)
+                        'commit', '-m', 'Save verified full-time results before the LA cutoff'], check=True)
         push()
 
 

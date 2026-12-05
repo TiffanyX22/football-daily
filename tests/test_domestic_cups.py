@@ -58,7 +58,7 @@ class DomesticCupTests(unittest.TestCase):
             import json
             Path(tmp, '2026-12-01.json').write_text(json.dumps({'9': record}))
             with patch('media.league_highlights', return_value=[]) as discover:
-                self.assertEqual(agent.cup_completion('ger.dfb_pokal', event, {}, start, cutoff)[0], before)
+                self.assertEqual(agent.recover_completion('ger.dfb_pokal', event, {}, start, cutoff)[0], before)
                 discover.assert_not_called()
         event['competitions'][0]['status']['type']['completed'] = False
         self.assertIsNone(observed_final(event, 'ger.dfb_pokal', before, start, cutoff))
@@ -79,16 +79,16 @@ class DomesticCupTests(unittest.TestCase):
                 patch('media.league_highlights', return_value=[]) as discover:
             Path(reports, '2026-12-02.json').write_text(json.dumps(saved))
             same_day = agent.window(dt.date(2026, 12, 2))
-            when, evidence = agent.cup_completion('esp.copa_del_rey', event, {}, *same_day)
+            when, evidence = agent.recover_completion('esp.copa_del_rey', event, {}, *same_day)
             self.assertEqual(when, agent.instant(proof['at']))
             self.assertEqual(evidence['source'], proof['source'])
             next_day = agent.window(dt.date(2026, 12, 3))
-            when, _ = agent.cup_completion('esp.copa_del_rey', event, {}, *next_day)
+            when, _ = agent.recover_completion('esp.copa_del_rey', event, {}, *next_day)
             self.assertLess(when, next_day[0])
             discover.assert_not_called()
             sides[0]['score'] = '3'
-            with patch('fixture_recap.match_recap', return_value=None):
-                self.assertEqual(agent.cup_completion('esp.copa_del_rey', event, {}, *same_day), (None, {}))
+            with patch('fixture_recap.match_recap', return_value=None), patch('broadcast_sources.ard_fixture', return_value=None), patch('broadcast_sources.bbc_fixture', return_value=None):
+                self.assertEqual(agent.recover_completion('esp.copa_del_rey', event, {}, *same_day), (None, {}))
 
     def test_unproven_finish_only_blocks_editions_it_could_belong_to(self):
         sides = [{'homeAway': 'home', 'score': '0', 'team': {'displayName': 'Leverkusen'}},
@@ -96,7 +96,7 @@ class DomesticCupTests(unittest.TestCase):
         event = {'id': '5', 'name': 'RB Leipzig at Bayer Leverkusen', 'date': '2026-12-02T17:00:00Z',
                  'competitions': [{'competitors': sides, 'status': {'type': {'completed': True}}}]}
         with patch('agent.get_json', return_value={}), \
-                patch('agent.cup_completion', return_value=(None, {})):
+                patch('agent.recover_completion', return_value=(None, {})):
             with self.assertRaises(ValueError):
                 agent.make_match('ger.dfb_pokal', event, *agent.window(dt.date(2026, 12, 2)), {})
             self.assertIsNone(agent.make_match('ger.dfb_pokal', event, *agent.window(dt.date(2026, 12, 3)), {}))
