@@ -1355,6 +1355,15 @@
         "caption": "波鸿 1–2 奥格斯堡：奥格斯堡球员庆祝进球",
         "publisher": "Sportschau"
       }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=poEQ1MIwY2w",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "publisher": "German Football",
+        "published": "2026-12-02T15:00:11-08:00",
+        "title": "VAR-DRAMA! | VfL Bochum 1848 vs FC Augsburg | Highlights | DFB-Pokal round of 16"
+      }
     ]
   },
   "401936398": {
@@ -1435,6 +1444,15 @@
         "caption": "哈恩 0–2 瓦伦西亚：瓦伦西亚球员庆祝进球（瓦伦西亚官网）",
         "publisher": "Valencia CF"
       }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=8D20VVlv_70",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "publisher": "Real Federación Española Fútbol",
+        "published": "2026-12-03T15:05:06-08:00",
+        "title": "Resumen #CopaDelReyMapfre | Real Jaén 0-2 Valencia CF | Segunda eliminatoria | Temp. 2026/27"
+      }
     ]
   },
   "401936418": {
@@ -1464,6 +1482,234 @@
         "date": "2026-12-03",
         "caption": "尤文图斯 2–1 萨索洛：尤文主罚点球",
         "publisher": "Sky TG24"
+      }
+    ]
+  },
+  "401933793": {
+    "verified_photos": [
+      {
+        "url": "https://www.thefa.com/-/media/thefacom-new/images/competitions/emirates-fa-cup/2026-27/20261204-wimborne-bradford-800.ashx?as=0&dmc=0&thn=0",
+        "source": "https://www.thefa.com/news/2026/dec/04/emirates-fa-cup-wimborne-bradford-20261204",
+        "credit": "The FA",
+        "kind": "match_photo",
+        "caption": "Bantams end Wimborne run"
+      }
+    ],
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=eJlv7Ssz5tQ",
+        "channel_id": "UC6c1z7bA__85CIWZ_jpCK-Q",
+        "publisher": "ESPN FC",
+        "published": "2026-12-04T13:38:13-08:00",
+        "title": "FA Cup 2nd Round: Wimborne Town vs. Bradford City | Full Highlights | ESPN FC"
+      }
+    ]
+  },
+  "401933818": {
+    "verified_photos": [
+      {
+        "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a7eb/live/6d3a2040-f028-11f1-baaf-215dc37ff506.jpg",
+        "source": "https://www.bbc.com/sport/football/live/c9zr51l1e3mlt",
+        "credit": "Shutterstock / BBC Sport",
+        "caption": "Aaron Collins of MK Dons • Wycombe Wanderers 0–2 Milton Keynes Dons",
+        "kind": "match_photo"
+      }
+    ]
+  },
+  "401936421": {
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/XLNM72XJWBNN5J26GXBHATAPOU.jpg?auth=74caa0557f93bd182eea6a16c526adff03e50cbeb74823b6d034877d3273934e&width=1472&height=828&focal=2814%2C1133",
+        "source": "https://as.com/futbol/fuidias-heroe-majariego-de-la-copa-del-rey-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo",
+        "caption": "Fuidias, héroe majariego de la Copa del Rey"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-03T00:17:12+01:00",
+      "kind": "confirmed_by",
+      "source": "https://as.com/futbol/fuidias-heroe-majariego-de-la-copa-del-rey-f202612-n/"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=fCzdF5iyAZY",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "publisher": "Real Federación Española Fútbol",
+        "published": "2026-12-02T16:00:34-08:00",
+        "title": "Resumen #CopaDelReyMapfre | Rayo Majadahonda 1 (4)-(3) Mallorca | Segunda eliminatoria Temp. 2026/27"
+      }
+    ]
+  },
+  "401932917": {
+    "verified_photos": [
+      {
+        "url": "https://fck.de/wp-content/uploads/2026/12/MSFO4059.jpg",
+        "source": "https://fck.de/blog/spielbericht-fckscf2627/",
+        "credit": "1. FC Kaiserslautern",
+        "kind": "match_photo",
+        "caption": "Pokal-Reise endet: FCK verliert 1:2 gegen den SC Freiburg - 1. FC Kaiserslautern"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T19:51:00+01:00",
+      "kind": "whistle",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102633/1-fc-kaiserslautern_sc-freiburg/liveticker"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=iWbVeFMUL5g",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "publisher": "German Football",
+        "published": "2026-12-02T15:06:09-08:00",
+        "title": "Suzuki leads the way! | 1. FC Kaiserslautern vs SC Freiburg | Highlights | DFB-Pokal round of 16"
+      }
+    ]
+  },
+  "401932916": {
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/413792f8-3440-4cb6-8cc4-eb30b650a760/AAABojraWW4/AAABnSSvrFg/16x9-big/schlotterbeck-238.jpg?width=1280",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/dortmund-kegelt-sich-gegen-frankfurt-selbst-raus,spielbericht-dfb-pokal-frankfurt-dortmund-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo",
+        "caption": "DFB-Pokal: Dortmund kegelt sich gegen Frankfurt selbst raus"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T22:39:00+01:00",
+      "kind": "whistle",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102618/eintracht-frankfurt_borussia-dortmund/liveticker"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=SMtqquCUrEM",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "publisher": "German Football",
+        "published": "2026-12-02T15:00:32-08:00",
+        "title": "BVB-Hearts Broken By Hattrick! | Eintracht Frankfurt vs Borussia Dortmund | Highlights | DFB-Pokal"
+      }
+    ]
+  },
+  "401932936": {
+    "verified_photos": [
+      {
+        "url": "https://images.sportschau.de/image/062a295c-3a50-4909-bfe0-7b1005a45215/AAABojrYcak/AAABnSSvrFg/16x9-big/nkunku-146.jpg?width=1280",
+        "source": "https://www.sportschau.de/fussball/dfbpokal/das-neunte-tor-entscheidet-nkunku-schiesst-rb-weiter,spielbericht-dfb-pokal-bayer-leverkusen-rb-leipzig-100.html",
+        "credit": "Sportschau / ARD",
+        "kind": "match_photo",
+        "caption": "Nkunku schießt RB Leipzig gegen Bayer Leverkusen ins Viertelfinale"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T20:36:00+01:00",
+      "kind": "whistle",
+      "source": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-dfb-pokal/ma12102624/bayer-leverkusen_rb-leipzig/liveticker"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=Go0ODS9NKxo",
+        "channel_id": "UC7am34-1rGU_ky1vWYnoOJQ",
+        "publisher": "German Football",
+        "published": "2026-12-02T15:00:06-08:00",
+        "title": "Nkunku ends 9 GOAL THRILLER! | Bayer 04 Leverkusen vs RB Leipzig | Highlights DFB-Pokal round of 16"
+      }
+    ]
+  },
+  "401884718": {
+    "verified_photos": [
+      {
+        "url": "https://assets.bundesliga.com/video/jw/Wjxk4XTl.jpg?fit=1200,630",
+        "source": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+        "credit": "Bundesliga",
+        "kind": "match_photo",
+        "caption": "Sven Ulreich's heroics help Bayern Munich edge past Paderborn"
+      }
+    ]
+  },
+  "401882786": {
+    "verified_photos": [
+      {
+        "url": "https://www.rcdespanyol.com/uploads/_images/news/21137/resized/158812_socialmedia.jpg",
+        "source": "https://www.rcdespanyol.com/en/new/Match%20Report%3A%20RCD%20Espanyol%20draw%202-2%20with%20Alav%C3%A9s/21137",
+        "credit": "RCD Espanyol",
+        "kind": "match_photo",
+        "caption": "Match Report: RCD Espanyol draw 2-2 with Alavés"
+      }
+    ]
+  },
+  "401936405": {
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/5LR7QHUYTRE7HAWEALFGK4LF2Q.jpeg?auth=897fdb671167934f2dfbd1f5cdaa1b01b39779ea96a9acb04821dff3fffa83c8&width=1472&height=828&focal=523%2C184",
+        "source": "https://as.com/futbol/copa_del_rey/el-castellon-se-da-un-festin-en-la-copa-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo",
+        "caption": "El Castellón se da un festín en la Copa"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T22:15:34+01:00",
+      "kind": "confirmed_by",
+      "source": "https://as.com/futbol/copa_del_rey/el-castellon-se-da-un-festin-en-la-copa-f202612-n/"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=bPx5kDWV3KQ",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "publisher": "Real Federación Española Fútbol",
+        "published": "2026-12-02T14:30:14-08:00",
+        "title": "Resumen #CopaDelReyMapfre | CyD Leonesa 0-4 CD Castellón | Segunda eliminatoria | Temp. 2026/27"
+      }
+    ]
+  },
+  "401936403": {
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/GXEH3WV3GFOWTKZL2LCJVC7Q4M.jpg?auth=781d2c4ecdf6b891956cadc0dbcbf2853d672b83130bcc7ae9825d4a7436df28&width=1472&height=828&focal=2828%2C1665",
+        "source": "https://as.com/futbol/el-mirandes-se-toma-la-revancha-ante-el-leganes-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo",
+        "caption": "El Mirandés se toma la ‘revancha’ ante el Leganés"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T22:54:48+01:00",
+      "kind": "confirmed_by",
+      "source": "https://as.com/futbol/el-mirandes-se-toma-la-revancha-ante-el-leganes-f202612-n/"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=AhPiWoDaKBI",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "publisher": "Real Federación Española Fútbol",
+        "published": "2026-12-02T16:05:48-08:00",
+        "title": "Resumen #CopaDelReyMapfre | CD Mirandés 5-4 CD Leganés | Segunda eliminatoria | Temp. 2026/27"
+      }
+    ]
+  },
+  "401936402": {
+    "verified_photos": [
+      {
+        "url": "https://img.asmedia.epimg.net/resizer/v2/SPA7IUGH5NA35MRWW5QCGS4D6M.JPG?auth=ebb5e0b02b73d9e6a7906643faaa3cf646e64626fb0af17e884b1a187d123655&width=1472&height=828&focal=648%2C676",
+        "source": "https://as.com/futbol/gularte-otero-y-iosifov-firman-un-triunfo-contundente-en-la-nova-creu-alta-f202612-n/",
+        "credit": "Diario AS",
+        "kind": "match_photo",
+        "caption": "Gularte, Otero y Iosifov firman un triunfo contundente en la Nova Creu Alta"
+      }
+    ],
+    "completion": {
+      "at": "2026-12-02T22:26:06+01:00",
+      "kind": "confirmed_by",
+      "source": "https://as.com/futbol/gularte-otero-y-iosifov-firman-un-triunfo-contundente-en-la-nova-creu-alta-f202612-n/"
+    },
+    "verified_highlights": [
+      {
+        "url": "https://www.youtube.com/watch?v=V0nBcPy9Uvc",
+        "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
+        "publisher": "Real Federación Española Fútbol",
+        "published": "2026-12-02T15:03:00-08:00",
+        "title": "Resumen #CopaDelReyMapfre | CE Sabadell FC 0-3 Real Sporting | Segunda eliminatoria | Temp. 2026/27"
       }
     ]
   }
