@@ -156,7 +156,7 @@
     }
   },
   "2026-12-03": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": true,
     "attempts": 36,
     "last_attempt": "2026-12-05T02:10:01.713517-08:00",
@@ -184,7 +184,10 @@
         "数据核对：FC Augsburg at VfL Bochum: ValueError: FT但缺少终场时间，无法核实所属窗口：FC Augsburg at VfL Bochum"
       ],
       "sent_at": "2026-12-03T16:09:13.997304-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   },
   "2026-12-04": {
     "status": "complete",
