@@ -3,7 +3,7 @@
   "start": "2026-12-03T16:00:00-08:00",
   "end": "2026-12-04T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-05T01:13:20.952396-08:00",
+  "generated": "2026-12-05T02:09:11.869758-08:00",
   "matches": [
     {
       "id": "401933793",
@@ -51,7 +51,15 @@
           "text": "Goal! Wimborne Town 0, Bradford City 2. Nick Powell (Bradford City) header from very close range to the bottom left corner following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.thefa.com/-/media/thefacom-new/images/competitions/emirates-fa-cup/2026-27/20261204-wimborne-bradford-800.ashx?as=0&dmc=0&thn=0",
+          "source": "https://www.thefa.com/news/2026/dec/04/emirates-fa-cup-wimborne-bradford-20261204",
+          "credit": "The FA",
+          "kind": "match_photo",
+          "caption": "Bantams end Wimborne run"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Wimborne",
@@ -66,7 +74,15 @@
         "Wimborne Town": "",
         "Bradford City": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=eJlv7Ssz5tQ",
+          "channel_id": "UC6c1z7bA__85CIWZ_jpCK-Q",
+          "publisher": "ESPN FC",
+          "published": "2026-12-04T13:38:13-08:00",
+          "title": "FA Cup 2nd Round: Wimborne Town vs. Bradford City | Full Highlights | ESPN FC"
+        }
+      ],
       "standings": [],
       "impact": "Bradford City 晋级 / Advance",
       "cup_stage": "第二轮 / Second round",
@@ -82,13 +98,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-04/401933793-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401884718",
@@ -122,7 +135,15 @@
           "text": "Goal! Bayern Munich 1, Paderborn 0. Michael Olise (Bayern Munich) left footed shot from the centre of the box to the bottom left corner. Assisted by Lennart Karl with a through ball."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/video/jw/Wjxk4XTl.jpg?fit=1200,630",
+          "source": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+          "credit": "Bundesliga",
+          "kind": "match_photo",
+          "caption": "Sven Ulreich's heroics help Bayern Munich edge past Paderborn"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Bayern",
@@ -162,13 +183,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-04/401884718-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401933818",
@@ -223,7 +241,15 @@
           "text": "Goal! Wycombe Wanderers 0, MK Dons 2. Aaron Collins (MK Dons) header from the centre of the box to the top right corner. Assisted by Cohen Bramall."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a7eb/live/6d3a2040-f028-11f1-baaf-215dc37ff506.jpg",
+          "source": "https://www.bbc.com/sport/football/live/c9zr51l1e3mlt",
+          "credit": "Shutterstock / BBC Sport",
+          "caption": "Aaron Collins of MK Dons • Wycombe Wanderers 0–2 Milton Keynes Dons",
+          "kind": "match_photo"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Wycombe",
@@ -259,13 +285,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-04/401933818-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876378",
@@ -553,7 +576,15 @@
           "text": "Goal! Alaves 2, Espanyol 2. Toni Martínez (Alaves) converts the penalty with a right footed shot to the bottom right corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://www.rcdespanyol.com/uploads/_images/news/21137/resized/158812_socialmedia.jpg",
+          "source": "https://www.rcdespanyol.com/en/new/Match%20Report%3A%20RCD%20Espanyol%20draw%202-2%20with%20Alav%C3%A9s/21137",
+          "credit": "RCD Espanyol",
+          "kind": "match_photo",
+          "caption": "Match Report: RCD Espanyol draw 2-2 with Alavés"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Alavés",
@@ -593,13 +624,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-04/401882786-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     }
   ],
   "errors": [],
@@ -2612,5 +2640,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-04/football-2026-12-04-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
