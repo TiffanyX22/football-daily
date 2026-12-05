@@ -2381,5 +2381,89 @@
     "english": "Ben Wiles",
     "chinese": "班·懷爾斯",
     "source": "https://www.wikidata.org/wiki/Q56222705"
+  },
+  "77072": {
+    "english": "Mark McKenzie",
+    "chinese": "马克·麦肯齐",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985758+00:00"
+  },
+  "150469": {
+    "english": "Nick Powell",
+    "chinese": "尼克·鲍威尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985784+00:00"
+  },
+  "196914": {
+    "english": "Pere Milla",
+    "chinese": "佩雷·米拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985789+00:00"
+  },
+  "212351": {
+    "english": "Aaron Collins",
+    "chinese": "亚伦·柯林斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985793+00:00"
+  },
+  "259479": {
+    "english": "Cohen Bramall",
+    "chinese": "科恩·布拉莫尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985796+00:00"
+  },
+  "265869": {
+    "english": "Ferran Torres",
+    "chinese": "费兰·托雷斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985799+00:00"
+  },
+  "276654": {
+    "english": "Tommaso Pobega",
+    "chinese": "托马索·波贝加",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985802+00:00"
+  },
+  "290591": {
+    "english": "Nuno Mendes",
+    "chinese": "努诺·门德斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985804+00:00"
+  },
+  "310682": {
+    "english": "Omar El Hilali",
+    "chinese": "奥马尔·埃尔·希拉利",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985807+00:00"
+  },
+  "318773": {
+    "english": "Roberto Fernández",
+    "chinese": "罗伯托·费尔南德斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985810+00:00"
+  },
+  "323737": {
+    "english": "Clemens Riedel",
+    "chinese": "克莱门斯·里德尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985813+00:00"
+  },
+  "402841": {
+    "english": "Lennart Karl",
+    "chinese": "伦纳特·卡尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-05T00:08:09.985815+00:00"
   }
 }
