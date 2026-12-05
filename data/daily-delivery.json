@@ -119,7 +119,7 @@
     "supplement_reason": "domestic_cups"
   },
   "2026-12-02": {
-    "status": "reserved",
+    "status": "complete",
     "strict": true,
     "attempts": 56,
     "last_attempt": "2026-12-05T02:18:12.347549-08:00",
