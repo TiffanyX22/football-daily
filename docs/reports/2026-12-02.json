@@ -3,7 +3,7 @@
   "start": "2026-12-01T16:00:00-08:00",
   "end": "2026-12-02T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-05T02:12:12.349382-08:00",
+  "generated": "2026-12-05T02:18:41.327339-08:00",
   "matches": [
     {
       "id": "401932917",
@@ -23,7 +23,7 @@
           "player": {
             "id": "303031",
             "name": "Yuito Suzuki",
-            "name_zh": "",
+            "name_zh": "铃木唯人",
             "number": "14"
           },
           "assist": null,
@@ -37,8 +37,9 @@
           "player": {
             "id": "372078",
             "name": "Ibrahim Kanate",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "易卜拉欣·卡纳特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -164,8 +165,9 @@
           "player": {
             "id": "330233",
             "name": "Ezechiel Banzuzi",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "埃泽基尔·班祖齐",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -178,8 +180,9 @@
           "player": {
             "id": "298524",
             "name": "Jarell Quansah",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "贾雷尔·宽萨",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -192,8 +195,9 @@
           "player": {
             "id": "361212",
             "name": "Ibrahim Maza",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "易卜拉欣·马扎",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -206,8 +210,9 @@
           "player": {
             "id": "307364",
             "name": "Rocco Reitz",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "罗科·赖茨",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -220,8 +225,9 @@
           "player": {
             "id": "220711",
             "name": "Benjamin Henrichs",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "本亚明·亨里希斯",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -234,8 +240,9 @@
           "player": {
             "id": "398709",
             "name": "Christian Kofane",
-            "name_zh": "",
-            "number": "35"
+            "name_zh": "克里斯蒂安·科法内",
+            "number": "35",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -262,8 +269,9 @@
           "player": {
             "id": "249663",
             "name": "Facundo Medina",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "法昆多·梅迪纳",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -276,8 +284,9 @@
           "player": {
             "id": "357683",
             "name": "Brajan Gruda",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "布拉扬·格鲁达",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -915,8 +924,9 @@
           "player": {
             "id": "217524",
             "name": "Emanuel Gularte",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "埃马努埃尔·古拉特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -929,8 +939,9 @@
           "player": {
             "id": "206554",
             "name": "Juan Otero",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "胡安·奥特罗",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -943,8 +954,9 @@
           "player": {
             "id": "304369",
             "name": "Nikita Iosifov",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "尼基塔·约西福夫",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1026,8 +1038,9 @@
           "player": {
             "id": "325005",
             "name": "Naim García",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "纳伊姆·加西亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1040,14 +1053,16 @@
           "player": {
             "id": "317473",
             "name": "Ismaël Gharbi",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "伊斯梅尔·加尔比",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290824",
             "name": "Enric Franquesa",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "恩里克·弗兰克萨",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 0, Leganes 2. Ismaël Gharbi (Leganes) left footed shot from the centre of the box to the top right corner. Assisted by Enric Franquesa following a fast break."
@@ -1059,14 +1074,16 @@
           "player": {
             "id": "231405",
             "name": "Álvaro Tejero",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "阿尔瓦罗·特赫罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "325005",
             "name": "Naim García",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "纳伊姆·加西亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 0, Leganes 3. Álvaro Tejero (Leganes) left footed shot from the centre of the box to the centre of the goal. Assisted by Naim García."
@@ -1078,8 +1095,9 @@
           "player": {
             "id": "325008",
             "name": "Peru Rodríguez",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "佩鲁·罗德里格斯",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1092,14 +1110,16 @@
           "player": {
             "id": "3101286",
             "name": "David De La Iglesia Rey",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "大卫·德拉伊格莱西亚·雷伊",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "311365",
             "name": "Rodrigo Val",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "罗德里戈·巴尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 2, Leganes 3. David Dela (Mirandes) right footed shot from outside the box to the top right corner. Assisted by Rodrigo Val."
@@ -1111,14 +1131,16 @@
           "player": {
             "id": "374637",
             "name": "Iker Pedernales",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "伊克尔·佩德纳莱斯",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "359373",
             "name": "Hodei Arrillaga",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "奥代伊·阿里利亚加",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 3, Leganes 3. Iker Pedernales (Mirandes) header from the centre of the box to the top left corner. Assisted by Hodei Arrillaga."
@@ -1130,14 +1152,16 @@
           "player": {
             "id": "251845",
             "name": "Josué Dorrio",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "若苏埃·多里奥",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "311365",
             "name": "Rodrigo Val",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "罗德里戈·巴尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 4, Leganes 3. Josué Dorrio (Mirandes) right footed shot from the centre of the box to the centre of the goal. Assisted by Rodrigo Val."
@@ -1149,14 +1173,16 @@
           "player": {
             "id": "154446",
             "name": "Álvaro Morata",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "阿尔瓦罗·莫拉塔",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "354342",
             "name": "Álex Sancris",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "亚历克斯·桑克里斯",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 4, Leganes 4. Álvaro Morata (Leganes) right footed shot from the centre of the box to the top right corner. Assisted by Álex Sancris."
@@ -1168,14 +1194,16 @@
           "player": {
             "id": "409484",
             "name": "Marcos Gracia",
-            "name_zh": "",
-            "number": "36"
+            "name_zh": "马科斯·格拉西亚",
+            "number": "36",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "279571",
             "name": "Iker Unzueta",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "伊克尔·温苏埃塔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 5, Leganes 4. Marcos Arriola (Mirandes) right footed shot from outside the box to the bottom right corner. Assisted by Iker Unzueta."
@@ -1339,14 +1367,16 @@
           "player": {
             "id": "405713",
             "name": "Matías Orozco",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "马蒂亚斯·奥罗斯科",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "89223",
             "name": "Antonio Gala",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "安东尼奥·加拉",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cultural Leonesa 0, Castellón 1. Matías Orozco (Castellón) right footed shot from the centre of the box to the high centre of the goal. Assisted by Antonio Gala."
@@ -1358,8 +1388,9 @@
           "player": {
             "id": "311793",
             "name": "Varo",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "巴罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1372,14 +1403,16 @@
           "player": {
             "id": "3125585",
             "name": "Óscar Albiol Giner",
-            "name_zh": "",
-            "number": "31"
+            "name_zh": "奥斯卡·阿尔比奥尔·希内尔",
+            "number": "31",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "153315",
             "name": "Federico Ceccherini",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "费代里科·切凯里尼",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cultural Leonesa 0, Castellón 3. Óscar Albiol (Castellón) right footed shot from the centre of the box to the centre of the goal. Assisted by Federico Ceccherini."
@@ -1391,8 +1424,9 @@
           "player": {
             "id": "231341",
             "name": "Róber",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "罗贝尔",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2169,8 +2203,9 @@
           "player": {
             "id": "291629",
             "name": "Fábio Silva",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "法比奥·席尔瓦",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2228,8 +2263,9 @@
           "player": {
             "id": "337306",
             "name": "Farès Chaïbi",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "法雷斯·沙伊比",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2482,6 +2518,13 @@
       ],
       "photos": [
         {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/FAOTSJHZMZJIVOHR2O4CZTTAIA.jpg?auth=5611b5a47d3f09de9eae75c9fce01bf9d7a043f22b63194ce1cc19fbfe1c1a79&width=1472&height=828&focal=3322%2C1088",
+          "source": "https://as.com/futbol/copa_del_rey/ayoze-marca-el-camino-a-la-siguiente-ronda-f202612-n/",
+          "caption": "Ayoze marca el camino a la siguiente ronda",
+          "credit": "Diario AS",
+          "kind": "match_photo"
+        },
+        {
           "url": "https://img.vavel.com/c169_img-1869-1796255576045-nfl0uc.jpg",
           "caption": "塞斯陶 1–2 比利亚雷亚尔：拉斯利亚纳斯球场现场",
           "credit": "VAVEL",
@@ -2526,12 +2569,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/401936398-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 1
       },
-      "media_missing": [
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401936416",
@@ -2650,8 +2691,9 @@
           "player": {
             "id": "257211",
             "name": "Adam Buksa",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "亚当·布克萨",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2664,8 +2706,9 @@
           "player": {
             "id": "145336",
             "name": "Óscar Mesa",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "奥斯卡·梅萨",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -4667,5 +4710,5 @@
     }
   ],
   "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-02/football-2026-12-02-social.zip",
-  "media_status": "pending"
+  "media_status": "complete"
 }
