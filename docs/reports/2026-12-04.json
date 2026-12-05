@@ -3,7 +3,7 @@
   "start": "2026-12-03T16:00:00-08:00",
   "end": "2026-12-04T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-04T16:03:20.484291-08:00",
+  "generated": "2026-12-04T16:08:48.604806-08:00",
   "matches": [
     {
       "id": "401933793",
@@ -42,8 +42,9 @@
           "player": {
             "id": "150469",
             "name": "Nick Powell",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "尼克·鲍威尔",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -113,8 +114,9 @@
           "assist": {
             "id": "402841",
             "name": "Lennart Karl",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "伦纳特·卡尔",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 1, Paderborn 0. Michael Olise (Bayern Munich) left footed shot from the centre of the box to the bottom left corner. Assisted by Lennart Karl with a through ball."
@@ -192,8 +194,9 @@
           "assist": {
             "id": "212351",
             "name": "Aaron Collins",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "亚伦·柯林斯",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Wycombe Wanderers 0, MK Dons 1. Ben Wiles (MK Dons) left footed shot from the centre of the box to the top left corner. Assisted by Aaron Collins."
@@ -205,14 +208,16 @@
           "player": {
             "id": "212351",
             "name": "Aaron Collins",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "亚伦·柯林斯",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "259479",
             "name": "Cohen Bramall",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "科恩·布拉莫尔",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Wycombe Wanderers 0, MK Dons 2. Aaron Collins (MK Dons) header from the centre of the box to the top right corner. Assisted by Cohen Bramall."
@@ -280,8 +285,9 @@
           "player": {
             "id": "77072",
             "name": "Mark McKenzie",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "马克·麦肯齐",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -294,14 +300,16 @@
           "player": {
             "id": "265869",
             "name": "Ferran Torres",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "费兰·托雷斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290591",
             "name": "Nuno Mendes",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "努诺·门德斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Toulouse 0, Paris Saint Germain 2. Ferran Torres (Paris Saint Germain) right footed shot from the centre of the box to the bottom left corner. Assisted by Nuno Mendes."
@@ -391,8 +399,9 @@
           "player": {
             "id": "276654",
             "name": "Tommaso Pobega",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "托马索·波贝加",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -485,14 +494,16 @@
           "player": {
             "id": "323737",
             "name": "Clemens Riedel",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "克莱门斯·里德尔",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "196914",
             "name": "Pere Milla",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "佩雷·米拉",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Alaves 1, Espanyol 1. Clemens Riedel (Espanyol) header from very close range to the bottom right corner. Assisted by Pere Milla with a headed pass following a corner."
@@ -504,8 +515,9 @@
           "player": {
             "id": "318773",
             "name": "Roberto Fernández",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "罗伯托·费尔南德斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -518,8 +530,9 @@
           "player": {
             "id": "310682",
             "name": "Omar El Hilali",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "奥马尔·埃尔·希拉利",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
