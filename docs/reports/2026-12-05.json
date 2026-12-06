@@ -3,7 +3,7 @@
   "start": "2026-12-04T16:00:00-08:00",
   "end": "2026-12-05T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-05T16:03:22.959366-08:00",
+  "generated": "2026-12-05T16:41:14.584750-08:00",
   "matches": [
     {
       "id": "401879213",
@@ -23,8 +23,9 @@
           "player": {
             "id": "289877",
             "name": "Moisés Caicedo",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "莫伊塞斯·凯塞多",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "256115",
@@ -78,8 +79,9 @@
           "assist": {
             "id": "289877",
             "name": "Moisés Caicedo",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "莫伊塞斯·凯塞多",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Chelsea 3, Liverpool 0. Estêvão (Chelsea) left footed shot from the right side of the box to the bottom right corner. Assisted by Moisés Caicedo."
@@ -147,8 +149,9 @@
           "player": {
             "id": "125383",
             "name": "Sergio Canales",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "塞尔吉奥·卡纳莱斯",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "417258",
@@ -166,14 +169,16 @@
           "player": {
             "id": "275924",
             "name": "Giacomo Quagliata",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "贾科莫·夸利亚塔",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "345489",
             "name": "Marc Casadó",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "马克·卡萨多",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Racing de Santander 1, Deportivo de A Coruña 1. Giacomo Quagliata (Deportivo de A Coruña) left footed shot from outside the box to the top right corner. Assisted by Marc Casadó."
@@ -258,8 +263,9 @@
           "assist": {
             "id": "259871",
             "name": "Ricardo Mangas",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "里卡多·曼加斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Monza 1, Como 0. Gustavo Varela (Monza) left footed shot from the centre of the box to the bottom right corner. Assisted by Ricardo Mangas with a cross following a fast break."
@@ -271,14 +277,16 @@
           "player": {
             "id": "259871",
             "name": "Ricardo Mangas",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "里卡多·曼加斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "235453",
             "name": "Dany Mota",
-            "name_zh": "",
-            "number": "47"
+            "name_zh": "丹尼·莫塔",
+            "number": "47",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Monza 2, Como 0. Ricardo Mangas (Monza) header from very close range to the bottom left corner. Assisted by Dany Mota."
@@ -347,8 +355,9 @@
           "player": {
             "id": "88865",
             "name": "Fabio Vieira",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "法比奥·维埃拉",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -361,14 +370,16 @@
           "player": {
             "id": "341441",
             "name": "Andrej Ilić",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "安德烈·伊利奇",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "242439",
             "name": "Emmanuel Latte Lath",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "伊曼纽尔·拉特·拉斯",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Union Berlin 1, Hamburger SV 1. Andrej Ilic (Union Berlin) right footed shot from the right side of the box to the bottom left corner. Assisted by Emmanuel Latte Lath with a headed pass."
@@ -380,8 +391,9 @@
           "player": {
             "id": "284835",
             "name": "Nicolás Capaldo",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "尼古拉斯·卡帕尔多",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -527,8 +539,9 @@
           "player": {
             "id": "179571",
             "name": "Vincenzo Grifo",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "文森佐·格里福",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "390031",
@@ -546,14 +559,16 @@
           "player": {
             "id": "338854",
             "name": "Adam Daghim",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "亚当·达吉姆",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "331057",
             "name": "Fisnik Asllani",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "菲斯尼克·阿斯拉尼",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Freiburg 1, Hoffenheim 1. Adam Daghim (Hoffenheim) left footed shot from very close range to the bottom left corner. Assisted by Fisnik Asllani with a cross."
@@ -623,8 +638,9 @@
           "assist": {
             "id": "271352",
             "name": "Shuto Machino",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "町野秀人",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayer 04 Leverkusen 0, Borussia M'gladbach 1. Wael Mohya (Borussia M'gladbach) right footed shot from very close range to the centre of the goal. Assisted by Shuto Machino."
@@ -658,8 +674,9 @@
           "assist": {
             "id": "174617",
             "name": "Jonas Hofmann",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "乔纳斯·霍夫曼",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayer 04 Leverkusen 2, Borussia M'gladbach 1. Patrik Schick (Bayer 04 Leverkusen) header from the centre of the box to the top right corner. Assisted by Jonas Hofmann with a cross."
@@ -745,8 +762,9 @@
           "assist": {
             "id": "238906",
             "name": "Stefan Posch",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "斯特凡·波施",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! RB Leipzig 0, Mainz 1. Phillip Tietz (Mainz) right footed shot from the centre of the box to the bottom right corner. Assisted by Stefan Posch with a cross."
@@ -778,8 +796,9 @@
           "player": {
             "id": "134103",
             "name": "Lee Jae-Sung",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "李在成",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -870,8 +889,9 @@
           "assist": {
             "id": "212237",
             "name": "Nico Elvedi",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "尼科·埃尔维迪",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Leeds United 1, Ipswich Town 0. Dominic Calvert-Lewin (Leeds United) left footed shot from the left side of the six yard box to the centre of the goal. Assisted by Nico Elvedi with a headed pass."
@@ -883,14 +903,16 @@
           "player": {
             "id": "256607",
             "name": "Florentino",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "弗洛伦蒂诺",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "269343",
             "name": "Jack Clarke",
-            "name_zh": "",
-            "number": "47"
+            "name_zh": "杰克·克拉克",
+            "number": "47",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Leeds United 1, Ipswich Town 1. Florentino (Ipswich Town) right footed shot from the centre of the box to the centre of the goal. Assisted by Jack Clarke."
@@ -909,8 +931,9 @@
           "assist": {
             "id": "258956",
             "name": "Lukas Nmecha",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "卢卡斯·恩梅查",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Leeds United 2, Ipswich Town 1. Dominic Calvert-Lewin (Leeds United) header from the centre of the box to the bottom right corner. Assisted by Lukas Nmecha with a cross."
@@ -985,8 +1008,9 @@
           "assist": {
             "id": "231718",
             "name": "Axel Disasi",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "阿克塞尔·迪萨西",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 0, Crystal Palace 1. Jean-Philippe Mateta (Crystal Palace) right footed shot from outside the box to the bottom right corner. Assisted by Axel Disasi."
@@ -998,14 +1022,16 @@
           "player": {
             "id": "297370",
             "name": "Yéremy Pino",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "耶雷米·皮诺",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "315668",
             "name": "Darío Osorio",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "达里奥·奥索里奥",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 0, Crystal Palace 2. Yéremy Pino (Crystal Palace) right footed shot from the right side of the box to the bottom left corner. Assisted by Darío Osorio."
@@ -1024,8 +1050,9 @@
           "assist": {
             "id": "297370",
             "name": "Yéremy Pino",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "耶雷米·皮诺",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 0, Crystal Palace 3. Jean-Philippe Mateta (Crystal Palace) header from the centre of the box to the bottom right corner. Assisted by Yéremy Pino with a cross."
@@ -1142,8 +1169,9 @@
           "player": {
             "id": "303338",
             "name": "Lucas Gourna-Douath",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "卢卡斯·古尔纳-杜阿特",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1156,8 +1184,9 @@
           "player": {
             "id": "320417",
             "name": "Mohamed Belloumi",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "穆罕默德·贝卢米",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1226,8 +1255,9 @@
           "player": {
             "id": "207593",
             "name": "George Byers",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "乔治·拜尔斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1240,8 +1270,9 @@
           "player": {
             "id": "207593",
             "name": "George Byers",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "乔治·拜尔斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1254,14 +1285,16 @@
           "player": {
             "id": "350633",
             "name": "Yusuf Akhamrich",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "优素福·阿哈姆里奇",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "308226",
             "name": "Charlie Wellens",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "查理·韦伦斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Port Vale 2, Leyton Orient 1. Yusuf Akhamrich (Leyton Orient) left footed shot from outside the box to the bottom left corner. Assisted by Charlie Wellens."
@@ -1273,8 +1306,9 @@
           "player": {
             "id": "243503",
             "name": "William Forrester",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "威廉·福雷斯特",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1343,14 +1377,16 @@
           "player": {
             "id": "158919",
             "name": "Stephen McLaughlin",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "斯蒂芬·麦克劳克林",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "316545",
             "name": "Nathan Moriah-Welsh",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "内森·莫里亚-韦尔什",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Colchester United 0, Mansfield Town 1. Stephen McLaughlin (Mansfield Town) header from the centre of the box to the top right corner. Assisted by Nathan Moriah-Welsh."
@@ -1418,8 +1454,9 @@
           "player": {
             "id": "307075",
             "name": "Matthew Dennis",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "马修·丹尼斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1432,14 +1469,16 @@
           "player": {
             "id": "207609",
             "name": "William Boyle",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "威廉·博伊尔",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "291244",
             "name": "Luca Hoole",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "卢卡·胡尔",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Shrewsbury Town 1, Burton Albion 1. Will Boyle (Shrewsbury Town) right footed shot from the centre of the box to the bottom right corner. Assisted by Luca Hoole."
@@ -1451,8 +1490,9 @@
           "player": {
             "id": "301246",
             "name": "Thomas Sang",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "托马斯·桑",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1479,8 +1519,9 @@
           "player": {
             "id": "301246",
             "name": "Thomas Sang",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "托马斯·桑",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1563,8 +1604,9 @@
           "player": {
             "id": "245531",
             "name": "Cameron McJannett",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "卡梅伦·麦克詹内特",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1577,14 +1619,16 @@
           "player": {
             "id": "334798",
             "name": "Calum Kavanagh",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡勒姆·卡瓦纳",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "165361",
             "name": "Ryan Woods",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "瑞安·伍兹",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Grimsby Town 1, Oldham Athletic 2. Calum Kavanagh (Oldham Athletic) right footed shot from very close range to the centre of the goal. Assisted by Ryan Woods."
@@ -1596,8 +1640,9 @@
           "player": {
             "id": "313320",
             "name": "Josh Andrews",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "乔什·安德鲁斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1610,8 +1655,9 @@
           "player": {
             "id": "130445",
             "name": "Andy Cook",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "安迪·库克",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1694,14 +1740,16 @@
           "player": {
             "id": "241332",
             "name": "Luke Hannant",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卢克·汉南特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "218387",
             "name": "Tobi Adebayo-Rowling",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "托比·阿德巴约-罗琳",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rochdale 1, Newport County 1. Luke Hannant (Rochdale) left footed shot from very close range to the bottom left corner. Assisted by Tobi Adebayo-Rowling."
@@ -1719,8 +1767,9 @@
           "assist": {
             "id": "8507",
             "name": "Jamie Paterson",
-            "name_zh": "",
-            "number": "35"
+            "name_zh": "杰米·帕特森",
+            "number": "35",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rochdale 2, Newport County 1. Dajaune Brown (Rochdale) header from the centre of the box to the bottom left corner. Assisted by Jamie Paterson."
@@ -1746,8 +1795,9 @@
           "player": {
             "id": "291172",
             "name": "Matty Jacob",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "马蒂·雅各布",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "408611",
@@ -1827,8 +1877,9 @@
           "assist": {
             "id": "319350",
             "name": "Harry Boyes",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "哈里·博伊斯",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! York City 1, Carlisle United 0. Ollie Pearce (York City) right footed shot from the centre of the box to the centre of the goal. Assisted by Harry Boyes."
@@ -1840,14 +1891,16 @@
           "player": {
             "id": "319350",
             "name": "Harry Boyes",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "哈里·博伊斯",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "330393",
             "name": "Josh Stones",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "乔什·斯通斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! York City 2, Carlisle United 0. Harry Boyes (York City) left footed shot from the left side of the box to the bottom right corner. Assisted by Josh Stones."
@@ -1859,14 +1912,16 @@
           "player": {
             "id": "330393",
             "name": "Josh Stones",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "乔什·斯通斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "202810",
             "name": "Mark Kitching",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "马克·基钦",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! York City 3, Carlisle United 0. Josh Stones (York City) right footed shot from the centre of the box to the centre of the goal. Assisted by Mark Kitching."
@@ -1878,14 +1933,16 @@
           "player": {
             "id": "299951",
             "name": "Joey Grey",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "乔伊·格雷",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "330393",
             "name": "Josh Stones",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "乔什·斯通斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! York City 4, Carlisle United 0. Joe Grey (York City) right footed shot from the right side of the box to the top right corner. Assisted by Josh Stones."
@@ -1897,8 +1954,9 @@
           "player": {
             "id": "308561",
             "name": "Jovan Malcolm",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "乔万·马尔科姆",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1911,8 +1969,9 @@
           "player": {
             "id": "333428",
             "name": "Joshua Williams",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "约书亚·威廉姆斯",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1925,8 +1984,9 @@
           "player": {
             "id": "181755",
             "name": "Hiram Boateng",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "希拉姆·博阿滕",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1939,8 +1999,9 @@
           "player": {
             "id": "227782",
             "name": "Elliot Embleton",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "埃利奥特·恩布尔顿",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2015,8 +2076,9 @@
           "assist": {
             "id": "242722",
             "name": "Jon Mellish",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "乔恩·梅利什",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Wigan Athletic 1, Barnsley 0. Bradley Burrowes (Wigan Athletic) right footed shot from the right side of the box to the bottom right corner. Assisted by Jon Mellish following a fast break."
@@ -2048,8 +2110,9 @@
           "assist": {
             "id": "332529",
             "name": "Reyes Cleary",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "雷耶斯·克利里",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Wigan Athletic 2, Barnsley 1. Ben Touré (Barnsley) header from the centre of the box to the bottom right corner. Assisted by Reyes Cleary."
@@ -2117,14 +2180,16 @@
           "player": {
             "id": "133083",
             "name": "Tom Bradshaw",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "汤姆·布拉德肖",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "243674",
             "name": "Kian Spence",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "基安·斯宾塞",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rotherham United 1, Bristol Rovers 0. Tom Bradshaw (Rotherham United) right footed shot from the centre of the box to the centre of the goal. Assisted by Kian Spence."
@@ -2136,14 +2201,16 @@
           "player": {
             "id": "300041",
             "name": "Joshua Austerfield",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "约书亚·奥斯特菲尔德",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "133083",
             "name": "Tom Bradshaw",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "汤姆·布拉德肖",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rotherham United 2, Bristol Rovers 0. Josh Austerfield (Rotherham United) left footed shot from very close range to the bottom left corner. Assisted by Tom Bradshaw."
@@ -2155,14 +2222,16 @@
           "player": {
             "id": "243674",
             "name": "Kian Spence",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "基安·斯宾塞",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "133083",
             "name": "Tom Bradshaw",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "汤姆·布拉德肖",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rotherham United 3, Bristol Rovers 0. Kian Spence (Rotherham United) right footed shot from the right side of the box to the bottom left corner. Assisted by Tom Bradshaw."
@@ -2249,8 +2318,9 @@
           "player": {
             "id": "112423",
             "name": "Josh Magennis",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "乔什·马根尼斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2263,14 +2333,16 @@
           "player": {
             "id": "5882",
             "name": "Taylor Perry",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "泰勒·佩里",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "345845",
             "name": "Ethan Sutherland",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "伊桑·萨瑟兰",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Exeter City 2, Stevenage 1. Taylor Perry (Exeter City) left footed shot from the centre of the box to the centre of the goal. Assisted by Ethan Sutherland."
@@ -2282,8 +2354,9 @@
           "player": {
             "id": "233840",
             "name": "Josh Gordon",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "乔什·戈登",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2366,8 +2439,9 @@
           "player": {
             "id": "235334",
             "name": "Josh Koroma",
-            "name_zh": "",
-            "number": "37"
+            "name_zh": "乔什·科罗马",
+            "number": "37",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "355867",
@@ -2385,8 +2459,9 @@
           "player": {
             "id": "235334",
             "name": "Josh Koroma",
-            "name_zh": "",
-            "number": "37"
+            "name_zh": "乔什·科罗马",
+            "number": "37",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "268552",
@@ -2404,8 +2479,9 @@
           "player": {
             "id": "235538",
             "name": "Jake Evans",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "杰克·埃文斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2474,14 +2550,16 @@
           "player": {
             "id": "330313",
             "name": "Joshua Stokes",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "约书亚·斯托克斯",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "262513",
             "name": "Lewis Wing",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "刘易斯·温",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reading 1, Stockport County 0. Josh Stokes (Reading) left footed shot from the centre of the box to the bottom left corner. Assisted by Lewis Wing."
@@ -2493,14 +2571,16 @@
           "player": {
             "id": "330313",
             "name": "Joshua Stokes",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "约书亚·斯托克斯",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "262513",
             "name": "Lewis Wing",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "刘易斯·温",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reading 2, Stockport County 0. Josh Stokes (Reading) right footed shot from the centre of the box to the bottom left corner. Assisted by Lewis Wing."
@@ -2512,8 +2592,9 @@
           "player": {
             "id": "321911",
             "name": "Benoný Andrésson",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "贝诺尼·安德烈松",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2589,8 +2670,9 @@
           "assist": {
             "id": "287224",
             "name": "Andrei Ratiu",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "安德烈·拉蒂乌",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rayo Vallecano 1, Levante 0. Jorge de Frutos (Rayo Vallecano) right footed shot from the centre of the box to the top right corner. Assisted by Andrei Ratiu."
@@ -2602,8 +2684,9 @@
           "player": {
             "id": "125200",
             "name": "Álvaro García",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "阿尔瓦罗·加西亚",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2616,14 +2699,16 @@
           "player": {
             "id": "346676",
             "name": "Etta Eyong",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "埃塔·埃永",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276841",
             "name": "Adrián de la Fuente",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "阿德里安·德拉富恩特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rayo Vallecano 2, Levante 1. Karl Etta Eyong (Levante) header from the centre of the box to the bottom left corner. Assisted by Adrián de la Fuente with a cross."
@@ -2687,8 +2772,9 @@
           "player": {
             "id": "293347",
             "name": "Cameron Archer",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "卡梅伦·阿彻",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2767,8 +2853,9 @@
           "player": {
             "id": "259902",
             "name": "Matheus Cunha",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "马修斯·库尼亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "124091",
@@ -2786,8 +2873,9 @@
           "player": {
             "id": "259902",
             "name": "Matheus Cunha",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "马修斯·库尼亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "124091",
@@ -2811,8 +2899,9 @@
           "assist": {
             "id": "238902",
             "name": "Diogo Dalot",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "迪奥戈·达洛特",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Manchester United 3, Coventry City 0. Bruno Fernandes (Manchester United) right footed shot from the right side of the six yard box to the top right corner. Assisted by Diogo Dalot."
@@ -2935,8 +3024,9 @@
           "player": {
             "id": "315213",
             "name": "Anthony Oyono",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "安东尼·奥约诺",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "252447",
@@ -3004,14 +3094,16 @@
           "player": {
             "id": "286369",
             "name": "Luis Henrique",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "路易斯·恩里克",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "190257",
             "name": "Curtis Jones",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "柯蒂斯·琼斯",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Frosinone 4, Inter Milan 3. Luis Henrique (Inter Milan) right footed shot from the left side of the box to the top left corner. Assisted by Curtis Jones."
@@ -3029,8 +3121,9 @@
           "assist": {
             "id": "319167",
             "name": "Andy Diouf",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "安迪·迪乌夫",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Frosinone 4, Inter Milan 4. Francesco Pio Esposito (Inter Milan) header from the centre of the box to the bottom left corner. Assisted by Andy Diouf with a cross."
@@ -3099,14 +3192,16 @@
           "player": {
             "id": "243406",
             "name": "Emil Riis Jakobsen",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "埃米尔·里斯·雅各布森",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "227706",
             "name": "Luke Thomas",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "卢克·托马斯",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Dover Athletic 0, Leicester City 1. Emil Riis (Leicester City) header from very close range to the bottom left corner. Assisted by Luke Thomas with a cross."
@@ -3118,14 +3213,16 @@
           "player": {
             "id": "243406",
             "name": "Emil Riis Jakobsen",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "埃米尔·里斯·雅各布森",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "159450",
             "name": "John Lundstram",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "约翰·伦德斯特拉姆",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Dover Athletic 0, Leicester City 2. Emil Riis (Leicester City) right footed shot from the centre of the box to the bottom right corner. Assisted by John Lundstram."
@@ -3137,8 +3234,9 @@
           "player": {
             "id": "284081",
             "name": "Caleb Okoli",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "卡莱布·奥科利",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "378530",
@@ -3156,8 +3254,9 @@
           "player": {
             "id": "341956",
             "name": "Jalen Jones",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "杰伦·琼斯",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -3170,14 +3269,16 @@
           "player": {
             "id": "284081",
             "name": "Caleb Okoli",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "卡莱布·奥科利",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "250786",
             "name": "Liam Cullen",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "利亚姆·库伦",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Dover Athletic 0, Leicester City 5. Caleb Okoli (Leicester City) header from very close range to the centre of the goal. Assisted by Liam Cullen with a cross following a set piece situation."
@@ -3291,8 +3392,9 @@
           "player": {
             "id": "271904",
             "name": "Carlos Romero",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "卡洛斯·罗梅罗",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -3311,8 +3413,9 @@
           "assist": {
             "id": "307390",
             "name": "Alberto Moleiro",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "阿尔贝托·莫莱罗",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Villarreal 2, Real Sociedad 0. Georges Mikautadze (Villarreal) right footed shot from the centre of the box to the bottom left corner. Assisted by Alberto Moleiro following a fast break."
@@ -3351,8 +3454,9 @@
           "assist": {
             "id": "255889",
             "name": "Pape Gueye",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "佩普·盖耶",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Villarreal 3, Real Sociedad 1. Ayoze Pérez (Villarreal) left footed shot from very close range to the bottom left corner. Assisted by Pape Gueye following a corner."
@@ -3435,8 +3539,9 @@
           "player": {
             "id": "232477",
             "name": "Marco Friedl",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "马可·弗里德尔",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -3533,8 +3638,9 @@
           "assist": {
             "id": "347940",
             "name": "Dembo Sylla",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "登博·西拉",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Strasbourg 0, Lorient 1. Mamadou Koné (Lorient) left footed shot from very close range to the high centre of the goal. Assisted by Dembo Sylla."
@@ -3777,14 +3883,16 @@
           "player": {
             "id": "138563",
             "name": "Vincent Sasso",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "文森特·萨索",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "325043",
             "name": "Kaito Mizuta",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "水田快斗",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Lens 0, Le Havre 1. Vincent Sasso (Le Havre) header from the centre of the box to the bottom right corner. Assisted by Kaito Mizuta with a cross following a set piece situation."
@@ -3848,14 +3956,16 @@
           "player": {
             "id": "259744",
             "name": "Willem Geubbels",
-            "name_zh": "",
-            "number": "69"
+            "name_zh": "威廉·格贝尔斯",
+            "number": "69",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "307391",
             "name": "Jamil Siebert",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "贾米尔·西伯特",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Napoli 0, Lecce 1. Willem Geubbels (Lecce) right footed shot from outside the box to the bottom left corner. Assisted by Jamil Siebert."
@@ -3939,8 +4049,9 @@
           "player": {
             "id": "301894",
             "name": "Igor Thiago",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "伊戈尔·蒂亚戈",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -4015,8 +4126,9 @@
           "assist": {
             "id": "230235",
             "name": "Dan Mooney",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "丹·穆尼",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Barrow 1, Kidderminster Harriers 0. Siyabonga Ligendza (Barrow) right footed shot from the centre of the box to the top right corner. Assisted by Dan Mooney with a through ball following a fast break."
@@ -4042,14 +4154,16 @@
           "player": {
             "id": "122082",
             "name": "Callum Stewart",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "卡勒姆·斯图尔特",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "208655",
             "name": "Sam Austin",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "山姆·奥斯汀",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Barrow 2, Kidderminster Harriers 1. Callum Stewart (Kidderminster Harriers) header from the centre of the box to the bottom right corner. Assisted by Sam Austin with a cross."
@@ -4061,14 +4175,16 @@
           "player": {
             "id": "223981",
             "name": "Cian Harries",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "西安·哈里斯",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "208655",
             "name": "Sam Austin",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "山姆·奥斯汀",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Barrow 2, Kidderminster Harriers 2. Cian Harries (Kidderminster Harriers) left footed shot from outside the box to the bottom left corner. Assisted by Sam Austin following a set piece situation."
@@ -4080,8 +4196,9 @@
           "player": {
             "id": "122082",
             "name": "Callum Stewart",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "卡勒姆·斯图尔特",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -4159,8 +4276,9 @@
           "player": {
             "id": "323702",
             "name": "Gavi",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "加维",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -4179,8 +4297,9 @@
           "assist": {
             "id": "176399",
             "name": "João Cancelo",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "若昂·坎塞洛",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Barcelona 2, Celta Vigo 0. Anthony Gordon (Barcelona) right footed shot from the left side of the box to the bottom right corner. Assisted by João Cancelo."
