@@ -71,3 +71,48 @@ jobs:
           assert sum(p.get_content_type() == 'application/zip' for p in attached) == len(messages)
           print(f'{len(pngs)} PNG attachments and {len(messages)} ZIP files verified offline.')
           PY
+      - name: Inspect upstream availability for unresolved fixtures
+        if: failure()
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os, subprocess
+          from pathlib import Path
+          from bs4 import BeautifulSoup
+          import agent, report_photos
+          from daily_delivery import missing_media
+          day = dt.date.fromisoformat(os.environ['REPORT_DATE'])
+          filename = f'docs/reports/{day}.json'
+          current = json.loads(Path(filename).read_text())
+          pending = missing_media(current)
+          # Use previously delivered URLs as diagnostic controls only after the delivery check.
+          saved = json.loads(subprocess.check_output(['git', 'show', f'HEAD:{filename}']))
+          def request(url, binary=False):
+              try:
+                  data = agent.secondary_fetch(url, binary)
+                  if binary:
+                      print('Image response', data[1], len(data[0]), url)
+                  else:
+                      page = BeautifulSoup(data, 'html.parser')
+                      print('Page response', len(data), (page.title.get_text(strip=True) if page.title else '')[:100], url)
+                  return data
+              except Exception as e:
+                  print('Fetch error', type(e).__name__, str(e)[:160], url)
+                  raise
+          for m in saved['matches']:
+              if str(m['id']) not in pending:
+                  continue
+              print('Fixture', m['home'], m['away'])
+              for team in (m['home'], m['away']):
+                  index = report_photos.CLUB_NEWS.get(team)
+                  if index:
+                      try:
+                          print('Selected reports', report_photos.candidates(index, [report_photos.labels(t) for t in (m['home'], m['away'])], day, request))
+                      except Exception:
+                          pass
+              for control in m.get('photos', [])[:1]:
+                  for key, binary in [('source', False), ('url', True)]:
+                      try:
+                          request(control[key], binary)
+                      except Exception:
+                          pass
+          PY

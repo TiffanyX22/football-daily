@@ -126,6 +126,10 @@ def club_story(club, url, day, fetch):
 
 def date_matches(soup, url, day):
     # Use the article publication date. Next-day writeups must still identify the fixture.
+    stamp = soup.select_one('.m-article__date [data-timestamp]')
+    if stamp and re.fullmatch(r'\d{10}', stamp['data-timestamp']):
+        publication = dt.datetime.fromtimestamp(int(stamp['data-timestamp']), ZoneInfo('Europe/London')).date()
+        return publication in (day, day + dt.timedelta(days=1))
     published = soup.select_one('meta[property="article:published_time"]')
     if published and re.match(r'\d{4}-\d\d-\d\d', published.get('content', '')):
         return published['content'][:10] in {str(day), str(day + dt.timedelta(days=1))}
