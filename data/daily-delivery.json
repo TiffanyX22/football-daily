@@ -220,7 +220,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-05T16:03:09.093488-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-05T16:04:21.078894-08:00",
       "missing": [
         "切尔西 / Chelsea vs 利物浦 / Liverpool：缺球员中文名：Moisés Caicedo",
@@ -262,7 +262,8 @@
         "Barrow / Barrow vs Kidderminster Harriers / Kidderminster Harriers：缺已核实配图；海报未嵌入图片；缺球员中文名：Siyabonga Ligendza、Dan Mooney、Xavier Benjamin、Callum Stewart、Sam Austin、Cian Harries、Arian Allen",
         "巴塞罗那 / Barcelona vs 塞尔塔 / Celta Vigo：缺球员中文名：Gavi、João Cancelo、Fermín López",
         "数据核对：独立赛果源有记录但主清单未匹配：Racing de Santander 1–2 Deportivo（可能漏报或队名别名缺失）"
-      ]
+      ],
+      "sent_at": "2026-12-05T16:04:23.887344-08:00"
     }
   }
 }
