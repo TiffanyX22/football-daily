@@ -410,7 +410,9 @@ def standings(summary, competitors):
 
 
 def secondary_fetch(url, binary=False):
-    return fetch(url, binary=binary, attempts=1, timeout=8)
+    # BBC's all-competition scoreboard is much larger than its individual match pages.
+    scoreboard = url.startswith(broadcast_sources.BBC + '/sport/football/scores-fixtures/')
+    return fetch(url, binary=binary, attempts=1, timeout=25 if scoreboard else 8)
 
 
 def optional_source(lookup, *args):
@@ -435,15 +437,15 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
         recap = optional_source(fixture_recap.match_recap, *args)
         if recap and recap.get('photo'):
             yield recap['photo']
-        for lookup in (broadcast_sources.laliga_photo, broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
-            photo = optional_source(lookup, *args)
-            if photo:
-                yield photo
         scorers = [p['player']['name'] for p in timeline if p.get('scoring') and (p.get('player') or {}).get('name')]
         photo = optional_source(report_photos.find, *args, scorers,
                                 lambda p: p['url'] not in tried and match_photos.prepare(p, secondary_fetch))
         if photo:
             yield photo
+        for lookup in (broadcast_sources.laliga_photo, broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
+            photo = optional_source(lookup, *args)
+            if photo:
+                yield photo
 
     for photo in alternatives():
         url = photo['url']
