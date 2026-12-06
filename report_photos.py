@@ -19,7 +19,10 @@ CLUB_NEWS = {
     'Colchester United': 'https://www.cu-fc.com/', 'Shrewsbury Town': 'https://www.shrewsburytown.com/',
     'Kidderminster Harriers': 'https://harriers.co.uk/news/',
     'Barnsley': 'https://www.barnsleyfc.co.uk/sitemap.xml', 'Reading': 'https://www.readingfc.co.uk/sitemap.xml',
-    'Cheltenham Town': 'https://www.ctfc.com/sitemap.xml',
+    'Cheltenham Town': 'https://www.ctfc.com/sitemap.xml', 'Stevenage': 'https://www.stevenagefc.com/sitemap.xml',
+    'Rotherham United': 'https://www.themillers.co.uk/sitemap.xml',
+    'Leyton Orient': 'https://www.leytonorient.com/sitemap.xml',
+    'York City': 'https://www.yorkcityfootballclub.co.uk/news/',
     'Lille': 'https://www.losc.fr/', 'Lens': 'https://www.rclens.fr/fr', 'AS Monaco': 'https://www.asmonaco.com/fr',
     'Paris FC': 'https://parisfc.fr/',
 }
@@ -51,6 +54,12 @@ def mentions(text, choices):
 @functools.lru_cache(maxsize=64)
 def index_links(index, fetch):
     from bs4 import BeautifulSoup
+    club = next((t for t in CLUB_CMS if CLUB_NEWS[t] == index), None)
+    if club and not index.endswith('.xml'):
+        api = f'https://news.cms.web.gc.{CLUB_CMS[club]}/v2/search?sort=publishedDateTime%3Adesc&page.size=30'
+        rows = [row.get('attributes', {}) for row in json.loads(fetch(api)).get('data', [])]
+        return [(urljoin(index, row['postSlug']), row.get('postTitle', '')) for row in rows
+                if row.get('postStatus') == 'Published' and row.get('postSlug', '').startswith('/news/')]
     page = fetch(index)
     if index.endswith('.xml'):
         return [(u, '') for u in dict.fromkeys(re.findall(r'<loc>(https://[^<]+)</loc>', page))]
@@ -92,7 +101,9 @@ def candidates(index, teams, day, fetch):
 
 
 CLUB_CMS = {'Barnsley': 'barnsleyfcservices.co.uk', 'Reading': 'readingfcservices.co.uk',
-            'Cheltenham Town': 'cheltenhamfcservices.co.uk'}
+            'Cheltenham Town': 'cheltenhamfcservices.co.uk', 'Stevenage': 'stevenagefcservices.co.uk',
+            'Rotherham United': 'rotherhamunitedfcservices.co.uk', 'Leyton Orient': 'leytonorientfcservices.co.uk',
+            'York City': 'yorkcityfcservices.co.uk'}
 
 
 def club_story(club, url, day, fetch):
