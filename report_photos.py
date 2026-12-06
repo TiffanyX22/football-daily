@@ -1,0 +1,264 @@
+"""Discover a photograph in an official, dated first-team match report."""
+import datetime as dt
+import functools
+import http.client
+import json
+from html import escape
+import re
+from urllib.parse import unquote, urlencode, urljoin, urlsplit
+from zoneinfo import ZoneInfo
+
+from fixture_recap import team_names
+from media import key_spaced
+
+# Entries are publication indexes, independent of the date or fixture.
+CLUB_NEWS = {
+    'Port Vale': 'https://www.port-vale.co.uk/', 'Carlisle United': 'https://www.carlisleunited.co.uk/',
+    'Exeter City': 'https://www.exetercityfc.co.uk/', 'Bristol Rovers': 'https://www.bristolrovers.co.uk/',
+    'Grimsby Town': 'https://gtfc.co.uk/', 'Rochdale': 'https://rochdaleafc.co.uk/',
+    'Colchester United': 'https://www.cu-fc.com/', 'Shrewsbury Town': 'https://www.shrewsburytown.com/',
+    'Kidderminster Harriers': 'https://harriers.co.uk/news/',
+    'Barnsley': 'https://www.barnsleyfc.co.uk/sitemap.xml', 'Reading': 'https://www.readingfc.co.uk/sitemap.xml',
+    'Cheltenham Town': 'https://www.ctfc.com/sitemap.xml',
+    'Lille': 'https://www.losc.fr/', 'Lens': 'https://www.rclens.fr/fr', 'AS Monaco': 'https://www.asmonaco.com/fr',
+    'Paris FC': 'https://parisfc.fr/',
+}
+# Other clubs using distinct names on the same verified publications.
+ALIASES = {'FC Cologne': ['Köln', 'Koeln'], 'Borussia Mönchengladbach': ['Moenchengladbach'],
+           'SC Freiburg': ['Sport-Club Freiburg'], 'Le Havre AC': ['Havre AC'], 'Lille': ['LOSC'],
+           'Kidderminster Harriers': ['Harriers'], 'Grimsby Town': ['Mariners'], 'Rochdale': ['Dale'],
+           'Barrow': ['Barrow AFC'], 'Ipswich Town': ['Ipswich'], 'Paris Saint-Germain': ['PSG']}
+EXCLUDE = re.compile(r'\b(women|feminin|frauen|u ?(?:1[6789]|2[013])|academy|youth|'
+                     r'preview|training|ticket|tickets|interview|highlights|presser|matchday guide|team news)\b')
+REPORT = re.compile(r'\b(report|recap|defeat|win|progression|progress|fa cup|crashes out|eliminated|'
+                    r'compte rendu|spielbericht|premier league match report)\b')
+
+
+def labels(team):
+    aliases = {*team_names(team), *(key_spaced(n) for n in ALIASES.get(team, []))}
+    # Avoid generic suffixes that could match unrelated opponents.
+    for name in tuple(aliases):
+        short = re.sub(r'^(?:afc|fc|rc|sc|aj) | (?:afc|fc|town|united|county|athletic|albion)$', '', name)
+        if len(short) >= 4 and short not in {'city', 'united', 'town', 'county', 'racing'}:
+            aliases.add(short)
+    return aliases - {''}
+
+
+def mentions(text, choices):
+    return any(' ' + value + ' ' in ' ' + text + ' ' for value in choices)
+
+
+@functools.lru_cache(maxsize=64)
+def index_links(index, fetch):
+    from bs4 import BeautifulSoup
+    page = fetch(index)
+    if index.endswith('.xml'):
+        return [(u, '') for u in dict.fromkeys(re.findall(r'<loc>(https://[^<]+)</loc>', page))]
+    links = {}
+    for a in BeautifulSoup(page, 'html.parser').select('a[href]'):
+        parsed = urlsplit(urljoin(index, a['href']))
+        if parsed.scheme != 'https' or parsed.hostname != urlsplit(index).hostname:
+            continue
+        url = parsed._replace(query='', fragment='').geturl()
+        text = a.get_text(' ', strip=True)
+        if len(text) >= len(links.get(url, '')):
+            links[url] = text
+    return list(links.items())
+
+
+def candidates(index, teams, day, fetch):
+    ranked = []
+    dates = [(day + dt.timedelta(days=i)) for i in (0, 1)]
+    for url, title in index_links(index, fetch):
+        path = urlsplit(url).path
+        if not path.strip('/') or url.rstrip('/') == index.rstrip('/'):
+            continue
+        if urlsplit(url).hostname.removeprefix('www.') != urlsplit(index).hostname.removeprefix('www.'):
+            continue
+        dated = any(d.strftime('/%Y/%B/%d/').lower() in path.lower() or d.strftime('/%Y/%m/%d/') in path or str(d) in path for d in dates)
+        if index.endswith('.xml') and not dated:
+            continue
+        words = key_spaced(unquote(path) + ' ' + title)
+        if urlsplit(index).hostname == 'www.bundesliga.com' and 'spielbericht' in path:
+            words = words.replace('spielbericht highlights', 'spielbericht')
+        if EXCLUDE.search(words) or re.search(r'/(?:category|tags|fixtures|shop|videos?|club|tickets)/', path):
+            continue
+        named = sum(mentions(words, names) for names in teams)
+        is_report = bool(REPORT.search(words))
+        if not (named == 2 or (is_report and (named or dated))):
+            continue
+        ranked.append((-(named * 3 + 2 * is_report + dated), url))
+    return [url for _, url in sorted(ranked, key=lambda pair: pair[0])[:4]]
+
+
+CLUB_CMS = {'Barnsley': 'barnsleyfcservices.co.uk', 'Reading': 'readingfcservices.co.uk',
+            'Cheltenham Town': 'cheltenhamfcservices.co.uk'}
+
+
+def club_story(club, url, day, fetch):
+    """Read the published story and media records used by the club's public news page."""
+    domain = CLUB_CMS[club]
+    path = urlsplit(url).path
+    api = 'https://news.cms.web.gc.' + domain + '/v1/byslug?' + urlencode({'postSlug': path})
+    for item in json.loads(fetch(api)).get('body') or []:
+        if item.get('postStatus') != 'Published' or item.get('postSlug') != path:
+            continue
+        dates = {(day + dt.timedelta(days=i)).isoformat() for i in (0, 1)}
+        if item.get('publishedDateTime', '')[:10] not in dates:
+            continue
+        widgets = [r.get('rowData', {}).get('widgetData', {}) for r in item.get('content', [])]
+        story = ''.join(w['content'] for w in widgets if isinstance(w.get('content'), str))
+        photos = [w['image'] for w in widgets if isinstance(w.get('image'), dict)]
+        photos.append(item.get('imageData') or {})
+        figures = []
+        for image in photos:
+            key = image.get('key', '')
+            if (image.get('status') != 'ACTIVE' or image.get('savedTimestamp', '')[:10] not in dates
+                    or not re.fullmatch(r'[a-zA-Z0-9-]+\.jpe?g', key)):
+                continue
+            src = f'https://images.gc.{domain}/fit-in/1440x1440/{key}'
+            caption = image.get('altTag') or image.get('name') or ''
+            figures.append(f'<figure><img src="{escape(src)}" alt="{escape(caption)}"></figure>')
+        return ('<article class="m-article"><h1>' + escape(item['postTitle']) + '</h1>' + story
+                + ''.join(figures) + '</article>')
+    return ''
+
+
+def date_matches(soup, url, day):
+    # Use the article publication date. Next-day writeups must still identify the fixture.
+    published = soup.select_one('meta[property="article:published_time"]')
+    if published and re.match(r'\d{4}-\d\d-\d\d', published.get('content', '')):
+        return published['content'][:10] in {str(day), str(day + dt.timedelta(days=1))}
+    for offset in (0, 1):
+        d = day + dt.timedelta(days=offset)
+        if str(d) in url or d.strftime('/%Y/%m/%d/') in url or d.strftime('/%Y/%B/%d/').lower() in url.lower() or d.strftime('%Y%m%d') in url:
+            return True
+        for el in soup.select('meta[property="article:published_time"], time, .m-article__date, .Article'):
+            value = el.get('content') or el.get('datetime') or el.get_text(' ', strip=True)[:90]
+            if any(stamp in value for stamp in (str(d), d.strftime('%d/%m/%Y'), d.strftime('%d.%m.%Y'))):
+                return True
+            pattern = rf'\b0?{d.day}(?:st|nd|rd|th)?\s+{d:%B}(?:\s+{d.year}\b|\s*$)'
+            if re.search(pattern, value, re.I):
+                # A day/month-only label needs the matching year/month on this article's images.
+                if str(d.year) in value or soup.select_one(f'img[src*="/{d:%Y-%m}/"]'):
+                    return True
+    return False
+
+
+def picture(soup, article, url, club, home, away, usable):
+    meta = soup.select_one('meta[property="og:image"]')
+    # The editorial body precedes social sharing images, which are often score graphics.
+    selector = {
+        'DNA': 'article img[alt][src*="cdn-s-www.dna.fr/images/"][src*="/NW_detail/"]',
+        'Paris FC': 'article img[data-src][alt], main article img[alt][src*="/wp-content/uploads/"]',
+        'Bundesliga': 'article.bl-article img[alt][src*="assets.bundesliga.com/contender/"]',
+        'The Guardian': 'article figure img[alt][src*="i.guim.co.uk"]',
+        'AS Monaco': 'main img[src*="/media/"][src*="_asm_"], main img[src*="/media/"][src*="asm_"]',
+        'Lens': 'main img[src*="/media/"][src*="compte_rendu"]',
+        'Lille': 'article img[src*="/inline-images/"]',
+        'Kidderminster Harriers': 'article img[src*="touchline-uploads/kidderminsterharriers/"]',
+    }.get(club, '.m-article figure img, .m-article img, main img[src*="/fit-in/1440x1440/"], main picture img[srcset]')
+    options = []
+    for img in soup.select(selector):
+        if club == 'Paris FC' and img.get('alt') != article:
+            continue
+        src = img.get('data-src') or img.get('src') or (img.get('srcset') or '').split(' ')[0]
+        options.append((src, img.get('alt', '')))
+    if meta and club not in {'DNA', 'Bundesliga', 'The Guardian', 'Lille', 'Lens', 'AS Monaco', 'Kidderminster Harriers'}:
+        options.append((meta.get('content'), ''))
+    for src, alt in options:
+        if not src:
+            continue
+        src = urljoin(url, src)
+        path = unquote(urlsplit(src).path).lower()
+        club_image = (club == 'Shrewsbury Town' and src.startswith('https://www.shrewsburytown.com/api/r2-upload?key=')
+                      or club == 'Colchester United' and src.startswith('https://www.cu-fc.com/_resx/imageresource/'))
+        if urlsplit(src).scheme != 'https' or not club_image and not re.search(r'\.(jpe?g|webp)(?:$|/)', path):
+            continue
+        if re.search(r'badge|crest|sponsor|logo|highlights?|promo|ticket|illustrat|graphic|scorecard|supporter|/og-default|archive|placeholder', path + ' ' + alt.lower()):
+            continue
+        if club == 'The Guardian' and not alt:
+            continue
+        if club == 'DNA':
+            words = key_spaced(alt)
+            if not ('photo' in words and 'racing' in words and mentions(words, labels(away if home == 'Strasbourg' else home))):
+                continue
+            if re.search(r'\b20\d\d\b|archive|saison derni', alt, re.I):
+                continue
+        photo = {'url': src, 'source': url, 'credit': club, 'caption': alt or article, 'kind': 'match_photo'}
+        if usable is None or usable(photo):
+            return photo
+
+
+def report_photo(url, club, home, away, score, day, fetch, scorers=(), usable=None):
+    from bs4 import BeautifulSoup
+    page = club_story(club, url, day, fetch) if club in CLUB_CMS else fetch(url)
+    soup = BeautifulSoup(page, 'html.parser')
+    h1 = soup.select_one('h1')
+    if not h1 or not date_matches(soup, url, day):
+        return
+    title = h1.get_text(' ', strip=True)
+    if EXCLUDE.search(key_spaced(title)):
+        return
+    root = soup.select_one('article.bl-article, article.m-article, .elementor-widget-theme-post-content, .Article, .article-body') or h1.find_parent('article') or soup.select_one('main') or soup
+    desc = soup.select_one('meta[property="og:description"]')
+    main_text = root.get_text(' ', strip=True)
+    lead = title + ' ' + (desc.get('content', '') if desc else '') + ' ' + main_text[:3000]
+    # A club can describe itself as "we"; the other side must also be in its report.
+    named = key_spaced(lead)
+    if not all(team == club or mentions(named, labels(team)) for team in (home, away)):
+        return
+    h, a = score.split('–')
+    scoreline = rf'(?<!\d)(?:{h}\s*[-–:]\s*{a}|{a}\s*[-–:]\s*{h})(?!\d)'
+    title_score = re.search(r'(?<!\d)(\d+)\s*[-–:]\s*(\d+)(?!\d)', title)
+    if title_score:
+        before, after = key_spaced(title[:title_score.start()]), key_spaced(title[title_score.end():])
+        for first, second, expected in ((home, away, (h, a)), (away, home, (a, h))):
+            if mentions(before, labels(first)) and mentions(after, labels(second)) and title_score.groups() != expected:
+                return None
+    ordered = key_spaced(title)
+    named_scores = (any(n + ' ' + h + ' ' in ordered + ' ' for n in labels(home))
+                    and any(n + ' ' + a + ' ' in ordered + ' ' for n in labels(away)))
+    # Some clubs describe the deciding goal without printing a numerical score.
+    # Cross-check their result narrative against the separately recorded goal events.
+    players = {key_spaced(name) for name in scorers if name and len(key_spaced(name).split()) >= 2}
+    narrative = (club in (home, away) and 'fa cup' in named and
+                 re.search(r'\b(defeat|winner|victory|proved the difference|eliminated)\b', named) and
+                 mentions(named, players) and not re.search(r'\b\d+\s*[-–:]\s*\d+\b', title))
+    if not (re.search(scoreline, lead) or named_scores or narrative):
+        return
+    if club == 'Bundesliga' and 'spielbericht' not in url:
+        return
+    if club == 'The Guardian' and 'match-report' not in url:
+        return
+    if club in CLUB_NEWS and club not in {'Lille','Lens','Paris FC','AS Monaco'} and 'fa cup' not in named:
+        return
+    return picture(soup, title, url, club, home, away, usable)
+
+
+def find(slug, home, away, kickoff, score, fetch, scorers=(), usable=None):
+    sources = []
+    if slug == 'ger.1':
+        sources = [('Bundesliga', 'https://www.bundesliga.com/de/bundesliga/news')]
+    elif slug == 'eng.1':
+        day = kickoff.astimezone(ZoneInfo('Europe/London'))
+        sources = [('The Guardian', day.strftime('https://www.theguardian.com/football/%Y/%b/%d/all').lower())]
+    elif slug in ('eng.fa', 'fra.1'):
+        sources = [(t, CLUB_NEWS[t]) for t in (home, away) if t in CLUB_NEWS]
+        if slug == 'fra.1' and 'Strasbourg' in (home, away):
+            sources.append(('DNA', 'https://www.dna.fr/sport/rcsa-racing-club-strasbourg'))
+    if not sources:
+        return
+    day = kickoff.astimezone(ZoneInfo('Europe/London' if slug.startswith('eng.') else 'Europe/Paris')).date()
+    for club, index in sources:
+        try:
+            urls = candidates(index, [labels(home), labels(away)], day, fetch)
+        except (ValueError, OSError, http.client.HTTPException):
+            continue
+        for url in urls:
+            try:
+                photo = report_photo(url, club, home, away, score, day, fetch, scorers, usable)
+            except (ValueError, OSError, http.client.HTTPException):
+                continue
+            if photo:
+                return photo

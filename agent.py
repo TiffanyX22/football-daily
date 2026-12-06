@@ -19,6 +19,7 @@ import domestic_cups
 import fixture_recap
 import broadcast_sources
 import match_photos
+import report_photos
 
 LA = ZoneInfo('America/Los_Angeles')
 UTC = dt.timezone.utc
@@ -420,7 +421,7 @@ def optional_source(lookup, *args):
         return None
 
 
-def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_failed):
+def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_failed, timeline=()):
     primary = next((p for p in pictures if match_photos.prepare(p, fetch)), None)
     if not score or (primary and not previous_failed):
         return [primary] if primary else []
@@ -438,6 +439,11 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
             photo = optional_source(lookup, *args)
             if photo:
                 yield photo
+        scorers = [p['player']['name'] for p in timeline if p.get('scoring') and (p.get('player') or {}).get('name')]
+        photo = optional_source(report_photos.find, *args, scorers,
+                                lambda p: p['url'] not in tried and match_photos.prepare(p, secondary_fetch))
+        if photo:
+            yield photo
 
     for photo in alternatives():
         url = photo['url']
@@ -456,7 +462,7 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
 
 
 def discover_media(summary, event, slug, home, away, finished, rules, photo_limit=2, focus=None, score=None,
-                   previous_failed=frozenset()):
+                   previous_failed=frozenset(), timeline=()):
     from media import UEFA_BASE, uefa_fixture, uefa_photos, uefa_highlights, first_side, league_highlights
     pictures = optional_source(photos, summary, event['id'], photo_limit) or []
     if focus:
@@ -471,7 +477,7 @@ def discover_media(summary, event, slug, home, away, finished, rules, photo_limi
     reviewed_images, reviewed_videos = optional_source(curated_assets, event['id'], home, away, gallery_requested) or ([], [])
     pictures = pictures + [p for p in reviewed_images if p['url'] not in {x['url'] for x in pictures}]
     if not gallery_requested:
-        return daily_photos(pictures, slug, home, away, instant(event['date']), score, finished, previous_failed), []
+        return daily_photos(pictures, slug, home, away, instant(event['date']), score, finished, previous_failed, timeline), []
     clips = reviewed_videos
     if not clips:
         reviewed = json.loads(Path(__file__).with_name('reviewed-media.json').read_text()).get(event['id'], {})
@@ -503,7 +509,7 @@ def refresh_media(report, rules, already_checked=()):
             event = {'id': match['id'], 'date': match['kickoff']}
             failed = {p['url'] for p in match.get('photos', [])} if not match.get('poster', {}).get('image_embedded') else set()
             pictures, _ = discover_media(summary, event, match['slug'], match['home'],
-                                              match['away'], instant(match['finished']), rules, score=match['score'], previous_failed=failed)
+                                              match['away'], instant(match['finished']), rules, score=match['score'], previous_failed=failed, timeline=match.get('timeline', []))
             if pictures:
                 match['photos'] = pictures[:1]
         except Exception as exc:
@@ -643,7 +649,7 @@ def make_match(slug, event, start, end, rules, photo_limit=2, focus_team_id=None
                 own += ['Real Madrid', 'Madrid', 'Los Blancos', 'Merengues']
             focus = (focus_terms(own), focus_terms(other))
     try:
-        pictures, clips = discover_media(summary, event, slug, home, away, finished, rules, photo_limit, focus, score='–'.join(scores))
+        pictures, clips = discover_media(summary, event, slug, home, away, finished, rules, photo_limit, focus, score='–'.join(scores), timeline=timeline)
     except Exception as exc:
         print(f"Media discovery {event['id']}: {type(exc).__name__}")
         if focus_team_id:

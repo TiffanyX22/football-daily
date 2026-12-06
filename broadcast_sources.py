@@ -169,13 +169,14 @@ def model_blocks(tree, kind):
 def bbc_stream(page):
     marker = 'window.__INITIAL_DATA__='
     if marker not in page:
-        return {}, {}
+        return {}, {}, {}
     encoded, _ = json.JSONDecoder().raw_decode(page.split(marker, 1)[1])
     data = json.loads(encoded)['data']
     header = next((v['data']['sportDataEvent'] for k, v in data.items()
                    if k.startswith('live-header?') and v['data'].get('sportDataEvent')), {})
     stream = next((v['data'] for k, v in data.items() if k.startswith('stream?')), {})
-    return header, stream
+    article = next((v['data'].get('metadata', {}) for k, v in data.items() if k.startswith('article?')), {})
+    return header, stream, article
 
 
 def live_post_photo(posts, aliases, kickoff, finished, url):
@@ -196,12 +197,39 @@ def live_post_photo(posts, aliases, kickoff, finished, url):
     return None
 
 
+def bbc_report_photo(article, page, aliases, game, kickoff):
+    image = article.get('indexImage') or {}
+    alt = image.get('alt', '')
+    published = article.get('lastPublished') or article.get('firstPublished')
+    if not image.get('isEditorialImage') or not isinstance(published, (int, float)):
+        return None
+    if not kickoff.timestamp() <= published / 1000 <= (game['at'] + dt.timedelta(days=1)).timestamp():
+        return None
+    words = ' ' + key_spaced(alt) + ' '
+    if not all(any(n and f' {n} ' in words for n in group) for group in aliases):
+        return None
+    if not re.search(r'scor(?:ed|es|ing)|tackl|celebrat|shoots|header|saves|challenge', alt, re.I):
+        return None
+    if re.search(r'archive|file photo|last season|training|preview|graphic|previous meeting', alt, re.I):
+        return None
+    from bs4 import BeautifulSoup
+    for raw in model_blocks(image, 'rawImage'):
+        if not raw.get('copyrightHolder') or not raw.get('locator'):
+            continue
+        for el in BeautifulSoup(page, 'html.parser').find_all('img', alt=alt):
+            src = el.get('src', '')
+            if src.startswith('https://ichef.bbci.co.uk/') and raw['locator'] in urlsplit(src).path:
+                return dict(url=src, caption=alt, credit=raw['copyrightHolder'] + ' / BBC Sport',
+                            source=game['url'], kind='match_photo')
+    return None
+
+
 @functools.lru_cache(maxsize=192)
 def bbc_photo(slug, home, away, kickoff, score, fetch):
     game = bbc_fixture(slug, home, away, kickoff, score, fetch)
     if not game:
         return None
-    header, stream = bbc_stream(game['page'])
+    header, stream, article = bbc_stream(game['page'])
     aliases = []
     for side, team in [('home', home), ('away', away)]:
         entry = header.get(side, {})
@@ -209,11 +237,14 @@ def bbc_photo(slug, home, away, kickoff, score, fetch):
             return None
         aliases.append(names(team) | {key_spaced(entry.get('shortName', ''))})
 
+    report = bbc_report_photo(article, game['page'], aliases, game, kickoff)
+    if report:
+        return report
     # Earlier pages contain in-game shots after post-match interviews fill page one.
     for number in range(1, min(stream.get('page', {}).get('total', 1), 6) + 1):
         url = game['url'] if number == 1 else game['url'] + '?page=' + str(number)
         if number > 1:
-            _, stream = bbc_stream(fetch(url))
+            _, stream, _ = bbc_stream(fetch(url))
             if stream.get('page', {}).get('index') != number:
                 break
         posts = stream.get('results', [])

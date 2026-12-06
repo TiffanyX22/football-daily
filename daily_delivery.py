@@ -68,7 +68,7 @@ def phase(report, state, strict=False):
 def retry_interval(attempts):
     if attempts >= SLOW_RETRY_AFTER:
         return dt.timedelta(days=1)
-    return dt.timedelta(minutes=15 if attempts < 3 else 60)
+    return dt.timedelta(minutes=15 if attempts < 12 else 60)
 
 
 def retry_due(entry, now=None):

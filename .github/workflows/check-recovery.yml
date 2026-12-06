@@ -1,0 +1,73 @@
+name: Check historical report recovery
+on:
+  workflow_dispatch:
+    inputs:
+      report_date:
+        description: LA report date (YYYY-MM-DD)
+        required: true
+        type: string
+      baseline:
+        description: Full commit SHA containing the incomplete report
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      REPORT_DATE: ${{ inputs.report_date }}
+      BASELINE: ${{ inputs.baseline }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the production renderer
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y fonts-noto-cjk
+      - name: Load the incomplete edition and remove subsequent manual photo selections
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os, re, urllib.request
+          from pathlib import Path
+          from daily_delivery import missing_media
+          day = dt.date.fromisoformat(os.environ['REPORT_DATE']).isoformat()
+          sha = os.environ['BASELINE']
+          assert re.fullmatch(r'[0-9a-f]{40}', sha)
+          url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{sha}/docs/reports/{day}.json"
+          with urllib.request.urlopen(url, timeout=30) as response:
+              report = json.load(response)
+          assert report['day'] == day and not report['partial_day']
+          missing = missing_media(report)
+          assert missing, 'Baseline has no missing photos'
+          Path(f'docs/reports/{day}.json').write_text(json.dumps(report))
+          Path('reviewed-media.json').write_text('{}')
+          print(f'Replaying {len(missing)} missing match posters from a {len(report["matches"])}-match edition.')
+          PY
+      - name: Run the same recovery command as the scheduled worker
+        run: python agent.py --date "$REPORT_DATE" --refresh-media
+      - name: Verify eligibility and build the email with its attachments offline
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from daily_delivery import missing_media
+          from mail_report import build_messages
+          day = os.environ['REPORT_DATE']
+          report = json.loads(Path(f'docs/reports/{day}.json').read_text())
+          missing = missing_media(report)
+          for m in report['matches']:
+              print(m['home'], m['score'], m['away'], missing.get(str(m['id'])) or m['photos'][0]['source'])
+          assert not missing and not report['errors'], (missing, report['errors'])
+          messages = build_messages(report, Path('docs'), 'sender@example.invalid', 'reader@example.invalid')
+          attached = [part for msg in messages for part in msg.iter_attachments()]
+          pngs = [p.get_filename() for p in attached if p.get_content_type() == 'image/png']
+          assert all(m['poster']['filename'] in pngs for m in report['matches'])
+          assert sum(p.get_content_type() == 'application/zip' for p in attached) == len(messages)
+          print(f'{len(pngs)} PNG attachments and {len(messages)} ZIP files verified offline.')
+          PY

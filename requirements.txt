@@ -1,2 +1,3 @@
 Pillow>=11,<13
 qrcode>=8,<9
+beautifulsoup4>=4.12,<5

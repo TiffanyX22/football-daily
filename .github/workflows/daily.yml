@@ -11,6 +11,7 @@ on:
       - media.py
       - broadcast_sources.py
       - match_photos.py
+      - report_photos.py
       - fixture_recap.py
       - domestic_cups.py
       - agent.py
