@@ -215,7 +215,7 @@
     "accepted": 1
   },
   "2026-12-05": {
-    "status": "reserved",
+    "status": "complete",
     "strict": true,
     "attempts": 5,
     "last_attempt": "2026-12-05T18:24:14.152392-08:00",
