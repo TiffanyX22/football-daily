@@ -223,3 +223,50 @@ def bbc_photo(slug, home, away, kickoff, score, fetch):
         if not posts or all(timestamp(p['dates']['firstPublished']) < kickoff for p in posts):
             break
     return None
+
+
+def laliga_page(page):
+    script = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    return json.loads(script[1])['props']['pageProps'] if script else {}
+
+
+@functools.lru_cache(maxsize=4)
+def laliga_results(fetch):
+    page = fetch('https://www.laliga.com/en-GB/laliga-easports/results')
+    props = laliga_page(page)
+    links = set(re.findall(r'href="(/en-GB/match/[^"?#]+)"', page))
+    return props.get('matches', []), links
+
+
+def laliga_photo(slug, home, away, kickoff, score, fetch):
+    if slug != 'esp.1':
+        return None
+    matches, links = laliga_results(fetch)
+    aliases = {'Racing Santander': ['R. Racing Club'], 'Deportivo': ['RC Deportivo'],
+               'Villarreal': ['Villarreal CF'], 'Levante': ['Levante UD'], 'Celta Vigo': ['Celta']}
+    def team_matches(team, side):
+        official = {key_spaced(side.get(k) or '') for k in ('nickname', 'boundname', 'name')}
+        return bool(official & (names(team) | {key_spaced(n) for n in aliases.get(team, [])}))
+    for match in matches:
+        if match.get('status') != 'FullTime' or timestamp(match['date']) != kickoff:
+            continue
+        if not team_matches(home, match['home_team']) or not team_matches(away, match['away_team']):
+            continue
+        if f"{match['home_score']}–{match['away_score']}" != score:
+            continue
+        path = '/en-GB/match/' + match['slug']
+        if path not in links:
+            continue
+        url = 'https://www.laliga.com' + path
+        detail = laliga_page(fetch(url))
+        fixture = detail.get('match', {})
+        if fixture.get('id') != match['id'] or fixture.get('status') != 'FullTime':
+            continue
+        day = kickoff.astimezone(ZoneInfo('Europe/Madrid')).strftime('%Y/%m/%d')
+        for photo in detail.get('data', {}).get('images', []):
+            src = (photo.get('resizes') or {}).get('xlarge', '')
+            if (src.startswith(f'https://assets.laliga.com/assets/{day}/xlarge/')
+                    and re.search(r'\.jpe?g$', photo.get('name', ''), re.I)):
+                return dict(url=src, source=url, credit='LALIGA', kind='match_photo',
+                            caption=f'{home} {score} {away} · LALIGA 官方现场照')
+    return None

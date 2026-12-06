@@ -104,7 +104,7 @@ def normalized(name):
     name = ''.join(c for c in unicodedata.normalize('NFKD', name.lower()) if not unicodedata.combining(c))
     aliases = {'man utd': 'manchester united', 'man city': 'manchester city', 'milan': 'ac milan',
                'atl madrid': 'atletico madrid', 'w bremen': 'werder bremen', 'sociedad': 'real sociedad',
-               'racing': 'racing santander', 'paris fc': 'paris fc', 'le mans': 'le mans',
+               'racing': 'racing santander', 'racing de santander': 'racing santander', 'paris fc': 'paris fc', 'le mans': 'le mans',
                'leeds': 'leeds united', 'coventry': 'coventry city', 'ipswich': 'ipswich town',
                'inter': 'internazionale', 'paderborn': 'sc paderborn 07', 'schalke': 'schalke 04',
                'hamburg': 'hamburg sv', 'b munich': 'bayern munich', 'cologne': 'fc cologne',
@@ -434,7 +434,7 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
         recap = optional_source(fixture_recap.match_recap, *args)
         if recap and recap.get('photo'):
             yield recap['photo']
-        for lookup in (broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
+        for lookup in (broadcast_sources.laliga_photo, broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
             photo = optional_source(lookup, *args)
             if photo:
                 yield photo

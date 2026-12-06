@@ -76,6 +76,23 @@ class SourceRecoveryTests(unittest.TestCase):
             self.assertEqual(match['completion_evidence']['source'], BBC_GAME)
             self.assertIsNone(agent.make_match('eng.1', event, *agent.window(dt.date(2026, 12, 5)), {}))
 
+    def test_laliga_match_photos_require_same_fixture_and_dated_photo_asset(self):
+        slug = 'racing-deportivo'
+        game = dict(id=439, slug=slug, date=KICKOFF.isoformat(), status='FullTime', home_score=1, away_score=2,
+                    home_team={'nickname': 'R. Racing Club'}, away_team={'nickname': 'RC Deportivo'})
+        image = 'https://assets.laliga.com/assets/2026/12/04/xlarge/match.jpeg'
+        def page(data):
+            return '<script id="__NEXT_DATA__">' + json.dumps({'props': {'pageProps': data}}) + '</script>'
+        board = page({'matches': [game]}) + f'<a href="/en-GB/match/{slug}">report</a>'
+        for detail_id, url, expected in [(439, image, True), (440, image, False),
+                                          (439, image.replace('/12/04/', '/12/03/'), False)]:
+            detail = page({'match': dict(game, id=detail_id),
+                           'data': {'images': [{'name': 'match.JPG', 'resizes': {'xlarge': url}}]}})
+            fetch = Mock(side_effect=[board, detail])
+            photo = broadcasters.laliga_photo('esp.1', 'Racing Santander', 'Deportivo', KICKOFF, '1–2', fetch)
+            self.assertEqual(bool(photo), expected)
+        self.assertEqual(agent.normalized('Racing de Santander'), agent.normalized('Racing Santander'))
+
     def test_club_recap_with_rounded_publication_hour_only_proves_a_photo(self):
         url = 'https://www.rcdespanyol.com/en/new/match-report-alaves/123'
         src = 'https://www.rcdespanyol.com/uploads/_images/news/123/resized/photo.jpg'
