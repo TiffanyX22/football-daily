@@ -215,7 +215,7 @@
     "accepted": 1
   },
   "2026-12-05": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": true,
     "attempts": 5,
     "last_attempt": "2026-12-05T18:24:14.152392-08:00",
@@ -264,6 +264,9 @@
         "数据核对：独立赛果源有记录但主清单未匹配：Racing de Santander 1–2 Deportivo（可能漏报或队名别名缺失）"
       ],
       "sent_at": "2026-12-05T16:04:23.887344-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 3,
+    "accepted": 0
   }
 }
