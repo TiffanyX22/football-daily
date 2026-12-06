@@ -2,8 +2,8 @@
   "kind": "real_madrid",
   "day": "2026-12-06",
   "start": "2026-11-24T00:00:00-08:00",
-  "end": "2026-12-06T09:38:23.255194-08:00",
-  "generated": "2026-12-06T09:38:23.255194-08:00",
+  "end": "2026-12-06T09:53:22.295938-08:00",
+  "generated": "2026-12-06T09:53:22.295938-08:00",
   "matches": [
     {
       "id": "401882785",
@@ -59,7 +59,14 @@
           "text": "Goal! Athletic Club 1, Real Madrid 1. Dean Huijsen (Real Madrid) left footed shot from the centre of the box to the bottom right corner following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1206/r1756382_1296x729_16-9.jpg",
+          "caption": "Dean Huijsen of Real Madrid CF celebrates after scoring his team first goal during the LaLiga EA Sports 2026/27 match between Athletic Club and Real Madrid at Estadio de San Mames on December 06, 2026 in Bilbao, Spain.",
+          "credit": "Diego Souto/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882785"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Athletic",
@@ -88,13 +95,21 @@
         "Real Madrid：37分，第2名，已赛16场，距本组榜首8分。"
       ],
       "impact": "Athletic Club本场获得1分，Real Madrid获得1分。",
-      "gallery": [],
+      "gallery": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1206/r1756382_1296x729_16-9.jpg",
+          "caption": "Dean Huijsen of Real Madrid CF celebrates after scoring his team first goal during the LaLiga EA Sports 2026/27 match between Athletic Club and Real Madrid at Estadio de San Mames on December 06, 2026 in Bilbao, Spain.",
+          "credit": "Diego Souto/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882785"
+        }
+      ],
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882785-gallery.html",
       "poster": {
         "filename": "madrid-401882785-zh-en.png",
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-06/madrid-401882785-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       }
     }

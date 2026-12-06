@@ -16,14 +16,9 @@
       "sent_at": "2026-12-02T20:18:56.642313+00:00"
     },
     "401882785": {
-      "status": "waiting_materials",
-      "missing": [
-        "缺已核实配图",
-        "缺本场照片图集",
-        "海报未嵌入图片"
-      ],
-      "last_attempt": "2026-12-06T17:38:23.255194+00:00",
-      "match": "Athletic Club vs Real Madrid"
+      "status": "reserved",
+      "reserved_at": "2026-12-06T17:53:22.295938+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
