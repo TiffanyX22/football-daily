@@ -1,0 +1,98 @@
+{
+  "kind": "real_madrid",
+  "day": "2026-12-06",
+  "start": "2026-11-24T00:00:00-08:00",
+  "end": "2026-12-06T09:28:19.913716-08:00",
+  "generated": "2026-12-06T09:28:19.913716-08:00",
+  "matches": [
+    {
+      "id": "401882785",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "score": "1–1",
+      "kickoff": "2026-12-06T07:15:00-08:00",
+      "finished": "2026-12-06T09:12:34-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882785/real-madrid-athletic-club",
+      "timeline": [
+        {
+          "minute": "33'",
+          "type": "Red Card",
+          "players": "Aurélien Tchouaméni",
+          "player": {
+            "id": "265919",
+            "name": "Aurélien Tchouaméni",
+            "name_zh": "奥雷利安·楚阿梅尼",
+            "number": "14"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Aurélien Tchouaméni (Real Madrid) is shown the red card."
+        },
+        {
+          "minute": "51'",
+          "type": "Goal - Header",
+          "players": "Aymeric Laporte",
+          "player": {
+            "id": "159317",
+            "name": "Aymeric Laporte",
+            "name_zh": "埃梅里克·拉波爾特",
+            "number": "14"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Athletic Club 1, Real Madrid 0. Aymeric Laporte (Athletic Club) header from the centre of the box to the top right corner. Assisted by Alex Berenguer with a cross following a corner."
+        },
+        {
+          "minute": "56'",
+          "type": "Goal",
+          "players": "Dean Huijsen",
+          "player": {
+            "id": "356000",
+            "name": "Dean Huijsen",
+            "name_zh": "迪恩·赫伊森",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Athletic Club 1, Real Madrid 1. Dean Huijsen (Real Madrid) left footed shot from the centre of the box to the bottom right corner following a corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Athletic",
+          "ATH"
+        ],
+        "away": [
+          "Real Madrid",
+          "RMA"
+        ]
+      },
+      "team_logos": {
+        "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Athletic Club：20分，第8名，已赛14场，距本组榜首25分。",
+        "Real Madrid：37分，第2名，已赛16场，距本组榜首8分。"
+      ],
+      "impact": "Athletic Club本场获得1分，Real Madrid获得1分。",
+      "gallery": [],
+      "poster": {
+        "filename": "madrid-401882785-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-06/madrid-401882785-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      }
+    }
+  ],
+  "errors": [],
+  "partial_day": false,
+  "coverage": "皇马男足赛后独立图文",
+  "email_subject": "皇马赛后特辑 · Athletic Club 1–1 Real Madrid · 2026-12-06"
+}

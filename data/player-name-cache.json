@@ -3592,5 +3592,20 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-06T00:48:30.759768+00:00"
+  },
+  "265919": {
+    "english": "Aurélien Tchouaméni",
+    "chinese": "奥雷利安·楚阿梅尼",
+    "source": "https://www.wikidata.org/wiki/Q46951844"
+  },
+  "159317": {
+    "english": "Aymeric Laporte",
+    "chinese": "埃梅里克·拉波爾特",
+    "source": "https://www.wikidata.org/wiki/Q3855340"
+  },
+  "356000": {
+    "english": "Dean Huijsen",
+    "chinese": "迪恩·赫伊森",
+    "source": "https://www.wikidata.org/wiki/Q112184628"
   }
 }
