@@ -62,6 +62,14 @@ class SourceRecoveryTests(unittest.TestCase):
         self.assertEqual(photo['source'], BBC_GAME + '?page=2')
         self.assertEqual(photo['caption'], 'Sam Parker has a shot')
 
+    def test_bbc_extra_time_board_without_at_or_provisional_status(self):
+        url = broadcasters.BBC + '/sport/football/live/abc'
+        def board(status):
+            return f'<a href="/sport/football/live/abc"><span>Plymouth Parkway 0 , Barnet 1 {status}</span></a>'
+        self.assertEqual(broadcasters.bbc_scores(KICKOFF.date(), Mock(return_value=board('After extra time'))),
+                         [('plymouth parkway', 'barnet', '0–1', url)])
+        self.assertFalse(broadcasters.bbc_scores(KICKOFF.date(), Mock(return_value=board('Extra time'))))
+
     def test_league_without_espn_whistle_uses_next_source_after_outage(self):
         sides = [{'homeAway': side, 'team': {'displayName': club}, 'score': score}
                  for side, club, score in [('home', ARGS[1], '0'), ('away', ARGS[2], '2')]]
@@ -92,6 +100,18 @@ class SourceRecoveryTests(unittest.TestCase):
             photo = broadcasters.laliga_photo('esp.1', 'Racing Santander', 'Deportivo', KICKOFF, '1–2', fetch)
             self.assertEqual(bool(photo), expected)
         self.assertEqual(agent.normalized('Racing de Santander'), agent.normalized('Racing Santander'))
+
+    def test_laliga_club_suffixes_preserve_distinct_teams_and_scores(self):
+        game = dict(id=15, slug='getafe-valencia', date=KICKOFF.isoformat(), status='FullTime',
+                    home_team={'nickname': 'Getafe CF'}, away_team={'nickname': 'Valencia CF'}, home_score=0, away_score=3)
+        image = 'https://assets.laliga.com/assets/2026/12/04/xlarge/game.jpg'
+        detail = {'match': game, 'data': {'images': [{'name': 'action.jpg', 'resizes': {'xlarge': image}}]}}
+        with patch.object(broadcasters, 'laliga_results', return_value=([game], {'/en-GB/match/getafe-valencia'})), \
+                patch.object(broadcasters, 'laliga_page', return_value=detail):
+            args = ('esp.1', 'Getafe', 'Valencia', KICKOFF)
+            self.assertEqual(broadcasters.laliga_photo(*args, '0–3', Mock())['url'], image)
+            self.assertIsNone(broadcasters.laliga_photo(*args, '3–0', Mock()))
+            self.assertIsNone(broadcasters.laliga_photo('esp.1', 'Getafe B', 'Valencia', KICKOFF, '0–3', Mock()))
 
     def test_club_recap_with_rounded_publication_hour_only_proves_a_photo(self):
         url = 'https://www.rcdespanyol.com/en/new/match-report-alaves/123'

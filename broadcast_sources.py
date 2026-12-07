@@ -126,7 +126,7 @@ def bbc_scores(day, fetch):
     page = fetch(f'{BBC}/sport/football/scores-fixtures/{day}')
     games = []
     for path, body in re.findall(r'<a\b[^>]*href="(/sport/football/live/[a-z0-9]+)"[^>]*>(.*?)</a>', page, re.S):
-        scoreline = re.search(r'>([^<>]+?) (\d+)\s*,\s*([^<>]+?) (\d+) at (?:Full time|After Extra Time|Full time after extra time)<', body, re.I)
+        scoreline = re.search(r'>([^<>]+?) (\d+)\s*,\s*([^<>]+?) (\d+) (?:at )?(?:Full time|After Extra Time|Full time after extra time)<', body, re.I)
         if scoreline:
             h, a, v, b = [html.unescape(t).strip() for t in scoreline.groups()]
             games.append((key_spaced(h), key_spaced(v), a + '–' + b, BBC + path))
@@ -208,7 +208,7 @@ def bbc_report_photo(article, page, aliases, game, kickoff):
     words = ' ' + key_spaced(alt) + ' '
     if not all(any(n and f' {n} ' in words for n in group) for group in aliases):
         return None
-    if not re.search(r'scor(?:ed|es|ing)|tackl|celebrat|shoots|header|saves|challenge', alt, re.I):
+    if not re.search(r'match action|scor(?:ed|es|ing)|tackl|celebrat|shoots|header|saves|challenge', alt, re.I):
         return None
     if re.search(r'archive|file photo|last season|training|preview|graphic|previous meeting', alt, re.I):
         return None
@@ -275,9 +275,17 @@ def laliga_photo(slug, home, away, kickoff, score, fetch):
     matches, links = laliga_results(fetch)
     aliases = {'Racing Santander': ['R. Racing Club'], 'Deportivo': ['RC Deportivo'],
                'Villarreal': ['Villarreal CF'], 'Levante': ['Levante UD'], 'Celta Vigo': ['Celta']}
+    def club_label(label):
+        # League feeds vary in their use of Spanish legal and sporting suffixes.
+        name = key_spaced(label)
+        name = re.sub(r'^(?:(?:ca|cd|rcd|rc|cf|ud|club atletico) )+', '', name)
+        name = re.sub(r' (?:(?:club de futbol|cf|fc|ud|sad) ?)+$', '', name)
+        return name.replace('atletico de madrid', 'atletico madrid')
+
     def team_matches(team, side):
         official = {key_spaced(side.get(k) or '') for k in ('nickname', 'boundname', 'name')}
-        return bool(official & (names(team) | {key_spaced(n) for n in aliases.get(team, [])}))
+        expected = names(team) | {key_spaced(n) for n in aliases.get(team, [])}
+        return bool(({club_label(n) for n in official} & {club_label(n) for n in expected}) - {''})
     for match in matches:
         if match.get('status') != 'FullTime' or timestamp(match['date']) != kickoff:
             continue
