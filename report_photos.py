@@ -58,11 +58,12 @@ def mentions(text, choices):
 
 
 @functools.lru_cache(maxsize=64)
-def index_links(index, fetch):
+def index_links(index, fetch, cms=None):
     from bs4 import BeautifulSoup
     club = next((t for t in CLUB_CMS if CLUB_NEWS[t] == index), None)
-    if club and not index.endswith('.xml'):
-        api = f'https://news.cms.web.gc.{CLUB_CMS[club]}/v2/search?sort=publishedDateTime%3Adesc&page.size=30'
+    cms = cms or CLUB_CMS.get(club)
+    if cms and not index.endswith('.xml'):
+        api = f'https://news.cms.web.gc.{cms}/v2/search?sort=publishedDateTime%3Adesc&page.size=30'
         rows = [row.get('attributes', {}) for row in json.loads(fetch(api)).get('data', [])]
         return [(urljoin(index, row['postSlug']), row.get('postTitle', '')) for row in rows
                 if row.get('postStatus') == 'Published' and row.get('postSlug', '').startswith('/news/')]
@@ -81,10 +82,10 @@ def index_links(index, fetch):
     return list(links.items())
 
 
-def candidates(index, teams, day, fetch):
+def candidates(index, teams, day, fetch, cms=None):
     ranked = []
     dates = [(day + dt.timedelta(days=i)) for i in (0, 1)]
-    for url, title in index_links(index, fetch):
+    for url, title in index_links(index, fetch, cms):
         path = urlsplit(url).path
         if urlsplit(index).hostname == 'www.ogcnice.com' and '/fr/resume/' not in path:
             continue
@@ -116,9 +117,9 @@ CLUB_CMS = {'Barnsley': 'barnsleyfcservices.co.uk', 'Reading': 'readingfcservice
             'AFC Fylde': 'afcfyldeservices.co.uk'}
 
 
-def club_story(club, url, day, fetch):
+def club_story(club, url, day, fetch, cms=None):
     """Read the published story and media records used by the club's public news page."""
-    domain = CLUB_CMS[club]
+    domain = cms or CLUB_CMS[club]
     path = urlsplit(url).path
     api = 'https://news.cms.web.gc.' + domain + '/v1/byslug?' + urlencode({'postSlug': path})
     for item in json.loads(fetch(api)).get('body') or []:
@@ -225,11 +226,11 @@ def picture(soup, article, url, club, home, away, usable):
             return photo
 
 
-def report_photo(url, club, home, away, score, day, fetch, scorers=(), usable=None, competition='eng.fa'):
+def report_photo(url, club, home, away, score, day, fetch, scorers=(), usable=None, competition='eng.fa', cms=None):
     from bs4 import BeautifulSoup
     if club == 'Nice' and '/fr/resume/' not in urlsplit(url).path:
         return None
-    page = club_story(club, url, day, fetch) if club in CLUB_CMS else fetch(url)
+    page = club_story(club, url, day, fetch, cms) if cms or club in CLUB_CMS else fetch(url)
     soup = BeautifulSoup(page, 'html.parser')
     h1 = soup.select_one('h1.article_title') or soup.select_one('h1')
     if not h1 or not date_matches(soup, url, day):
@@ -268,9 +269,54 @@ def report_photo(url, club, home, away, score, day, fetch, scorers=(), usable=No
         return
     if club == 'The Guardian' and 'match-report' not in url:
         return
-    if competition == 'eng.fa' and club in CLUB_NEWS and 'fa cup' not in named:
+    if competition == 'eng.fa' and club in (home, away) and 'fa cup' not in named:
         return
     return picture(soup, title, url, club, home, away, usable)
+
+
+@functools.lru_cache(maxsize=4)
+def efl_directory(season, fetch):
+    url = ('https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams'
+           f'?competitionID=10,11,12&seasonID={season}')
+    result = {}
+    for row in json.loads(fetch(url)).get('data', []):
+        club = row.get('attributes', {}).get('teams', {})
+        site = club.get('teamURL') or ''
+        if urlsplit(site).scheme != 'https' or not urlsplit(site).hostname:
+            continue
+        for key in ('teamName', 'teamOfficialName', 'teamShortName'):
+            label = key_spaced(club.get(key) or '')
+            if label:
+                result.setdefault(label, set()).add(site)
+    return result
+
+
+@functools.lru_cache(maxsize=128)
+def public_club_cms(site, fetch):
+    # This is the public image origin advertised by club sites using the EFL news platform.
+    domains = set(re.findall(r'https://images\.gc\.([a-z0-9-]+services\.co\.uk)(?=[/"\s])', fetch(site)))
+    return domains.pop() if len(domains) == 1 else None
+
+
+def efl_sources(home, away, day, fetch):
+    unknown = [team for team in (home, away) if team not in CLUB_CMS]
+    if not unknown:
+        return
+    try:
+        directory = efl_directory(day.year - (day.month < 7), fetch)
+    except (ValueError, OSError, http.client.HTTPException):
+        return
+    for team in unknown:
+        sites = set().union(*(directory.get(label, set()) for label in labels(team)))
+        if len(sites) != 1:
+            continue
+        site = sites.pop()
+        try:
+            cms = public_club_cms(site, fetch)
+        except (ValueError, OSError, http.client.HTTPException):
+            continue
+        if cms:
+            yield team, site, cms
 
 
 def find(slug, home, away, kickoff, score, fetch, scorers=(), usable=None):
@@ -284,17 +330,23 @@ def find(slug, home, away, kickoff, score, fetch, scorers=(), usable=None):
         sources = [(t, CLUB_NEWS[t]) for t in (home, away) if t in CLUB_NEWS]
         if slug == 'fra.1' and 'Strasbourg' in (home, away):
             sources.append(('DNA', 'https://www.dna.fr/sport/rcsa-racing-club-strasbourg'))
-    if not sources:
+    if not sources and slug != 'eng.fa':
         return
     day = kickoff.astimezone(ZoneInfo('Europe/London' if slug.startswith('eng.') else 'Europe/Paris')).date()
-    for club, index in sources:
+    def publishers():
+        for club, index in sources:
+            yield club, index, None
+        if slug == 'eng.fa':
+            yield from efl_sources(home, away, day, fetch)
+
+    for club, index, cms in publishers():
         try:
-            urls = candidates(index, [labels(home), labels(away)], day, fetch)
+            urls = candidates(index, [labels(home), labels(away)], day, fetch, cms)
         except (ValueError, OSError, http.client.HTTPException):
             continue
         for url in urls:
             try:
-                photo = report_photo(url, club, home, away, score, day, fetch, scorers, usable, competition=slug)
+                photo = report_photo(url, club, home, away, score, day, fetch, scorers, usable, competition=slug, cms=cms)
             except (ValueError, OSError, http.client.HTTPException):
                 continue
             if photo:

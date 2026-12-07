@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import Mock
 
 from daily_delivery import retry_interval
-from report_photos import candidates, club_story, labels, report_photo
+from report_photos import candidates, club_story, find, labels, report_photo
 
 
 DAY = dt.date(2026, 12, 5)
@@ -53,6 +53,37 @@ class PublishedReports(unittest.TestCase):
         video = index + '/freiburg-hoffenheim-highlights-124'
         html = f'<a href="{report}">Spielbericht</a><a href="{video}">Highlights</a>'
         self.assertEqual(candidates(index, [labels('SC Freiburg'), labels('TSG Hoffenheim')], DAY, lambda _: html), [report])
+
+    def test_unlisted_fa_cup_team_discovers_its_public_match_report(self):
+        club = 'Example Town'
+        domain = 'exampletownfcservices.co.uk'
+        index = 'https://www.exampletown.co.uk/'
+        story = '/news/2026/december/05/match-report-example-town-2-1-rovers/'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if '/v2/teams?' in url:
+                return json.dumps({'data': [{'attributes': {'teams': {'teamName': club, 'teamURL': index}}}]})
+            if url == index:
+                return f'<link rel="preconnect" href="https://images.gc.{domain}">'
+            if '/v2/search?' in url:
+                return json.dumps({'data': [{'attributes': {'postTitle': 'Match Report: Example Town 2-1 Rovers',
+                                                            'postStatus': 'Published', 'postSlug': story}}]})
+            if '/v1/byslug?' in url:
+                return json.dumps({'body': [{'postStatus': 'Published', 'postSlug': story,
+                    'publishedDateTime': str(DAY), 'postTitle': 'FA Cup match report: Example Town 2-1 Rovers',
+                    'imageData': {'status': 'ACTIVE', 'savedTimestamp': str(DAY), 'key': 'action.jpg'}}]})
+            self.fail(f'Unexpected request {url}')
+        kickoff = dt.datetime.combine(DAY, dt.time(15), dt.timezone.utc)
+        photo = find('eng.fa', club, 'Rovers', kickoff, '2–1', fetch)
+        self.assertEqual(photo['source'], index.rstrip('/') + story)
+        self.assertIn('seasonID=2026', calls[0])
+        self.assertEqual(photo['url'], f'https://images.gc.{domain}/fit-in/1440x1440/action.jpg')
+
+    def test_nice_preview_cannot_supply_the_match_photo(self):
+        fetch = Mock(side_effect=AssertionError('Preview should be rejected before fetching'))
+        self.assertIsNone(report_photo('https://www.ogcnice.com/fr/article/123/om-nice.html', 'Nice',
+                                       'Marseille', 'Nice', '1–0', DAY, fetch, competition='fra.1'))
 
     def test_early_evening_retries_continue_at_quarter_hour_intervals(self):
         self.assertEqual(retry_interval(5), dt.timedelta(minutes=15))
