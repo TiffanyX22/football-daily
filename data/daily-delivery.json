@@ -273,6 +273,31 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-06T16:03:12.075331-08:00"
+    "last_attempt": "2026-12-06T16:03:12.075331-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-06T16:04:12.519026-08:00",
+      "missing": [
+        "热那亚 / Genoa vs 都灵 / Torino：缺球员中文名：Cesare Casadei、Pietro Comuzzo、Hamed Traoré、Junior Messias、Pietro Pellegri",
+        "Salisbury FC / Salisbury FC vs Blackpool / Blackpool：缺已核实配图；海报未嵌入图片；缺球员中文名：Christopher Hamilton、Jordan Williams、Jerry Yates、Josh Bowler、Jordan Brown",
+        "奥萨苏纳 / Osasuna vs 埃尔切 / Elche：缺已核实配图；海报未嵌入图片；缺球员中文名：Aimar Oroz、Ante Budimir",
+        "纽卡斯尔联 / Newcastle United vs 桑德兰 / Sunderland：缺球员中文名：Amar Dedic",
+        "埃弗顿 / Everton vs 富勒姆 / Fulham：缺球员中文名：Hugo Larsson、Kiernan Dewsbury-Hall、Kenny Tete、Shea Charles",
+        "特鲁瓦 / Troyes vs 里昂 / Lyon：缺已核实配图；海报未嵌入图片；缺球员中文名：Alejandro Rodríguez、Corentin Tolisso、Rémi Himbert、Lucas Maronnier、Anis Ouzenadji",
+        "拉齐奥 / Lazio vs 亚特兰大 / Atalanta：缺球员中文名：Franck Kessié、Raoul Bellanova、Romano Floriani、Fisayo Dele-Bashiru、Tijjani Noslin",
+        "AFC Fylde / AFC Fylde vs Luton Town / Luton Town：缺已核实配图；海报未嵌入图片；缺球员中文名：Jordan Clark、Luke McCormick、Dylan Allen-Hadley、Archie Lang、Callum Marshall、Harrison Ashby、Jamie Donley、Jake Richards、Greg Olley",
+        "沙尔克04 / Schalke 04 vs 多特蒙德 / Borussia Dortmund：缺已核实配图；海报未嵌入图片；缺球员中文名：Serhou Guirassy",
+        "Crewe Alexandra / Crewe Alexandra vs Plymouth Argyle / Plymouth Argyle：缺已核实配图；海报未嵌入图片；缺球员中文名：Jordan Gibson、Calum Agius、Mathias Ross、Ronan Curtis、Alex Mitchell、Matús Holícek、Joel Tabiner、Bradley Ibrahim、Adrien Thibaut、Owen Oseni",
+        "雷恩 / Stade Rennais vs 布雷斯特 / Brest：缺已核实配图；海报未嵌入图片；缺球员中文名：Giovani Versini、Ludovic Ajorque、Sebastian Szymanski、Eliezer Mayenda、Adrien Thomasson、Arnaud Nordin、Gautier Lloris",
+        "托特纳姆热刺 / Tottenham Hotspur vs 阿森纳 / Arsenal：缺球员中文名：Mohammed Kudus、Gabriel Magalhães、Declan Rice",
+        "埃尔弗斯贝格 / SV Elversberg vs 斯图加特 / VfB Stuttgart：缺已核实配图；海报未嵌入图片；缺球员中文名：Francis-Ikechukwu Onyeka、Noel Futkeu、Lukas Petkov、Maurice Krattenmacher、Dzenan Pejcinovic、Lasse Günther",
+        "尤文图斯 / Juventus vs 乌迪内斯 / Udinese：缺球员中文名：Christian Kabasele、Nick Woltemade、Francisco Conceição、Kerim Alajbegovic、Bremer",
+        "Plymouth Parkway / Plymouth Parkway vs Barnet / Barnet：缺已核实配图；海报未嵌入图片；缺球员中文名：Charlie Lakin",
+        "赫塔费 / Getafe vs 瓦伦西亚 / Valencia：缺已核实配图；海报未嵌入图片；缺球员中文名：Pepelu、Arnaut Danjuma、Sebastián Boselli",
+        "马赛 / Marseille vs 尼斯 / Nice：缺已核实配图；海报未嵌入图片；缺球员中文名：Pierre-Emile Højbjerg",
+        "AC米兰 / AC Milan vs 帕尔马 / Parma：缺球员中文名：Ardon Jashari、Giovanni Fabbian",
+        "马德里竞技 / Atlético Madrid vs 皇家贝蒂斯 / Real Betis：缺已核实配图；海报未嵌入图片；缺球员中文名：Marc Pubill、Giuliano Simeone、Héctor Bellerín、Abde Ezzalzouli、Dani Ceballos、Antony"
+      ]
+    }
   }
 }
