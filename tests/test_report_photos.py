@@ -63,7 +63,7 @@ class PublishedReports(unittest.TestCase):
         def fetch(url):
             calls.append(url)
             if '/v2/teams?' in url:
-                return json.dumps({'data': [{'attributes': {'teams': {'teamName': club, 'teamURL': index}}}]})
+                return json.dumps({'data': [{'attributes': {'teams': {'teamName': club, 'teamURL': index.replace('https://', 'http://')}}}]})
             if url == index:
                 return f'<link rel="preconnect" href="https://images.gc.{domain}">'
             if '/v2/search?' in url:
@@ -79,6 +79,28 @@ class PublishedReports(unittest.TestCase):
         self.assertEqual(photo['source'], index.rstrip('/') + story)
         self.assertIn('seasonID=2026', calls[0])
         self.assertEqual(photo['url'], f'https://images.gc.{domain}/fit-in/1440x1440/action.jpg')
+
+    def test_italian_picture_identifies_both_teams_date_and_credit_after_primary_photo_fails(self):
+        kickoff = dt.datetime.combine(DAY, dt.time(17), dt.timezone.utc)
+        source = 'https://football-italia.net/serie-a-milan-parma/'
+        root = 'https://icdn.football-italia.net/wp-content/uploads/2026/12/'
+        def figure(name, teams, day):
+            return (f'<figure><img src="{root}{name}.jpg"><figcaption>A shot during the Serie A match between '
+                    f'{teams} at San Siro on December {day}, 2026. (Photo by Example/Getty Images)</figcaption></figure>')
+        body = (figure('other', 'AC Milan and Genoa', '05') + figure('archive', 'AC Milan and Parma', '03') +
+                figure('invalid', 'AC Milan and Parma', '05') + figure('action', 'AC Milan and Parma', '05'))
+        def fetch(url):
+            if '/posts?' in url:
+                return json.dumps([{'id': 4, 'link': source, 'title': {'rendered': 'Serie A | Milan 1-0 Parma: Goal'}}])
+            return json.dumps({'content': {'rendered': body}})
+        checked = []
+        def usable(photo):
+            checked.append(photo['url'])
+            return photo['url'].endswith('action.jpg')
+        args = ('ita.1', 'AC Milan', 'Parma', kickoff)
+        self.assertEqual(find(*args, '1–0', fetch, usable=usable)['url'], root + 'action.jpg')
+        self.assertEqual(checked, [root + 'invalid.jpg', root + 'action.jpg'])
+        self.assertIsNone(find(*args, '0–1', fetch, usable=usable))
 
     def test_nice_preview_cannot_supply_the_match_photo(self):
         fetch = Mock(side_effect=AssertionError('Preview should be rejected before fetching'))

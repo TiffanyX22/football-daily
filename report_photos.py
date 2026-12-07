@@ -3,7 +3,7 @@ import datetime as dt
 import functools
 import http.client
 import json
-from html import escape
+from html import escape, unescape
 import re
 from urllib.parse import unquote, urlencode, urljoin, urlsplit
 from zoneinfo import ZoneInfo
@@ -281,9 +281,11 @@ def efl_directory(season, fetch):
     result = {}
     for row in json.loads(fetch(url)).get('data', []):
         club = row.get('attributes', {}).get('teams', {})
-        site = club.get('teamURL') or ''
-        if urlsplit(site).scheme != 'https' or not urlsplit(site).hostname:
+        address = urlsplit(club.get('teamURL') or '')
+        if address.scheme not in ('http', 'https') or not address.hostname:
             continue
+        # Some current league directory entries still list the old HTTP address.
+        site = address._replace(scheme='https').geturl()
         for key in ('teamName', 'teamOfficialName', 'teamShortName'):
             label = key_spaced(club.get(key) or '')
             if label:
@@ -319,7 +321,66 @@ def efl_sources(home, away, day, fetch):
             yield team, site, cms
 
 
+ITALY_NEWS = 'https://football-italia.net/wp-json/wp/v2/posts'
+
+
+@functools.lru_cache(maxsize=8)
+def italian_headlines(day, fetch):
+    params = {'after': f'{day}T00:00:00', 'before': f'{day + dt.timedelta(days=2)}T00:00:00',
+              'per_page': 100, '_fields': 'id,link,title'}
+    rows = json.loads(fetch(ITALY_NEWS + '?' + urlencode(params)))
+    if len(rows) == 100:
+        try:
+            rows.extend(json.loads(fetch(ITALY_NEWS + '?' + urlencode({**params, 'page': 2}))))
+        except (OSError, ValueError, http.client.HTTPException):
+            pass  # Page one still contains verified headlines if the optional second page is unavailable.
+    return rows
+
+
+def italian_press_photo(home, away, score, day, fetch, usable):
+    from bs4 import BeautifulSoup
+    teams = (labels(home), labels(away))
+    home_goals, away_goals = score.split('–')
+    title_score = re.compile(rf'^Serie A\s*[|:]\s*(.+?)\s+{home_goals}\s*[-–]\s*{away_goals}\s+([^:|]+)', re.I)
+    photo_date = re.compile(rf'\bon {day:%B} 0?{day.day}, {day.year}\b', re.I)
+    for row in italian_headlines(day, fetch):
+        url = row['link']
+        title = title_score.match(unescape(row['title']['rendered']))
+        if not url.startswith('https://football-italia.net/') or not title:
+            continue
+        if any(key_spaced(value) not in group for value, group in zip(title.groups(), teams)):
+            continue
+        post = json.loads(fetch(f"{ITALY_NEWS}/{int(row['id'])}?_fields=content"))
+        soup = BeautifulSoup(post['content']['rendered'], 'html.parser')
+        for figure in soup.select('figure:has(figcaption)'):
+            cap = figure.figcaption.get_text(' ', strip=True)
+            fixture = re.search(r'Serie A match between (.+?) and (.+?) (?:at|on) ', cap, re.I)
+            credit = re.search(r'\(Photo by ([^)]+)\)', cap, re.I)
+            if not fixture or not credit or not photo_date.search(cap):
+                continue
+            if not all(mentions(key_spaced(value), group) for value, group in zip(fixture.groups(), teams)):
+                continue
+            if re.search(r'archive|file photo|training|warm.up|during a previous|looks on|prior to', cap, re.I):
+                continue
+            img = figure.find('img', src=True)
+            if not img:
+                continue
+            # Use an actual publisher rendition, with the original inline image as a fallback.
+            sizes = [(int(w), src) for src, w in re.findall(r'(https://[^,\s]+)\s+(\d+)w', img.get('srcset', ''))
+                     if int(w) <= 1600]
+            for src in dict.fromkeys([max(sizes)[1], img['src']] if sizes else [img['src']]):
+                if not src.startswith('https://icdn.football-italia.net/wp-content/uploads/'):
+                    continue
+                photo = dict(url=src, source=url, caption=cap, credit=credit[1] + ' / Football Italia', kind='match_photo')
+                if usable is None or usable(photo):
+                    return photo
+    return None
+
+
 def find(slug, home, away, kickoff, score, fetch, scorers=(), usable=None):
+    if slug == 'ita.1':
+        day = kickoff.astimezone(ZoneInfo('Europe/Rome')).date()
+        return italian_press_photo(home, away, score, day, fetch, usable)
     sources = []
     if slug == 'ger.1':
         sources = [('Bundesliga', 'https://www.bundesliga.com/de/bundesliga/news')]

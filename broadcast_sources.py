@@ -269,7 +269,7 @@ def laliga_results(fetch):
     return props.get('matches', []), links
 
 
-def laliga_photo(slug, home, away, kickoff, score, fetch):
+def laliga_photo(slug, home, away, kickoff, score, fetch, usable=None):
     if slug != 'esp.1':
         return None
     matches, links = laliga_results(fetch)
@@ -302,10 +302,18 @@ def laliga_photo(slug, home, away, kickoff, score, fetch):
         if fixture.get('id') != match['id'] or fixture.get('status') != 'FullTime':
             continue
         day = kickoff.astimezone(ZoneInfo('Europe/Madrid')).strftime('%Y/%m/%d')
+        attempted = set()
         for photo in detail.get('data', {}).get('images', []):
             src = (photo.get('resizes') or {}).get('xlarge', '')
             if (src.startswith(f'https://assets.laliga.com/assets/{day}/xlarge/')
                     and re.search(r'\.jpe?g$', photo.get('name', ''), re.I)):
-                return dict(url=src, source=url, credit='LALIGA', kind='match_photo',
+                if src in attempted:
+                    continue
+                attempted.add(src)
+                item = dict(url=src, source=url, credit='LALIGA', kind='match_photo',
                             caption=f'{home} {score} {away} · LALIGA 官方现场照')
+                if usable is None or usable(item):
+                    return item
+                if len(attempted) >= 4:
+                    break  # Leave time for independent sources if the league's image server is down.
     return None

@@ -110,6 +110,10 @@ class SourceRecoveryTests(unittest.TestCase):
                 patch.object(broadcasters, 'laliga_page', return_value=detail):
             args = ('esp.1', 'Getafe', 'Valencia', KICKOFF)
             self.assertEqual(broadcasters.laliga_photo(*args, '0–3', Mock())['url'], image)
+            backup = image.replace('game.jpg', 'backup.jpg')
+            detail['data']['images'].append({'name': 'second.jpg', 'resizes': {'xlarge': backup}})
+            self.assertEqual(broadcasters.laliga_photo(*args, '0–3', Mock(),
+                                                       usable=lambda photo: photo['url'] == backup)['url'], backup)
             self.assertIsNone(broadcasters.laliga_photo(*args, '3–0', Mock()))
             self.assertIsNone(broadcasters.laliga_photo('esp.1', 'Getafe B', 'Valencia', KICKOFF, '0–3', Mock()))
 

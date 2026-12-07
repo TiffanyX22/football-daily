@@ -438,11 +438,15 @@ def daily_photos(pictures, slug, home, away, kickoff, score, finished, previous_
         if recap and recap.get('photo'):
             yield recap['photo']
         scorers = [p['player']['name'] for p in timeline if p.get('scoring') and (p.get('player') or {}).get('name')]
-        photo = optional_source(report_photos.find, *args, scorers,
-                                lambda p: p['url'] not in tried and match_photos.prepare(p, secondary_fetch))
+        def usable(photo):
+            return photo['url'] not in tried and match_photos.prepare(photo, secondary_fetch)
+        photo = optional_source(report_photos.find, *args, scorers, usable)
         if photo:
             yield photo
-        for lookup in (broadcast_sources.laliga_photo, broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
+        photo = optional_source(broadcast_sources.laliga_photo, *args, usable)
+        if photo:
+            yield photo
+        for lookup in (broadcast_sources.ard_photo, broadcast_sources.bbc_photo):
             photo = optional_source(lookup, *args)
             if photo:
                 yield photo
