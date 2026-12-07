@@ -1,0 +1,42 @@
+{
+  "401875011": {
+    "at": "2026-12-07T22:08:11.061399+00:00",
+    "kickoff": "2026-12-07T17:30Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875011"
+  },
+  "401875107": {
+    "at": "2026-12-07T22:08:11.061399+00:00",
+    "kickoff": "2026-12-07T19:45Z",
+    "score": [
+      "3",
+      "1"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875107"
+  },
+  "401882778": {
+    "at": "2026-12-07T22:08:10.938059+00:00",
+    "kickoff": "2026-12-07T20:00Z",
+    "score": [
+      "6",
+      "1"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882778"
+  },
+  "401933801": {
+    "at": "2026-12-07T22:08:10.834834+00:00",
+    "kickoff": "2026-12-07T19:30Z",
+    "score": [
+      "2",
+      "4"
+    ],
+    "slug": "eng.fa",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/summary?event=401933801"
+  }
+}
