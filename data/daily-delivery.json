@@ -310,14 +310,15 @@
     "attempts": 1,
     "last_attempt": "2026-12-07T16:03:10.967819-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-07T16:03:46.929911-08:00",
       "missing": [
         "威尼斯 / Venezia vs 萨索洛 / Sassuolo：缺球员中文名：Kieron Bowie、Andrea Adorante、Antoine Hainaut",
         "Guiseley / Guiseley vs Notts County / Notts County：缺球员中文名：Luka Smyth、Ishé Samuels-Smith、Hindolo Mustapha、Cameron Harry Wilson、Lucas Ness",
         "佛罗伦萨 / Fiorentina vs 卡利亚里 / Cagliari：缺球员中文名：Michel Adopo、Daniel Maldini、Mateo Pellegrino、Álex Jiménez、Paul Mendy、Christ Inao Oulaï、Beto",
         "塞维利亚 / Sevilla vs 马拉加 / Málaga：缺球员中文名：Lucas Stassin、Enrique Salas、Gabriel Suazo"
-      ]
+      ],
+      "sent_at": "2026-12-07T16:03:49.145600-08:00"
     }
   }
 }
