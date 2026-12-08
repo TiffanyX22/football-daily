@@ -305,7 +305,7 @@
     "accepted": 2
   },
   "2026-12-07": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": true,
     "attempts": 2,
     "last_attempt": "2026-12-07T16:08:56.405985-08:00",
@@ -319,6 +319,9 @@
         "塞维利亚 / Sevilla vs 马拉加 / Málaga：缺球员中文名：Lucas Stassin、Enrique Salas、Gabriel Suazo"
       ],
       "sent_at": "2026-12-07T16:03:49.145600-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   }
 }
