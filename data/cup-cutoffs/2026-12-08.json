@@ -1,0 +1,92 @@
+{
+  "401915284": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "3",
+      "5"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915284"
+  },
+  "401915285": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915285"
+  },
+  "401915286": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "1",
+      "1"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915286"
+  },
+  "401915287": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915287"
+  },
+  "401915288": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "0",
+      "0"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915288"
+  },
+  "401915289": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "3",
+      "3"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915289"
+  },
+  "401915290": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T17:45Z",
+    "score": [
+      "3",
+      "2"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915290"
+  },
+  "401915371": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T20:00Z",
+    "score": [
+      "1",
+      "1"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915371"
+  },
+  "401915372": {
+    "at": "2026-12-08T22:03:13.037171+00:00",
+    "kickoff": "2026-12-08T17:45Z",
+    "score": [
+      "4",
+      "2"
+    ],
+    "slug": "uefa.champions",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915372"
+  }
+}
