@@ -3,7 +3,7 @@
   "start": "2026-12-06T16:00:00-08:00",
   "end": "2026-12-07T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-07T16:03:25.396786-08:00",
+  "generated": "2026-12-07T16:09:19.499404-08:00",
   "matches": [
     {
       "id": "401875011",
@@ -23,8 +23,9 @@
           "player": {
             "id": "283375",
             "name": "Kieron Bowie",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "基隆·鲍伊",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,8 +38,9 @@
           "player": {
             "id": "283375",
             "name": "Kieron Bowie",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "基隆·鲍伊",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -51,14 +53,16 @@
           "player": {
             "id": "286317",
             "name": "Andrea Adorante",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "安德烈亚·阿多兰特",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "346916",
             "name": "Antoine Hainaut",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "安托万·埃诺",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Venezia 1, Sassuolo 1. Andrea Adorante (Venezia) left footed shot from the centre of the box to the bottom left corner. Assisted by Antoine Hainaut with a cross."
@@ -70,8 +74,9 @@
           "player": {
             "id": "286317",
             "name": "Andrea Adorante",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "安德烈亚·阿多兰特",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -141,8 +146,9 @@
           "player": {
             "id": "346474",
             "name": "Luka Smyth",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卢卡·史密斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "251626",
@@ -160,14 +166,16 @@
           "player": {
             "id": "346474",
             "name": "Luka Smyth",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卢卡·史密斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "349102",
             "name": "Ishé Samuels-Smith",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "伊什·塞缪尔斯-史密斯",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Guiseley 0, Notts County 2. Luka Smyth (Notts County) left footed shot from the centre of the box to the bottom left corner. Assisted by Ishé Samuels-Smith."
@@ -179,8 +187,9 @@
           "player": {
             "id": "371700",
             "name": "Hindolo Mustapha",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "欣多洛·穆斯塔法",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -193,8 +202,9 @@
           "player": {
             "id": "3145969",
             "name": "Cameron Harry Wilson",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡梅伦·哈里·威尔逊",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -207,8 +217,9 @@
           "player": {
             "id": "3145969",
             "name": "Cameron Harry Wilson",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡梅伦·哈里·威尔逊",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -221,14 +232,16 @@
           "player": {
             "id": "330601",
             "name": "Lucas Ness",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "卢卡斯·内斯",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "346474",
             "name": "Luka Smyth",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卢卡·史密斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Guiseley 2, Notts County 4. Lucas Ness (Notts County) right footed shot from very close range to the centre of the goal. Assisted by Luka Smyth with a headed pass following a set piece situation."
@@ -296,14 +309,16 @@
           "player": {
             "id": "272745",
             "name": "Michel Adopo",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "米歇尔·阿多波",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290545",
             "name": "Daniel Maldini",
-            "name_zh": "",
-            "number": "70"
+            "name_zh": "丹尼尔·马尔蒂尼",
+            "number": "70",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fiorentina 0, Cagliari 1. Michel Adopo (Cagliari) right footed shot from the centre of the box to the bottom left corner. Assisted by Daniel Maldini."
@@ -315,14 +330,16 @@
           "player": {
             "id": "312757",
             "name": "Mateo Pellegrino",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "马特奥·佩莱格里诺",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "367861",
             "name": "Álex Jiménez",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "亚历克斯·希门尼斯",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fiorentina 1, Cagliari 1. Mateo Pellegrino (Fiorentina) header from the centre of the box to the bottom left corner. Assisted by Álex Jiménez with a cross.Goal confirmed following VAR Review."
@@ -334,8 +351,9 @@
           "player": {
             "id": "312757",
             "name": "Mateo Pellegrino",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "马特奥·佩莱格里诺",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -348,8 +366,9 @@
           "player": {
             "id": "418819",
             "name": "Paul Mendy",
-            "name_zh": "",
-            "number": "31"
+            "name_zh": "保罗·门迪",
+            "number": "31",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -362,14 +381,16 @@
           "player": {
             "id": "386989",
             "name": "Christ Inao Oulaï",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "克里斯特·伊瑙·乌莱",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "289511",
             "name": "Beto",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "贝托",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fiorentina 3, Cagliari 1. Christ Inao Oulaï (Fiorentina) right footed shot from the centre of the box to the bottom right corner. Assisted by Beto following a fast break."
@@ -445,8 +466,9 @@
           "assist": {
             "id": "323033",
             "name": "Lucas Stassin",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "卢卡斯·斯塔辛",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sevilla 1, Malaga 0. Rubén Vargas (Sevilla) right footed shot from the right side of the box to the bottom left corner. Assisted by Lucas Stassin."
@@ -458,8 +480,9 @@
           "player": {
             "id": "334163",
             "name": "Enrique Salas",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "恩里克·萨拉斯",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -472,8 +495,9 @@
           "player": {
             "id": "222037",
             "name": "Gabriel Suazo",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "加布里埃尔·苏亚佐",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "279738",
