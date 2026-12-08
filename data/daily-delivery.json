@@ -303,5 +303,11 @@
     "phase": "initial",
     "total": 2,
     "accepted": 2
+  },
+  "2026-12-07": {
+    "status": "waiting",
+    "strict": true,
+    "attempts": 1,
+    "last_attempt": "2026-12-07T16:03:10.967819-08:00"
   }
 }
