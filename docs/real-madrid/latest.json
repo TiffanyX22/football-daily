@@ -2,8 +2,8 @@
   "kind": "real_madrid",
   "day": "2026-12-09",
   "start": "2026-11-24T00:00:00-08:00",
-  "end": "2026-12-09T14:18:59.746219-08:00",
-  "generated": "2026-12-09T14:18:59.746219-08:00",
+  "end": "2026-12-09T14:40:42.326659-08:00",
+  "generated": "2026-12-09T14:40:42.326659-08:00",
   "matches": [
     {
       "id": "401915367",
@@ -142,12 +142,12 @@
           "source": "https://www.espn.com/soccer/report/_/gameId/401915367"
         },
         {
-          "url": "https://editorial.uefa.com/resources/02ac-2244ac988c55-c806296ed9b9-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "url": "https://editorial.uefa.com/resources/02ac-2244b4747451-44af1ae9870b-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
           "caption": "Arsenal vs Real Madrid · 终场后照片",
           "credit": "UEFA 官方比赛中心 / 原摄影机构",
-          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244ad9867dd-c3489859ef58-10ff",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244b4744cc9-328a5bd236a0-10ff",
           "kind": "match-photo",
-          "published": "2026-12-09T22:03:20+00:00"
+          "published": "2026-12-09T22:26:45+00:00"
         }
       ],
       "team_aliases": {
@@ -164,7 +164,15 @@
         "Arsenal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
         "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       },
-      "highlights": [],
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=Gf1AXEbhacc",
+          "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+          "publisher": "CBS Sports Golazo（官方转播方）",
+          "channel_id": "UCET00YnetHT7tOpu12v8jxg",
+          "published": "2026-12-09T22:17:51+00:00"
+        }
+      ],
       "standings": [
         "Arsenal：11分，第9名，已赛6场，距本组榜首7分。",
         "Real Madrid：18分，第1名，已赛6场，距本组榜首0分。"
@@ -176,6 +184,30 @@
           "caption": "Real Madrid celeb [1296x729]",
           "credit": "Photo by TOLGA AKMEN/EPA/Shutterstock",
           "source": "https://www.espn.com/soccer/report/_/gameId/401915367"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244b4747451-44af1ae9870b-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244b4744cc9-328a5bd236a0-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T22:26:45+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244b1cf51e2-868ec3166a5a-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244b1cf492e-1e02fe79fa68-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T22:19:21+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244b1233cc2-3a4fc8f9a88f-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244b1233250-b3707891c31d-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T22:17:29+00:00"
         },
         {
           "url": "https://editorial.uefa.com/resources/02ac-2244ac988c55-c806296ed9b9-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",

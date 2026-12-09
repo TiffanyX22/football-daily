@@ -20,12 +20,9 @@
       "sent_at": "2026-12-06T17:53:33.914574+00:00"
     },
     "401915367": {
-      "status": "waiting_materials",
-      "missing": [
-        "缺官方集锦"
-      ],
-      "last_attempt": "2026-12-09T22:18:59.746219+00:00",
-      "match": "Arsenal vs Real Madrid"
+      "status": "reserved",
+      "reserved_at": "2026-12-09T22:40:42.326659+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
