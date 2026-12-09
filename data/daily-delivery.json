@@ -328,6 +328,20 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-08T16:03:15.287433-08:00"
+    "last_attempt": "2026-12-08T16:03:15.287433-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-08T16:03:59.860623-08:00",
+      "missing": [
+        "维京 / Viking FK vs 费耶诺德 / Feyenoord Rotterdam：缺球员中文名：Kristoffer Askildsen、Peter Christiansen、Henrik Bjørdal、Givairo Read、Jerayno Schaken、Gianni Stensness、Zlatko Tripic、Luciano Valente",
+        "比利亚雷亚尔 / Villarreal vs 沙巴 / Sabah FK：缺球员中文名：Veljko Simic、Ivan Lepinjica、Steve Solvet、Júnior Almeida",
+        "拜仁慕尼黑 / Bayern Munich vs 布拉格斯拉维亚 / Slavia Prague：缺球员中文名：Hiroki Ito、David Jurásek、Wiktor Nowak、Oskar Kubiak、Michal Sadílek、Mubarak Suleiman",
+        "阿斯顿维拉 / Aston Villa vs 巴黎圣日耳曼 / Paris Saint-Germain：缺球员中文名：Leon Goretzka、Willian Pacho、Vitinha",
+        "那不勒斯 / Napoli vs 布鲁日 / Club Brugge：缺球员中文名：Nicolo Tresoldi、Carlos Forbs、Kevin De Bruyne",
+        "罗马 / AS Roma vs 葡萄牙体育 / Sporting CP：缺已核实配图；海报未嵌入图片",
+        "雅典AEK / AEK Athens vs 加拉塔萨雷 / Galatasaray：缺球员中文名：Lucas Torreira、Baris Alper Yilmaz、Davinson Sánchez、Zini、Lazaros Rota",
+        "曼联 / Manchester United vs RB莱比锡 / RB Leipzig：缺球员中文名：Mason Mount、Joshua Zirkzee、Ridle Baku"
+      ]
+    }
   }
 }
