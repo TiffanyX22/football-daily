@@ -1,0 +1,2401 @@
+{
+  "day": "2026-12-08",
+  "start": "2026-12-07T16:00:00-08:00",
+  "end": "2026-12-08T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-08T16:03:34.261536-08:00",
+  "matches": [
+    {
+      "id": "401915290",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "score": "3–2",
+      "kickoff": "2026-12-08T09:45:00-08:00",
+      "finished": "2026-12-08T11:39:35-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915290/feyenoord-rotterdam-viking-fk",
+      "timeline": [
+        {
+          "minute": "13'",
+          "type": "Goal",
+          "players": "Kristoffer Askildsen",
+          "player": {
+            "id": "280963",
+            "name": "Kristoffer Askildsen",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Viking 1, Feyenoord 0. Kristoffer Askildsen (Viking) left footed shot from outside the box to the bottom left corner."
+        },
+        {
+          "minute": "19'",
+          "type": "Goal",
+          "players": "Peter Christiansen",
+          "player": {
+            "id": "9167",
+            "name": "Peter Christiansen",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": {
+            "id": "186172",
+            "name": "Henrik Bjørdal",
+            "name_zh": "",
+            "number": "16"
+          },
+          "scoring": true,
+          "text": "Goal! Viking 2, Feyenoord 0. Peter Christiansen (Viking) left footed shot from the left side of the box to the bottom right corner. Assisted by Henrik Bjørdal with a through ball following a fast break."
+        },
+        {
+          "minute": "25'",
+          "type": "Goal",
+          "players": "Givairo Read",
+          "player": {
+            "id": "337084",
+            "name": "Givairo Read",
+            "name_zh": "",
+            "number": "26"
+          },
+          "assist": {
+            "id": "415969",
+            "name": "Jerayno Schaken",
+            "name_zh": "",
+            "number": "57"
+          },
+          "scoring": true,
+          "text": "Goal! Viking 2, Feyenoord 1. Givairo Read (Feyenoord) right footed shot from a difficult angle on the right to the bottom left corner. Assisted by Jerayno Schaken."
+        },
+        {
+          "minute": "77'",
+          "type": "Goal - Header",
+          "players": "Gianni Stensness",
+          "player": {
+            "id": "286826",
+            "name": "Gianni Stensness",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": {
+            "id": "164279",
+            "name": "Zlatko Tripic",
+            "name_zh": "",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Viking 3, Feyenoord 1. Gianni Stensness (Viking) header from the left side of the six yard box to the bottom right corner. Assisted by Zlatko Tripic with a through ball following a set piece situation."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Luciano Valente",
+          "player": {
+            "id": "319296",
+            "name": "Luciano Valente",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Viking 3, Feyenoord 2. Luciano Valente (Feyenoord) right footed shot from very close range to the bottom right corner following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-22428d2b7690-10dcafecd375-1000/viking_fk_v_feyenoord_-_uefa_champions_league_2026_27.jpeg",
+          "caption": "Viking FK vs Feyenoord Rotterdam · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049651/#02ac-22428d2b6d1c-a46fa13d7cb8-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-08T20:40:36+00:00"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Viking FK",
+          "VFK"
+        ],
+        "away": [
+          "Feyenoord",
+          "FEY"
+        ]
+      },
+      "team_logos": {
+        "Viking FK": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+        "Feyenoord Rotterdam": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Viking FK：7分，第21名，已赛6场，距本组榜首8分。",
+        "Feyenoord Rotterdam：3分，第33名，已赛6场，距本组榜首12分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915290-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915290-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915290-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915290-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915372",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "score": "4–2",
+      "kickoff": "2026-12-08T09:45:00-08:00",
+      "finished": "2026-12-08T11:40:52-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915372/sabah-fk-villarreal",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Ayoze Pérez",
+          "player": {
+            "id": "192133",
+            "name": "Ayoze Pérez",
+            "name_zh": "阿约塞·佩雷斯",
+            "number": "22"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Villarreal 1, Sabah 0. Ayoze Pérez (Villarreal) right footed shot from the centre of the box to the bottom right corner. Assisted by Nicolas Pepe."
+        },
+        {
+          "minute": "12'",
+          "type": "Goal",
+          "players": "Ayoze Pérez",
+          "player": {
+            "id": "192133",
+            "name": "Ayoze Pérez",
+            "name_zh": "阿约塞·佩雷斯",
+            "number": "22"
+          },
+          "assist": {
+            "id": "156172",
+            "name": "Gerard Moreno",
+            "name_zh": "杰拉德·莫雷诺",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Villarreal 2, Sabah 0. Ayoze Pérez (Villarreal) left footed shot from very close range to the high centre of the goal. Assisted by Gerard Moreno with a cross."
+        },
+        {
+          "minute": "27'",
+          "type": "Goal",
+          "players": "Veljko Simic",
+          "player": {
+            "id": "193291",
+            "name": "Veljko Simic",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "260848",
+            "name": "Ivan Lepinjica",
+            "name_zh": "",
+            "number": "13"
+          },
+          "scoring": true,
+          "text": "Goal! Villarreal 2, Sabah 1. Veljko Simic (Sabah) left footed shot from the left side of the box to the high centre of the goal. Assisted by Ivan Lepinjica."
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Steve Solvet",
+          "player": {
+            "id": "240479",
+            "name": "Steve Solvet",
+            "name_zh": "",
+            "number": "3"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Villarreal 2, Sabah 2. Steve Solvet (Sabah) right footed shot from the centre of the box to the bottom right corner following a corner."
+        },
+        {
+          "minute": "71'",
+          "type": "Goal",
+          "players": "Pape Gueye",
+          "player": {
+            "id": "255889",
+            "name": "Pape Gueye",
+            "name_zh": "佩普·盖耶",
+            "number": "18",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "300002",
+            "name": "Georges Mikautadze",
+            "name_zh": "喬治·米考塔澤",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Villarreal 3, Sabah 2. Pape Gueye (Villarreal) left footed shot from outside the box to the bottom right corner. Assisted by Georges Mikautadze."
+        },
+        {
+          "minute": "87'",
+          "type": "Red Card",
+          "players": "Carlos Romero",
+          "player": {
+            "id": "271904",
+            "name": "Carlos Romero",
+            "name_zh": "卡洛斯·罗梅罗",
+            "number": "20",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Carlos Romero (Villarreal) for a bad foul."
+        },
+        {
+          "minute": "90'+5'",
+          "type": "Red Card",
+          "players": "Júnior Almeida",
+          "player": {
+            "id": "304354",
+            "name": "Júnior Almeida",
+            "name_zh": "",
+            "number": "33"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Júnior Almeida (Sabah) is shown the red card."
+        },
+        {
+          "minute": "90'+5'",
+          "type": "Goal - Free-kick",
+          "players": "Georges Mikautadze",
+          "player": {
+            "id": "300002",
+            "name": "Georges Mikautadze",
+            "name_zh": "喬治·米考塔澤",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Villarreal 4, Sabah 2. Georges Mikautadze (Villarreal) from a free kick with a right footed shot to the top right corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-224290b46291-a82e426516f1-1000/villarreal_cf_v_sabah_fc_-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Villarreal vs Sabah FK · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049649/#02ac-224290b457ae-975eb05e2780-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-08T20:50:11+00:00"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Villarreal",
+          "VIL"
+        ],
+        "away": [
+          "Sabah",
+          "SAB"
+        ]
+      },
+      "team_logos": {
+        "Villarreal": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "Sabah FK": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Villarreal：9分，第15名，已赛6场，距本组榜首6分。",
+        "Sabah FK：3分，第34名，已赛6场，距本组榜首12分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915372-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915372-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915372-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915372-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915284",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "score": "3–5",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:51:40-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915284/slavia-prague-bayern-munich",
+      "timeline": [
+        {
+          "minute": "5'",
+          "type": "Goal",
+          "players": "Hiroki Ito",
+          "player": {
+            "id": "97111",
+            "name": "Hiroki Ito",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "359370",
+            "name": "Aleksandar Pavlovic",
+            "name_zh": "亚历山大·帕夫洛维奇",
+            "number": "45"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 1, Slavia Prague 0. Hiroki Ito (Bayern Munich) left footed shot from the left side of the box to the centre of the goal. Assisted by Aleksandar Pavlovic with a through ball."
+        },
+        {
+          "minute": "19'",
+          "type": "Goal",
+          "players": "David Jurásek",
+          "player": {
+            "id": "335996",
+            "name": "David Jurásek",
+            "name_zh": "",
+            "number": "39"
+          },
+          "assist": {
+            "id": "410093",
+            "name": "Wiktor Nowak",
+            "name_zh": "",
+            "number": "30"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 1, Slavia Prague 1. David Jurásek (Slavia Prague) left footed shot from the left side of the box to the bottom right corner. Assisted by Wiktor Nowak."
+        },
+        {
+          "minute": "40'",
+          "type": "Goal - Header",
+          "players": "Oskar Kubiak",
+          "player": {
+            "id": "3099524",
+            "name": "Oskar Kubiak",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": {
+            "id": "335996",
+            "name": "David Jurásek",
+            "name_zh": "",
+            "number": "39"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 1, Slavia Prague 2. Oskar Kubiak (Slavia Prague) header from the centre of the box to the high centre of the goal. Assisted by David Jurásek with a cross."
+        },
+        {
+          "minute": "45'+1'",
+          "type": "Goal",
+          "players": "David Jurásek",
+          "player": {
+            "id": "335996",
+            "name": "David Jurásek",
+            "name_zh": "",
+            "number": "39"
+          },
+          "assist": {
+            "id": "249525",
+            "name": "Michal Sadílek",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 1, Slavia Prague 3. David Jurásek (Slavia Prague) left footed shot from the left side of the box to the bottom right corner. Assisted by Michal Sadílek."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Lennart Karl",
+          "player": {
+            "id": "402841",
+            "name": "Lennart Karl",
+            "name_zh": "伦纳特·卡尔",
+            "number": "42",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "359370",
+            "name": "Aleksandar Pavlovic",
+            "name_zh": "亚历山大·帕夫洛维奇",
+            "number": "45"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 2, Slavia Prague 3. Lennart Karl (Bayern Munich) left footed shot from the centre of the box to the bottom left corner. Assisted by Aleksandar Pavlovic."
+        },
+        {
+          "minute": "64'",
+          "type": "Goal",
+          "players": "Oskar Kubiak",
+          "player": {
+            "id": "3099524",
+            "name": "Oskar Kubiak",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": {
+            "id": "335996",
+            "name": "David Jurásek",
+            "name_zh": "",
+            "number": "39"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 2, Slavia Prague 4. Oskar Kubiak (Slavia Prague) left footed shot from the centre of the box to the bottom right corner. Assisted by David Jurásek with a cross following a fast break."
+        },
+        {
+          "minute": "76'",
+          "type": "Goal",
+          "players": "Michael Olise",
+          "player": {
+            "id": "286831",
+            "name": "Michael Olise",
+            "name_zh": "迈克尔·奥利塞",
+            "number": "17"
+          },
+          "assist": {
+            "id": "190161",
+            "name": "Joshua Kimmich",
+            "name_zh": "约书亚·基米希",
+            "number": "6",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Bayern Munich 3, Slavia Prague 4. Michael Olise (Bayern Munich) left footed shot from outside the box to the top left corner. Assisted by Joshua Kimmich following a corner.Goal confirmed following VAR Review."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Mubarak Suleiman",
+          "player": {
+            "id": "418535",
+            "name": "Mubarak Suleiman",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Bayern Munich 3, Slavia Prague 5. Mubarak Suleiman (Slavia Prague) left footed shot from the centre of the box to the bottom left corner. Assisted by Emmanuel Ayaosi."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1208/r1757484_1296x729_16-9.jpg",
+          "caption": "Bayern loss Olise [1296x729]",
+          "credit": "Photo by Adam Pretty - UEFA/UEFA via Getty Image",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915284"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Bayern",
+          "MUN"
+        ],
+        "away": [
+          "Slavia Prague",
+          "SLP"
+        ]
+      },
+      "team_logos": {
+        "Bayern Munich": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+        "Slavia Prague": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Bayern Munich：8分，第16名，已赛6场，距本组榜首7分。",
+        "Slavia Prague：4分，第29名，已赛6场，距本组榜首11分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915284-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915284-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915284-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915284-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915285",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "score": "2–1",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:50:50-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona",
+      "timeline": [
+        {
+          "minute": "34'",
+          "type": "Goal - Header",
+          "players": "Fermín López",
+          "player": {
+            "id": "354334",
+            "name": "Fermín López",
+            "name_zh": "费尔明·洛佩兹",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Barcelona 1, Manchester City 0. Fermín López (Barcelona) header from the right side of the six yard box to the top right corner."
+        },
+        {
+          "minute": "73'",
+          "type": "Goal - Header",
+          "players": "Erling Haaland",
+          "player": {
+            "id": "253989",
+            "name": "Erling Haaland",
+            "name_zh": "埃尔林·哈兰德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Barcelona 1, Manchester City 1. Erling Haaland (Manchester City) header from very close range to the bottom left corner following a set piece situation."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Raphinha",
+          "player": {
+            "id": "231050",
+            "name": "Raphinha",
+            "name_zh": "拉菲尼亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "227765",
+            "name": "Dani Olmo",
+            "name_zh": "丹尼·奥尔莫",
+            "number": "20",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Barcelona 2, Manchester City 1. Raphinha (Barcelona) left footed shot from the centre of the box to the bottom left corner. Assisted by Dani Olmo with a through ball."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1208/r1757440_1024x576_16-9.jpg",
+          "caption": "Raphinha celebrates after scoring a goal for Barcelona against Man City in the Champions League.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915285"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Barcelona",
+          "BAR"
+        ],
+        "away": [
+          "Man City",
+          "MNC"
+        ]
+      },
+      "team_logos": {
+        "Barcelona": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "Manchester City": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Barcelona：15分，第1名，已赛6场，距本组榜首0分。",
+        "Manchester City：10分，第10名，已赛6场，距本组榜首5分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915285-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915285-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915285-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915285-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915286",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "score": "1–1",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:51:42-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915286/paris-saint-germain-aston-villa",
+      "timeline": [
+        {
+          "minute": "35'",
+          "type": "Goal",
+          "players": "Leon Goretzka",
+          "player": {
+            "id": "174550",
+            "name": "Leon Goretzka",
+            "name_zh": "",
+            "number": "27"
+          },
+          "assist": {
+            "id": "386992",
+            "name": "Johan Manzambi",
+            "name_zh": "约翰·曼赞比",
+            "number": "44",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 1, Paris Saint Germain 0. Leon Goretzka (Aston Villa) right footed shot from the centre of the box to the top left corner. Assisted by Johan Manzambi following a fast break."
+        },
+        {
+          "minute": "88'",
+          "type": "Goal - Header",
+          "players": "Willian Pacho",
+          "player": {
+            "id": "287005",
+            "name": "Willian Pacho",
+            "name_zh": "",
+            "number": "51"
+          },
+          "assist": {
+            "id": "288897",
+            "name": "Vitinha",
+            "name_zh": "",
+            "number": "17"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 1, Paris Saint Germain 1. Willian Pacho (Paris Saint Germain) header from the centre of the box to the top left corner. Assisted by Vitinha with a cross following a set piece situation."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1208/r1757455_1296x729_16-9.jpg",
+          "caption": "Willian Pacho celebrates after scoring a goal for PSG against Aston Villa in the Champions League.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915286"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Aston Villa",
+          "AVL"
+        ],
+        "away": [
+          "PSG",
+          "PSG"
+        ]
+      },
+      "team_logos": {
+        "Aston Villa": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "Paris Saint-Germain": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Aston Villa：10分，第9名，已赛6场，距本组榜首5分。",
+        "Paris Saint-Germain：14分，第3名，已赛6场，距本组榜首1分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915286-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915286-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915286-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915286-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915287",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "score": "2–1",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:53:14-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915287/club-brugge-napoli",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Rasmus Højlund",
+          "player": {
+            "id": "309273",
+            "name": "Rasmus Højlund",
+            "name_zh": "拉斯穆斯·霍伊伦",
+            "number": "19"
+          },
+          "assist": {
+            "id": "255344",
+            "name": "Noa Lang",
+            "name_zh": "诺阿·朗",
+            "number": "70"
+          },
+          "scoring": true,
+          "text": "Goal! Napoli 1, Club Brugge 0. Rasmus Højlund (Napoli) right footed shot from the centre of the box to the bottom right corner. Assisted by Noa Lang following a fast break."
+        },
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "Nicolo Tresoldi",
+          "player": {
+            "id": "335201",
+            "name": "Nicolo Tresoldi",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "78836",
+            "name": "Carlos Forbs",
+            "name_zh": "",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Napoli 1, Club Brugge 1. Nicolò Tresoldi (Club Brugge) right footed shot from outside the box to the bottom left corner. Assisted by Carlos Forbs."
+        },
+        {
+          "minute": "81'",
+          "type": "Penalty - Scored",
+          "players": "Kevin De Bruyne",
+          "player": {
+            "id": "134947",
+            "name": "Kevin De Bruyne",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Napoli 2, Club Brugge 1. Kevin De Bruyne (Napoli) converts the penalty with a right footed shot to the bottom left corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2242b92e0037-0063fc1941b6-1000/ssc_napoli_v_club_brugge_kv_-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Napoli vs Club Brugge · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049648/#02ac-2242b92df51a-d080a472edad-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-08T22:48:18+00:00"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Napoli",
+          "NAP"
+        ],
+        "away": [
+          "Club Brugge",
+          "BRU"
+        ]
+      },
+      "team_logos": {
+        "Napoli": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "Club Brugge": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Napoli：7分，第22名，已赛6场，距本组榜首8分。",
+        "Club Brugge：9分，第14名，已赛6场，距本组榜首6分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915287-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915287-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915287-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915287-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915288",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "score": "0–0",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:54:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915288/sporting-cp-as-roma",
+      "timeline": [],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "AS Roma",
+          "ROMA"
+        ],
+        "away": [
+          "Sporting",
+          "SCP"
+        ]
+      },
+      "team_logos": {
+        "AS Roma": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "Sporting CP": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+      },
+      "highlights": [],
+      "standings": [
+        "AS Roma：6分，第25名，已赛6场，距本组榜首9分。",
+        "Sporting CP：11分，第8名，已赛6场，距本组榜首4分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915288-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915288-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915288-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915288-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401915289",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "score": "3–3",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T14:02:45-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915289/galatasaray-aek-athens",
+      "timeline": [
+        {
+          "minute": "25'",
+          "type": "Penalty - Scored",
+          "players": "Luka Jovic",
+          "player": {
+            "id": "221332",
+            "name": "Luka Jovic",
+            "name_zh": "卢卡·约维奇",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! AEK Athens 1, Galatasaray 0. Luka Jovic (AEK Athens) converts the penalty with a right footed shot to the centre of the goal."
+        },
+        {
+          "minute": "41'",
+          "type": "Goal - Header",
+          "players": "Lucas Torreira",
+          "player": {
+            "id": "212973",
+            "name": "Lucas Torreira",
+            "name_zh": "",
+            "number": "34"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! AEK Athens 1, Galatasaray 1. Lucas Torreira (Galatasaray) header from the left side of the six yard box to the bottom left corner. Assisted by Aleksey Batrakov with a cross following a corner."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Baris Alper Yilmaz",
+          "player": {
+            "id": "322538",
+            "name": "Baris Alper Yilmaz",
+            "name_zh": "",
+            "number": "53"
+          },
+          "assist": {
+            "id": "197105",
+            "name": "Davinson Sánchez",
+            "name_zh": "",
+            "number": "6"
+          },
+          "scoring": true,
+          "text": "Goal! AEK Athens 1, Galatasaray 2. Barış Alper Yilmaz (Galatasaray) right footed shot from the right side of the box to the bottom right corner. Assisted by Davinson Sánchez."
+        },
+        {
+          "minute": "66'",
+          "type": "Goal - Header",
+          "players": "Zini",
+          "player": {
+            "id": "297754",
+            "name": "Zini",
+            "name_zh": "",
+            "number": "90"
+          },
+          "assist": {
+            "id": "302487",
+            "name": "Lazaros Rota",
+            "name_zh": "",
+            "number": "12"
+          },
+          "scoring": true,
+          "text": "Goal! AEK Athens 2, Galatasaray 2. Zine (AEK Athens) header from the centre of the box to the bottom left corner. Assisted by Lazaros Rota with a cross."
+        },
+        {
+          "minute": "69'",
+          "type": "Goal",
+          "players": "Baris Alper Yilmaz",
+          "player": {
+            "id": "322538",
+            "name": "Baris Alper Yilmaz",
+            "name_zh": "",
+            "number": "53"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! AEK Athens 2, Galatasaray 3. Barış Alper Yilmaz (Galatasaray) right footed shot from the right side of the box to the bottom left corner. Assisted by Aleksey Batrakov."
+        },
+        {
+          "minute": "90'+2'",
+          "type": "Goal - Volley",
+          "players": "Zini",
+          "player": {
+            "id": "297754",
+            "name": "Zini",
+            "name_zh": "",
+            "number": "90"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! AEK Athens 3, Galatasaray 3. Zine (AEK Athens) right footed shot from the right side of the six yard box to the bottom right corner."
+        },
+        {
+          "minute": "90'+8'",
+          "type": "Red Card",
+          "players": "Lazaros Rota",
+          "player": {
+            "id": "302487",
+            "name": "Lazaros Rota",
+            "name_zh": "",
+            "number": "12"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Lazaros Rota (AEK Athens)."
+        },
+        {
+          "minute": "90'+8'",
+          "type": "Red Card",
+          "players": "Baris Alper Yilmaz",
+          "player": {
+            "id": "322538",
+            "name": "Baris Alper Yilmaz",
+            "name_zh": "",
+            "number": "53"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Barış Alper Yilmaz (Galatasaray) is shown the red card for violent conduct."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2242bfcf1785-4e169aa25c28-1000/aek_athens_v_galatasaray_a.s._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "AEK Athens vs Galatasaray · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049650/#02a8-2242bfbe7300-029f4ad2fd77-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-08T23:04:03+00:00"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "AEK Athens",
+          "AEK"
+        ],
+        "away": [
+          "Galatasaray",
+          "GAL"
+        ]
+      },
+      "team_logos": {
+        "AEK Athens": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+        "Galatasaray": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png"
+      },
+      "highlights": [],
+      "standings": [
+        "AEK Athens：4分，第32名，已赛6场，距本组榜首11分。",
+        "Galatasaray：10分，第12名，已赛6场，距本组榜首5分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915289-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915289-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915289-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915289-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401915371",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "score": "1–1",
+      "kickoff": "2026-12-08T12:00:00-08:00",
+      "finished": "2026-12-08T13:51:09-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united",
+      "timeline": [
+        {
+          "minute": "33'",
+          "type": "Goal",
+          "players": "Mason Mount",
+          "player": {
+            "id": "231167",
+            "name": "Mason Mount",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "276327",
+            "name": "Joshua Zirkzee",
+            "name_zh": "",
+            "number": "11"
+          },
+          "scoring": true,
+          "text": "Goal! Manchester United 1, RB Leipzig 0. Mason Mount (Manchester United) right footed shot from the centre of the box to the bottom right corner. Assisted by Joshua Zirkzee."
+        },
+        {
+          "minute": "63'",
+          "type": "Goal",
+          "players": "Ridle Baku",
+          "player": {
+            "id": "258963",
+            "name": "Ridle Baku",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": {
+            "id": "357683",
+            "name": "Brajan Gruda",
+            "name_zh": "布拉扬·格鲁达",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Manchester United 1, RB Leipzig 1. Ridle Baku (RB Leipzig) right footed shot from a difficult angle on the right to the centre of the goal. Assisted by Brajan Gruda with a through ball."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1208/r1757453_1296x729_16-9.jpg",
+          "caption": "Manchester United's Portuguese midfielder #08 Bruno Fernandes reacts during the UEFA Champions League, league phase football match between Manchester United and RB Leipzig at Old Trafford in Manchester, north west England, on December 8, 2026",
+          "credit": "PETER POWELL / AFP via Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915371"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Man Utd",
+          "MAN"
+        ],
+        "away": [
+          "RB Leipzig",
+          "RBL"
+        ]
+      },
+      "team_logos": {
+        "Manchester United": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "RB Leipzig": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Manchester United：8分，第17名，已赛6场，距本组榜首7分。",
+        "RB Leipzig：7分，第23名，已赛6场，距本组榜首8分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "poster_pages": [
+        {
+          "filename": "401915371-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915371-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401915371-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/401915371-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261207",
+      "count": 1
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261207",
+      "count": 1
+    },
+    {
+      "league": "esp.1",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261209",
+      "count": 1
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261209",
+      "count": 1
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261207",
+      "count": 2
+    },
+    {
+      "league": "ita.1",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261208",
+      "count": 9
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261209",
+      "count": 9
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261209",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261207",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261208",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261209",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-08",
+    "expected": 0,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-08-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/cover-2026-12-08-social-1.png",
+      "matches": 9,
+      "team_crests_embedded": 18
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-08-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/cover-2026-12-08-social-1.png",
+    "matches": 9,
+    "team_crests_embedded": 18
+  },
+  "standings_charts": [
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/standings-uefa.champions-1-zh-en-crests-social.png",
+      "filename": "standings-uefa.champions-1-zh-en-crests-social.png",
+      "league": "欧冠",
+      "group": "League Phase",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings",
+      "rows": [
+        {
+          "team": "Barcelona",
+          "team_zh": "巴塞罗那",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "gamesPlayed": "6",
+          "losses": "1",
+          "pointDifferential": "+12",
+          "points": "15",
+          "pointsAgainst": "8",
+          "pointsFor": "20",
+          "ties": "0",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "5-0-1"
+        },
+        {
+          "team": "Real Madrid",
+          "team_zh": "皇家马德里",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "gamesPlayed": "5",
+          "losses": "0",
+          "pointDifferential": "+10",
+          "points": "15",
+          "pointsAgainst": "8",
+          "pointsFor": "18",
+          "ties": "0",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "5-0-0"
+        },
+        {
+          "team": "Paris Saint-Germain",
+          "team_zh": "巴黎圣日耳曼",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "gamesPlayed": "6",
+          "losses": "0",
+          "pointDifferential": "+15",
+          "points": "14",
+          "pointsAgainst": "8",
+          "pointsFor": "23",
+          "ties": "2",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "4-2-0"
+        },
+        {
+          "team": "Como",
+          "team_zh": "科莫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "gamesPlayed": "5",
+          "losses": "1",
+          "pointDifferential": "+14",
+          "points": "12",
+          "pointsAgainst": "6",
+          "pointsFor": "20",
+          "ties": "0",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "4-0-1"
+        },
+        {
+          "team": "Liverpool",
+          "team_zh": "利物浦",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "gamesPlayed": "5",
+          "losses": "1",
+          "pointDifferential": "+7",
+          "points": "12",
+          "pointsAgainst": "10",
+          "pointsFor": "17",
+          "ties": "0",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "4-0-1"
+        },
+        {
+          "team": "Real Betis",
+          "team_zh": "皇家贝蒂斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "gamesPlayed": "5",
+          "losses": "1",
+          "pointDifferential": "+4",
+          "points": "12",
+          "pointsAgainst": "6",
+          "pointsFor": "10",
+          "ties": "0",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "4-0-1"
+        },
+        {
+          "team": "Arsenal",
+          "team_zh": "阿森纳",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "gamesPlayed": "5",
+          "losses": "0",
+          "pointDifferential": "+5",
+          "points": "11",
+          "pointsAgainst": "4",
+          "pointsFor": "9",
+          "ties": "2",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "3-2-0"
+        },
+        {
+          "team": "Sporting CP",
+          "team_zh": "葡萄牙体育",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+          "gamesPlayed": "6",
+          "losses": "1",
+          "pointDifferential": "+4",
+          "points": "11",
+          "pointsAgainst": "6",
+          "pointsFor": "10",
+          "ties": "2",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "3-2-1"
+        },
+        {
+          "team": "Aston Villa",
+          "team_zh": "阿斯顿维拉",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "+5",
+          "points": "10",
+          "pointsAgainst": "8",
+          "pointsFor": "13",
+          "ties": "1",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "3-1-2"
+        },
+        {
+          "team": "Manchester City",
+          "team_zh": "曼城",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "+4",
+          "points": "10",
+          "pointsAgainst": "11",
+          "pointsFor": "15",
+          "ties": "1",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "3-1-2"
+        },
+        {
+          "team": "Borussia Dortmund",
+          "team_zh": "多特蒙德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "gamesPlayed": "5",
+          "losses": "1",
+          "pointDifferential": "+2",
+          "points": "10",
+          "pointsAgainst": "6",
+          "pointsFor": "8",
+          "ties": "1",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "3-1-1"
+        },
+        {
+          "team": "Galatasaray",
+          "team_zh": "加拉塔萨雷",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "0",
+          "points": "10",
+          "pointsAgainst": "12",
+          "pointsFor": "12",
+          "ties": "1",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "3-1-2"
+        },
+        {
+          "team": "Internazionale",
+          "team_zh": "国际米兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "gamesPlayed": "5",
+          "losses": "2",
+          "pointDifferential": "+4",
+          "points": "9",
+          "pointsAgainst": "6",
+          "pointsFor": "10",
+          "ties": "0",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "3-0-2"
+        },
+        {
+          "team": "Club Brugge",
+          "team_zh": "布鲁日",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+          "gamesPlayed": "6",
+          "losses": "3",
+          "pointDifferential": "0",
+          "points": "9",
+          "pointsAgainst": "12",
+          "pointsFor": "12",
+          "ties": "0",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "3-0-3"
+        },
+        {
+          "team": "Villarreal",
+          "team_zh": "比利亚雷亚尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "gamesPlayed": "6",
+          "losses": "3",
+          "pointDifferential": "-3",
+          "points": "9",
+          "pointsAgainst": "16",
+          "pointsFor": "13",
+          "ties": "0",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "3-0-3"
+        },
+        {
+          "team": "Bayern Munich",
+          "team_zh": "拜仁慕尼黑",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "+4",
+          "points": "8",
+          "pointsAgainst": "12",
+          "pointsFor": "16",
+          "ties": "2",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "2-2-2"
+        },
+        {
+          "team": "Manchester United",
+          "team_zh": "曼联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "0",
+          "points": "8",
+          "pointsAgainst": "11",
+          "pointsFor": "11",
+          "ties": "2",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "2-2-2"
+        },
+        {
+          "team": "Fenerbahce",
+          "team_zh": "费内巴切",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "gamesPlayed": "5",
+          "losses": "1",
+          "pointDifferential": "-4",
+          "points": "8",
+          "pointsAgainst": "11",
+          "pointsFor": "7",
+          "ties": "2",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "2-2-1"
+        },
+        {
+          "team": "VfB Stuttgart",
+          "team_zh": "斯图加特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "gamesPlayed": "5",
+          "losses": "2",
+          "pointDifferential": "+1",
+          "points": "7",
+          "pointsAgainst": "6",
+          "pointsFor": "7",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "2-1-2"
+        },
+        {
+          "team": "Atlético Madrid",
+          "team_zh": "马德里竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "gamesPlayed": "5",
+          "losses": "2",
+          "pointDifferential": "+1",
+          "points": "7",
+          "pointsAgainst": "5",
+          "pointsFor": "6",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "2-1-2"
+        },
+        {
+          "team": "Viking FK",
+          "team_zh": "维京",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+          "gamesPlayed": "6",
+          "losses": "3",
+          "pointDifferential": "-2",
+          "points": "7",
+          "pointsAgainst": "14",
+          "pointsFor": "12",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "21",
+          "rankChange": "0",
+          "overall": "2-1-3"
+        },
+        {
+          "team": "Napoli",
+          "team_zh": "那不勒斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "gamesPlayed": "6",
+          "losses": "3",
+          "pointDifferential": "-4",
+          "points": "7",
+          "pointsAgainst": "14",
+          "pointsFor": "10",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "22",
+          "rankChange": "0",
+          "overall": "2-1-3"
+        },
+        {
+          "team": "RB Leipzig",
+          "team_zh": "RB莱比锡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "gamesPlayed": "6",
+          "losses": "3",
+          "pointDifferential": "-4",
+          "points": "7",
+          "pointsAgainst": "13",
+          "pointsFor": "9",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "23",
+          "rankChange": "0",
+          "overall": "2-1-3"
+        },
+        {
+          "team": "Bodo/Glimt",
+          "team_zh": "博德闪耀",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+          "gamesPlayed": "5",
+          "losses": "2",
+          "pointDifferential": "-4",
+          "points": "7",
+          "pointsAgainst": "9",
+          "pointsFor": "5",
+          "ties": "1",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "24",
+          "rankChange": "0",
+          "overall": "2-1-2"
+        },
+        {
+          "team": "AS Roma",
+          "team_zh": "罗马",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "gamesPlayed": "6",
+          "losses": "2",
+          "pointDifferential": "+2",
+          "points": "6",
+          "pointsAgainst": "10",
+          "pointsFor": "12",
+          "ties": "3",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "25",
+          "rankChange": "0",
+          "overall": "1-3-2"
+        },
+        {
+          "team": "LASK Linz",
+          "team_zh": "林茨",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "gamesPlayed": "5",
+          "losses": "3",
+          "pointDifferential": "0",
+          "points": "6",
+          "pointsAgainst": "10",
+          "pointsFor": "10",
+          "ties": "0",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "26",
+          "rankChange": "0",
+          "overall": "2-0-3"
+        },
+        {
+          "team": "FC Porto",
+          "team_zh": "波尔图",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "gamesPlayed": "5",
+          "losses": "3",
+          "pointDifferential": "0",
+          "points": "6",
+          "pointsAgainst": "7",
+          "pointsFor": "7",
+          "ties": "0",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "27",
+          "rankChange": "0",
+          "overall": "2-0-3"
+        },
+        {
+          "team": "Shakhtar Donetsk",
+          "team_zh": "顿涅茨克矿工",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+          "gamesPlayed": "5",
+          "losses": "3",
+          "pointDifferential": "-1",
+          "points": "4",
+          "pointsAgainst": "5",
+          "pointsFor": "4",
+          "ties": "1",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "28",
+          "rankChange": "0",
+          "overall": "1-1-3"
+        },
+        {
+          "team": "Slavia Prague",
+          "team_zh": "布拉格斯拉维亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+          "gamesPlayed": "6",
+          "losses": "4",
+          "pointDifferential": "-3",
+          "points": "4",
+          "pointsAgainst": "13",
+          "pointsFor": "10",
+          "ties": "1",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "29",
+          "rankChange": "0",
+          "overall": "1-1-4"
+        },
+        {
+          "team": "Lille",
+          "team_zh": "里尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "gamesPlayed": "5",
+          "losses": "3",
+          "pointDifferential": "-5",
+          "points": "4",
+          "pointsAgainst": "11",
+          "pointsFor": "6",
+          "ties": "1",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "30",
+          "rankChange": "0",
+          "overall": "1-1-3"
+        },
+        {
+          "team": "PSV Eindhoven",
+          "team_zh": "PSV埃因霍温",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "gamesPlayed": "5",
+          "losses": "3",
+          "pointDifferential": "-5",
+          "points": "4",
+          "pointsAgainst": "9",
+          "pointsFor": "4",
+          "ties": "1",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "31",
+          "rankChange": "0",
+          "overall": "1-1-3"
+        },
+        {
+          "team": "AEK Athens",
+          "team_zh": "雅典AEK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "gamesPlayed": "6",
+          "losses": "4",
+          "pointDifferential": "-7",
+          "points": "4",
+          "pointsAgainst": "15",
+          "pointsFor": "8",
+          "ties": "1",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "32",
+          "rankChange": "0",
+          "overall": "1-1-4"
+        },
+        {
+          "team": "Feyenoord Rotterdam",
+          "team_zh": "费耶诺德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "gamesPlayed": "6",
+          "losses": "5",
+          "pointDifferential": "-9",
+          "points": "3",
+          "pointsAgainst": "15",
+          "pointsFor": "6",
+          "ties": "0",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "33",
+          "rankChange": "0",
+          "overall": "1-0-5"
+        },
+        {
+          "team": "Sabah FK",
+          "team_zh": "沙巴",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+          "gamesPlayed": "6",
+          "losses": "5",
+          "pointDifferential": "-11",
+          "points": "3",
+          "pointsAgainst": "18",
+          "pointsFor": "7",
+          "ties": "0",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "34",
+          "rankChange": "0",
+          "overall": "1-0-5"
+        },
+        {
+          "team": "Lens",
+          "team_zh": "朗斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "gamesPlayed": "5",
+          "losses": "4",
+          "pointDifferential": "-14",
+          "points": "3",
+          "pointsAgainst": "19",
+          "pointsFor": "5",
+          "ties": "0",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "35",
+          "rankChange": "0",
+          "overall": "1-0-4"
+        },
+        {
+          "team": "Slovan Bratislava",
+          "team_zh": "布拉迪斯拉发",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+          "gamesPlayed": "5",
+          "losses": "5",
+          "pointDifferential": "-18",
+          "points": "0",
+          "pointsAgainst": "19",
+          "pointsFor": "1",
+          "ties": "0",
+          "wins": "0",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "36",
+          "rankChange": "0",
+          "overall": "0-0-5"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    }
+  ],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-08/football-2026-12-08-social.zip",
+  "media_status": "pending"
+}

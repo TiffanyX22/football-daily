@@ -4310,5 +4310,10 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-08T00:08:20.198986+00:00"
+  },
+  "221332": {
+    "english": "Luka Jovic",
+    "chinese": "卢卡·约维奇",
+    "source": "https://www.wikidata.org/wiki/Q16979983"
   }
 }
