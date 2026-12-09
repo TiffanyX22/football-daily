@@ -3,7 +3,7 @@
   "start": "2026-12-07T16:00:00-08:00",
   "end": "2026-12-08T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-08T16:03:34.261536-08:00",
+  "generated": "2026-12-08T16:09:02.598198-08:00",
   "matches": [
     {
       "id": "401915290",
@@ -23,8 +23,9 @@
           "player": {
             "id": "280963",
             "name": "Kristoffer Askildsen",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "克里斯托弗·阿斯基尔森",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,14 +38,16 @@
           "player": {
             "id": "9167",
             "name": "Peter Christiansen",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "彼得·克里斯蒂安森",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "186172",
             "name": "Henrik Bjørdal",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "亨里克·比约达尔",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Viking 2, Feyenoord 0. Peter Christiansen (Viking) left footed shot from the left side of the box to the bottom right corner. Assisted by Henrik Bjørdal with a through ball following a fast break."
@@ -56,14 +59,16 @@
           "player": {
             "id": "337084",
             "name": "Givairo Read",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "吉瓦伊罗·里德",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "415969",
             "name": "Jerayno Schaken",
-            "name_zh": "",
-            "number": "57"
+            "name_zh": "杰拉伊诺·沙肯",
+            "number": "57",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Viking 2, Feyenoord 1. Givairo Read (Feyenoord) right footed shot from a difficult angle on the right to the bottom left corner. Assisted by Jerayno Schaken."
@@ -75,14 +80,16 @@
           "player": {
             "id": "286826",
             "name": "Gianni Stensness",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "吉安尼·斯滕斯内斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "164279",
             "name": "Zlatko Tripic",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "兹拉特科·特里皮奇",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Viking 3, Feyenoord 1. Gianni Stensness (Viking) header from the left side of the six yard box to the bottom right corner. Assisted by Zlatko Tripic with a through ball following a set piece situation."
@@ -94,8 +101,9 @@
           "player": {
             "id": "319296",
             "name": "Luciano Valente",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卢西亚诺·瓦伦特",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -200,14 +208,16 @@
           "player": {
             "id": "193291",
             "name": "Veljko Simic",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "韦利科·西米奇",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "260848",
             "name": "Ivan Lepinjica",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "伊万·莱平吉卡",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Villarreal 2, Sabah 1. Veljko Simic (Sabah) left footed shot from the left side of the box to the high centre of the goal. Assisted by Ivan Lepinjica."
@@ -219,8 +229,9 @@
           "player": {
             "id": "240479",
             "name": "Steve Solvet",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "史蒂夫·索尔维特",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -268,8 +279,9 @@
           "player": {
             "id": "304354",
             "name": "Júnior Almeida",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "儒尼奥尔·阿尔梅达",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -354,8 +366,9 @@
           "player": {
             "id": "97111",
             "name": "Hiroki Ito",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "伊藤博树",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "359370",
@@ -373,14 +386,16 @@
           "player": {
             "id": "335996",
             "name": "David Jurásek",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "大卫·尤拉塞克",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "410093",
             "name": "Wiktor Nowak",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "维克托·诺瓦克",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 1, Slavia Prague 1. David Jurásek (Slavia Prague) left footed shot from the left side of the box to the bottom right corner. Assisted by Wiktor Nowak."
@@ -392,14 +407,16 @@
           "player": {
             "id": "3099524",
             "name": "Oskar Kubiak",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "奥斯卡·库比亚克",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "335996",
             "name": "David Jurásek",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "大卫·尤拉塞克",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 1, Slavia Prague 2. Oskar Kubiak (Slavia Prague) header from the centre of the box to the high centre of the goal. Assisted by David Jurásek with a cross."
@@ -411,14 +428,16 @@
           "player": {
             "id": "335996",
             "name": "David Jurásek",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "大卫·尤拉塞克",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "249525",
             "name": "Michal Sadílek",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "米哈尔·萨迪莱克",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 1, Slavia Prague 3. David Jurásek (Slavia Prague) left footed shot from the left side of the box to the bottom right corner. Assisted by Michal Sadílek."
@@ -450,14 +469,16 @@
           "player": {
             "id": "3099524",
             "name": "Oskar Kubiak",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "奥斯卡·库比亚克",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "335996",
             "name": "David Jurásek",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "大卫·尤拉塞克",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 2, Slavia Prague 4. Oskar Kubiak (Slavia Prague) left footed shot from the centre of the box to the bottom right corner. Assisted by David Jurásek with a cross following a fast break."
@@ -489,8 +510,9 @@
           "player": {
             "id": "418535",
             "name": "Mubarak Suleiman",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "穆巴拉克·苏莱曼",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -666,8 +688,9 @@
           "player": {
             "id": "174550",
             "name": "Leon Goretzka",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "莱昂·戈雷茨卡",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "386992",
@@ -686,14 +709,16 @@
           "player": {
             "id": "287005",
             "name": "Willian Pacho",
-            "name_zh": "",
-            "number": "51"
+            "name_zh": "威廉·帕乔",
+            "number": "51",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "288897",
             "name": "Vitinha",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "维蒂尼亚",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Aston Villa 1, Paris Saint Germain 1. Willian Pacho (Paris Saint Germain) header from the centre of the box to the top left corner. Assisted by Vitinha with a cross following a set piece situation."
@@ -780,14 +805,16 @@
           "player": {
             "id": "335201",
             "name": "Nicolo Tresoldi",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "尼科洛·特雷索尔迪",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "78836",
             "name": "Carlos Forbs",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "卡洛斯·福布斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Napoli 1, Club Brugge 1. Nicolò Tresoldi (Club Brugge) right footed shot from outside the box to the bottom left corner. Assisted by Carlos Forbs."
@@ -799,8 +826,9 @@
           "player": {
             "id": "134947",
             "name": "Kevin De Bruyne",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "凯文·德布劳内",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -936,8 +964,9 @@
           "player": {
             "id": "212973",
             "name": "Lucas Torreira",
-            "name_zh": "",
-            "number": "34"
+            "name_zh": "卢卡斯·托雷拉",
+            "number": "34",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -950,14 +979,16 @@
           "player": {
             "id": "322538",
             "name": "Baris Alper Yilmaz",
-            "name_zh": "",
-            "number": "53"
+            "name_zh": "巴里斯·阿尔珀·伊尔马兹",
+            "number": "53",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "197105",
             "name": "Davinson Sánchez",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "达文森·桑切斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! AEK Athens 1, Galatasaray 2. Barış Alper Yilmaz (Galatasaray) right footed shot from the right side of the box to the bottom right corner. Assisted by Davinson Sánchez."
@@ -969,14 +1000,16 @@
           "player": {
             "id": "297754",
             "name": "Zini",
-            "name_zh": "",
-            "number": "90"
+            "name_zh": "齐尼",
+            "number": "90",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "302487",
             "name": "Lazaros Rota",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "拉扎罗斯·罗塔",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! AEK Athens 2, Galatasaray 2. Zine (AEK Athens) header from the centre of the box to the bottom left corner. Assisted by Lazaros Rota with a cross."
@@ -988,8 +1021,9 @@
           "player": {
             "id": "322538",
             "name": "Baris Alper Yilmaz",
-            "name_zh": "",
-            "number": "53"
+            "name_zh": "巴里斯·阿尔珀·伊尔马兹",
+            "number": "53",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1002,8 +1036,9 @@
           "player": {
             "id": "297754",
             "name": "Zini",
-            "name_zh": "",
-            "number": "90"
+            "name_zh": "齐尼",
+            "number": "90",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1016,8 +1051,9 @@
           "player": {
             "id": "302487",
             "name": "Lazaros Rota",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "拉扎罗斯·罗塔",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1030,8 +1066,9 @@
           "player": {
             "id": "322538",
             "name": "Baris Alper Yilmaz",
-            "name_zh": "",
-            "number": "53"
+            "name_zh": "巴里斯·阿尔珀·伊尔马兹",
+            "number": "53",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1102,14 +1139,16 @@
           "player": {
             "id": "231167",
             "name": "Mason Mount",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "梅森山",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276327",
             "name": "Joshua Zirkzee",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "约书亚·齐尔克齐",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Manchester United 1, RB Leipzig 0. Mason Mount (Manchester United) right footed shot from the centre of the box to the bottom right corner. Assisted by Joshua Zirkzee."
@@ -1121,8 +1160,9 @@
           "player": {
             "id": "258963",
             "name": "Ridle Baku",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "里德尔巴库",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "357683",
