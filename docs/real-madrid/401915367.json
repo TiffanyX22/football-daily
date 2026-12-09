@@ -1,0 +1,228 @@
+{
+  "kind": "real_madrid",
+  "day": "2026-12-09",
+  "start": "2026-11-24T00:00:00-08:00",
+  "end": "2026-12-09T14:18:59.746219-08:00",
+  "generated": "2026-12-09T14:18:59.746219-08:00",
+  "matches": [
+    {
+      "id": "401915367",
+      "league": "欧冠",
+      "slug": "uefa.champions",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "score": "2–4",
+      "kickoff": "2026-12-09T12:00:00-08:00",
+      "finished": "2026-12-09T13:54:09-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal",
+      "timeline": [
+        {
+          "minute": "2'",
+          "type": "Goal",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": {
+            "id": "402479",
+            "name": "Yan Diomande",
+            "name_zh": "扬·迪奥曼德",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 0, Real Madrid 1. Kylian Mbappé (Real Madrid) right footed shot from the left side of the box to the top right corner. Assisted by Yan Diomande."
+        },
+        {
+          "minute": "4'",
+          "type": "Goal",
+          "players": "Yan Diomande",
+          "player": {
+            "id": "402479",
+            "name": "Yan Diomande",
+            "name_zh": "扬·迪奥曼德",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "285150",
+            "name": "Eduardo Camavinga",
+            "name_zh": "爱德华多·卡马文加",
+            "number": "6"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 0, Real Madrid 2. Yan Diomande (Real Madrid) right footed shot from the centre of the box to the bottom right corner. Assisted by Eduardo Camavinga."
+        },
+        {
+          "minute": "13'",
+          "type": "Goal",
+          "players": "Martin Ødegaard",
+          "player": {
+            "id": "203669",
+            "name": "Martin Ødegaard",
+            "name_zh": "马丁·厄德高",
+            "number": "8"
+          },
+          "assist": {
+            "id": "352758",
+            "name": "Myles Lewis-Skelly",
+            "name_zh": "迈尔斯·刘易斯-斯凯利",
+            "number": "49"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 1, Real Madrid 2. Martin Ødegaard (Arsenal) left footed shot from the centre of the box to the centre of the goal. Assisted by Myles Lewis-Skelly."
+        },
+        {
+          "minute": "19'",
+          "type": "Goal",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": {
+            "id": "235818",
+            "name": "Federico Valverde",
+            "name_zh": "费德里科·巴尔韦德",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 1, Real Madrid 3. Kylian Mbappé (Real Madrid) left footed shot from the centre of the box to the bottom left corner. Assisted by Federico Valverde following a fast break."
+        },
+        {
+          "minute": "38'",
+          "type": "Goal - Header",
+          "players": "Viktor Gyökeres",
+          "player": {
+            "id": "258906",
+            "name": "Viktor Gyökeres",
+            "name_zh": "维克托·哲凯赖什",
+            "number": "14"
+          },
+          "assist": {
+            "id": "238262",
+            "name": "Declan Rice",
+            "name_zh": "德克兰·赖斯",
+            "number": "41",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 2, Real Madrid 3. Viktor Gyökeres (Arsenal) header from the right side of the six yard box to the high centre of the goal. Assisted by Declan Rice with a cross following a corner."
+        },
+        {
+          "minute": "45'+3'",
+          "type": "Goal - Volley",
+          "players": "Jude Bellingham",
+          "player": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "assist": {
+            "id": "356000",
+            "name": "Dean Huijsen",
+            "name_zh": "迪恩·赫伊森",
+            "number": "4"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 2, Real Madrid 4. Jude Bellingham (Real Madrid) left footed shot from very close range to the high centre of the goal. Assisted by Dean Huijsen following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1209/r1757894_1296x729_16-9.jpg",
+          "caption": "Real Madrid celeb [1296x729]",
+          "credit": "Photo by TOLGA AKMEN/EPA/Shutterstock",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915367"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244ac988c55-c806296ed9b9-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244ad9867dd-c3489859ef58-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T22:03:20+00:00"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Arsenal",
+          "ARS"
+        ],
+        "away": [
+          "Real Madrid",
+          "RMA"
+        ]
+      },
+      "team_logos": {
+        "Arsenal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Arsenal：11分，第9名，已赛6场，距本组榜首7分。",
+        "Real Madrid：18分，第1名，已赛6场，距本组榜首0分。"
+      ],
+      "impact": "杯赛晋级影响需按当轮赛制核实，不能套用联赛积分。",
+      "gallery": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1209/r1757894_1296x729_16-9.jpg",
+          "caption": "Real Madrid celeb [1296x729]",
+          "credit": "Photo by TOLGA AKMEN/EPA/Shutterstock",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401915367"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244ac988c55-c806296ed9b9-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244ad9867dd-c3489859ef58-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T22:03:20+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244a9aac421-5e6243fce32f-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 终场后照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244a9aab9fb-0ab606c75aac-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T21:56:35+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-22449ff73ec1-b0cc58b36fe1-1000/arsenal_v_real_madrid_-_uefa_champions_league.jpeg",
+          "caption": "Arsenal vs Real Madrid · 本场赛中照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-22449ff735ee-e3e26336a596-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T21:29:26+00:00"
+        },
+        {
+          "url": "https://editorial.uefa.com/resources/02ac-2244a090fa03-e0541293ca67-1000/arsenal_fc_v_real_madrid_c.f._-_uefa_champions_league_2026_27_league_phase_md6.jpeg",
+          "caption": "Arsenal vs Real Madrid · 本场赛中照片",
+          "credit": "UEFA 官方比赛中心 / 原摄影机构",
+          "source": "https://www.uefa.com/uefachampionsleague/match/2049653/#02ac-2244a090edb9-63362b278d1f-10ff",
+          "kind": "match-photo",
+          "published": "2026-12-09T21:30:00+00:00"
+        }
+      ],
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401915367-gallery.html",
+      "poster": {
+        "filename": "madrid-401915367-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-09/madrid-401915367-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      }
+    }
+  ],
+  "errors": [],
+  "partial_day": false,
+  "coverage": "皇马男足赛后独立图文",
+  "email_subject": "皇马赛后特辑 · Arsenal 2–4 Real Madrid · 2026-12-09"
+}

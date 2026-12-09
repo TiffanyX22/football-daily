@@ -4539,5 +4539,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-09T00:08:18.747467+00:00"
+  },
+  "352758": {
+    "english": "Myles Lewis-Skelly",
+    "chinese": "迈尔斯·刘易斯-斯凯利",
+    "source": "https://www.wikidata.org/wiki/Q118571844"
+  },
+  "203669": {
+    "english": "Martin Ødegaard",
+    "chinese": "马丁·厄德高",
+    "source": "https://www.wikidata.org/wiki/Q16902219"
   }
 }
