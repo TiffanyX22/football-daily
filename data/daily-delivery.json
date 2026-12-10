@@ -349,6 +349,20 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-09T16:08:16.193938-08:00"
+    "last_attempt": "2026-12-09T16:08:16.193938-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-09T16:09:07.937024-08:00",
+      "missing": [
+        "布拉迪斯拉发 / Slovan Bratislava vs 顿涅茨克矿工 / Shakhtar Donetsk：缺已核实配图；海报未嵌入图片；缺球员中文名：Alisson Santana、Marlon Gomes、Yehor Nazaryna、Luca Meirelles",
+        "巴列卡诺 / Rayo Vallecano vs 毕尔巴鄂竞技 / Athletic Club：缺球员中文名：Beñat Gerenabarrena、Alejandro Rego",
+        "林茨 / LASK Linz vs 费内巴切 / Fenerbahce：缺球员中文名：Matteo Guendouzi、Samuel Adeniran、Robert Ljubicic、Mason Greenwood、Archie Brown、Christoph Lang",
+        "斯图加特 / VfB Stuttgart vs 里尔 / Lille：缺已核实配图；海报未嵌入图片；缺球员中文名：Soriba Diaoune",
+        "PSV埃因霍温 / PSV Eindhoven vs 马德里竞技 / Atlético Madrid：缺球员中文名：Ricardo Pepi",
+        "多特蒙德 / Borussia Dortmund vs 国际米兰 / Internazionale：缺已核实配图；海报未嵌入图片",
+        "利物浦 / Liverpool vs 波尔图 / FC Porto：缺球员中文名：Pepê、Borja Sainz",
+        "朗斯 / Lens vs 博德闪耀 / Bodo/Glimt：缺球员中文名：Franjo Ivanovic、Andrija Bulatovic"
+      ]
+    }
   }
 }
