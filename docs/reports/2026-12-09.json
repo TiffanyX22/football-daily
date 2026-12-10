@@ -3,7 +3,7 @@
   "start": "2026-12-08T16:00:00-08:00",
   "end": "2026-12-09T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-09T16:08:32.435108-08:00",
+  "generated": "2026-12-09T16:14:13.017307-08:00",
   "matches": [
     {
       "id": "401915282",
@@ -23,8 +23,9 @@
           "player": {
             "id": "359420",
             "name": "Alisson Santana",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "艾莉森·桑塔纳",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,14 +38,16 @@
           "player": {
             "id": "314851",
             "name": "Marlon Gomes",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "马龙·戈麦斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "235680",
             "name": "Yehor Nazaryna",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "叶霍尔·纳扎里纳",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Slovan Bratislava 0, Shakhtar Donetsk 2. Marlon Gomes (Shakhtar Donetsk) header from the centre of the box to the bottom right corner. Assisted by Yehor Nazaryna with a cross following a corner."
@@ -56,14 +59,16 @@
           "player": {
             "id": "396504",
             "name": "Luca Meirelles",
-            "name_zh": "",
-            "number": "49"
+            "name_zh": "卢卡·梅雷莱斯",
+            "number": "49",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "314851",
             "name": "Marlon Gomes",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "马龙·戈麦斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Slovan Bratislava 0, Shakhtar Donetsk 3. Luca Meirelles (Shakhtar Donetsk) right footed shot from very close range to the centre of the goal. Assisted by Marlon Gomes."
@@ -184,8 +189,9 @@
           "player": {
             "id": "388803",
             "name": "Beñat Gerenabarrena",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "贝纳特·格雷纳巴雷纳",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "291616",
@@ -231,8 +237,9 @@
           "assist": {
             "id": "403371",
             "name": "Alejandro Rego",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "亚历杭德罗·雷戈",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rayo Vallecano 0, Athletic Club 3. Iñigo Ruiz de Galarreta (Athletic Club) header from very close range to the centre of the goal. Assisted by Alejandro Rego following a corner."
@@ -336,8 +343,9 @@
           "player": {
             "id": "248676",
             "name": "Matteo Guendouzi",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "马泰奥·贡多齐",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -350,14 +358,16 @@
           "player": {
             "id": "318956",
             "name": "Samuel Adeniran",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "塞缪尔·阿德尼兰",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "273480",
             "name": "Robert Ljubicic",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "罗伯特·柳比西奇",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! LASK 1, Fenerbahce 1. Samuel Adeniran (LASK) right footed shot from the centre of the box to the bottom right corner. Assisted by Robert Ljubicic."
@@ -369,14 +379,16 @@
           "player": {
             "id": "276221",
             "name": "Mason Greenwood",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "梅森·格林伍德",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "320982",
             "name": "Archie Brown",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "阿奇·布朗",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! LASK 1, Fenerbahce 2. Mason Greenwood (Fenerbahce) right footed shot from very close range to the high centre of the goal. Assisted by Archie Brown with a cross."
@@ -388,8 +400,9 @@
           "player": {
             "id": "37442",
             "name": "Christoph Lang",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "克里斯托夫·朗",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -466,8 +479,9 @@
           "assist": {
             "id": "400352",
             "name": "Soriba Diaoune",
-            "name_zh": "",
-            "number": "35"
+            "name_zh": "索里巴·迪奥内",
+            "number": "35",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Stuttgart 0, Lille 1. Ayase Ueda (Lille) left footed shot from the left side of the box to the bottom right corner. Assisted by Soriba Diaoune."
@@ -545,8 +559,9 @@
           "player": {
             "id": "289120",
             "name": "Ricardo Pepi",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "里卡多·佩皮",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -916,8 +931,9 @@
           "player": {
             "id": "256909",
             "name": "Pepê",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "佩佩",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -930,8 +946,9 @@
           "player": {
             "id": "292268",
             "name": "Borja Sainz",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "博尔哈·赛恩斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1021,8 +1038,9 @@
           "player": {
             "id": "364180",
             "name": "Franjo Ivanovic",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "弗兰约·伊万诺维奇",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "156898",
@@ -1041,8 +1059,9 @@
           "player": {
             "id": "387061",
             "name": "Andrija Bulatovic",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "安德里亚·布拉托维奇",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "156898",
