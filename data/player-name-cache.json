@@ -4680,5 +4680,40 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-10T00:13:22.835554+00:00"
+  },
+  "106507": {
+    "english": "Luiz Da Silva",
+    "chinese": "路易斯·达席尔瓦",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-11T00:08:23.859104+00:00"
+  },
+  "267501": {
+    "english": "Matías Succar",
+    "chinese": "马蒂亚斯·苏卡尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-11T00:08:23.859133+00:00"
+  },
+  "366579": {
+    "english": "Bassco Soyer",
+    "chinese": "巴斯科·索耶",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-11T00:08:23.859137+00:00"
+  },
+  "379470": {
+    "english": "Hernan Lupu",
+    "chinese": "埃尔南·卢普",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-11T00:08:23.859139+00:00"
+  },
+  "417596": {
+    "english": "Matías Zegarra",
+    "chinese": "马蒂亚斯·泽加拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-11T00:08:23.859143+00:00"
   }
 }
