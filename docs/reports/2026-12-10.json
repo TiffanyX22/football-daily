@@ -3,7 +3,7 @@
   "start": "2026-12-09T16:00:00-08:00",
   "end": "2026-12-10T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-10T16:03:25.336502-08:00",
+  "generated": "2026-12-10T16:09:29.675715-08:00",
   "matches": [
     {
       "id": "401936213",
@@ -23,8 +23,9 @@
           "player": {
             "id": "267501",
             "name": "Matías Succar",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "马蒂亚斯·苏卡尔",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,14 +38,16 @@
           "player": {
             "id": "106507",
             "name": "Luiz Da Silva",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "路易斯·达席尔瓦",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "417596",
             "name": "Matías Zegarra",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "马蒂亚斯·泽加拉",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Peru 2, Panama 0. Luiz da Silva (Peru) right footed shot from the centre of the box to the bottom left corner. Assisted by Matías Zegarra with a through ball."
@@ -56,14 +59,16 @@
           "player": {
             "id": "106507",
             "name": "Luiz Da Silva",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "路易斯·达席尔瓦",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "417596",
             "name": "Matías Zegarra",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "马蒂亚斯·泽加拉",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Peru 3, Panama 0. Luiz da Silva (Peru) header from the centre of the box to the bottom left corner. Assisted by Matías Zegarra with a cross."
@@ -75,14 +80,16 @@
           "player": {
             "id": "379470",
             "name": "Hernan Lupu",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "埃尔南·卢普",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "366579",
             "name": "Bassco Soyer",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "巴斯科·索耶",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Peru 4, Panama 0. Hernán Lupu (Peru) header from the centre of the box to the bottom left corner. Assisted by Bassco Soyer with a cross."
