@@ -3,7 +3,7 @@
   "start": "2026-12-10T16:00:00-08:00",
   "end": "2026-12-11T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-11T16:03:25.518280-08:00",
+  "generated": "2026-12-11T16:08:46.212088-08:00",
   "matches": [
     {
       "id": "401884704",
@@ -30,8 +30,9 @@
           "assist": {
             "id": "220538",
             "name": "Nikola Katic",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "尼古拉·卡蒂奇",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hamburger SV 0, Schalke 04 1. Kenan Karaman (Schalke 04) right footed shot from the centre of the box to the high centre of the goal. Assisted by Nikola Katic with a headed pass following a set piece situation."
@@ -43,14 +44,16 @@
           "player": {
             "id": "40791",
             "name": "Moussa Sylla",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "穆萨·西拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "198087",
             "name": "Robin Gosens",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "罗宾·戈森斯",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hamburger SV 0, Schalke 04 2. Moussa Sylla (Schalke 04) right footed shot from very close range to the bottom right corner. Assisted by Robin Gosens."
@@ -62,8 +65,9 @@
           "player": {
             "id": "237224",
             "name": "Hwang Hee-Chan",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "黄熙灿",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -76,15 +80,24 @@
           "player": {
             "id": "271130",
             "name": "Sebastiaan Bornauw",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "塞巴斯蒂安·博瑙",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
           "text": "Goal! Hamburger SV 1, Schalke 04 3. Sebastiaan Bornauw (Hamburger SV) header from very close range to the centre of the goal. Assisted by Fábio Vieira with a cross following a corner."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/11/GettyImages-2309400724.jpg?crop=1048px,0px,4951px,3961px&fit=390,390",
+          "source": "https://www.bundesliga.com/de/bundesliga/news/hamburger-sv-fc-schalke-04-spieltag-13-spielbericht-highlights-40378",
+          "credit": "Bundesliga",
+          "caption": "Kenan Karaman bejubelt sein Tor zum frühen 1:0!",
+          "kind": "match_photo"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Hamburg",
@@ -116,13 +129,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401884704-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401876375",
@@ -142,8 +152,9 @@
           "player": {
             "id": "397384",
             "name": "Ismail Diallo",
-            "name_zh": "",
-            "number": "94"
+            "name_zh": "伊斯梅尔·迪亚洛",
+            "number": "94",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -156,8 +167,9 @@
           "player": {
             "id": "385000",
             "name": "Christ Tapé",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "克里斯特·塔佩",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -263,8 +275,9 @@
           "player": {
             "id": "342837",
             "name": "James Abankwah",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "詹姆斯·阿班克瓦",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -284,8 +297,9 @@
           "assist": {
             "id": "221436",
             "name": "Mërgim Vojvoda",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "梅尔吉姆·沃伊沃达",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Udinese 2, Frosinone 2. Nicolò Zaniolo (Udinese) right footed shot from the right side of the box to the bottom left corner. Assisted by Mërgim Vojvoda."
@@ -297,8 +311,9 @@
           "player": {
             "id": "300001",
             "name": "Ilario Monterisi",
-            "name_zh": "",
-            "number": "30"
+            "name_zh": "伊拉里奥·蒙特里西",
+            "number": "30",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
