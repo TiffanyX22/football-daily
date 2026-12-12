@@ -4720,5 +4720,75 @@
     "english": "Romano Schmid",
     "chinese": "罗曼诺·施密德",
     "source": "https://www.wikidata.org/wiki/Q30080273"
+  },
+  "40791": {
+    "english": "Moussa Sylla",
+    "chinese": "穆萨·西拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900935+00:00"
+  },
+  "198087": {
+    "english": "Robin Gosens",
+    "chinese": "罗宾·戈森斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900963+00:00"
+  },
+  "220538": {
+    "english": "Nikola Katic",
+    "chinese": "尼古拉·卡蒂奇",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900967+00:00"
+  },
+  "221436": {
+    "english": "Mërgim Vojvoda",
+    "chinese": "梅尔吉姆·沃伊沃达",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900969+00:00"
+  },
+  "237224": {
+    "english": "Hwang Hee-Chan",
+    "chinese": "黄熙灿",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900971+00:00"
+  },
+  "271130": {
+    "english": "Sebastiaan Bornauw",
+    "chinese": "塞巴斯蒂安·博瑙",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900973+00:00"
+  },
+  "300001": {
+    "english": "Ilario Monterisi",
+    "chinese": "伊拉里奥·蒙特里西",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900974+00:00"
+  },
+  "342837": {
+    "english": "James Abankwah",
+    "chinese": "詹姆斯·阿班克瓦",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900976+00:00"
+  },
+  "385000": {
+    "english": "Christ Tapé",
+    "chinese": "克里斯特·塔佩",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900977+00:00"
+  },
+  "397384": {
+    "english": "Ismail Diallo",
+    "chinese": "伊斯梅尔·迪亚洛",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-12T00:08:09.900979+00:00"
   }
 }
