@@ -4715,5 +4715,10 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-11T00:08:23.859143+00:00"
+  },
+  "238296": {
+    "english": "Romano Schmid",
+    "chinese": "罗曼诺·施密德",
+    "source": "https://www.wikidata.org/wiki/Q30080273"
   }
 }

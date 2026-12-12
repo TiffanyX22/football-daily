@@ -1,0 +1,2421 @@
+{
+  "day": "2026-12-11",
+  "start": "2026-12-10T16:00:00-08:00",
+  "end": "2026-12-11T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-11T16:03:25.518280-08:00",
+  "matches": [
+    {
+      "id": "401884704",
+      "league": "德甲",
+      "slug": "ger.1",
+      "home": "Hamburg SV",
+      "away": "Schalke 04",
+      "score": "1–3",
+      "kickoff": "2026-12-11T11:30:00-08:00",
+      "finished": "2026-12-11T13:24:33-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401884704/schalke-04-hamburg-sv",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Kenan Karaman",
+          "player": {
+            "id": "188057",
+            "name": "Kenan Karaman",
+            "name_zh": "凯南·卡拉曼",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "220538",
+            "name": "Nikola Katic",
+            "name_zh": "",
+            "number": "25"
+          },
+          "scoring": true,
+          "text": "Goal! Hamburger SV 0, Schalke 04 1. Kenan Karaman (Schalke 04) right footed shot from the centre of the box to the high centre of the goal. Assisted by Nikola Katic with a headed pass following a set piece situation."
+        },
+        {
+          "minute": "11'",
+          "type": "Goal",
+          "players": "Moussa Sylla",
+          "player": {
+            "id": "40791",
+            "name": "Moussa Sylla",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": {
+            "id": "198087",
+            "name": "Robin Gosens",
+            "name_zh": "",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Hamburger SV 0, Schalke 04 2. Moussa Sylla (Schalke 04) right footed shot from very close range to the bottom right corner. Assisted by Robin Gosens."
+        },
+        {
+          "minute": "45'+4'",
+          "type": "Goal",
+          "players": "Hwang Hee-Chan",
+          "player": {
+            "id": "237224",
+            "name": "Hwang Hee-Chan",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Hamburger SV 0, Schalke 04 3. Hwang Hee-Chan (Schalke 04) right footed shot from the centre of the box to the top right corner. Assisted by Soufiane El-Faouzi."
+        },
+        {
+          "minute": "83'",
+          "type": "Goal - Header",
+          "players": "Sebastiaan Bornauw",
+          "player": {
+            "id": "271130",
+            "name": "Sebastiaan Bornauw",
+            "name_zh": "",
+            "number": "33"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Hamburger SV 1, Schalke 04 3. Sebastiaan Bornauw (Hamburger SV) header from very close range to the centre of the goal. Assisted by Fábio Vieira with a cross following a corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Hamburg",
+          "HSV"
+        ],
+        "away": [
+          "Schalke",
+          "S04"
+        ]
+      },
+      "team_logos": {
+        "Hamburg SV": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+        "Schalke 04": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Hamburg SV：16分，第11名，已赛13场，距本组榜首11分。",
+        "Schalke 04：10分，第16名，已赛13场，距本组榜首17分。"
+      ],
+      "impact": "Hamburg SV本场获得0分，Schalke 04获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401884704-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401884704-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401884704-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401884704-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401876375",
+      "league": "法甲",
+      "slug": "fra.1",
+      "home": "AJ Auxerre",
+      "away": "Toulouse",
+      "score": "1–1",
+      "kickoff": "2026-12-11T11:45:00-08:00",
+      "finished": "2026-12-11T13:35:03-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401876375/toulouse-aj-auxerre",
+      "timeline": [
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Ismail Diallo",
+          "player": {
+            "id": "397384",
+            "name": "Ismail Diallo",
+            "name_zh": "",
+            "number": "94"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Auxerre 0, Toulouse 1. Ismaïl Diallo (Toulouse) right footed shot from the right side of the six yard box to the high centre of the goal."
+        },
+        {
+          "minute": "79'",
+          "type": "Own Goal",
+          "players": "Christ Tapé",
+          "player": {
+            "id": "385000",
+            "name": "Christ Tapé",
+            "name_zh": "",
+            "number": "12"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Christ Tapé, Toulouse. Auxerre 1, Toulouse 1."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Auxerre",
+          "AUX"
+        ],
+        "away": [
+          "Toulouse",
+          "TOU"
+        ]
+      },
+      "team_logos": {
+        "AJ Auxerre": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+        "Toulouse": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+      },
+      "highlights": [],
+      "standings": [
+        "AJ Auxerre：13分，第15名，已赛14场，距本组榜首19分。",
+        "Toulouse：18分，第11名，已赛14场，距本组榜首14分。"
+      ],
+      "impact": "AJ Auxerre本场获得1分，Toulouse获得1分。",
+      "poster_pages": [
+        {
+          "filename": "401876375-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401876375-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401876375-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401876375-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401874775",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "score": "2–3",
+      "kickoff": "2026-12-11T11:45:00-08:00",
+      "finished": "2026-12-11T13:42:43-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401874775/frosinone-udinese",
+      "timeline": [
+        {
+          "minute": "3'",
+          "type": "Goal",
+          "players": "Farès Ghedjemis",
+          "player": {
+            "id": "356536",
+            "name": "Farès Ghedjemis",
+            "name_zh": "法雷斯·格杰米斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "252447",
+            "name": "Alessio Zerbin",
+            "name_zh": "阿莱西奥·泽宾",
+            "number": "24",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Udinese 0, Frosinone 1. Farès Ghedjemis (Frosinone) right footed shot from the centre of the box to the centre of the goal. Assisted by Alessio Zerbin."
+        },
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Romano Schmid",
+          "player": {
+            "id": "238296",
+            "name": "Romano Schmid",
+            "name_zh": "罗曼诺·施密德",
+            "number": "10"
+          },
+          "assist": {
+            "id": "356536",
+            "name": "Farès Ghedjemis",
+            "name_zh": "法雷斯·格杰米斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Udinese 0, Frosinone 2. Romano Schmid (Frosinone) right footed shot from the right side of the box to the bottom left corner. Assisted by Farès Ghedjemis following a fast break."
+        },
+        {
+          "minute": "32'",
+          "type": "Goal",
+          "players": "James Abankwah",
+          "player": {
+            "id": "342837",
+            "name": "James Abankwah",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Udinese 1, Frosinone 2. James Abankwah (Udinese) right footed shot from the centre of the box to the high centre of the goal following a corner."
+        },
+        {
+          "minute": "75'",
+          "type": "Goal",
+          "players": "Nicolò Zaniolo",
+          "player": {
+            "id": "251388",
+            "name": "Nicolò Zaniolo",
+            "name_zh": "尼科洛·扎尼奥洛",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "221436",
+            "name": "Mërgim Vojvoda",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! Udinese 2, Frosinone 2. Nicolò Zaniolo (Udinese) right footed shot from the right side of the box to the bottom left corner. Assisted by Mërgim Vojvoda."
+        },
+        {
+          "minute": "90'+3'",
+          "type": "Goal - Header",
+          "players": "Ilario Monterisi",
+          "player": {
+            "id": "300001",
+            "name": "Ilario Monterisi",
+            "name_zh": "",
+            "number": "30"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Udinese 2, Frosinone 3. Ilario Monterisi (Frosinone) header from the centre of the box to the top left corner. Assisted by Giacomo Calò with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/ydqiqmvwuotova2kwtpp",
+          "caption": "Udinese-Frosinone 2-3, gol vittoria di Monterisi nel recupero | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/udinese-frosinone-2026-2027-2-3-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Udinese",
+          "UDI"
+        ],
+        "away": [
+          "Frosinone",
+          "FRO"
+        ]
+      },
+      "team_logos": {
+        "Udinese": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "Frosinone": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Udinese：9分，第19名，已赛15场，距本组榜首27分。",
+        "Frosinone：27分，第6名，已赛15场，距本组榜首9分。"
+      ],
+      "impact": "Udinese本场获得0分，Frosinone获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401874775-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401874775-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401874775-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401874775-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401882773",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Elche",
+      "away": "Sevilla",
+      "score": "0–0",
+      "kickoff": "2026-12-11T12:00:00-08:00",
+      "finished": "2026-12-11T13:54:05-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882773/sevilla-elche",
+      "timeline": [],
+      "photos": [
+        {
+          "url": "https://assets.laliga.com/assets/2026/12/11/xlarge/aed6bd83c04772b2da548b69b55675c3.jpeg",
+          "source": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16",
+          "credit": "LALIGA",
+          "kind": "match_photo",
+          "caption": "Elche 0–0 Sevilla · LALIGA 官方现场照"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Elche",
+          "ELC"
+        ],
+        "away": [
+          "Sevilla",
+          "SEV"
+        ]
+      },
+      "team_logos": {
+        "Elche": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+        "Sevilla": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Elche：12分，第19名，已赛16场，距本组榜首33分。",
+        "Sevilla：26分，第5名，已赛16场，距本组榜首19分。"
+      ],
+      "impact": "Elche本场获得1分，Sevilla获得1分。",
+      "poster_pages": [
+        {
+          "filename": "401882773-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401882773-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882773-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/401882773-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261212",
+      "count": 4
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261211",
+      "count": 1
+    },
+    {
+      "league": "esp.1",
+      "date": "20261212",
+      "count": 4
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261211",
+      "count": 1
+    },
+    {
+      "league": "fra.1",
+      "date": "20261212",
+      "count": 5
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261211",
+      "count": 1
+    },
+    {
+      "league": "ger.1",
+      "date": "20261212",
+      "count": 5
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261211",
+      "count": 1
+    },
+    {
+      "league": "ita.1",
+      "date": "20261212",
+      "count": 3
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261212",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261210",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261211",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261212",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-11",
+    "expected": 4,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-11-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/cover-2026-12-11-social-1.png",
+      "matches": 4,
+      "team_crests_embedded": 8
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-11-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/cover-2026-12-11-social-1.png",
+    "matches": 4,
+    "team_crests_embedded": 8
+  },
+  "standings_charts": [
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/standings-esp.1-1-zh-en-crests-social.png",
+      "filename": "standings-esp.1-1-zh-en-crests-social.png",
+      "league": "西甲",
+      "group": "2026-27 LALIGA",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
+      "rows": [
+        {
+          "team": "Barcelona",
+          "team_zh": "巴塞罗那",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "gamesPlayed": "16",
+          "losses": "1",
+          "pointDifferential": "+44",
+          "points": "45",
+          "pointsAgainst": "18",
+          "pointsFor": "62",
+          "ties": "0",
+          "wins": "15",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "15-0-1"
+        },
+        {
+          "team": "Real Madrid",
+          "team_zh": "皇家马德里",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+25",
+          "points": "37",
+          "pointsAgainst": "14",
+          "pointsFor": "39",
+          "ties": "1",
+          "wins": "12",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "12-1-3"
+        },
+        {
+          "team": "Atlético Madrid",
+          "team_zh": "马德里竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "gamesPlayed": "16",
+          "losses": "4",
+          "pointDifferential": "+15",
+          "points": "34",
+          "pointsAgainst": "20",
+          "pointsFor": "35",
+          "ties": "1",
+          "wins": "11",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "11-1-4"
+        },
+        {
+          "team": "Real Betis",
+          "team_zh": "皇家贝蒂斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "gamesPlayed": "15",
+          "losses": "3",
+          "pointDifferential": "+5",
+          "points": "30",
+          "pointsAgainst": "22",
+          "pointsFor": "27",
+          "ties": "3",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "9-3-3"
+        },
+        {
+          "team": "Sevilla",
+          "team_zh": "塞维利亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "gamesPlayed": "16",
+          "losses": "4",
+          "pointDifferential": "+5",
+          "points": "26",
+          "pointsAgainst": "23",
+          "pointsFor": "28",
+          "ties": "5",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "7-5-4"
+        },
+        {
+          "team": "Athletic Club",
+          "team_zh": "毕尔巴鄂竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "gamesPlayed": "15",
+          "losses": "4",
+          "pointDifferential": "+9",
+          "points": "23",
+          "pointsAgainst": "16",
+          "pointsFor": "25",
+          "ties": "5",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "6-5-4"
+        },
+        {
+          "team": "Real Sociedad",
+          "team_zh": "皇家社会",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "gamesPlayed": "16",
+          "losses": "8",
+          "pointDifferential": "-8",
+          "points": "22",
+          "pointsAgainst": "34",
+          "pointsFor": "26",
+          "ties": "1",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "7-1-8"
+        },
+        {
+          "team": "Villarreal",
+          "team_zh": "比利亚雷亚尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "gamesPlayed": "15",
+          "losses": "6",
+          "pointDifferential": "+4",
+          "points": "21",
+          "pointsAgainst": "20",
+          "pointsFor": "24",
+          "ties": "3",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "6-3-6"
+        },
+        {
+          "team": "Alavés",
+          "team_zh": "阿拉维斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "gamesPlayed": "15",
+          "losses": "5",
+          "pointDifferential": "+1",
+          "points": "20",
+          "pointsAgainst": "21",
+          "pointsFor": "22",
+          "ties": "5",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "5-5-5"
+        },
+        {
+          "team": "Racing Santander",
+          "team_zh": "桑坦德竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "gamesPlayed": "15",
+          "losses": "7",
+          "pointDifferential": "-11",
+          "points": "20",
+          "pointsAgainst": "35",
+          "pointsFor": "24",
+          "ties": "2",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "6-2-7"
+        },
+        {
+          "team": "Osasuna",
+          "team_zh": "奥萨苏纳",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "gamesPlayed": "15",
+          "losses": "6",
+          "pointDifferential": "-8",
+          "points": "19",
+          "pointsAgainst": "24",
+          "pointsFor": "16",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "5-4-6"
+        },
+        {
+          "team": "Deportivo",
+          "team_zh": "拉科鲁尼亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "gamesPlayed": "15",
+          "losses": "5",
+          "pointDifferential": "-4",
+          "points": "18",
+          "pointsAgainst": "23",
+          "pointsFor": "19",
+          "ties": "6",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "4-6-5"
+        },
+        {
+          "team": "Rayo Vallecano",
+          "team_zh": "巴列卡诺",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "gamesPlayed": "15",
+          "losses": "7",
+          "pointDifferential": "-10",
+          "points": "18",
+          "pointsAgainst": "28",
+          "pointsFor": "18",
+          "ties": "3",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "5-3-7"
+        },
+        {
+          "team": "Espanyol",
+          "team_zh": "西班牙人",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "gamesPlayed": "15",
+          "losses": "6",
+          "pointDifferential": "0",
+          "points": "17",
+          "pointsAgainst": "16",
+          "pointsFor": "16",
+          "ties": "5",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "4-5-6"
+        },
+        {
+          "team": "Valencia",
+          "team_zh": "瓦伦西亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "gamesPlayed": "15",
+          "losses": "7",
+          "pointDifferential": "-8",
+          "points": "16",
+          "pointsAgainst": "21",
+          "pointsFor": "13",
+          "ties": "4",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-4-7"
+        },
+        {
+          "team": "Celta Vigo",
+          "team_zh": "塞尔塔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "gamesPlayed": "15",
+          "losses": "6",
+          "pointDifferential": "-5",
+          "points": "13",
+          "pointsAgainst": "18",
+          "pointsFor": "13",
+          "ties": "7",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "2-7-6"
+        },
+        {
+          "team": "Getafe",
+          "team_zh": "赫塔费",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "gamesPlayed": "15",
+          "losses": "8",
+          "pointDifferential": "-16",
+          "points": "13",
+          "pointsAgainst": "24",
+          "pointsFor": "8",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "3-4-8"
+        },
+        {
+          "team": "Levante",
+          "team_zh": "莱万特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "gamesPlayed": "15",
+          "losses": "7",
+          "pointDifferential": "-8",
+          "points": "12",
+          "pointsAgainst": "27",
+          "pointsFor": "19",
+          "ties": "6",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "2-6-7"
+        },
+        {
+          "team": "Elche",
+          "team_zh": "埃尔切",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "gamesPlayed": "16",
+          "losses": "8",
+          "pointDifferential": "-9",
+          "points": "12",
+          "pointsAgainst": "26",
+          "pointsFor": "17",
+          "ties": "6",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "2-6-8"
+        },
+        {
+          "team": "Málaga",
+          "team_zh": "马拉加",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "gamesPlayed": "15",
+          "losses": "10",
+          "pointDifferential": "-21",
+          "points": "5",
+          "pointsAgainst": "34",
+          "pointsFor": "13",
+          "ties": "5",
+          "wins": "0",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "0-5-10"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/standings-fra.1-1-zh-en-crests-social.png",
+      "filename": "standings-fra.1-1-zh-en-crests-social.png",
+      "league": "法甲",
+      "group": "French Ligue 1 2026-27",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/fra.1/standings",
+      "rows": [
+        {
+          "team": "Paris Saint-Germain",
+          "team_zh": "巴黎圣日耳曼",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "gamesPlayed": "13",
+          "losses": "1",
+          "pointDifferential": "+17",
+          "points": "32",
+          "pointsAgainst": "12",
+          "pointsFor": "29",
+          "ties": "2",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "10-2-1"
+        },
+        {
+          "team": "Marseille",
+          "team_zh": "马赛",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "gamesPlayed": "13",
+          "losses": "5",
+          "pointDifferential": "+10",
+          "points": "24",
+          "pointsAgainst": "17",
+          "pointsFor": "27",
+          "ties": "0",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "8-0-5"
+        },
+        {
+          "team": "Paris FC",
+          "team_zh": "巴黎FC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+          "gamesPlayed": "13",
+          "losses": "3",
+          "pointDifferential": "+10",
+          "points": "24",
+          "pointsAgainst": "11",
+          "pointsFor": "21",
+          "ties": "3",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "7-3-3"
+        },
+        {
+          "team": "Lyon",
+          "team_zh": "里昂",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "gamesPlayed": "13",
+          "losses": "4",
+          "pointDifferential": "+6",
+          "points": "23",
+          "pointsAgainst": "13",
+          "pointsFor": "19",
+          "ties": "2",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "7-2-4"
+        },
+        {
+          "team": "AS Monaco",
+          "team_zh": "摩纳哥",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "gamesPlayed": "13",
+          "losses": "2",
+          "pointDifferential": "+5",
+          "points": "23",
+          "pointsAgainst": "14",
+          "pointsFor": "19",
+          "ties": "5",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "6-5-2"
+        },
+        {
+          "team": "Lille",
+          "team_zh": "里尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "gamesPlayed": "13",
+          "losses": "3",
+          "pointDifferential": "+5",
+          "points": "22",
+          "pointsAgainst": "11",
+          "pointsFor": "16",
+          "ties": "4",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "6-4-3"
+        },
+        {
+          "team": "Brest",
+          "team_zh": "布雷斯特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+          "gamesPlayed": "13",
+          "losses": "4",
+          "pointDifferential": "+7",
+          "points": "21",
+          "pointsAgainst": "16",
+          "pointsFor": "23",
+          "ties": "3",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "6-3-4"
+        },
+        {
+          "team": "Nice",
+          "team_zh": "尼斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+          "gamesPlayed": "13",
+          "losses": "5",
+          "pointDifferential": "+4",
+          "points": "20",
+          "pointsAgainst": "17",
+          "pointsFor": "21",
+          "ties": "2",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "6-2-5"
+        },
+        {
+          "team": "Stade Rennais",
+          "team_zh": "雷恩",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "gamesPlayed": "13",
+          "losses": "5",
+          "pointDifferential": "0",
+          "points": "20",
+          "pointsAgainst": "28",
+          "pointsFor": "28",
+          "ties": "2",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "6-2-5"
+        },
+        {
+          "team": "Lorient",
+          "team_zh": "洛里昂",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+          "gamesPlayed": "13",
+          "losses": "4",
+          "pointDifferential": "+1",
+          "points": "19",
+          "pointsAgainst": "11",
+          "pointsFor": "12",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-4-4"
+        },
+        {
+          "team": "Toulouse",
+          "team_zh": "图卢兹",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+          "gamesPlayed": "14",
+          "losses": "4",
+          "pointDifferential": "0",
+          "points": "18",
+          "pointsAgainst": "20",
+          "pointsFor": "20",
+          "ties": "6",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "4-6-4"
+        },
+        {
+          "team": "Lens",
+          "team_zh": "朗斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "gamesPlayed": "13",
+          "losses": "6",
+          "pointDifferential": "+4",
+          "points": "17",
+          "pointsAgainst": "19",
+          "pointsFor": "23",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "5-2-6"
+        },
+        {
+          "team": "Le Mans",
+          "team_zh": "勒芒",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+          "gamesPlayed": "13",
+          "losses": "4",
+          "pointDifferential": "-5",
+          "points": "15",
+          "pointsAgainst": "22",
+          "pointsFor": "17",
+          "ties": "6",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "3-6-4"
+        },
+        {
+          "team": "Strasbourg",
+          "team_zh": "斯特拉斯堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+          "gamesPlayed": "13",
+          "losses": "8",
+          "pointDifferential": "-5",
+          "points": "13",
+          "pointsAgainst": "26",
+          "pointsFor": "21",
+          "ties": "1",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "4-1-8"
+        },
+        {
+          "team": "AJ Auxerre",
+          "team_zh": "欧塞尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-13",
+          "points": "13",
+          "pointsAgainst": "29",
+          "pointsFor": "16",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "3-4-7"
+        },
+        {
+          "team": "Troyes",
+          "team_zh": "特鲁瓦",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+          "gamesPlayed": "13",
+          "losses": "8",
+          "pointDifferential": "-12",
+          "points": "11",
+          "pointsAgainst": "24",
+          "pointsFor": "12",
+          "ties": "2",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "3-2-8"
+        },
+        {
+          "team": "Angers",
+          "team_zh": "昂热",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+          "gamesPlayed": "13",
+          "losses": "9",
+          "pointDifferential": "-18",
+          "points": "8",
+          "pointsAgainst": "30",
+          "pointsFor": "12",
+          "ties": "2",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "2-2-9"
+        },
+        {
+          "team": "Le Havre AC",
+          "team_zh": "勒阿弗尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+          "gamesPlayed": "13",
+          "losses": "10",
+          "pointDifferential": "-16",
+          "points": "5",
+          "pointsAgainst": "28",
+          "pointsFor": "12",
+          "ties": "2",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "1-2-10"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/standings-ger.1-1-zh-en-crests-social.png",
+      "filename": "standings-ger.1-1-zh-en-crests-social.png",
+      "league": "德甲",
+      "group": "2026-27 German Bundesliga",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
+      "rows": [
+        {
+          "team": "Borussia Dortmund",
+          "team_zh": "多特蒙德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "gamesPlayed": "12",
+          "losses": "1",
+          "pointDifferential": "+10",
+          "points": "27",
+          "pointsAgainst": "9",
+          "pointsFor": "19",
+          "ties": "3",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "8-3-1"
+        },
+        {
+          "team": "Bayern Munich",
+          "team_zh": "拜仁慕尼黑",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "gamesPlayed": "12",
+          "losses": "0",
+          "pointDifferential": "+21",
+          "points": "26",
+          "pointsAgainst": "10",
+          "pointsFor": "31",
+          "ties": "5",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "7-5-0"
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "team_zh": "勒沃库森",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "gamesPlayed": "12",
+          "losses": "3",
+          "pointDifferential": "+10",
+          "points": "25",
+          "pointsAgainst": "19",
+          "pointsFor": "29",
+          "ties": "1",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "8-1-3"
+        },
+        {
+          "team": "SC Freiburg",
+          "team_zh": "弗赖堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "gamesPlayed": "12",
+          "losses": "2",
+          "pointDifferential": "+11",
+          "points": "24",
+          "pointsAgainst": "13",
+          "pointsFor": "24",
+          "ties": "3",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "7-3-2"
+        },
+        {
+          "team": "RB Leipzig",
+          "team_zh": "RB莱比锡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "gamesPlayed": "12",
+          "losses": "4",
+          "pointDifferential": "+16",
+          "points": "22",
+          "pointsAgainst": "19",
+          "pointsFor": "35",
+          "ties": "1",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "7-1-4"
+        },
+        {
+          "team": "Werder Bremen",
+          "team_zh": "云达不来梅",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "gamesPlayed": "12",
+          "losses": "3",
+          "pointDifferential": "+5",
+          "points": "19",
+          "pointsAgainst": "20",
+          "pointsFor": "25",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "5-4-3"
+        },
+        {
+          "team": "Eintracht Frankfurt",
+          "team_zh": "法兰克福",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "gamesPlayed": "12",
+          "losses": "3",
+          "pointDifferential": "-3",
+          "points": "19",
+          "pointsAgainst": "23",
+          "pointsFor": "20",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "5-4-3"
+        },
+        {
+          "team": "FC Augsburg",
+          "team_zh": "奥格斯堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "gamesPlayed": "12",
+          "losses": "4",
+          "pointDifferential": "+8",
+          "points": "18",
+          "pointsAgainst": "21",
+          "pointsFor": "29",
+          "ties": "3",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "5-3-4"
+        },
+        {
+          "team": "Mainz",
+          "team_zh": "美因茨",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "gamesPlayed": "12",
+          "losses": "6",
+          "pointDifferential": "0",
+          "points": "16",
+          "pointsAgainst": "24",
+          "pointsFor": "24",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "5-1-6"
+        },
+        {
+          "team": "SV Elversberg",
+          "team_zh": "埃尔弗斯贝格",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "gamesPlayed": "12",
+          "losses": "6",
+          "pointDifferential": "-4",
+          "points": "16",
+          "pointsAgainst": "26",
+          "pointsFor": "22",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-1-6"
+        },
+        {
+          "team": "Hamburg SV",
+          "team_zh": "汉堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "gamesPlayed": "13",
+          "losses": "7",
+          "pointDifferential": "-15",
+          "points": "16",
+          "pointsAgainst": "28",
+          "pointsFor": "13",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "5-1-7"
+        },
+        {
+          "team": "VfB Stuttgart",
+          "team_zh": "斯图加特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "gamesPlayed": "12",
+          "losses": "6",
+          "pointDifferential": "-3",
+          "points": "14",
+          "pointsAgainst": "22",
+          "pointsFor": "19",
+          "ties": "2",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "4-2-6"
+        },
+        {
+          "team": "FC Cologne",
+          "team_zh": "科隆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "gamesPlayed": "12",
+          "losses": "5",
+          "pointDifferential": "-1",
+          "points": "13",
+          "pointsAgainst": "17",
+          "pointsFor": "16",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "3-4-5"
+        },
+        {
+          "team": "SC Paderborn 07",
+          "team_zh": "帕德博恩",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "gamesPlayed": "12",
+          "losses": "5",
+          "pointDifferential": "-1",
+          "points": "13",
+          "pointsAgainst": "17",
+          "pointsFor": "16",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "3-4-5"
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "team_zh": "霍芬海姆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "gamesPlayed": "12",
+          "losses": "7",
+          "pointDifferential": "-6",
+          "points": "13",
+          "pointsAgainst": "23",
+          "pointsFor": "17",
+          "ties": "1",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-1-7"
+        },
+        {
+          "team": "Schalke 04",
+          "team_zh": "沙尔克04",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "gamesPlayed": "13",
+          "losses": "7",
+          "pointDifferential": "-12",
+          "points": "10",
+          "pointsAgainst": "21",
+          "pointsFor": "9",
+          "ties": "4",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "2-4-7"
+        },
+        {
+          "team": "1. FC Union Berlin",
+          "team_zh": "柏林联合",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "gamesPlayed": "12",
+          "losses": "7",
+          "pointDifferential": "-20",
+          "points": "7",
+          "pointsAgainst": "30",
+          "pointsFor": "10",
+          "ties": "4",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "1-4-7"
+        },
+        {
+          "team": "Borussia Mönchengladbach",
+          "team_zh": "门兴格拉德巴赫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "gamesPlayed": "12",
+          "losses": "9",
+          "pointDifferential": "-16",
+          "points": "5",
+          "pointsAgainst": "32",
+          "pointsFor": "16",
+          "ties": "2",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "1-2-9"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/standings-ita.1-1-zh-en-crests-social.png",
+      "filename": "standings-ita.1-1-zh-en-crests-social.png",
+      "league": "意甲",
+      "group": "2026-2027 Italian Serie A",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
+      "rows": [
+        {
+          "team": "Lazio",
+          "team_zh": "拉齐奥",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "gamesPlayed": "14",
+          "losses": "0",
+          "pointDifferential": "+20",
+          "points": "36",
+          "pointsAgainst": "12",
+          "pointsFor": "32",
+          "ties": "3",
+          "wins": "11",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "11-3-0"
+        },
+        {
+          "team": "AS Roma",
+          "team_zh": "罗马",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "gamesPlayed": "14",
+          "losses": "1",
+          "pointDifferential": "+28",
+          "points": "33",
+          "pointsAgainst": "12",
+          "pointsFor": "40",
+          "ties": "3",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "10-3-1"
+        },
+        {
+          "team": "Internazionale",
+          "team_zh": "国际米兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "gamesPlayed": "14",
+          "losses": "1",
+          "pointDifferential": "+19",
+          "points": "33",
+          "pointsAgainst": "21",
+          "pointsFor": "40",
+          "ties": "3",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "10-3-1"
+        },
+        {
+          "team": "AC Milan",
+          "team_zh": "AC米兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "gamesPlayed": "14",
+          "losses": "1",
+          "pointDifferential": "+16",
+          "points": "33",
+          "pointsAgainst": "14",
+          "pointsFor": "30",
+          "ties": "3",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "10-3-1"
+        },
+        {
+          "team": "Como",
+          "team_zh": "科莫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "gamesPlayed": "14",
+          "losses": "3",
+          "pointDifferential": "+11",
+          "points": "29",
+          "pointsAgainst": "12",
+          "pointsFor": "23",
+          "ties": "2",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "9-2-3"
+        },
+        {
+          "team": "Frosinone",
+          "team_zh": "弗罗西诺内",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "gamesPlayed": "15",
+          "losses": "4",
+          "pointDifferential": "+9",
+          "points": "27",
+          "pointsAgainst": "26",
+          "pointsFor": "35",
+          "ties": "3",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "8-3-4"
+        },
+        {
+          "team": "Juventus",
+          "team_zh": "尤文图斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "gamesPlayed": "14",
+          "losses": "4",
+          "pointDifferential": "+8",
+          "points": "24",
+          "pointsAgainst": "15",
+          "pointsFor": "23",
+          "ties": "3",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "7-3-4"
+        },
+        {
+          "team": "Bologna",
+          "team_zh": "博洛尼亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "gamesPlayed": "14",
+          "losses": "4",
+          "pointDifferential": "+3",
+          "points": "22",
+          "pointsAgainst": "15",
+          "pointsFor": "18",
+          "ties": "4",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "6-4-4"
+        },
+        {
+          "team": "Napoli",
+          "team_zh": "那不勒斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "+4",
+          "points": "19",
+          "pointsAgainst": "15",
+          "pointsFor": "19",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "5-4-5"
+        },
+        {
+          "team": "Atalanta",
+          "team_zh": "亚特兰大",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "-2",
+          "points": "19",
+          "pointsAgainst": "27",
+          "pointsFor": "25",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-4-5"
+        },
+        {
+          "team": "Genoa",
+          "team_zh": "热那亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-7",
+          "points": "17",
+          "pointsAgainst": "22",
+          "pointsFor": "15",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "5-2-7"
+        },
+        {
+          "team": "Cagliari",
+          "team_zh": "卡利亚里",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "gamesPlayed": "14",
+          "losses": "8",
+          "pointDifferential": "-10",
+          "points": "16",
+          "pointsAgainst": "21",
+          "pointsFor": "11",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "5-1-8"
+        },
+        {
+          "team": "Torino",
+          "team_zh": "都灵",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-4",
+          "points": "15",
+          "pointsAgainst": "22",
+          "pointsFor": "18",
+          "ties": "3",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "4-3-7"
+        },
+        {
+          "team": "Monza",
+          "team_zh": "蒙扎",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "gamesPlayed": "14",
+          "losses": "9",
+          "pointDifferential": "-7",
+          "points": "13",
+          "pointsAgainst": "29",
+          "pointsFor": "22",
+          "ties": "1",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "4-1-9"
+        },
+        {
+          "team": "Lecce",
+          "team_zh": "莱切",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "gamesPlayed": "14",
+          "losses": "9",
+          "pointDifferential": "-13",
+          "points": "13",
+          "pointsAgainst": "27",
+          "pointsFor": "14",
+          "ties": "1",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-1-9"
+        },
+        {
+          "team": "Fiorentina",
+          "team_zh": "佛罗伦萨",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "gamesPlayed": "14",
+          "losses": "8",
+          "pointDifferential": "-10",
+          "points": "12",
+          "pointsAgainst": "30",
+          "pointsFor": "20",
+          "ties": "3",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "3-3-8"
+        },
+        {
+          "team": "Venezia",
+          "team_zh": "威尼斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "gamesPlayed": "14",
+          "losses": "10",
+          "pointDifferential": "-16",
+          "points": "10",
+          "pointsAgainst": "26",
+          "pointsFor": "10",
+          "ties": "1",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "3-1-10"
+        },
+        {
+          "team": "Sassuolo",
+          "team_zh": "萨索洛",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "gamesPlayed": "14",
+          "losses": "9",
+          "pointDifferential": "-16",
+          "points": "9",
+          "pointsAgainst": "33",
+          "pointsFor": "17",
+          "ties": "3",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "2-3-9"
+        },
+        {
+          "team": "Udinese",
+          "team_zh": "乌迪内斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "gamesPlayed": "15",
+          "losses": "10",
+          "pointDifferential": "-17",
+          "points": "9",
+          "pointsAgainst": "33",
+          "pointsFor": "16",
+          "ties": "3",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "2-3-10"
+        },
+        {
+          "team": "Parma",
+          "team_zh": "帕尔马",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "gamesPlayed": "14",
+          "losses": "10",
+          "pointDifferential": "-16",
+          "points": "8",
+          "pointsAgainst": "26",
+          "pointsFor": "10",
+          "ties": "2",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "2-2-10"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    }
+  ],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-11/football-2026-12-11-social.zip",
+  "media_status": "pending"
+}
