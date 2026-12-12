@@ -384,6 +384,15 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-11T16:03:09.107646-08:00"
+    "last_attempt": "2026-12-11T16:03:09.107646-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-11T16:03:45.196735-08:00",
+      "missing": [
+        "汉堡 / Hamburg SV vs 沙尔克04 / Schalke 04：缺已核实配图；海报未嵌入图片；缺球员中文名：Nikola Katic、Moussa Sylla、Robin Gosens、Hwang Hee-Chan、Sebastiaan Bornauw",
+        "欧塞尔 / AJ Auxerre vs 图卢兹 / Toulouse：缺已核实配图；海报未嵌入图片；缺球员中文名：Ismail Diallo、Christ Tapé",
+        "乌迪内斯 / Udinese vs 弗罗西诺内 / Frosinone：缺球员中文名：James Abankwah、Mërgim Vojvoda、Ilario Monterisi"
+      ]
+    }
   }
 }
