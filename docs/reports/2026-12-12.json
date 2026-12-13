@@ -3,7 +3,7 @@
   "start": "2026-12-11T16:00:00-08:00",
   "end": "2026-12-12T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-12T16:05:40.934515-08:00",
+  "generated": "2026-12-12T16:09:49.340859-08:00",
   "matches": [
     {
       "id": "401882771",
@@ -23,8 +23,9 @@
           "player": {
             "id": "342136",
             "name": "Petar Ratkov",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "彼得·拉特科夫",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276841",
@@ -43,8 +44,9 @@
           "player": {
             "id": "342136",
             "name": "Petar Ratkov",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "彼得·拉特科夫",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -57,14 +59,16 @@
           "player": {
             "id": "342136",
             "name": "Petar Ratkov",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "彼得·拉特科夫",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "409383",
             "name": "Nacho Pérez",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "纳乔·佩雷斯",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Levante 3, Alaves 0. Petar Ratkov (Levante) header from the centre of the box to the bottom right corner. Assisted by Nacho Pérez with a cross."
@@ -76,8 +80,9 @@
           "player": {
             "id": "181757",
             "name": "Toni Martínez",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "托尼·马丁内斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "374621",
@@ -95,8 +100,9 @@
           "player": {
             "id": "181757",
             "name": "Toni Martínez",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "托尼·马丁内斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -109,8 +115,9 @@
           "player": {
             "id": "200910",
             "name": "Antonio Sivera",
-            "name_zh": "",
-            "number": "1"
+            "name_zh": "安东尼奥·西维拉",
+            "number": "1",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -123,8 +130,9 @@
           "player": {
             "id": "181757",
             "name": "Toni Martínez",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "托尼·马丁内斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -461,8 +469,9 @@
           "player": {
             "id": "255355",
             "name": "Ragnar Ache",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "拉格纳·阿切",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -532,8 +541,9 @@
           "player": {
             "id": "263202",
             "name": "Derrick Köhn",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "德里克·科恩",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -574,8 +584,9 @@
           "player": {
             "id": "324269",
             "name": "Tom Rothe",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "汤姆·罗特",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -736,8 +747,9 @@
           "assist": {
             "id": "306928",
             "name": "Robin Fellhauer",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "罗宾·费尔豪尔",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Borussia Dortmund 4, Augsburg 2. Fabian Rieder (Augsburg) left footed shot from outside the box to the bottom left corner. Assisted by Robin Fellhauer."
@@ -861,8 +873,9 @@
           "player": {
             "id": "359651",
             "name": "Matias Fernandez-Pardo",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "马蒂亚斯·费尔南德斯-帕尔多",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "172836",
@@ -880,8 +893,9 @@
           "player": {
             "id": "359651",
             "name": "Matias Fernandez-Pardo",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "马蒂亚斯·费尔南德斯-帕尔多",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "172836",
@@ -899,8 +913,9 @@
           "player": {
             "id": "243440",
             "name": "Dara O'Shea",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "达拉·奥谢",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -983,8 +998,9 @@
           "player": {
             "id": "284490",
             "name": "Keane Lewis-Potter",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "基恩·刘易斯-波特",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1053,8 +1069,9 @@
           "player": {
             "id": "210397",
             "name": "Nicolas Pépé",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "尼古拉斯·佩佩",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "307390",
@@ -1073,8 +1090,9 @@
           "player": {
             "id": "264078",
             "name": "Pedro Díaz",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "佩德罗·迪亚兹",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1094,8 +1112,9 @@
           "assist": {
             "id": "248276",
             "name": "Alex Freeman",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "亚历克斯·弗里曼",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Villarreal 2, Rayo Vallecano 0. Pape Gueye (Villarreal) left footed shot from outside the box to the bottom left corner. Assisted by Alex Freeman."
@@ -1179,8 +1198,9 @@
           "player": {
             "id": "403419",
             "name": "Quentin Ndjantou",
-            "name_zh": "",
-            "number": "47"
+            "name_zh": "昆汀·恩詹图",
+            "number": "47",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "265869",
@@ -1255,8 +1275,9 @@
           "player": {
             "id": "284212",
             "name": "Kristian Thorstvedt",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "克里斯蒂安·索斯特维特",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1385,8 +1406,9 @@
           "player": {
             "id": "265653",
             "name": "Morgan Rogers",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "摩根·罗杰斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "256115",
@@ -1404,8 +1426,9 @@
           "player": {
             "id": "296395",
             "name": "Cole Palmer",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "科尔·帕尔默",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1517,8 +1540,9 @@
           "assist": {
             "id": "312015",
             "name": "Gerard Martín",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "杰拉德·马丁",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Malaga 0, Barcelona 2. Fermín López (Barcelona) header from very close range to the bottom left corner. Assisted by Gerard Martín with a headed pass."
@@ -1659,8 +1683,9 @@
           "player": {
             "id": "238527",
             "name": "Florian Neuhaus",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "弗洛里安·诺伊豪斯",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1702,14 +1727,16 @@
           "player": {
             "id": "406374",
             "name": "Jeremiaha Maluze",
-            "name_zh": "",
-            "number": "37"
+            "name_zh": "杰里迈亚·马卢泽",
+            "number": "37",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "355369",
             "name": "Can Uzun",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "坎乌尊",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Borussia M'gladbach 2, Eintracht Frankfurt 2. Jeremiaha Maluze (Eintracht Frankfurt) header from very close range to the bottom left corner. Assisted by Can Uzun with a cross following a corner."
@@ -1799,8 +1826,9 @@
           "player": {
             "id": "329484",
             "name": "Samson Baidoo",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "萨姆森·拜杜",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1880,8 +1908,9 @@
           "player": {
             "id": "243514",
             "name": "Josh Maja",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "乔什·马亚",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "325043",
@@ -1900,8 +1929,9 @@
           "player": {
             "id": "371557",
             "name": "Ismail Bouneb",
-            "name_zh": "",
-            "number": "44"
+            "name_zh": "伊斯梅尔·布内布",
+            "number": "44",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2045,8 +2075,9 @@
           "assist": {
             "id": "314388",
             "name": "Amine Sbaï",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "阿米娜·斯拜",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Angers 1, Strasbourg 0. Amine El Ouazzani (Angers) right footed shot from a difficult angle on the right to the bottom left corner. Assisted by Amine Sbaï."
@@ -2129,8 +2160,9 @@
           "player": {
             "id": "380318",
             "name": "Jacobo Ramón",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "雅各布·拉蒙",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "337970",
@@ -2149,8 +2181,9 @@
           "player": {
             "id": "192146",
             "name": "Álex Valle",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "亚历克斯·瓦列",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "262071",
@@ -2251,8 +2284,9 @@
           "assist": {
             "id": "268601",
             "name": "Aitor Ruibal",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "艾托尔·鲁伊巴尔",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Betis 1, Racing de Santander 1. Isco (Real Betis) right footed shot from the centre of the box to the centre of the goal. Assisted by Aitor Ruibal."
