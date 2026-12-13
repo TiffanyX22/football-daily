@@ -188,5 +188,15 @@
     ],
     "slug": "ger.1",
     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884707"
+  },
+  "401930977": {
+    "at": "2026-12-13T22:33:39.903472+00:00",
+    "kickoff": "2026-12-13T20:30Z",
+    "score": [
+      "4",
+      "0"
+    ],
+    "slug": "fifa.friendly",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/summary?event=401930977"
   }
 }
