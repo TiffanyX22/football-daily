@@ -1,0 +1,164 @@
+{
+  "kind": "real_madrid",
+  "day": "2026-12-13",
+  "start": "2026-11-24T00:00:00-08:00",
+  "end": "2026-12-13T14:29:07.090653-08:00",
+  "generated": "2026-12-13T14:29:07.090653-08:00",
+  "matches": [
+    {
+      "id": "401882769",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "score": "5–0",
+      "kickoff": "2026-12-13T12:00:00-08:00",
+      "finished": "2026-12-13T13:53:55-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madrid",
+      "timeline": [
+        {
+          "minute": "23'",
+          "type": "Penalty - Scored",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Real Madrid 1, Osasuna 0. Kylian Mbappé (Real Madrid) converts the penalty with a right footed shot to the bottom left corner."
+        },
+        {
+          "minute": "51'",
+          "type": "Goal",
+          "players": "Bernardo Silva",
+          "player": {
+            "id": "199833",
+            "name": "Bernardo Silva",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": {
+            "id": "310452",
+            "name": "Arda Güler",
+            "name_zh": "阿尔达·居莱尔",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! Real Madrid 2, Osasuna 0. Bernardo Silva (Real Madrid) left footed shot from very close range to the high centre of the goal. Assisted by Arda Güler."
+        },
+        {
+          "minute": "69'",
+          "type": "Goal",
+          "players": "Arda Güler",
+          "player": {
+            "id": "310452",
+            "name": "Arda Güler",
+            "name_zh": "阿尔达·居莱尔",
+            "number": "15"
+          },
+          "assist": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "scoring": true,
+          "text": "Goal! Real Madrid 3, Osasuna 0. Arda Güler (Real Madrid) left footed shot from outside the box to the bottom right corner. Assisted by Jude Bellingham."
+        },
+        {
+          "minute": "77'",
+          "type": "Goal",
+          "players": "Vinícius Júnior",
+          "player": {
+            "id": "252107",
+            "name": "Vinícius Júnior",
+            "name_zh": "维尼修斯·儒尼奥尔",
+            "number": "7"
+          },
+          "assist": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "scoring": true,
+          "text": "Goal! Real Madrid 4, Osasuna 0. Vinícius Júnior (Real Madrid) right footed shot from outside the box to the top right corner. Assisted by Jude Bellingham."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Carlos Espí",
+          "player": {
+            "id": "380286",
+            "name": "Carlos Espí",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Real Madrid 5, Osasuna 0. Carlos Espí (Real Madrid) right footed shot from the centre of the box to the bottom left corner.Goal awarded following VAR Review."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759605_1024x576_16-9.jpg",
+          "caption": "Vincius Junior celebrates after scoring a goal for Real Madrid against Osasuna in LaLiga.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882769"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Real Madrid",
+          "RMA"
+        ],
+        "away": [
+          "Osasuna",
+          "OSA"
+        ]
+      },
+      "team_logos": {
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "Osasuna": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "highlights": [
+        {
+          "url": "https://www.youtube.com/watch?v=TmGONcyqqrc",
+          "title": "REAL MADRID 5 - 0 CA OSASUNA | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-12-13T22:12:02+00:00"
+        }
+      ],
+      "standings": [
+        "Real Madrid：40分，第2名，已赛17场，距本组榜首8分。",
+        "Osasuna：19分，第12名，已赛16场，距本组榜首29分。"
+      ],
+      "impact": "Real Madrid本场获得3分，Osasuna获得0分。",
+      "gallery": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759605_1024x576_16-9.jpg",
+          "caption": "Vincius Junior celebrates after scoring a goal for Real Madrid against Osasuna in LaLiga.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882769"
+        }
+      ],
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882769-gallery.html",
+      "poster": {
+        "filename": "madrid-401882769-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-13/madrid-401882769-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      }
+    }
+  ],
+  "errors": [],
+  "partial_day": false,
+  "coverage": "皇马男足赛后独立图文",
+  "email_subject": "皇马赛后特辑 · Real Madrid 5–0 Osasuna · 2026-12-13"
+}

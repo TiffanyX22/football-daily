@@ -1,1 +1,10 @@
-{}
+{
+  "madrid:2026-12-13": {
+    "kind": "madrid",
+    "day": "2026-12-13",
+    "players": {
+      "199833": "Bernardo Silva",
+      "380286": "Carlos Espí"
+    }
+  }
+}
