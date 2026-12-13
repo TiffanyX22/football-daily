@@ -4790,5 +4790,40 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-12T00:08:09.900979+00:00"
+  },
+  "238472": {
+    "english": "Elliot Anderson",
+    "chinese": "艾略特·安德森",
+    "source": "https://www.wikidata.org/wiki/Q104762954"
+  },
+  "307657": {
+    "english": "Jaidon Anthony",
+    "chinese": "查當·安東尼",
+    "source": "https://www.wikidata.org/wiki/Q103417114"
+  },
+  "172836": {
+    "english": "Jacob Murphy",
+    "chinese": "雅各布·墨菲",
+    "source": "https://www.wikidata.org/wiki/Q15622117"
+  },
+  "240912": {
+    "english": "Joey Veerman",
+    "chinese": "乔伊·维曼",
+    "source": "https://www.wikidata.org/wiki/Q27518278"
+  },
+  "261616": {
+    "english": "Juan Miranda",
+    "chinese": "胡安·米蘭達",
+    "source": "https://www.wikidata.org/wiki/Q38198371"
+  },
+  "333837": {
+    "english": "Anton Kade",
+    "chinese": "安东·凯德",
+    "source": "https://www.wikidata.org/wiki/Q110978698"
+  },
+  "202429": {
+    "english": "Lewis Ferguson",
+    "chinese": "路易斯·弗格森",
+    "source": "https://www.wikidata.org/wiki/Q47467341"
   }
 }
