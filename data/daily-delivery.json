@@ -402,7 +402,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-12T16:05:22.143159-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-12T16:06:29.028309-08:00",
       "missing": [
         "莱万特 / Levante vs 阿拉维斯 / Alavés：缺已核实配图；海报未嵌入图片；缺球员中文名：Petar Ratkov、Nacho Pérez、Toni Martínez、Antonio Sivera",
@@ -422,7 +422,8 @@
         "昂热 / Angers vs 斯特拉斯堡 / Strasbourg：缺已核实配图；海报未嵌入图片；缺球员中文名：Amine Sbaï",
         "科莫 / Como vs 博洛尼亚 / Bologna：缺球员中文名：Jacobo Ramón、Álex Valle",
         "皇家贝蒂斯 / Real Betis vs 桑坦德竞技 / Racing Santander：缺球员中文名：Aitor Ruibal"
-      ]
+      ],
+      "sent_at": "2026-12-12T16:06:31.447714-08:00"
     }
   }
 }
