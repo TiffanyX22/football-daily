@@ -24,12 +24,9 @@
       "sent_at": "2026-12-09T22:41:01.652226+00:00"
     },
     "401882769": {
-      "status": "waiting_materials",
-      "missing": [
-        "中文名"
-      ],
-      "last_attempt": "2026-12-13T22:29:07.090653+00:00",
-      "match": "Real Madrid vs Osasuna"
+      "status": "reserved",
+      "reserved_at": "2026-12-13T22:33:56.950351+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
