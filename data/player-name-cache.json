@@ -5023,5 +5023,19 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-13T00:09:01.616831+00:00"
+  },
+  "199833": {
+    "english": "Bernardo Silva",
+    "chinese": "贝尔纳多·席尔瓦",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-13T22:33:10.716051+00:00"
+  },
+  "380286": {
+    "english": "Carlos Espí",
+    "chinese": "卡洛斯·埃斯皮",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-13T22:33:10.716076+00:00"
   }
 }
