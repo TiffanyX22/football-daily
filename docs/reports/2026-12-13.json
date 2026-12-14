@@ -3,7 +3,7 @@
   "start": "2026-12-12T16:00:00-08:00",
   "end": "2026-12-13T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-13T16:03:35.112381-08:00",
+  "generated": "2026-12-13T16:12:39.397600-08:00",
   "matches": [
     {
       "id": "401875007",
@@ -50,8 +50,9 @@
           "assist": {
             "id": "169213",
             "name": "Bryan Cristante",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "布莱恩·克里斯坦特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Lazio 1, Roma 1. Donyell Malen (Roma) header from the centre of the box to the bottom right corner. Assisted by Bryan Cristante with a cross."
@@ -134,8 +135,9 @@
           "player": {
             "id": "300927",
             "name": "Copete",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "科佩特",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -148,8 +150,9 @@
           "player": {
             "id": "211770",
             "name": "Umar Sadiq",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "乌马尔·萨迪克",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "264177",
@@ -303,8 +306,9 @@
           "player": {
             "id": "307114",
             "name": "Liam Delap",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "利亚姆·德拉普",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "275842",
@@ -322,14 +326,16 @@
           "player": {
             "id": "191574",
             "name": "Luke O'Nien",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "卢克·奥尼恩",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "214188",
             "name": "Nordi Mukiele",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "诺迪·穆基勒",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sunderland 2, Nottingham Forest 2. Luke O'Nien (Sunderland) right footed shot from very close range to the bottom right corner. Assisted by Nordi Mukiele."
@@ -398,14 +404,16 @@
           "player": {
             "id": "132659",
             "name": "Pascal Gross",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "帕斯卡尔·格罗斯",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "192278",
             "name": "Diego Gómez",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "迭戈·戈麦斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 1, Everton 0. Pascal Groß (Brighton and Hove Albion) with an attempt from very close range to the centre of the goal. Assisted by Diego Gómez with a headed pass following a set piece situation.Goal confirmed following VAR Review."
@@ -417,14 +425,16 @@
           "player": {
             "id": "387655",
             "name": "Charalambos Kostoulas",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "查拉兰博斯·科斯图拉斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "192278",
             "name": "Diego Gómez",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "迭戈·戈麦斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 2, Everton 0. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot from the centre of the box to the high centre of the goal. Assisted by Diego Gómez following a fast break."
@@ -436,14 +446,16 @@
           "player": {
             "id": "340640",
             "name": "Tyler Dibling",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "泰勒·迪布林",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "311963",
             "name": "Merlin Röhl",
-            "name_zh": "",
-            "number": "34"
+            "name_zh": "梅林·罗尔",
+            "number": "34",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 2, Everton 1. Tyler Dibling (Everton) left footed shot from the right side of the box to the high centre of the goal. Assisted by Merlin Röhl."
@@ -526,8 +538,9 @@
           "player": {
             "id": "279155",
             "name": "James Hill",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "詹姆斯·希尔",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "245916",
@@ -560,8 +573,9 @@
           "player": {
             "id": "218522",
             "name": "Bruno Guimarães",
-            "name_zh": "",
-            "number": "39"
+            "name_zh": "布鲁诺·吉马良斯",
+            "number": "39",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -580,8 +594,9 @@
           "assist": {
             "id": "303793",
             "name": "Christos Tzolis",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "克里斯托斯·佐利斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arsenal 4, Bournemouth 1. Martin Ødegaard (Arsenal) left footed shot from the centre of the box to the bottom left corner. Assisted by Christos Tzolis."
@@ -649,8 +664,9 @@
           "player": {
             "id": "345988",
             "name": "Ngal'ayel Mukau",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "恩加拉耶尔·穆考",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -663,8 +679,9 @@
           "player": {
             "id": "315454",
             "name": "Noah Mbamba",
-            "name_zh": "",
-            "number": "72"
+            "name_zh": "诺亚·姆班巴",
+            "number": "72",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -677,8 +694,9 @@
           "player": {
             "id": "397392",
             "name": "Gabin Bernardeau",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "加宾·贝尔纳多",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -755,8 +773,9 @@
           "assist": {
             "id": "210392",
             "name": "Rolando Mandragora",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "罗兰多·曼德拉戈拉",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Inter Milan 0, Torino 1. Ché Adams (Torino) right footed shot from outside the box to the bottom left corner. Assisted by Rolando Mandragora."
@@ -768,8 +787,9 @@
           "player": {
             "id": "204441",
             "name": "Nicolò Barella",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "尼科洛·巴雷拉",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "219713",
@@ -787,8 +807,9 @@
           "player": {
             "id": "210392",
             "name": "Rolando Mandragora",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "罗兰多·曼德拉戈拉",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "338266",
@@ -821,8 +842,9 @@
           "player": {
             "id": "189974",
             "name": "Giovanni Simeone",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "乔瓦尼·西蒙尼",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "338266",
@@ -862,8 +884,9 @@
           "assist": {
             "id": "204441",
             "name": "Nicolò Barella",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "尼科洛·巴雷拉",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Inter Milan 3, Torino 3. Lautaro Martínez (Inter Milan) header from the right side of the six yard box to the centre of the goal. Assisted by Nicolò Barella with a cross.Goal confirmed following VAR Review."
@@ -932,8 +955,9 @@
           "player": {
             "id": "300961",
             "name": "Ransford-Yeboah Königsdörffer",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "兰斯福德-耶博阿·柯尼希斯多夫",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "238906",
@@ -959,8 +983,9 @@
           "assist": {
             "id": "231190",
             "name": "Niklas Beste",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "尼克拉斯·贝斯特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mainz 1, Freiburg 1. Igor Matanovic (Freiburg) header from the centre of the box to the bottom right corner. Assisted by Niklas Beste with a cross following a corner."
@@ -979,8 +1004,9 @@
           "assist": {
             "id": "171701",
             "name": "Lukas Kübler",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "卢卡斯·库布勒",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mainz 1, Freiburg 2. Igor Matanovic (Freiburg) right footed shot from the centre of the box to the bottom left corner. Assisted by Lukas Kübler with a cross."
@@ -992,8 +1018,9 @@
           "player": {
             "id": "231190",
             "name": "Niklas Beste",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "尼克拉斯·贝斯特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1083,14 +1110,16 @@
           "player": {
             "id": "414299",
             "name": "Bil Nsongo",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "比尔·恩松戈",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "259915",
             "name": "Miguel Loureiro",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "米格尔·洛雷罗",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Deportivo de A Coruña 1, Athletic Club 0. Bil Nsongo (Deportivo de A Coruña) right footed shot from outside the box to the bottom left corner. Assisted by Miguel Loureiro."
@@ -1102,8 +1131,9 @@
           "player": {
             "id": "331742",
             "name": "Diego Villares",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "迭戈·维拉雷斯",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1254,8 +1284,9 @@
           "player": {
             "id": "282381",
             "name": "Boulaye Dia",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "布莱耶·迪亚",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1325,8 +1356,9 @@
           "player": {
             "id": "308524",
             "name": "Nicolas Jackson",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "尼古拉斯·杰克逊",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "162843",
@@ -1359,8 +1391,9 @@
           "player": {
             "id": "308524",
             "name": "Nicolas Jackson",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "尼古拉斯·杰克逊",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "386992",
@@ -1409,8 +1442,9 @@
           "player": {
             "id": "308524",
             "name": "Nicolas Jackson",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "尼古拉斯·杰克逊",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "214375",
@@ -1485,8 +1519,9 @@
           "player": {
             "id": "292169",
             "name": "Adam Hlozek",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "亚当·赫洛泽克",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1499,8 +1534,9 @@
           "player": {
             "id": "120829",
             "name": "Nathaniel Brown",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "纳撒尼尔·布朗",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "402841",
@@ -1519,14 +1555,16 @@
           "player": {
             "id": "292169",
             "name": "Adam Hlozek",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "亚当·赫洛泽克",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "274860",
             "name": "Wouter Burger",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "沃特·伯格",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hoffenheim 2, Bayern Munich 1. Adam Hlozek (Hoffenheim) left footed shot from the centre of the box to the bottom right corner. Assisted by Wouter Burger."
@@ -1538,15 +1576,16 @@
           "player": {
             "id": "331057",
             "name": "Fisnik Asllani",
-            "name_zh": "",
+            "name_zh": "菲斯尼克·阿斯拉尼",
             "number": "11",
             "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "303792",
             "name": "Tim Lemperle",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "蒂姆·伦珀勒",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Hoffenheim 3, Bayern Munich 1. Fisnik Asllani (Hoffenheim) right footed shot from the left side of the box to the bottom right corner. Assisted by Tim Lemperle."
@@ -1614,14 +1653,16 @@
           "player": {
             "id": "361749",
             "name": "Nesta Elphege",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "内斯塔·埃尔菲格",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "261274",
             "name": "Emanuele Valeri",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "埃马努埃莱·瓦莱里",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Parma 1, Fiorentina 0. Nesta Elphege (Parma) header from the centre of the box to the bottom right corner. Assisted by Emanuele Valeri with a cross."
@@ -1690,14 +1731,16 @@
           "player": {
             "id": "235072",
             "name": "Carlos Soler",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "卡洛斯·索勒",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "341367",
             "name": "Orri Óskarsson",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "奥里·奥斯卡松",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Real Sociedad 1, Getafe 0. Carlos Soler (Real Sociedad) right footed shot from the centre of the box to the top right corner. Assisted by Orri Óskarsson."
@@ -1724,8 +1767,9 @@
           "player": {
             "id": "406832",
             "name": "Davinchi",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "达芬奇",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1802,8 +1846,9 @@
           "assist": {
             "id": "270670",
             "name": "Moussa Diaby",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "穆萨·迪亚比",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Werder Bremen 0, Bayer 04 Leverkusen 1. Christian Kofane (Bayer 04 Leverkusen) right footed shot from the centre of the box to the bottom right corner. Assisted by Moussa Diaby following a fast break."
@@ -1815,8 +1860,9 @@
           "player": {
             "id": "361258",
             "name": "Afonso Moreira",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "阿方索·莫雷拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "361212",
@@ -1850,8 +1896,9 @@
           "player": {
             "id": "301416",
             "name": "Malik Tillman",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "马利克·蒂尔曼",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "219294",
@@ -1976,8 +2023,9 @@
           "assist": {
             "id": "230945",
             "name": "Marcus Rashford",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "马库斯·拉什福德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Crystal Palace 2, Manchester United 1. Bryan Mbeumo (Manchester United) right footed shot from very close range to the bottom left corner. Assisted by Marcus Rashford."
@@ -2066,8 +2114,9 @@
           "player": {
             "id": "370758",
             "name": "Zachary Athekame",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "扎卡里·阿特卡姆",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2147,8 +2196,9 @@
           "player": {
             "id": "225607",
             "name": "Christian Pulisic",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "克里斯蒂安·普利西奇",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2161,8 +2211,9 @@
           "player": {
             "id": "255850",
             "name": "Scott McTominay",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "斯科特·麦克托米奈",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "134947",
@@ -2380,14 +2431,16 @@
           "player": {
             "id": "384397",
             "name": "Cavan Sullivan",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "卡文·沙利文",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "288041",
             "name": "Julian Hall",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "朱利安·霍尔",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! USA 1, Jamaica 0. Cavan Sullivan (USA) left footed shot from the centre of the box to the bottom right corner. Assisted by Julian Hall with a through ball."
@@ -2399,8 +2452,9 @@
           "player": {
             "id": "288041",
             "name": "Julian Hall",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "朱利安·霍尔",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2413,8 +2467,9 @@
           "player": {
             "id": "384397",
             "name": "Cavan Sullivan",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "卡文·沙利文",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2427,14 +2482,16 @@
           "player": {
             "id": "285698",
             "name": "Cade Cowell",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "凯德·考威尔",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "356357",
             "name": "Nolan Norris",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "诺兰·诺里斯",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! USA 4, Jamaica 0. Cade Cowell (USA) right footed shot from the centre of the box to the top right corner. Assisted by Nolan Norris."
