@@ -5037,5 +5037,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-13T22:33:10.716076+00:00"
+  },
+  "275842": {
+    "english": "Dan Ndoye",
+    "chinese": "丹·恩多耶",
+    "source": "https://www.wikidata.org/wiki/Q61439485"
+  },
+  "162843": {
+    "english": "John McGinn",
+    "chinese": "約翰·麥克金",
+    "source": "https://www.wikidata.org/wiki/Q10547335"
   }
 }
