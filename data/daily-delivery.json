@@ -432,7 +432,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-13T16:03:16.010109-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-13T16:04:18.054340-08:00",
       "missing": [
         "拉齐奥 / Lazio vs 罗马 / AS Roma：缺球员中文名：Bryan Cristante",
@@ -454,7 +454,8 @@
         "里昂 / Lyon vs 马赛 / Marseille：缺已核实配图；海报未嵌入图片；缺球员中文名：Zachary Athekame",
         "那不勒斯 / Napoli vs AC米兰 / AC Milan：缺球员中文名：Christian Pulisic、Scott McTominay",
         "United States / United States vs Jamaica / Jamaica：缺球员中文名：Cavan Sullivan、Julian Hall、Cade Cowell、Nolan Norris"
-      ]
+      ],
+      "sent_at": "2026-12-13T16:04:20.321208-08:00"
     }
   }
 }
