@@ -430,6 +430,31 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-13T16:03:16.010109-08:00"
+    "last_attempt": "2026-12-13T16:03:16.010109-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-13T16:04:18.054340-08:00",
+      "missing": [
+        "拉齐奥 / Lazio vs 罗马 / AS Roma：缺球员中文名：Bryan Cristante",
+        "马德里竞技 / Atlético Madrid vs 瓦伦西亚 / Valencia：缺球员中文名：Copete、Umar Sadiq",
+        "桑德兰 / Sunderland vs 诺丁汉森林 / Nottingham Forest：缺球员中文名：Liam Delap、Luke O'Nien、Nordi Mukiele",
+        "布莱顿 / Brighton & Hove Albion vs 埃弗顿 / Everton：缺球员中文名：Pascal Gross、Diego Gómez、Charalambos Kostoulas、Tyler Dibling、Merlin Röhl",
+        "阿森纳 / Arsenal vs 伯恩茅斯 / AFC Bournemouth：缺球员中文名：James Hill、Bruno Guimarães、Christos Tzolis",
+        "洛里昂 / Lorient vs 里尔 / Lille：缺球员中文名：Ngal'ayel Mukau、Noah Mbamba、Gabin Bernardeau",
+        "国际米兰 / Internazionale vs 都灵 / Torino：缺球员中文名：Rolando Mandragora、Nicolò Barella、Giovanni Simeone",
+        "美因茨 / Mainz vs 弗赖堡 / SC Freiburg：缺球员中文名：Ransford-Yeboah Königsdörffer、Niklas Beste、Lukas Kübler",
+        "拉科鲁尼亚 / Deportivo vs 毕尔巴鄂竞技 / Athletic Club：缺球员中文名：Bil Nsongo、Miguel Loureiro、Diego Villares",
+        "雷恩 / Stade Rennais vs 摩纳哥 / AS Monaco：缺球员中文名：Boulaye Dia",
+        "考文垂 / Coventry City vs 阿斯顿维拉 / Aston Villa：缺球员中文名：Nicolas Jackson",
+        "霍芬海姆 / TSG Hoffenheim vs 拜仁慕尼黑 / Bayern Munich：缺球员中文名：Adam Hlozek、Nathaniel Brown、Wouter Burger、Fisnik Asllani、Tim Lemperle",
+        "帕尔马 / Parma vs 佛罗伦萨 / Fiorentina：缺球员中文名：Nesta Elphege、Emanuele Valeri",
+        "皇家社会 / Real Sociedad vs 赫塔费 / Getafe：缺球员中文名：Carlos Soler、Orri Óskarsson、Davinchi",
+        "云达不来梅 / Werder Bremen vs 勒沃库森 / Bayer Leverkusen：缺球员中文名：Moussa Diaby、Afonso Moreira、Malik Tillman",
+        "水晶宫 / Crystal Palace vs 曼联 / Manchester United：缺球员中文名：Marcus Rashford",
+        "里昂 / Lyon vs 马赛 / Marseille：缺已核实配图；海报未嵌入图片；缺球员中文名：Zachary Athekame",
+        "那不勒斯 / Napoli vs AC米兰 / AC Milan：缺球员中文名：Christian Pulisic、Scott McTominay",
+        "United States / United States vs Jamaica / Jamaica：缺球员中文名：Cavan Sullivan、Julian Hall、Cade Cowell、Nolan Norris"
+      ]
+    }
   }
 }
