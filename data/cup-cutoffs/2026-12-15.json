@@ -48,5 +48,15 @@
     ],
     "slug": "esp.copa_del_rey",
     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401938086"
+  },
+  "401938087": {
+    "at": "2026-12-15T22:43:13.226330+00:00",
+    "kickoff": "2026-12-15T20:00Z",
+    "score": [
+      "1",
+      "1"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401938087"
   }
 }
