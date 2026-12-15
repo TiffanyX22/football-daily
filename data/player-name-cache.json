@@ -5383,5 +5383,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-14T00:10:41.231373+00:00"
+  },
+  "297829": {
+    "english": "Ilaix Moriba",
+    "chinese": "伊莱克斯·莫里巴",
+    "source": "https://www.wikidata.org/wiki/Q65205090"
+  },
+  "240235": {
+    "english": "Aleix Febas",
+    "chinese": "阿雷克斯·菲巴斯",
+    "source": "https://www.wikidata.org/wiki/Q20100549"
   }
 }
