@@ -1,4 +1,14 @@
 {
+  "401912258": {
+    "at": "2026-12-15T22:04:31.707772+00:00",
+    "kickoff": "2026-12-15T20:00Z",
+    "score": [
+      "1",
+      "1"
+    ],
+    "slug": "ita.coppa_italia",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/summary?event=401912258"
+  },
   "401932185": {
     "at": "2026-12-15T22:03:24.963075+00:00",
     "kickoff": "2026-12-15T20:00Z",
