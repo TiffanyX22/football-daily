@@ -464,14 +464,15 @@
     "attempts": 1,
     "last_attempt": "2026-12-14T16:08:13.802681-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-14T16:08:49.123325-08:00",
       "missing": [
         "亚特兰大 / Atalanta vs 热那亚 / Genoa：缺球员中文名：Gianluca Scamacca",
         "尤文图斯 / Juventus vs 蒙扎 / Monza：缺球员中文名：Weston McKennie、Idrissa Touré、Andrea Carboni、Federico Gatti",
         "赫尔城 / Hull City vs 托特纳姆热刺 / Tottenham Hotspur：缺球员中文名：Antonín Kinsky",
         "西班牙人 / Espanyol vs 塞尔塔 / Celta Vigo：缺球员中文名：Javi Hernandez"
-      ]
+      ],
+      "sent_at": "2026-12-14T16:08:51.330426-08:00"
     }
   }
 }
