@@ -5393,5 +5393,54 @@
     "english": "Aleix Febas",
     "chinese": "阿雷克斯·菲巴斯",
     "source": "https://www.wikidata.org/wiki/Q20100549"
+  },
+  "233140": {
+    "english": "Gianluca Scamacca",
+    "chinese": "吉安卢卡·斯卡马卡",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331386+00:00"
+  },
+  "234951": {
+    "english": "Idrissa Touré",
+    "chinese": "伊德里萨·图雷",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331417+00:00"
+  },
+  "256715": {
+    "english": "Weston McKennie",
+    "chinese": "韦斯顿·麦肯尼",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331421+00:00"
+  },
+  "301278": {
+    "english": "Andrea Carboni",
+    "chinese": "安德烈亚·卡博尼",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331424+00:00"
+  },
+  "323147": {
+    "english": "Federico Gatti",
+    "chinese": "费德里科·加蒂",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331426+00:00"
+  },
+  "324393": {
+    "english": "Antonín Kinsky",
+    "chinese": "安东宁·金斯基",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331428+00:00"
+  },
+  "367946": {
+    "english": "Javi Hernandez",
+    "chinese": "哈维·埃尔南德斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-15T00:13:30.331429+00:00"
   }
 }
