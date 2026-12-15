@@ -1,0 +1,42 @@
+{
+  "401932185": {
+    "at": "2026-12-15T22:03:24.963075+00:00",
+    "kickoff": "2026-12-15T20:00Z",
+    "score": [
+      "5",
+      "0"
+    ],
+    "slug": "eng.league_cup",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/summary?event=401932185"
+  },
+  "401938071": {
+    "at": "2026-12-15T22:03:24.837746+00:00",
+    "kickoff": "2026-12-15T18:00Z",
+    "score": [
+      "0",
+      "3"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401938071"
+  },
+  "401938080": {
+    "at": "2026-12-15T22:03:24.837746+00:00",
+    "kickoff": "2026-12-15T20:00Z",
+    "score": [
+      "0",
+      "3"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401938080"
+  },
+  "401938086": {
+    "at": "2026-12-15T22:03:24.837746+00:00",
+    "kickoff": "2026-12-15T18:00Z",
+    "score": [
+      "1",
+      "0"
+    ],
+    "slug": "esp.copa_del_rey",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401938086"
+  }
+}
