@@ -5442,5 +5442,20 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-15T00:13:30.331429+00:00"
+  },
+  "328464": {
+    "english": "Nico O'Reilly",
+    "chinese": "尼科·奥赖利",
+    "source": "https://www.wikidata.org/wiki/Q118645253"
+  },
+  "145078": {
+    "english": "Marc Bartra",
+    "chinese": "马克·巴特拉",
+    "source": "https://www.wikidata.org/wiki/Q310625"
+  },
+  "192197": {
+    "english": "Matthew Pennington",
+    "chinese": "馬修·賓寧頓",
+    "source": "https://www.wikidata.org/wiki/Q16236443"
   }
 }
