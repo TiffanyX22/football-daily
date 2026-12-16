@@ -5457,5 +5457,82 @@
     "english": "Matthew Pennington",
     "chinese": "馬修·賓寧頓",
     "source": "https://www.wikidata.org/wiki/Q16236443"
+  },
+  "180956": {
+    "english": "Federico Bernardeschi",
+    "chinese": "费德里科·贝尔纳代斯基",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393267+00:00"
+  },
+  "227435": {
+    "english": "Macaulay Gillesphey",
+    "chinese": "麦考利·吉莱斯皮",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393298+00:00"
+  },
+  "265922": {
+    "english": "Claudio Gomes",
+    "chinese": "克劳迪奥·戈麦斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393303+00:00"
+  },
+  "272512": {
+    "english": "Rayan Aït-Nouri",
+    "chinese": "雷扬·艾特-努里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393305+00:00"
+  },
+  "283827": {
+    "english": "Álvaro Fidalgo",
+    "chinese": "阿尔瓦罗·菲达尔戈",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393309+00:00"
+  },
+  "292222": {
+    "english": "Iker Losada",
+    "chinese": "伊克尔·洛萨达",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393311+00:00"
+  },
+  "323143": {
+    "english": "Alessandro Gabrielloni",
+    "chinese": "亚历山德罗·加布里埃洛尼",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393314+00:00"
+  },
+  "325564": {
+    "english": "Rico Lewis",
+    "chinese": "里科·刘易斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393315+00:00"
+  },
+  "355997": {
+    "english": "Samuel Mbangula",
+    "chinese": "塞缪尔·姆班古拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393317+00:00"
+  },
+  "368435": {
+    "english": "Marcos Moreno",
+    "chinese": "马科斯·莫雷诺",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393319+00:00"
+  },
+  "412111": {
+    "english": "Luismi Gutiérrez",
+    "chinese": "路易斯米·古铁雷斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-16T00:08:28.393321+00:00"
   }
 }
