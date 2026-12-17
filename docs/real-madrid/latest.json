@@ -1,95 +1,42 @@
 {
   "kind": "real_madrid",
-  "day": "2026-12-13",
+  "day": "2026-12-17",
   "start": "2026-11-24T00:00:00-08:00",
-  "end": "2026-12-13T14:33:56.950351-08:00",
-  "generated": "2026-12-13T14:33:56.950351-08:00",
+  "end": "2026-12-17T14:19:12.081295-08:00",
+  "generated": "2026-12-17T14:19:12.081295-08:00",
   "matches": [
     {
-      "id": "401882769",
-      "league": "西甲",
-      "slug": "esp.1",
-      "home": "Real Madrid",
-      "away": "Osasuna",
-      "score": "5–0",
-      "kickoff": "2026-12-13T12:00:00-08:00",
-      "finished": "2026-12-13T13:53:55-08:00",
-      "source": "https://www.espn.com/soccer/match/_/gameId/401882769/osasuna-real-madrid",
+      "id": "401938083",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "score": "1–3",
+      "kickoff": "2026-12-17T12:00:00-08:00",
+      "finished": "2026-12-17T13:55:35-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila",
       "timeline": [
         {
-          "minute": "23'",
-          "type": "Penalty - Scored",
-          "players": "Kylian Mbappé",
-          "player": {
-            "id": "231388",
-            "name": "Kylian Mbappé",
-            "name_zh": "基利安·姆巴佩",
-            "number": "10"
-          },
-          "assist": null,
-          "scoring": true,
-          "text": "Goal! Real Madrid 1, Osasuna 0. Kylian Mbappé (Real Madrid) converts the penalty with a right footed shot to the bottom left corner."
-        },
-        {
-          "minute": "51'",
+          "minute": "5'",
           "type": "Goal",
-          "players": "Bernardo Silva",
+          "players": "Denzel Dumfries",
           "player": {
-            "id": "199833",
-            "name": "Bernardo Silva",
-            "name_zh": "贝尔纳多·席尔瓦",
-            "number": "20",
-            "name_zh_kind": "transliteration"
+            "id": "213248",
+            "name": "Denzel Dumfries",
+            "name_zh": "丹佐·邓弗里斯",
+            "number": "24"
           },
           "assist": {
-            "id": "310452",
-            "name": "Arda Güler",
-            "name_zh": "阿尔达·居莱尔",
-            "number": "15"
+            "id": "246532",
+            "name": "Brahim Díaz",
+            "name_zh": "布拉欣·迪亚斯",
+            "number": "21"
           },
           "scoring": true,
-          "text": "Goal! Real Madrid 2, Osasuna 0. Bernardo Silva (Real Madrid) left footed shot from very close range to the high centre of the goal. Assisted by Arda Güler."
+          "text": "Goal! Real Ávila 0, Real Madrid 1. Denzel Dumfries (Real Madrid) left footed shot from the centre of the box to the centre of the goal. Assisted by Brahim Díaz."
         },
         {
-          "minute": "69'",
-          "type": "Goal",
-          "players": "Arda Güler",
-          "player": {
-            "id": "310452",
-            "name": "Arda Güler",
-            "name_zh": "阿尔达·居莱尔",
-            "number": "15"
-          },
-          "assist": {
-            "id": "291281",
-            "name": "Jude Bellingham",
-            "name_zh": "裘德·贝林厄姆",
-            "number": "5"
-          },
-          "scoring": true,
-          "text": "Goal! Real Madrid 3, Osasuna 0. Arda Güler (Real Madrid) left footed shot from outside the box to the bottom right corner. Assisted by Jude Bellingham."
-        },
-        {
-          "minute": "77'",
-          "type": "Goal",
-          "players": "Vinícius Júnior",
-          "player": {
-            "id": "252107",
-            "name": "Vinícius Júnior",
-            "name_zh": "维尼修斯·儒尼奥尔",
-            "number": "7"
-          },
-          "assist": {
-            "id": "291281",
-            "name": "Jude Bellingham",
-            "name_zh": "裘德·贝林厄姆",
-            "number": "5"
-          },
-          "scoring": true,
-          "text": "Goal! Real Madrid 4, Osasuna 0. Vinícius Júnior (Real Madrid) right footed shot from outside the box to the top right corner. Assisted by Jude Bellingham."
-        },
-        {
-          "minute": "87'",
+          "minute": "63'",
           "type": "Goal",
           "players": "Carlos Espí",
           "player": {
@@ -99,68 +46,97 @@
             "number": "19",
             "name_zh_kind": "transliteration"
           },
+          "assist": {
+            "id": "346612",
+            "name": "Endrick",
+            "name_zh": "恩德里克",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Real Ávila 0, Real Madrid 2. Carlos Espí (Real Madrid) right footed shot from the right side of the six yard box to the top right corner. Assisted by Endrick."
+        },
+        {
+          "minute": "74'",
+          "type": "Goal",
+          "players": "Vinícius Júnior",
+          "player": {
+            "id": "252107",
+            "name": "Vinícius Júnior",
+            "name_zh": "维尼修斯·儒尼奥尔",
+            "number": "7"
+          },
+          "assist": {
+            "id": "310637",
+            "name": "Álvaro Carreras",
+            "name_zh": "",
+            "number": "18"
+          },
+          "scoring": true,
+          "text": "Goal! Real Ávila 0, Real Madrid 3. Vinícius Júnior (Real Madrid) right footed shot from the left side of the six yard box to the bottom left corner. Assisted by Álvaro Carreras."
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Own Goal",
+          "players": "Andriy Lunin",
+          "player": {
+            "id": "257237",
+            "name": "Andriy Lunin",
+            "name_zh": "安德烈·卢宁",
+            "number": "13"
+          },
           "assist": null,
           "scoring": true,
-          "text": "Goal! Real Madrid 5, Osasuna 0. Carlos Espí (Real Madrid) right footed shot from the centre of the box to the bottom left corner.Goal awarded following VAR Review."
+          "text": "Own Goal by Andrii Lunin, Real Madrid. Real Ávila 1, Real Madrid 3."
         }
       ],
       "photos": [
         {
-          "url": "https://a.espncdn.com/photo/2026/1213/r1759605_1024x576_16-9.jpg",
-          "caption": "Vincius Junior celebrates after scoring a goal for Real Madrid against Osasuna in LaLiga.",
+          "url": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
+          "caption": "Vinicius Junior scored Madrid's third goal in a round-of-32 win over Real Avila in the Copa del Rey.",
           "credit": "Getty Images",
-          "source": "https://www.espn.com/soccer/report/_/gameId/401882769"
+          "source": "https://www.espn.com/soccer/report/_/gameId/401938083"
         }
       ],
       "team_aliases": {
         "home": [
-          "Real Madrid",
-          "RMA"
+          "Real Ávila",
+          "AVI"
         ],
         "away": [
-          "Osasuna",
-          "OSA"
+          "Real Madrid",
+          "RMA"
         ]
       },
       "team_logos": {
-        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "Osasuna": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+        "Real Ávila": "",
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       },
-      "highlights": [
-        {
-          "url": "https://www.youtube.com/watch?v=TmGONcyqqrc",
-          "title": "REAL MADRID 5 - 0 CA OSASUNA | RESUMEN LALIGA EA SPORTS",
-          "publisher": "LALIGA 官方频道",
-          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
-          "published": "2026-12-13T22:12:02+00:00"
-        }
-      ],
-      "standings": [
-        "Real Madrid：40分，第2名，已赛17场，距本组榜首8分。",
-        "Osasuna：19分，第12名，已赛16场，距本组榜首29分。"
-      ],
-      "impact": "Real Madrid本场获得3分，Osasuna获得0分。",
+      "highlights": [],
+      "standings": [],
+      "impact": "Real Madrid 晋级 / Advance",
+      "cup_stage": "",
+      "decision": "",
       "gallery": [
         {
-          "url": "https://a.espncdn.com/photo/2026/1213/r1759605_1024x576_16-9.jpg",
-          "caption": "Vincius Junior celebrates after scoring a goal for Real Madrid against Osasuna in LaLiga.",
+          "url": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
+          "caption": "Vinicius Junior scored Madrid's third goal in a round-of-32 win over Real Avila in the Copa del Rey.",
           "credit": "Getty Images",
-          "source": "https://www.espn.com/soccer/report/_/gameId/401882769"
+          "source": "https://www.espn.com/soccer/report/_/gameId/401938083"
         }
       ],
-      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882769-gallery.html",
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401938083-gallery.html",
       "poster": {
-        "filename": "madrid-401882769-zh-en.png",
-        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-13/madrid-401882769-zh-en.png",
+        "filename": "madrid-401938083-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/madrid-401938083-zh-en.png",
         "width": 1080,
         "height": 1312,
         "image_embedded": true,
-        "team_crests_embedded": 2
+        "team_crests_embedded": 1
       }
     }
   ],
   "errors": [],
   "partial_day": false,
   "coverage": "皇马男足赛后独立图文",
-  "email_subject": "皇马赛后特辑 · Real Madrid 5–0 Osasuna · 2026-12-13"
+  "email_subject": "皇马赛后特辑 · Real Ávila 1–3 Real Madrid · 2026-12-17"
 }

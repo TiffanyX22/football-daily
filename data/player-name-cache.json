@@ -5733,5 +5733,20 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-17T00:13:35.341961+00:00"
+  },
+  "213248": {
+    "english": "Denzel Dumfries",
+    "chinese": "丹佐·邓弗里斯",
+    "source": "https://www.wikidata.org/wiki/Q19882816"
+  },
+  "346612": {
+    "english": "Endrick",
+    "chinese": "恩德里克",
+    "source": "https://www.wikidata.org/wiki/Q110644260"
+  },
+  "257237": {
+    "english": "Andriy Lunin",
+    "chinese": "安德烈·卢宁",
+    "source": "https://www.wikidata.org/wiki/Q27342447"
   }
 }
