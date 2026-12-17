@@ -5748,5 +5748,12 @@
     "english": "Andriy Lunin",
     "chinese": "安德烈·卢宁",
     "source": "https://www.wikidata.org/wiki/Q27342447"
+  },
+  "310637": {
+    "english": "Álvaro Carreras",
+    "chinese": "阿尔瓦罗·卡雷拉斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-17T22:23:12.140190+00:00"
   }
 }
