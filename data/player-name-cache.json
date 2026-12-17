@@ -5534,5 +5534,15 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-16T00:08:28.393321+00:00"
+  },
+  "259486": {
+    "english": "Eddie Nketiah",
+    "chinese": "艾迪·尼傑迪亞",
+    "source": "https://www.wikidata.org/wiki/Q41259115"
+  },
+  "249299": {
+    "english": "Alexis Mac Allister",
+    "chinese": "亚历克西斯·麦卡利斯特",
+    "source": "https://www.wikidata.org/wiki/Q33297140"
   }
 }

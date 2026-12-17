@@ -1,0 +1,1653 @@
+{
+  "day": "2026-12-16",
+  "start": "2026-12-15T16:00:00-08:00",
+  "end": "2026-12-16T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-16T16:08:30.710647-08:00",
+  "matches": [
+    {
+      "id": "401938082",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Reus FC Reddis",
+      "away": "Real Sociedad",
+      "score": "1–2",
+      "kickoff": "2026-12-16T10:00:00-08:00",
+      "finished": "2026-12-16T11:54:45-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938082/real-sociedad-reus-fc-reddis",
+      "timeline": [
+        {
+          "minute": "31'",
+          "type": "Goal",
+          "players": "Pol Fernández",
+          "player": {
+            "id": "412848",
+            "name": "Pol Fernández",
+            "name_zh": "",
+            "number": "3"
+          },
+          "assist": {
+            "id": "412853",
+            "name": "Sergi Casals",
+            "name_zh": "",
+            "number": "23"
+          },
+          "scoring": true,
+          "text": "Goal! Reddis 1, Real Sociedad 0. Pol Fernández (Reddis) left footed shot from the centre of the box to the bottom left corner. Assisted by Sergi Casals with a cross following a set piece situation."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Orri Óskarsson",
+          "player": {
+            "id": "341367",
+            "name": "Orri Óskarsson",
+            "name_zh": "奥里·奥斯卡松",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "326900",
+            "name": "Pablo Marín",
+            "name_zh": "",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! Reddis 1, Real Sociedad 1. Orri Óskarsson (Real Sociedad) right footed shot from the centre of the box to the bottom right corner. Assisted by Pablo Marín following a fast break."
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Jon Aramburu",
+          "player": {
+            "id": "318063",
+            "name": "Jon Aramburu",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Reddis 1, Real Sociedad 2. Jon Aramburu (Real Sociedad) right footed shot from outside the box to the bottom right corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Reus FCR",
+          "REUS"
+        ],
+        "away": [
+          "Real Sociedad",
+          "RSO"
+        ]
+      },
+      "team_logos": {
+        "Reus FC Reddis": "https://static.prisa.com/aside/resizer/resize/img/sports/football/teams/68832506cd3df64.png?width=44&height=44",
+        "Real Sociedad": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Real Sociedad 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938082-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938082-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938082-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938082-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938085",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Girona",
+      "away": "Alavés",
+      "score": "0–3",
+      "kickoff": "2026-12-16T10:00:00-08:00",
+      "finished": "2026-12-16T11:53:23-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938085/alaves-girona",
+      "timeline": [
+        {
+          "minute": "6'",
+          "type": "Goal",
+          "players": "Miguel Rodríguez",
+          "player": {
+            "id": "83494",
+            "name": "Miguel Rodríguez",
+            "name_zh": "",
+            "number": "22"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Girona 0, Alaves 1. Miguel Rodríguez (Alaves) left footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "45'+2'",
+          "type": "Goal",
+          "players": "Carles Aleñá",
+          "player": {
+            "id": "233802",
+            "name": "Carles Aleñá",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": {
+            "id": "83494",
+            "name": "Miguel Rodríguez",
+            "name_zh": "",
+            "number": "22"
+          },
+          "scoring": true,
+          "text": "Goal! Girona 0, Alaves 2. Carles Aleñá (Alaves) left footed shot from outside the box to the top left corner. Assisted by Miguel Rodríguez."
+        },
+        {
+          "minute": "54'",
+          "type": "Goal - Free-kick",
+          "players": "Carles Aleñá",
+          "player": {
+            "id": "233802",
+            "name": "Carles Aleñá",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Girona 0, Alaves 3. Carles Aleñá (Alaves) from a free kick with a left footed shot to the top left corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Girona",
+          "GIR"
+        ],
+        "away": [
+          "Alavés",
+          "ALA"
+        ]
+      },
+      "team_logos": {
+        "Girona": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+        "Alavés": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Alavés 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938085-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938085-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938085-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938085-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938088",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Castellón",
+      "away": "Albacete",
+      "score": "3–1",
+      "kickoff": "2026-12-16T10:00:00-08:00",
+      "finished": "2026-12-16T11:53:17-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938088/albacete-castellon",
+      "timeline": [
+        {
+          "minute": "5'",
+          "type": "Goal - Header",
+          "players": "Varo",
+          "player": {
+            "id": "311793",
+            "name": "Varo",
+            "name_zh": "巴罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "401594",
+            "name": "Hamza Bellari",
+            "name_zh": "",
+            "number": "19"
+          },
+          "scoring": true,
+          "text": "Goal! Castellón 1, Albacete 0. Álvaro García (Castellón) header from very close range to the top right corner. Assisted by Hamza Bellari with a cross following a corner."
+        },
+        {
+          "minute": "21'",
+          "type": "Red Card",
+          "players": "Martín Conde",
+          "player": {
+            "id": "354041",
+            "name": "Martín Conde",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Tincho Conde (Castellón) is shown the red card."
+        },
+        {
+          "minute": "32'",
+          "type": "Own Goal",
+          "players": "Ilias Kostis",
+          "player": {
+            "id": "355900",
+            "name": "Ilias Kostis",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Ilias Kostis, Castellón. Castellón 1, Albacete 1."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal - Header",
+          "players": "Varo",
+          "player": {
+            "id": "311793",
+            "name": "Varo",
+            "name_zh": "巴罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Castellón 2, Albacete 1. Álvaro García (Castellón) header from very close range to the centre of the goal."
+        },
+        {
+          "minute": "57'",
+          "type": "Goal - Volley",
+          "players": "Ilias Kostis",
+          "player": {
+            "id": "355900",
+            "name": "Ilias Kostis",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Castellón 3, Albacete 1. Ilias Kostis (Castellón) left footed shot from very close range to the centre of the goal following a corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Castellón",
+          "CAS"
+        ],
+        "away": [
+          "Albacete",
+          "ALB"
+        ]
+      },
+      "team_logos": {
+        "Castellón": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+        "Albacete": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Castellón 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938088-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938088-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938088-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938088-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401932163",
+      "league": "英格兰联赛杯",
+      "slug": "eng.league_cup",
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "score": "1–0",
+      "kickoff": "2026-12-16T11:30:00-08:00",
+      "finished": "2026-12-16T13:23:49-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace",
+      "timeline": [
+        {
+          "minute": "42'",
+          "type": "Goal",
+          "players": "Quinten Timber",
+          "player": {
+            "id": "282230",
+            "name": "Quinten Timber",
+            "name_zh": "昆汀·汀布莱克",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "259486",
+            "name": "Eddie Nketiah",
+            "name_zh": "艾迪·尼傑迪亞",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Crystal Palace 1, Sunderland 0. Quinten Timber (Crystal Palace) right footed shot from outside the box to the bottom left corner. Assisted by Eddie Nketiah."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1216/r1760876_1296x729_16-9.jpg",
+          "caption": "Quinten Timber of Crystal Palace celebrates his goal with team mates during the Carabao Cup Quarter Final match between Crystal Palace and Sunderland at Selhurst Park on December 16, 2026 in London, England.",
+          "credit": "Vince Mignott/MB Media/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401932163"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "C Palace",
+          "CRY"
+        ],
+        "away": [
+          "Sunderland",
+          "SUN"
+        ]
+      },
+      "team_logos": {
+        "Crystal Palace": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "Sunderland": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Crystal Palace 晋级 / Advance",
+      "cup_stage": "四分之一决赛 / Quarter-finals",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401932163-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401932163-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932163-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401932163-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401932187",
+      "league": "英格兰联赛杯",
+      "slug": "eng.league_cup",
+      "home": "Liverpool",
+      "away": "AFC Bournemouth",
+      "score": "4–2",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T13:52:46-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool",
+      "timeline": [
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "James McConnell",
+          "player": {
+            "id": "326230",
+            "name": "James McConnell",
+            "name_zh": "",
+            "number": "53"
+          },
+          "assist": {
+            "id": "397545",
+            "name": "Víctor Muñoz",
+            "name_zh": "维克托·穆尼奥斯",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Liverpool 1, Bournemouth 0. James McConnell (Liverpool) right footed shot from the centre of the box to the bottom left corner. Assisted by Víctor Muñoz."
+        },
+        {
+          "minute": "40'",
+          "type": "Goal",
+          "players": "Víctor Muñoz",
+          "player": {
+            "id": "397545",
+            "name": "Víctor Muñoz",
+            "name_zh": "维克托·穆尼奥斯",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "326230",
+            "name": "James McConnell",
+            "name_zh": "",
+            "number": "53"
+          },
+          "scoring": true,
+          "text": "Goal! Liverpool 2, Bournemouth 0. Víctor Muñoz (Liverpool) right footed shot from the centre of the box to the bottom right corner. Assisted by James McConnell."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Víctor Muñoz",
+          "player": {
+            "id": "397545",
+            "name": "Víctor Muñoz",
+            "name_zh": "维克托·穆尼奥斯",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "249299",
+            "name": "Alexis Mac Allister",
+            "name_zh": "亚历克西斯·麦卡利斯特",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Liverpool 3, Bournemouth 0. Víctor Muñoz (Liverpool) left footed shot from the centre of the box to the bottom left corner. Assisted by Alexis Mac Allister."
+        },
+        {
+          "minute": "58'",
+          "type": "Goal",
+          "players": "Trey Nyoni",
+          "player": {
+            "id": "356075",
+            "name": "Trey Nyoni",
+            "name_zh": "",
+            "number": "42"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Liverpool 4, Bournemouth 0. Trey Nyoni (Liverpool) right footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "62'",
+          "type": "Goal",
+          "players": "Bafodé Diakité",
+          "player": {
+            "id": "282675",
+            "name": "Bafodé Diakité",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Liverpool 4, Bournemouth 1. Bafodé Diakité (Bournemouth) right footed shot from very close range to the bottom right corner following a corner."
+        },
+        {
+          "minute": "73'",
+          "type": "Goal",
+          "players": "Amine Adli",
+          "player": {
+            "id": "291613",
+            "name": "Amine Adli",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Liverpool 4, Bournemouth 2. Amine Adli (Bournemouth) left footed shot from the left side of the six yard box to the bottom left corner following a fast break."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1216/r1760883_1024x576_16-9.jpg",
+          "caption": "Liverpool players celebrate after scoring a goal against Bournemouth in the Carabao Cup.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401932187"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Liverpool",
+          "LIV"
+        ],
+        "away": [
+          "Bournemouth",
+          "BOU"
+        ]
+      },
+      "team_logos": {
+        "Liverpool": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "AFC Bournemouth": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Liverpool 晋级 / Advance",
+      "cup_stage": "四分之一决赛 / Quarter-finals",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401932187-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401932187-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932187-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401932187-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401938067",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Rayo Majadahonda",
+      "away": "Osasuna",
+      "score": "2–1",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T13:52:20-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938067/osasuna-rayo-majadahonda",
+      "timeline": [
+        {
+          "minute": "52'",
+          "type": "Own Goal",
+          "players": "Jorge Herrando",
+          "player": {
+            "id": "307019",
+            "name": "Jorge Herrando",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Jorge Herrando, Osasuna. Rayo Majadahonda 1, Osasuna 0."
+        },
+        {
+          "minute": "58'",
+          "type": "Goal",
+          "players": "Rubén Quintanilla",
+          "player": {
+            "id": "362904",
+            "name": "Rubén Quintanilla",
+            "name_zh": "",
+            "number": "22"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Majadahonda 2, Osasuna 0. Rubén Quintanilla (Rayo Majadahonda) right footed shot from the centre of the box to the top right corner."
+        },
+        {
+          "minute": "67'",
+          "type": "Goal",
+          "players": "Raúl García",
+          "player": {
+            "id": "296163",
+            "name": "Raúl García",
+            "name_zh": "劳尔·加西亚",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Majadahonda 2, Osasuna 1. Raúl García (Osasuna) right footed shot from the centre of the box to the bottom left corner. Assisted by Kike Barja with a cross."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Rayo Majadahonda",
+          "MAJ"
+        ],
+        "away": [
+          "Osasuna",
+          "OSA"
+        ]
+      },
+      "team_logos": {
+        "Rayo Majadahonda": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+        "Osasuna": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Rayo Majadahonda 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938067-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938067-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938067-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938067-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938069",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Sant Andreu",
+      "away": "Valencia",
+      "score": "1–2",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T13:56:02-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938069/valencia-sant-andreu",
+      "timeline": [
+        {
+          "minute": "31'",
+          "type": "Goal",
+          "players": "Alexis García",
+          "player": {
+            "id": "412021",
+            "name": "Alexis García",
+            "name_zh": "阿莱克西斯·加西亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "299954",
+            "name": "Iñaki Álvarez",
+            "name_zh": "",
+            "number": "13"
+          },
+          "scoring": true,
+          "text": "Goal! Sant Andreu 1, Valencia 0. Alexis García (Sant Andreu) right footed shot from a difficult angle on the left to the top left corner. Assisted by Iñaki Álvarez."
+        },
+        {
+          "minute": "58'",
+          "type": "Goal",
+          "players": "Hugo Duro",
+          "player": {
+            "id": "267477",
+            "name": "Hugo Duro",
+            "name_zh": "雨果·杜罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Sant Andreu 1, Valencia 1. Hugo Duro (Valencia) with an attempt from very close range to the bottom left corner following a set piece situation."
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Penalty - Scored",
+          "players": "Hugo Duro",
+          "player": {
+            "id": "267477",
+            "name": "Hugo Duro",
+            "name_zh": "雨果·杜罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Sant Andreu 1, Valencia 2. Hugo Duro (Valencia) converts the penalty with a left footed shot to the bottom right corner."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Sant Andreu",
+          "AND"
+        ],
+        "away": [
+          "Valencia",
+          "VAL"
+        ]
+      },
+      "team_logos": {
+        "Sant Andreu": "",
+        "Valencia": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Valencia 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938069-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938069-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938069-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938069-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938081",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Arosa",
+      "away": "Atlético Madrid",
+      "score": "0–5",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T13:47:09-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938081/atletico-madrid-arosa",
+      "timeline": [
+        {
+          "minute": "11'",
+          "type": "Goal - Header",
+          "players": "Cristian Romero",
+          "player": {
+            "id": "96970",
+            "name": "Cristian Romero",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "274197",
+            "name": "Lee Kang-In",
+            "name_zh": "李刚仁",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Arosa 0, Atletico Madrid 1. Cristian Romero (Atletico Madrid) header from the centre of the box to the bottom left corner. Assisted by Lee Kang-In with a cross following a corner."
+        },
+        {
+          "minute": "56'",
+          "type": "Goal",
+          "players": "Arnau Ortiz",
+          "player": {
+            "id": "328289",
+            "name": "Arnau Ortiz",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": {
+            "id": "274197",
+            "name": "Lee Kang-In",
+            "name_zh": "李刚仁",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Arosa 0, Atletico Madrid 2. Arnau Ortiz (Atletico Madrid) right footed shot from the centre of the box to the centre of the goal. Assisted by Lee Kang-In with a through ball."
+        },
+        {
+          "minute": "60'",
+          "type": "Goal",
+          "players": "Arnau Ortiz",
+          "player": {
+            "id": "328289",
+            "name": "Arnau Ortiz",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": {
+            "id": "273499",
+            "name": "Jonathan David",
+            "name_zh": "乔纳森·戴维",
+            "number": "15",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Arosa 0, Atletico Madrid 3. Arnau Ortiz (Atletico Madrid) right footed shot from the left side of the box to the centre of the goal. Assisted by Jonathan David."
+        },
+        {
+          "minute": "74'",
+          "type": "Goal",
+          "players": "Arnau Ortiz",
+          "player": {
+            "id": "328289",
+            "name": "Arnau Ortiz",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": {
+            "id": "74630",
+            "name": "Rodrigo Mendoza",
+            "name_zh": "",
+            "number": "4"
+          },
+          "scoring": true,
+          "text": "Goal! Arosa 0, Atletico Madrid 4. Arnau Ortiz (Atletico Madrid) left footed shot from the left side of the box to the top right corner. Assisted by Rodrigo Mendoza."
+        },
+        {
+          "minute": "80'",
+          "type": "Goal",
+          "players": "Arnau Ortiz",
+          "player": {
+            "id": "328289",
+            "name": "Arnau Ortiz",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": {
+            "id": "290802",
+            "name": "Johnny Cardoso",
+            "name_zh": "",
+            "number": "5"
+          },
+          "scoring": true,
+          "text": "Goal! Arosa 0, Atletico Madrid 5. Arnau Ortiz (Atletico Madrid) left footed shot from a difficult angle on the left to the bottom left corner. Assisted by Johnny Cardoso."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Arosa",
+          "ARO"
+        ],
+        "away": [
+          "Atlético",
+          "ATM"
+        ]
+      },
+      "team_logos": {
+        "Arosa": "",
+        "Atlético Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Atlético Madrid 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938081-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938081-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938081-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938081-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938084",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Mirandés",
+      "away": "Deportivo",
+      "score": "1–2",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T13:59:06-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938084/deportivo-mirandes",
+      "timeline": [
+        {
+          "minute": "67'",
+          "type": "Goal - Volley",
+          "players": "Raúl Martínez Moreno",
+          "player": {
+            "id": "392193",
+            "name": "Raúl Martínez Moreno",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Mirandes 1, Deportivo de A Coruña 0. Raúl Martínez (Mirandes) right footed shot from the left side of the six yard box to the centre of the goal following a corner."
+        },
+        {
+          "minute": "73'",
+          "type": "Goal",
+          "players": "Adama Traoré",
+          "player": {
+            "id": "220626",
+            "name": "Adama Traoré",
+            "name_zh": "",
+            "number": "24"
+          },
+          "assist": {
+            "id": "308006",
+            "name": "Adrià Altimira",
+            "name_zh": "",
+            "number": "2"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 1, Deportivo de A Coruña 1. Adama Traoré (Deportivo de A Coruña) right footed shot from the right side of the box to the bottom left corner. Assisted by Adrià Altimira."
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Goal - Header",
+          "players": "Bil Nsongo",
+          "player": {
+            "id": "414299",
+            "name": "Bil Nsongo",
+            "name_zh": "比尔·恩松戈",
+            "number": "32",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "324166",
+            "name": "Luismi Cruz",
+            "name_zh": "",
+            "number": "19"
+          },
+          "scoring": true,
+          "text": "Goal! Mirandes 1, Deportivo de A Coruña 2. Bil Nsongo (Deportivo de A Coruña) header from the centre of the box to the bottom right corner. Assisted by Luismi Cruz with a cross following a set piece situation."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Mirandés",
+          "MIR"
+        ],
+        "away": [
+          "Deportivo",
+          "DEP"
+        ]
+      },
+      "team_logos": {
+        "Mirandés": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+        "Deportivo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Deportivo 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938084-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938084-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938084-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401938084-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401912251",
+      "league": "意大利杯",
+      "slug": "ita.coppa_italia",
+      "home": "Napoli",
+      "away": "Fiorentina",
+      "score": "1–1",
+      "kickoff": "2026-12-16T12:00:00-08:00",
+      "finished": "2026-12-16T14:13:54-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401912251/fiorentina-napoli",
+      "timeline": [
+        {
+          "minute": "24'",
+          "type": "Goal",
+          "players": "Alieu Njie",
+          "player": {
+            "id": "367743",
+            "name": "Alieu Njie",
+            "name_zh": "",
+            "number": "25"
+          },
+          "assist": {
+            "id": "289511",
+            "name": "Beto",
+            "name_zh": "贝托",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Napoli 0, Fiorentina 1. Alieu Njie (Fiorentina) right footed shot from the centre of the box to the bottom left corner. Assisted by Beto."
+        },
+        {
+          "minute": "72'",
+          "type": "Goal",
+          "players": "Costantino Favasuli",
+          "player": {
+            "id": "346622",
+            "name": "Costantino Favasuli",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Napoli 1, Fiorentina 1. Costantino Favasuli (Napoli) right footed shot from the centre of the box to the centre of the goal."
+        },
+        {
+          "minute": "90'+6'",
+          "type": "Red Card",
+          "players": "Scott McTominay",
+          "player": {
+            "id": "255850",
+            "name": "Scott McTominay",
+            "name_zh": "斯科特·麦克托米奈",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Scott McTominay (Napoli) is shown the red card for violent conduct."
+        },
+        {
+          "minute": "90'+6'",
+          "type": "Red Card",
+          "players": "Viery",
+          "player": {
+            "id": "364156",
+            "name": "Viery",
+            "name_zh": "",
+            "number": "33"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Viery (Fiorentina) is shown the red card for violent conduct."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Napoli",
+          "NAP"
+        ],
+        "away": [
+          "Fiorentina",
+          "FIO"
+        ]
+      },
+      "team_logos": {
+        "Napoli": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "Fiorentina": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Fiorentina 晋级 / Advance",
+      "cup_stage": "十六强 / Round of 16",
+      "decision": "点球 / Pens 4–5",
+      "poster_pages": [
+        {
+          "filename": "401912251-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401912251-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401912251-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/401912251-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261215",
+      "count": 1
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261216",
+      "count": 2
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261217",
+      "count": 1
+    },
+    {
+      "league": "esp.1",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261215",
+      "count": 5
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261216",
+      "count": 7
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261217",
+      "count": 4
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261215",
+      "count": 1
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261216",
+      "count": 1
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261215",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261217",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-16",
+    "expected": 0,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-16-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/cover-2026-12-16-social-1.png",
+      "matches": 10,
+      "team_crests_embedded": 18
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-16-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/cover-2026-12-16-social-1.png",
+    "matches": 10,
+    "team_crests_embedded": 18
+  },
+  "standings_charts": [],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-16/football-2026-12-16-social.zip",
+  "media_status": "pending"
+}
