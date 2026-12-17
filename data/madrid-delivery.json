@@ -28,12 +28,9 @@
       "sent_at": "2026-12-13T22:34:11.909747+00:00"
     },
     "401938083": {
-      "status": "waiting_materials",
-      "missing": [
-        "缺官方集锦"
-      ],
-      "last_attempt": "2026-12-17T22:48:38.246504+00:00",
-      "match": "Real Ávila vs Real Madrid"
+      "status": "reserved",
+      "reserved_at": "2026-12-17T23:04:37.584386+00:00",
+      "note": "Do not automatically resend reserved deliveries; inspect mailbox after an interrupted send."
     }
   }
 }
