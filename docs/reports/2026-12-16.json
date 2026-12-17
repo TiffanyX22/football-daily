@@ -3,7 +3,7 @@
   "start": "2026-12-15T16:00:00-08:00",
   "end": "2026-12-16T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-16T16:08:30.710647-08:00",
+  "generated": "2026-12-16T16:14:41.048472-08:00",
   "matches": [
     {
       "id": "401938082",
@@ -23,14 +23,16 @@
           "player": {
             "id": "412848",
             "name": "Pol Fernández",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "波尔·费尔南德斯",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "412853",
             "name": "Sergi Casals",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "塞尔吉·卡萨尔斯",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reddis 1, Real Sociedad 0. Pol Fernández (Reddis) left footed shot from the centre of the box to the bottom left corner. Assisted by Sergi Casals with a cross following a set piece situation."
@@ -49,8 +51,9 @@
           "assist": {
             "id": "326900",
             "name": "Pablo Marín",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "巴勃罗·马林",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Reddis 1, Real Sociedad 1. Orri Óskarsson (Real Sociedad) right footed shot from the centre of the box to the bottom right corner. Assisted by Pablo Marín following a fast break."
@@ -62,8 +65,9 @@
           "player": {
             "id": "318063",
             "name": "Jon Aramburu",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "乔恩·阿拉姆布鲁",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -127,8 +131,9 @@
           "player": {
             "id": "83494",
             "name": "Miguel Rodríguez",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "米格尔·罗德里格斯",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -141,14 +146,16 @@
           "player": {
             "id": "233802",
             "name": "Carles Aleñá",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡莱斯·阿莱尼亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "83494",
             "name": "Miguel Rodríguez",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "米格尔·罗德里格斯",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Girona 0, Alaves 2. Carles Aleñá (Alaves) left footed shot from outside the box to the top left corner. Assisted by Miguel Rodríguez."
@@ -160,8 +167,9 @@
           "player": {
             "id": "233802",
             "name": "Carles Aleñá",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡莱斯·阿莱尼亚",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -232,8 +240,9 @@
           "assist": {
             "id": "401594",
             "name": "Hamza Bellari",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "哈姆扎·贝拉里",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Castellón 1, Albacete 0. Álvaro García (Castellón) header from very close range to the top right corner. Assisted by Hamza Bellari with a cross following a corner."
@@ -245,8 +254,9 @@
           "player": {
             "id": "354041",
             "name": "Martín Conde",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "马丁·孔德",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -259,8 +269,9 @@
           "player": {
             "id": "355900",
             "name": "Ilias Kostis",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "伊利亚斯·科斯蒂斯",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -288,8 +299,9 @@
           "player": {
             "id": "355900",
             "name": "Ilias Kostis",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "伊利亚斯·科斯蒂斯",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -428,8 +440,9 @@
           "player": {
             "id": "326230",
             "name": "James McConnell",
-            "name_zh": "",
-            "number": "53"
+            "name_zh": "詹姆斯·麦康奈尔",
+            "number": "53",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "397545",
@@ -455,8 +468,9 @@
           "assist": {
             "id": "326230",
             "name": "James McConnell",
-            "name_zh": "",
-            "number": "53"
+            "name_zh": "詹姆斯·麦康奈尔",
+            "number": "53",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Liverpool 2, Bournemouth 0. Víctor Muñoz (Liverpool) right footed shot from the centre of the box to the bottom right corner. Assisted by James McConnell."
@@ -488,8 +502,9 @@
           "player": {
             "id": "356075",
             "name": "Trey Nyoni",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "特雷·尼奥尼",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -502,8 +517,9 @@
           "player": {
             "id": "282675",
             "name": "Bafodé Diakité",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "巴福德·迪亚基特",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -516,8 +532,9 @@
           "player": {
             "id": "291613",
             "name": "Amine Adli",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "胺 Adli",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -585,8 +602,9 @@
           "player": {
             "id": "307019",
             "name": "Jorge Herrando",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "豪尔赫·埃兰多",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -599,8 +617,9 @@
           "player": {
             "id": "362904",
             "name": "Rubén Quintanilla",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "鲁本·昆塔尼利亚",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -686,8 +705,9 @@
           "assist": {
             "id": "299954",
             "name": "Iñaki Álvarez",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "伊纳基·阿尔瓦雷斯",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sant Andreu 1, Valencia 0. Alexis García (Sant Andreu) right footed shot from a difficult angle on the left to the top left corner. Assisted by Iñaki Álvarez."
@@ -780,8 +800,9 @@
           "player": {
             "id": "96970",
             "name": "Cristian Romero",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "克里斯蒂安·罗梅罗",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "274197",
@@ -799,8 +820,9 @@
           "player": {
             "id": "328289",
             "name": "Arnau Ortiz",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿瑙·奥尔蒂斯",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "274197",
@@ -818,8 +840,9 @@
           "player": {
             "id": "328289",
             "name": "Arnau Ortiz",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿瑙·奥尔蒂斯",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "273499",
@@ -838,14 +861,16 @@
           "player": {
             "id": "328289",
             "name": "Arnau Ortiz",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿瑙·奥尔蒂斯",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "74630",
             "name": "Rodrigo Mendoza",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "罗德里戈·门多萨",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arosa 0, Atletico Madrid 4. Arnau Ortiz (Atletico Madrid) left footed shot from the left side of the box to the top right corner. Assisted by Rodrigo Mendoza."
@@ -857,14 +882,16 @@
           "player": {
             "id": "328289",
             "name": "Arnau Ortiz",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "阿瑙·奥尔蒂斯",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290802",
             "name": "Johnny Cardoso",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "约翰尼·卡多索",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arosa 0, Atletico Madrid 5. Arnau Ortiz (Atletico Madrid) left footed shot from a difficult angle on the left to the bottom left corner. Assisted by Johnny Cardoso."
@@ -927,8 +954,9 @@
           "player": {
             "id": "392193",
             "name": "Raúl Martínez Moreno",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "劳尔·马丁内斯·莫雷诺",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -941,14 +969,16 @@
           "player": {
             "id": "220626",
             "name": "Adama Traoré",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "阿达玛·特拉奥雷",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "308006",
             "name": "Adrià Altimira",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "阿德里亚·阿尔蒂米拉",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 1, Deportivo de A Coruña 1. Adama Traoré (Deportivo de A Coruña) right footed shot from the right side of the box to the bottom left corner. Assisted by Adrià Altimira."
@@ -967,8 +997,9 @@
           "assist": {
             "id": "324166",
             "name": "Luismi Cruz",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "路易斯米·克鲁兹",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mirandes 1, Deportivo de A Coruña 2. Bil Nsongo (Deportivo de A Coruña) header from the centre of the box to the bottom right corner. Assisted by Luismi Cruz with a cross following a set piece situation."
@@ -1031,8 +1062,9 @@
           "player": {
             "id": "367743",
             "name": "Alieu Njie",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "阿利乌·恩杰",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "289511",
@@ -1051,8 +1083,9 @@
           "player": {
             "id": "346622",
             "name": "Costantino Favasuli",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "科斯坦蒂诺·法瓦苏利",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1080,8 +1113,9 @@
           "player": {
             "id": "364156",
             "name": "Viery",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "维耶里",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
