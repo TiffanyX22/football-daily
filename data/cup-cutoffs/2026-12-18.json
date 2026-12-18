@@ -1,0 +1,122 @@
+{
+  "401874996": {
+    "at": "2026-12-18T22:08:25.454333+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "1",
+      "5"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874996"
+  },
+  "401875016": {
+    "at": "2026-12-18T22:08:25.454333+00:00",
+    "kickoff": "2026-12-18T17:30Z",
+    "score": [
+      "2",
+      "6"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875016"
+  },
+  "401884700": {
+    "at": "2026-12-18T22:08:25.391491+00:00",
+    "kickoff": "2026-12-18T19:30Z",
+    "score": [
+      "2",
+      "0"
+    ],
+    "slug": "ger.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884700"
+  },
+  "401937562": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T17:00Z",
+    "score": [
+      "1",
+      "1"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937562"
+  },
+  "401937563": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T20:00Z",
+    "score": [
+      "1",
+      "2"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937563"
+  },
+  "401937565": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T17:00Z",
+    "score": [
+      "3",
+      "1"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937565"
+  },
+  "401937569": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "3",
+      "0"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937569"
+  },
+  "401937571": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "6",
+      "1"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937571"
+  },
+  "401937579": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "1",
+      "5"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937579"
+  },
+  "401937581": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "0",
+      "8"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937581"
+  },
+  "401937593": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T19:45Z",
+    "score": [
+      "3",
+      "0"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937593"
+  },
+  "401937597": {
+    "at": "2026-12-18T22:08:25.197946+00:00",
+    "kickoff": "2026-12-18T17:00Z",
+    "score": [
+      "2",
+      "2"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937597"
+  }
+}
