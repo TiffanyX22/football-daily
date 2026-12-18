@@ -5770,5 +5770,117 @@
     "english": "Jack Grealish",
     "chinese": "杰克·基利殊",
     "source": "https://www.wikidata.org/wiki/Q16056053"
+  },
+  "265991": {
+    "english": "César Gelabert",
+    "chinese": "塞萨尔·格拉伯特",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371125+00:00"
+  },
+  "274016": {
+    "english": "Dani Vivian",
+    "chinese": "丹妮·维维安",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371154+00:00"
+  },
+  "300876": {
+    "english": "Jesús Areso",
+    "chinese": "赫苏斯·阿雷索",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371159+00:00"
+  },
+  "322156": {
+    "english": "Christian Gomis",
+    "chinese": "克里斯蒂安·戈米斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371163+00:00"
+  },
+  "331370": {
+    "english": "Jordi Cano",
+    "chinese": "乔迪·卡诺",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371165+00:00"
+  },
+  "331786": {
+    "english": "Antonio Casas",
+    "chinese": "安东尼奥·卡萨斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371168+00:00"
+  },
+  "346838": {
+    "english": "Roko Jureskin",
+    "chinese": "罗科·尤雷斯金",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371170+00:00"
+  },
+  "368864": {
+    "english": "Tyrique George",
+    "chinese": "泰里克·乔治",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371174+00:00"
+  },
+  "375875": {
+    "english": "Antonio Cordero",
+    "chinese": "安东尼奥·科尔德罗",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371177+00:00"
+  },
+  "384598": {
+    "english": "Borja Vázquez",
+    "chinese": "博尔哈·巴斯克斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371179+00:00"
+  },
+  "388802": {
+    "english": "Aimar Duñabeitia",
+    "chinese": "艾玛·杜纳贝蒂亚",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371182+00:00"
+  },
+  "393762": {
+    "english": "Maroan Sannadi",
+    "chinese": "马罗安·桑纳迪",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371185+00:00"
+  },
+  "397997": {
+    "english": "García Pascual",
+    "chinese": "加西亚·帕斯夸尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371187+00:00"
+  },
+  "409298": {
+    "english": "Efe Ugiagbe",
+    "chinese": "埃菲·乌吉亚格贝",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371189+00:00"
+  },
+  "411758": {
+    "english": "Ibon Sánchez",
+    "chinese": "伊本·桑切斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371192+00:00"
+  },
+  "3105656": {
+    "english": "Manuel Rivera Domínguez",
+    "chinese": "曼努埃尔·里维拉·多明格斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-18T00:13:35.371194+00:00"
   }
 }
