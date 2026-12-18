@@ -3,7 +3,7 @@
   "start": "2026-12-16T16:00:00-08:00",
   "end": "2026-12-17T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-17T16:08:25.769229-08:00",
+  "generated": "2026-12-17T16:14:24.811708-08:00",
   "matches": [
     {
       "id": "401938068",
@@ -23,14 +23,16 @@
           "player": {
             "id": "397997",
             "name": "García Pascual",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "加西亚·帕斯夸尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "409298",
             "name": "Efe Ugiagbe",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "埃菲·乌吉亚格贝",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cadiz 1, Sporting Gijon 0. Álvaro García Pascual (Cadiz) right footed shot from the centre of the box to the bottom left corner. Assisted by Efe Ugiagbe."
@@ -42,8 +44,9 @@
           "player": {
             "id": "384598",
             "name": "Borja Vázquez",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "博尔哈·巴斯克斯",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -56,14 +59,16 @@
           "player": {
             "id": "388802",
             "name": "Aimar Duñabeitia",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "艾玛·杜纳贝蒂亚",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "265991",
             "name": "César Gelabert",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "塞萨尔·格拉伯特",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cadiz 1, Sporting Gijon 1. Aimar Duñabeitia (Sporting Gijon) header from the centre of the box to the bottom right corner. Assisted by César Gelabert with a cross following a corner."
@@ -75,14 +80,16 @@
           "player": {
             "id": "375875",
             "name": "Antonio Cordero",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "安东尼奥·科尔德罗",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "411758",
             "name": "Ibon Sánchez",
-            "name_zh": "",
-            "number": "24"
+            "name_zh": "伊本·桑切斯",
+            "number": "24",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cadiz 2, Sporting Gijon 1. Antoñito Cordero (Cadiz) left footed shot from outside the box to the bottom left corner. Assisted by Ibon Sánchez."
@@ -94,14 +101,16 @@
           "player": {
             "id": "265991",
             "name": "César Gelabert",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "塞萨尔·格拉伯特",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "331786",
             "name": "Antonio Casas",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "安东尼奥·卡萨斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Cadiz 2, Sporting Gijon 2. César Gelabert (Sporting Gijon) left footed shot from the centre of the box to the bottom right corner. Assisted by Antonio Casas."
@@ -113,8 +122,9 @@
           "player": {
             "id": "331786",
             "name": "Antonio Casas",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "安东尼奥·卡萨斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -127,8 +137,9 @@
           "player": {
             "id": "3105656",
             "name": "Manuel Rivera Domínguez",
-            "name_zh": "",
-            "number": "33"
+            "name_zh": "曼努埃尔·里维拉·多明格斯",
+            "number": "33",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -199,8 +210,9 @@
           "assist": {
             "id": "331370",
             "name": "Jordi Cano",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "乔迪·卡诺",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! FC Andorra 1, Tenerife 0. Julian Rijkhoff (FC Andorra) right footed shot from outside the box to the bottom right corner. Assisted by Jordi Cano."
@@ -212,14 +224,16 @@
           "player": {
             "id": "322156",
             "name": "Christian Gomis",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "克里斯蒂安·戈米斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "346838",
             "name": "Roko Jureskin",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "罗科·尤雷斯金",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! FC Andorra 1, Tenerife 1. Christian Gomis (Tenerife) right footed shot from the centre of the box to the bottom left corner. Assisted by Roko Jureskin with a through ball following a fast break."
@@ -337,8 +351,9 @@
           "player": {
             "id": "368864",
             "name": "Tyrique George",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "泰里克·乔治",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "172850",
@@ -418,8 +433,9 @@
           "assist": {
             "id": "274016",
             "name": "Dani Vivian",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "丹妮·维维安",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Granada 0, Athletic Club 1. Beñat Gerenabarrena (Athletic Club) right footed shot from the left side of the six yard box to the high centre of the goal. Assisted by Dani Vivian following a corner."
@@ -466,8 +482,9 @@
           "player": {
             "id": "300876",
             "name": "Jesús Areso",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "赫苏斯·阿雷索",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "377792",
@@ -506,8 +523,9 @@
           "player": {
             "id": "393762",
             "name": "Maroan Sannadi",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "马罗安·桑纳迪",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "291616",
