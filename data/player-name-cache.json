@@ -5755,5 +5755,20 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-17T22:23:12.140190+00:00"
+  },
+  "155226": {
+    "english": "James Tarkowski",
+    "chinese": "詹姆斯·塔爾斯基",
+    "source": "https://www.wikidata.org/wiki/Q6144020"
+  },
+  "276220": {
+    "english": "James Garner",
+    "chinese": "詹姆斯·加纳",
+    "source": "https://www.wikidata.org/wiki/Q61908191"
+  },
+  "172850": {
+    "english": "Jack Grealish",
+    "chinese": "杰克·基利殊",
+    "source": "https://www.wikidata.org/wiki/Q16056053"
   }
 }

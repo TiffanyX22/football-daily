@@ -1,0 +1,1213 @@
+{
+  "day": "2026-12-17",
+  "start": "2026-12-16T16:00:00-08:00",
+  "end": "2026-12-17T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-17T16:08:25.769229-08:00",
+  "matches": [
+    {
+      "id": "401938068",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Cádiz",
+      "away": "Sporting Gijón",
+      "score": "2–4",
+      "kickoff": "2026-12-17T10:00:00-08:00",
+      "finished": "2026-12-17T12:35:33-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938068/sporting-gijon-cadiz",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "García Pascual",
+          "player": {
+            "id": "397997",
+            "name": "García Pascual",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": {
+            "id": "409298",
+            "name": "Efe Ugiagbe",
+            "name_zh": "",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Cadiz 1, Sporting Gijon 0. Álvaro García Pascual (Cadiz) right footed shot from the centre of the box to the bottom left corner. Assisted by Efe Ugiagbe."
+        },
+        {
+          "minute": "83'",
+          "type": "Red Card",
+          "players": "Borja Vázquez",
+          "player": {
+            "id": "384598",
+            "name": "Borja Vázquez",
+            "name_zh": "",
+            "number": "20"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Borja Vázquez (Cadiz) is shown the red card."
+        },
+        {
+          "minute": "84'",
+          "type": "Goal - Header",
+          "players": "Aimar Duñabeitia",
+          "player": {
+            "id": "388802",
+            "name": "Aimar Duñabeitia",
+            "name_zh": "",
+            "number": "24"
+          },
+          "assist": {
+            "id": "265991",
+            "name": "César Gelabert",
+            "name_zh": "",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Cadiz 1, Sporting Gijon 1. Aimar Duñabeitia (Sporting Gijon) header from the centre of the box to the bottom right corner. Assisted by César Gelabert with a cross following a corner."
+        },
+        {
+          "minute": "91'",
+          "type": "Goal",
+          "players": "Antonio Cordero",
+          "player": {
+            "id": "375875",
+            "name": "Antonio Cordero",
+            "name_zh": "",
+            "number": "16"
+          },
+          "assist": {
+            "id": "411758",
+            "name": "Ibon Sánchez",
+            "name_zh": "",
+            "number": "24"
+          },
+          "scoring": true,
+          "text": "Goal! Cadiz 2, Sporting Gijon 1. Antoñito Cordero (Cadiz) left footed shot from outside the box to the bottom left corner. Assisted by Ibon Sánchez."
+        },
+        {
+          "minute": "97'",
+          "type": "Goal",
+          "players": "César Gelabert",
+          "player": {
+            "id": "265991",
+            "name": "César Gelabert",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": {
+            "id": "331786",
+            "name": "Antonio Casas",
+            "name_zh": "",
+            "number": "17"
+          },
+          "scoring": true,
+          "text": "Goal! Cadiz 2, Sporting Gijon 2. César Gelabert (Sporting Gijon) left footed shot from the centre of the box to the bottom right corner. Assisted by Antonio Casas."
+        },
+        {
+          "minute": "103'",
+          "type": "Goal",
+          "players": "Antonio Casas",
+          "player": {
+            "id": "331786",
+            "name": "Antonio Casas",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Cadiz 2, Sporting Gijon 3. Antonio Casas (Sporting Gijon) right footed shot from the left side of the six yard box to the centre of the goal. Assisted by Diego Sánchez with a cross."
+        },
+        {
+          "minute": "105'+1'",
+          "type": "Own Goal",
+          "players": "Manuel Rivera Domínguez",
+          "player": {
+            "id": "3105656",
+            "name": "Manuel Rivera Domínguez",
+            "name_zh": "",
+            "number": "33"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Manuel Rivera, Cadiz. Cadiz 2, Sporting Gijon 4."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Cádiz",
+          "CAD"
+        ],
+        "away": [
+          "Gijón",
+          "RSG"
+        ]
+      },
+      "team_logos": {
+        "Cádiz": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+        "Sporting Gijón": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Sporting Gijón 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "加时 / AET",
+      "poster_pages": [
+        {
+          "filename": "401938068-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938068-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938068-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938068-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938073",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "FC Andorra",
+      "away": "Tenerife",
+      "score": "1–1",
+      "kickoff": "2026-12-17T10:00:00-08:00",
+      "finished": "2026-12-17T12:46:00-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938073/tenerife-fc-andorra",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Julian Rijkhoff",
+          "player": {
+            "id": "344667",
+            "name": "Julian Rijkhoff",
+            "name_zh": "朱利安·里杰霍夫",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "331370",
+            "name": "Jordi Cano",
+            "name_zh": "",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! FC Andorra 1, Tenerife 0. Julian Rijkhoff (FC Andorra) right footed shot from outside the box to the bottom right corner. Assisted by Jordi Cano."
+        },
+        {
+          "minute": "51'",
+          "type": "Goal",
+          "players": "Christian Gomis",
+          "player": {
+            "id": "322156",
+            "name": "Christian Gomis",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": {
+            "id": "346838",
+            "name": "Roko Jureskin",
+            "name_zh": "",
+            "number": "3"
+          },
+          "scoring": true,
+          "text": "Goal! FC Andorra 1, Tenerife 1. Christian Gomis (Tenerife) right footed shot from the centre of the box to the bottom left corner. Assisted by Roko Jureskin with a through ball following a fast break."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "FC Andorra",
+          "AND"
+        ],
+        "away": [
+          "Tenerife",
+          "TEN"
+        ]
+      },
+      "team_logos": {
+        "FC Andorra": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+        "Tenerife": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Tenerife 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "点球 / Pens 1–3",
+      "poster_pages": [
+        {
+          "filename": "401938073-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938073-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938073-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938073-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401932186",
+      "league": "英格兰联赛杯",
+      "slug": "eng.league_cup",
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "score": "0–4",
+      "kickoff": "2026-12-17T12:00:00-08:00",
+      "finished": "2026-12-17T13:49:43-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-town",
+      "timeline": [
+        {
+          "minute": "26'",
+          "type": "Goal",
+          "players": "James Tarkowski",
+          "player": {
+            "id": "155226",
+            "name": "James Tarkowski",
+            "name_zh": "詹姆斯·塔爾斯基",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Fleetwood Town 0, Everton 1. James Tarkowski (Everton) right footed shot from the left side of the six yard box to the bottom left corner following a set piece situation."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Thierno Barry",
+          "player": {
+            "id": "301166",
+            "name": "Thierno Barry",
+            "name_zh": "蒂埃诺·巴里",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "276220",
+            "name": "James Garner",
+            "name_zh": "詹姆斯·加纳",
+            "number": "37"
+          },
+          "scoring": true,
+          "text": "Goal! Fleetwood Town 0, Everton 2. Thierno Barry (Everton) right footed shot from very close range to the top right corner. Assisted by James Garner with a cross."
+        },
+        {
+          "minute": "55'",
+          "type": "Goal",
+          "players": "Thierno Barry",
+          "player": {
+            "id": "301166",
+            "name": "Thierno Barry",
+            "name_zh": "蒂埃诺·巴里",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "252389",
+            "name": "Kiernan Dewsbury-Hall",
+            "name_zh": "基尔南·杜斯伯里-霍尔",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Fleetwood Town 0, Everton 3. Thierno Barry (Everton) right footed shot from the centre of the box to the bottom left corner. Assisted by Kiernan Dewsbury-Hall following a fast break."
+        },
+        {
+          "minute": "90'",
+          "type": "Goal",
+          "players": "Tyrique George",
+          "player": {
+            "id": "368864",
+            "name": "Tyrique George",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": {
+            "id": "172850",
+            "name": "Jack Grealish",
+            "name_zh": "杰克·基利殊",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Fleetwood Town 0, Everton 4. Tyrique George (Everton) right footed shot from the left side of the box to the high centre of the goal. Assisted by Jack Grealish with a through ball."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1217/r1761340_1296x729_16-9.jpg",
+          "caption": "Everton's Thierno Barry celebrates scoring their side's second goal of the game during the Carabao Cup, quarter-final match at Highbury Stadium, Fleetwood",
+          "credit": "Martin Rickett/PA Images via Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401932186"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Fleetwood Town",
+          "FLE"
+        ],
+        "away": [
+          "Everton",
+          "EVE"
+        ]
+      },
+      "team_logos": {
+        "Fleetwood Town": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+        "Everton": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Everton 晋级 / Advance",
+      "cup_stage": "四分之一决赛 / Quarter-finals",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401932186-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401932186-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401932186-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401932186-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401938070",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Granada",
+      "away": "Athletic Club",
+      "score": "0–6",
+      "kickoff": "2026-12-17T12:00:00-08:00",
+      "finished": "2026-12-17T13:53:36-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938070/athletic-club-granada",
+      "timeline": [
+        {
+          "minute": "8'",
+          "type": "Goal",
+          "players": "Beñat Gerenabarrena",
+          "player": {
+            "id": "388803",
+            "name": "Beñat Gerenabarrena",
+            "name_zh": "贝纳特·格雷纳巴雷纳",
+            "number": "24",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "274016",
+            "name": "Dani Vivian",
+            "name_zh": "",
+            "number": "3"
+          },
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 1. Beñat Gerenabarrena (Athletic Club) right footed shot from the left side of the six yard box to the high centre of the goal. Assisted by Dani Vivian following a corner."
+        },
+        {
+          "minute": "28'",
+          "type": "Goal",
+          "players": "Robert Navarro",
+          "player": {
+            "id": "276996",
+            "name": "Robert Navarro",
+            "name_zh": "罗伯特·纳瓦罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 2. Robert Navarro (Athletic Club) right footed shot from the right side of the six yard box to the high centre of the goal."
+        },
+        {
+          "minute": "33'",
+          "type": "Goal",
+          "players": "Nico Williams",
+          "player": {
+            "id": "312146",
+            "name": "Nico Williams",
+            "name_zh": "尼科·威廉斯",
+            "number": "10"
+          },
+          "assist": {
+            "id": "214412",
+            "name": "Iñaki Williams",
+            "name_zh": "伊纳基·威廉姆斯",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 3. Nico Williams (Athletic Club) right footed shot from the centre of the box to the centre of the goal. Assisted by Iñaki Williams."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Jesús Areso",
+          "player": {
+            "id": "300876",
+            "name": "Jesús Areso",
+            "name_zh": "",
+            "number": "12"
+          },
+          "assist": {
+            "id": "377792",
+            "name": "Mikel Jauregizar",
+            "name_zh": "米克尔·豪雷吉扎尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 4. Jesús Areso (Athletic Club) right footed shot from the right side of the box to the bottom left corner. Assisted by Mikel Jauregizar."
+        },
+        {
+          "minute": "57'",
+          "type": "Goal",
+          "players": "Robert Navarro",
+          "player": {
+            "id": "276996",
+            "name": "Robert Navarro",
+            "name_zh": "罗伯特·纳瓦罗",
+            "number": "23",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "312146",
+            "name": "Nico Williams",
+            "name_zh": "尼科·威廉斯",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 5. Robert Navarro (Athletic Club) right footed shot from outside the box to the top right corner. Assisted by Nico Williams following a fast break."
+        },
+        {
+          "minute": "86'",
+          "type": "Goal",
+          "players": "Maroan Sannadi",
+          "player": {
+            "id": "393762",
+            "name": "Maroan Sannadi",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "291616",
+            "name": "Oihan Sancet",
+            "name_zh": "奥伊汉·桑塞特",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Granada 0, Athletic Club 6. Maroan Sannadi (Athletic Club) right footed shot from the right side of the box to the bottom left corner. Assisted by Oihan Sancet following a fast break."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Granada",
+          "GRA"
+        ],
+        "away": [
+          "Athletic",
+          "ATH"
+        ]
+      },
+      "team_logos": {
+        "Granada": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+        "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Athletic Club 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938070-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938070-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938070-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938070-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401938083",
+      "league": "西班牙国王杯",
+      "slug": "esp.copa_del_rey",
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "score": "1–3",
+      "kickoff": "2026-12-17T12:00:00-08:00",
+      "finished": "2026-12-17T13:55:35-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila",
+      "timeline": [
+        {
+          "minute": "5'",
+          "type": "Goal",
+          "players": "Denzel Dumfries",
+          "player": {
+            "id": "213248",
+            "name": "Denzel Dumfries",
+            "name_zh": "丹佐·邓弗里斯",
+            "number": "24"
+          },
+          "assist": {
+            "id": "246532",
+            "name": "Brahim Díaz",
+            "name_zh": "布拉欣·迪亚斯",
+            "number": "21"
+          },
+          "scoring": true,
+          "text": "Goal! Real Ávila 0, Real Madrid 1. Denzel Dumfries (Real Madrid) left footed shot from the centre of the box to the centre of the goal. Assisted by Brahim Díaz."
+        },
+        {
+          "minute": "63'",
+          "type": "Goal",
+          "players": "Carlos Espí",
+          "player": {
+            "id": "380286",
+            "name": "Carlos Espí",
+            "name_zh": "卡洛斯·埃斯皮",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "346612",
+            "name": "Endrick",
+            "name_zh": "恩德里克",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Real Ávila 0, Real Madrid 2. Carlos Espí (Real Madrid) right footed shot from the right side of the six yard box to the top right corner. Assisted by Endrick."
+        },
+        {
+          "minute": "74'",
+          "type": "Goal",
+          "players": "Vinícius Júnior",
+          "player": {
+            "id": "252107",
+            "name": "Vinícius Júnior",
+            "name_zh": "维尼修斯·儒尼奥尔",
+            "number": "7"
+          },
+          "assist": {
+            "id": "310637",
+            "name": "Álvaro Carreras",
+            "name_zh": "阿尔瓦罗·卡雷拉斯",
+            "number": "18",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Real Ávila 0, Real Madrid 3. Vinícius Júnior (Real Madrid) right footed shot from the left side of the six yard box to the bottom left corner. Assisted by Álvaro Carreras."
+        },
+        {
+          "minute": "90'+1'",
+          "type": "Own Goal",
+          "players": "Andriy Lunin",
+          "player": {
+            "id": "257237",
+            "name": "Andriy Lunin",
+            "name_zh": "安德烈·卢宁",
+            "number": "13"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Andrii Lunin, Real Madrid. Real Ávila 1, Real Madrid 3."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
+          "caption": "Vinicius Junior scored Madrid's third goal in a round-of-32 win over Real Avila in the Copa del Rey.",
+          "credit": "Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401938083"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Real Ávila",
+          "AVI"
+        ],
+        "away": [
+          "Real Madrid",
+          "RMA"
+        ]
+      },
+      "team_logos": {
+        "Real Ávila": "",
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Real Madrid 晋级 / Advance",
+      "cup_stage": "三十二强 / Round of 32",
+      "decision": "",
+      "poster_pages": [
+        {
+          "filename": "401938083-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938083-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401938083-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/401938083-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 1
+      },
+      "media_missing": []
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261216",
+      "count": 2
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261217",
+      "count": 1
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261216",
+      "count": 7
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261217",
+      "count": 4
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261218",
+      "count": 9
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261218",
+      "count": 1
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261218",
+      "count": 2
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261216",
+      "count": 1
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261218",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261216",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261217",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261218",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-17",
+    "expected": 0,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-17-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/cover-2026-12-17-social-1.png",
+      "matches": 5,
+      "team_crests_embedded": 9
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-17-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/cover-2026-12-17-social-1.png",
+    "matches": 5,
+    "team_crests_embedded": 9
+  },
+  "standings_charts": [],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/football-2026-12-17-social.zip",
+  "media_status": "pending"
+}
