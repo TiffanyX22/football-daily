@@ -3,7 +3,7 @@
   "start": "2026-12-17T16:00:00-08:00",
   "end": "2026-12-18T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-18T16:13:31.193821-08:00",
+  "generated": "2026-12-18T16:19:47.212484-08:00",
   "matches": [
     {
       "id": "401937562",
@@ -23,8 +23,9 @@
           "player": {
             "id": "269212",
             "name": "Charif Benhamza",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "查里夫·本哈姆扎",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -37,8 +38,9 @@
           "player": {
             "id": "355332",
             "name": "Raphael Gerbeaud",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "拉斐尔·热尔博",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -136,8 +138,9 @@
           "player": {
             "id": "265234",
             "name": "Ali Abdi",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "阿里·阿卜迪",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -150,8 +153,9 @@
           "player": {
             "id": "282676",
             "name": "Nathan N'Goumou",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "内森·恩古穆",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -220,8 +224,9 @@
           "player": {
             "id": "215127",
             "name": "Malik Tchokounte",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "马利克·乔昆特",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -234,8 +239,9 @@
           "player": {
             "id": "372081",
             "name": "Ange Tia",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "安吉·蒂亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -248,8 +254,9 @@
           "player": {
             "id": "313338",
             "name": "Issiaka Kazamoko",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "伊西亚卡·卡扎莫科",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -262,8 +269,9 @@
           "player": {
             "id": "3144205",
             "name": "Papus Naser Ouattara",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "帕普斯·纳赛尔·瓦塔拉",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -374,8 +382,9 @@
           "player": {
             "id": "285969",
             "name": "Nicolò Rovella",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "尼科洛·罗维拉",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -388,14 +397,16 @@
           "player": {
             "id": "285969",
             "name": "Nicolò Rovella",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "尼科洛·罗维拉",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "288901",
             "name": "Nuno Tavares",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "努诺·塔瓦雷斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Frosinone 0, Lazio 4. Nicolò Rovella (Lazio) right footed shot from outside the box to the bottom left corner. Assisted by Nuno Tavares following a corner."
@@ -414,8 +425,9 @@
           "assist": {
             "id": "250850",
             "name": "Davide Frattesi",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "达维德·弗拉特西",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Frosinone 0, Lazio 5. Mattia Zaccagni (Lazio) right footed shot from outside the box to the bottom right corner. Assisted by Davide Frattesi."
@@ -427,8 +439,9 @@
           "player": {
             "id": "250850",
             "name": "Davide Frattesi",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "达维德·弗拉特西",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -441,8 +454,9 @@
           "player": {
             "id": "319265",
             "name": "Antonio Raimondo",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "安东尼奥·雷蒙多",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -532,14 +546,16 @@
           "player": {
             "id": "257390",
             "name": "Luis Díaz",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "路易斯·迪亚兹",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "236721",
             "name": "Alphonso Davies",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "阿方索·戴维斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bayern Munich 1, Werder Bremen 0. Luis Díaz (Bayern Munich) right footed shot from the centre of the box to the centre of the goal. Assisted by Alphonso Davies."
@@ -626,8 +642,9 @@
           "player": {
             "id": "371670",
             "name": "Mario Fortunato",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "马里奥·福图纳托",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -640,8 +657,9 @@
           "player": {
             "id": "187905",
             "name": "Youssouf Koné",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "尤素夫·科内",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -654,8 +672,9 @@
           "player": {
             "id": "3120957",
             "name": "Mehdi Nfati",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "迈赫迪·恩法蒂",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -724,8 +743,9 @@
           "player": {
             "id": "241661",
             "name": "Rominigue Kouamé",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "罗米尼格·库阿梅",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -738,8 +758,9 @@
           "player": {
             "id": "367619",
             "name": "Abdellah Baallal",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "阿卜杜拉·巴拉勒",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -752,8 +773,9 @@
           "player": {
             "id": "159525",
             "name": "Ibrahim Coulibaly",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "易卜拉欣·库利巴利",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -766,8 +788,9 @@
           "player": {
             "id": "367619",
             "name": "Abdellah Baallal",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "阿卜杜拉·巴拉勒",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -780,8 +803,9 @@
           "player": {
             "id": "281523",
             "name": "Kévin Cabral",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "凯文·卡布拉尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -794,8 +818,9 @@
           "player": {
             "id": "408579",
             "name": "Enzo Cantero",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "恩佐·坎特罗",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -808,8 +833,9 @@
           "player": {
             "id": "5337921",
             "name": "Loïc Kouame",
-            "name_zh": "",
-            "number": "20"
+            "name_zh": "洛伊克·库阿梅",
+            "number": "20",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -878,8 +904,9 @@
           "player": {
             "id": "309651",
             "name": "Isak Jensen",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "伊萨克·詹森",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -937,8 +964,9 @@
           "player": {
             "id": "258100",
             "name": "Tosin Aiyegun",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "托辛·艾耶贡",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -951,8 +979,9 @@
           "player": {
             "id": "5331506",
             "name": "Robin Lavignette",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "罗宾·拉维涅特",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1036,8 +1065,9 @@
           "player": {
             "id": "348301",
             "name": "Martial Godo",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "武术戈多",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1050,8 +1080,9 @@
           "player": {
             "id": "3117410",
             "name": "Jacobo Ortega Conde",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雅各布·奥尔特加·孔德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1079,8 +1110,9 @@
           "player": {
             "id": "3117410",
             "name": "Jacobo Ortega Conde",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雅各布·奥尔特加·孔德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1093,8 +1125,9 @@
           "player": {
             "id": "3117410",
             "name": "Jacobo Ortega Conde",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雅各布·奥尔特加·孔德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1107,8 +1140,9 @@
           "player": {
             "id": "3117410",
             "name": "Jacobo Ortega Conde",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雅各布·奥尔特加·孔德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1121,8 +1155,9 @@
           "player": {
             "id": "418786",
             "name": "Yoann Becker",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "约安·贝克尔",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1191,8 +1226,9 @@
           "player": {
             "id": "269268",
             "name": "Cedric Odzoumo",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "塞德里克·奥祖莫",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1205,8 +1241,9 @@
           "player": {
             "id": "3116612",
             "name": "Shelton Guillaume",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "谢尔顿·纪尧姆",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1219,8 +1256,9 @@
           "player": {
             "id": "157963",
             "name": "Maxime Dupé",
-            "name_zh": "",
-            "number": "1"
+            "name_zh": "马克西姆·杜佩",
+            "number": "1",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1356,8 +1394,9 @@
           "assist": {
             "id": "286582",
             "name": "Konan N’Dri",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "科南·恩德里",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Lecce 1, Inter Milan 3. Willem Geubbels (Lecce) right footed shot from the centre of the box to the bottom left corner. Assisted by Konan N’Dri following a fast break."
@@ -1384,8 +1423,9 @@
           "player": {
             "id": "309185",
             "name": "Ange-Yoan Bonny",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "安吉-约安·邦尼",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "194748",
@@ -1460,8 +1500,9 @@
           "player": {
             "id": "297802",
             "name": "Ben Old",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "本·奥尔德",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1474,8 +1515,9 @@
           "player": {
             "id": "5329062",
             "name": "Valentin Helfer-Lebert",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "瓦伦丁·赫尔弗-莱伯特",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1488,8 +1530,9 @@
           "player": {
             "id": "297802",
             "name": "Ben Old",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "本·奥尔德",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
