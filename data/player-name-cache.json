@@ -616,11 +616,11 @@
     "updated_at": "2026-11-29T00:09:24.947222+00:00"
   },
   "366370": {
-    "english": "Jano Horst",
-    "chinese": "雅诺·霍斯特",
+    "english": "Jano Ter Horst",
+    "chinese": "雅诺·特尔·霍斯特",
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
-    "updated_at": "2026-11-29T00:09:24.947225+00:00"
+    "updated_at": "2026-12-20T00:14:21.843002+00:00"
   },
   "371608": {
     "english": "Buba Sangaré",
@@ -6139,5 +6139,439 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-19T00:18:55.866133+00:00"
+  },
+  "73342": {
+    "english": "Mamadou Camara",
+    "chinese": "马马杜·卡马拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842860+00:00"
+  },
+  "194801": {
+    "english": "Harry Wilson",
+    "chinese": "哈里·威尔逊",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842891+00:00"
+  },
+  "202232": {
+    "english": "Joelinton",
+    "chinese": "乔林顿",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842896+00:00"
+  },
+  "203072": {
+    "english": "Daniel James",
+    "chinese": "丹尼尔·詹姆斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842899+00:00"
+  },
+  "220714": {
+    "english": "Waldemar Anton",
+    "chinese": "瓦尔德马·安东",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842901+00:00"
+  },
+  "222991": {
+    "english": "Julian Ryerson",
+    "chinese": "朱利安·赖尔森",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842903+00:00"
+  },
+  "227697": {
+    "english": "Jhon Lucumí",
+    "chinese": "约翰·卢库米",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842906+00:00"
+  },
+  "231828": {
+    "english": "Rodri",
+    "chinese": "罗德里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842908+00:00"
+  },
+  "233702": {
+    "english": "Dame Guèye",
+    "chinese": "盖耶夫人",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842910+00:00"
+  },
+  "236210": {
+    "english": "Fikayo Tomori",
+    "chinese": "菲卡约·托莫里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842912+00:00"
+  },
+  "236912": {
+    "english": "Gustavo Hamer",
+    "chinese": "古斯塔沃·哈默",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842914+00:00"
+  },
+  "239574": {
+    "english": "Phillipp Mwene",
+    "chinese": "菲利普·姆韦内",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842916+00:00"
+  },
+  "249524": {
+    "english": "Cody Gakpo",
+    "chinese": "科迪·加克波",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842919+00:00"
+  },
+  "254320": {
+    "english": "Jon Guridi",
+    "chinese": "乔恩·古里迪",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842921+00:00"
+  },
+  "258923": {
+    "english": "Giorgi Kochorashvili",
+    "chinese": "乔治·科乔拉什维利",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842923+00:00"
+  },
+  "259960": {
+    "english": "Mama Baldé",
+    "chinese": "巴尔德妈妈",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842925+00:00"
+  },
+  "263134": {
+    "english": "Nathan Tella",
+    "chinese": "内森·特拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842928+00:00"
+  },
+  "272616": {
+    "english": "Clément Billemaz",
+    "chinese": "克莱门特·比勒马兹",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842930+00:00"
+  },
+  "272873": {
+    "english": "Jay Idzes",
+    "chinese": "杰伊·伊泽斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842932+00:00"
+  },
+  "275599": {
+    "english": "Caoimhín Kelleher",
+    "chinese": "曹伊文·凯莱赫",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842936+00:00"
+  },
+  "282391": {
+    "english": "Jared Khasa",
+    "chinese": "贾里德·卡萨",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842938+00:00"
+  },
+  "286090": {
+    "english": "Jacob Ramsey",
+    "chinese": "雅各布·拉姆齐",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842940+00:00"
+  },
+  "286929": {
+    "english": "Sebastiano Esposito",
+    "chinese": "塞巴斯蒂亚诺·埃斯波西托",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842943+00:00"
+  },
+  "289072": {
+    "english": "Sergi Cardona",
+    "chinese": "塞尔吉·卡多纳",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842945+00:00"
+  },
+  "290398": {
+    "english": "Eric Martel",
+    "chinese": "埃里克·马特尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842947+00:00"
+  },
+  "291849": {
+    "english": "Rayan Philippe",
+    "chinese": "雷安·菲利普",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842949+00:00"
+  },
+  "297750": {
+    "english": "Albert Grønbaek",
+    "chinese": "阿尔伯特·格伦贝克",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842951+00:00"
+  },
+  "301266": {
+    "english": "Carnejy Antoine",
+    "chinese": "卡内吉·安托万",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842953+00:00"
+  },
+  "302002": {
+    "english": "Tatsuhiro Sakamoto",
+    "chinese": "坂本达宏",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842955+00:00"
+  },
+  "302981": {
+    "english": "Sebastian Sebulonsen",
+    "chinese": "塞巴斯蒂安·塞布隆森",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842957+00:00"
+  },
+  "307905": {
+    "english": "Enzo Boyomo",
+    "chinese": "恩佐·博约莫",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842971+00:00"
+  },
+  "311571": {
+    "english": "Bryan Zaragoza",
+    "chinese": "布莱恩·萨拉戈萨",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842974+00:00"
+  },
+  "312389": {
+    "english": "Marvin Pieringer",
+    "chinese": "马文·皮林格",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842976+00:00"
+  },
+  "323932": {
+    "english": "Leon Delpech",
+    "chinese": "莱昂·德尔佩奇",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842978+00:00"
+  },
+  "325024": {
+    "english": "Zakaria El Ouahdi",
+    "chinese": "扎卡里亚·埃尔·瓦赫迪",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842980+00:00"
+  },
+  "329424": {
+    "english": "Everson",
+    "chinese": "埃弗森",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842982+00:00"
+  },
+  "329690": {
+    "english": "Maghnes Akliouche",
+    "chinese": "马格内斯·阿克利乌什",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842984+00:00"
+  },
+  "331231": {
+    "english": "Benjamín Domínguez",
+    "chinese": "本杰明·多明格斯",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842986+00:00"
+  },
+  "346588": {
+    "english": "António Silva",
+    "chinese": "安东尼奥·席尔瓦",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842988+00:00"
+  },
+  "351379": {
+    "english": "Hugo Picard",
+    "chinese": "雨果·皮卡德",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842990+00:00"
+  },
+  "356535": {
+    "english": "Loïc Rivière",
+    "chinese": "洛伊克·里维埃",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842994+00:00"
+  },
+  "356612": {
+    "english": "Matt Condi",
+    "chinese": "马特·康迪",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842996+00:00"
+  },
+  "365783": {
+    "english": "Pathé Mboup",
+    "chinese": "百代姆布",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.842998+00:00"
+  },
+  "366363": {
+    "english": "Ilyas Ansah",
+    "chinese": "伊利亚斯·安萨",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843000+00:00"
+  },
+  "367722": {
+    "english": "Robin Legendre",
+    "chinese": "罗宾·勒让德",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843004+00:00"
+  },
+  "372788": {
+    "english": "Elias Baum",
+    "chinese": "埃利亚斯·鲍姆",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843007+00:00"
+  },
+  "392811": {
+    "english": "Mathys Jean-Marie",
+    "chinese": "马蒂斯·让-马里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843009+00:00"
+  },
+  "403998": {
+    "english": "Christ Batola",
+    "chinese": "克里斯·巴托拉",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843011+00:00"
+  },
+  "407614": {
+    "english": "William Harhouz",
+    "chinese": "威廉·哈尔豪兹",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843013+00:00"
+  },
+  "418030": {
+    "english": "Malik Pimpong",
+    "chinese": "马利克·皮蓬",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843015+00:00"
+  },
+  "3115001": {
+    "english": "Grégory Ayem",
+    "chinese": "格雷戈里·阿耶姆",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843017+00:00"
+  },
+  "3121235": {
+    "english": "Djibril Sarr",
+    "chinese": "吉布里尔·萨尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843022+00:00"
+  },
+  "3121652": {
+    "english": "Younes Idder",
+    "chinese": "尤尼斯·伊德尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843024+00:00"
+  },
+  "3131733": {
+    "english": "Anthony George",
+    "chinese": "安东尼·乔治",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843026+00:00"
+  },
+  "3131916": {
+    "english": "Idrissa Soukouna",
+    "chinese": "伊德里萨·苏库纳",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843028+00:00"
+  },
+  "5329210": {
+    "english": "Thibaut Barbason",
+    "chinese": "蒂博·巴尔巴松",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843030+00:00"
+  },
+  "5329405": {
+    "english": "Théo Braillon",
+    "chinese": "泰奥·布莱隆",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843032+00:00"
+  },
+  "5329748": {
+    "english": "Cheickne Samassa",
+    "chinese": "切克内·萨马萨",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843034+00:00"
+  },
+  "5330002": {
+    "english": "Thibault Lemesle",
+    "chinese": "蒂博·勒梅斯勒",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843036+00:00"
+  },
+  "5330570": {
+    "english": "Mehdi Haddadou",
+    "chinese": "迈赫迪·哈达杜",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843038+00:00"
+  },
+  "5332411": {
+    "english": "Coumada Dole",
+    "chinese": "库马达·多尔",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843040+00:00"
+  },
+  "5334099": {
+    "english": "Marc Scuri",
+    "chinese": "马克·斯库里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-20T00:14:21.843042+00:00"
   }
 }
