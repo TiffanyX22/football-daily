@@ -1,107 +1,86 @@
 {
   "kind": "real_madrid",
-  "day": "2026-12-17",
+  "day": "2026-12-20",
   "start": "2026-11-24T00:00:00-08:00",
-  "end": "2026-12-17T15:04:37.584386-08:00",
-  "generated": "2026-12-17T15:04:37.584386-08:00",
+  "end": "2026-12-20T14:19:21.592978-08:00",
+  "generated": "2026-12-20T14:19:21.592978-08:00",
   "matches": [
     {
-      "id": "401938083",
-      "league": "西班牙国王杯",
-      "slug": "esp.copa_del_rey",
-      "home": "Real Ávila",
+      "id": "401882763",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Deportivo",
       "away": "Real Madrid",
-      "score": "1–3",
-      "kickoff": "2026-12-17T12:00:00-08:00",
-      "finished": "2026-12-17T13:55:35-08:00",
-      "source": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila",
+      "score": "0–3",
+      "kickoff": "2026-12-20T12:00:00-08:00",
+      "finished": "2026-12-20T13:51:46-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deportivo",
       "timeline": [
         {
-          "minute": "5'",
-          "type": "Goal",
-          "players": "Denzel Dumfries",
+          "minute": "20'",
+          "type": "Penalty - Scored",
+          "players": "Kylian Mbappé",
           "player": {
-            "id": "213248",
-            "name": "Denzel Dumfries",
-            "name_zh": "丹佐·邓弗里斯",
-            "number": "24"
-          },
-          "assist": {
-            "id": "246532",
-            "name": "Brahim Díaz",
-            "name_zh": "布拉欣·迪亚斯",
-            "number": "21"
-          },
-          "scoring": true,
-          "text": "Goal! Real Ávila 0, Real Madrid 1. Denzel Dumfries (Real Madrid) left footed shot from the centre of the box to the centre of the goal. Assisted by Brahim Díaz."
-        },
-        {
-          "minute": "63'",
-          "type": "Goal",
-          "players": "Carlos Espí",
-          "player": {
-            "id": "380286",
-            "name": "Carlos Espí",
-            "name_zh": "卡洛斯·埃斯皮",
-            "number": "19",
-            "name_zh_kind": "transliteration"
-          },
-          "assist": {
-            "id": "346612",
-            "name": "Endrick",
-            "name_zh": "恩德里克",
-            "number": "9"
-          },
-          "scoring": true,
-          "text": "Goal! Real Ávila 0, Real Madrid 2. Carlos Espí (Real Madrid) right footed shot from the right side of the six yard box to the top right corner. Assisted by Endrick."
-        },
-        {
-          "minute": "74'",
-          "type": "Goal",
-          "players": "Vinícius Júnior",
-          "player": {
-            "id": "252107",
-            "name": "Vinícius Júnior",
-            "name_zh": "维尼修斯·儒尼奥尔",
-            "number": "7"
-          },
-          "assist": {
-            "id": "310637",
-            "name": "Álvaro Carreras",
-            "name_zh": "阿尔瓦罗·卡雷拉斯",
-            "number": "18",
-            "name_zh_kind": "transliteration"
-          },
-          "scoring": true,
-          "text": "Goal! Real Ávila 0, Real Madrid 3. Vinícius Júnior (Real Madrid) right footed shot from the left side of the six yard box to the bottom left corner. Assisted by Álvaro Carreras."
-        },
-        {
-          "minute": "90'+1'",
-          "type": "Own Goal",
-          "players": "Andriy Lunin",
-          "player": {
-            "id": "257237",
-            "name": "Andriy Lunin",
-            "name_zh": "安德烈·卢宁",
-            "number": "13"
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
           },
           "assist": null,
           "scoring": true,
-          "text": "Own Goal by Andrii Lunin, Real Madrid. Real Ávila 1, Real Madrid 3."
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 1. Kylian Mbappé (Real Madrid) converts the penalty with a right footed shot to the top right corner."
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": {
+            "id": "310452",
+            "name": "Arda Güler",
+            "name_zh": "阿尔达·居莱尔",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 2. Kylian Mbappé (Real Madrid) right footed shot from the centre of the box to the bottom left corner. Assisted by Arda Güler."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Jude Bellingham",
+          "player": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "assist": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 3. Jude Bellingham (Real Madrid) right footed shot from the centre of the box to the bottom left corner. Assisted by Kylian Mbappé."
         }
       ],
       "photos": [
         {
-          "url": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
-          "caption": "Vinicius Junior scored Madrid's third goal in a round-of-32 win over Real Avila in the Copa del Rey.",
-          "credit": "Getty Images",
-          "source": "https://www.espn.com/soccer/report/_/gameId/401938083"
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
+          "caption": "Mbappe - Real Madrid v Deportivo [1296x729]",
+          "credit": "Photo by LAVANDEIRA JR/EPA/Shutterstock",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882763"
         }
       ],
       "team_aliases": {
         "home": [
-          "Real Ávila",
-          "AVI"
+          "Deportivo",
+          "DEP"
         ],
         "away": [
           "Real Madrid",
@@ -109,34 +88,35 @@
         ]
       },
       "team_logos": {
-        "Real Ávila": "https://a.espncdn.com/guid/181b12e8-1cad-3b77-82d2-2820f9e97375/logos/default.png",
+        "Deportivo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
         "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
       },
       "highlights": [
         {
-          "url": "https://www.youtube.com/watch?v=G3A7lx-ZyHc",
-          "title": "Resumen #CopaDelReyMAPFRE | Real Ávila CF 1-3 Real Madrid CF | Dieciseisavos de final | T. 2026/27",
-          "publisher": "西班牙足协 RFEF",
-          "channel_id": "UCQBxzdEPXjy05MtpfbdtMxQ",
-          "published": "2026-12-17T22:54:21+00:00"
+          "url": "https://www.youtube.com/watch?v=Y4707hCQ3as",
+          "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+          "publisher": "LALIGA 官方频道",
+          "channel_id": "UCTv-XvfzLX3i4IGWAm4sbmA",
+          "published": "2026-12-20T22:06:25+00:00"
         }
       ],
-      "standings": [],
-      "impact": "Real Madrid 晋级 / Advance",
-      "cup_stage": "",
-      "decision": "",
+      "standings": [
+        "Deportivo：19分，第13名，已赛17场，距本组榜首32分。",
+        "Real Madrid：43分，第2名，已赛18场，距本组榜首8分。"
+      ],
+      "impact": "Deportivo本场获得0分，Real Madrid获得3分。",
       "gallery": [
         {
-          "url": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
-          "caption": "Vinicius Junior scored Madrid's third goal in a round-of-32 win over Real Avila in the Copa del Rey.",
-          "credit": "Getty Images",
-          "source": "https://www.espn.com/soccer/report/_/gameId/401938083"
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
+          "caption": "Mbappe - Real Madrid v Deportivo [1296x729]",
+          "credit": "Photo by LAVANDEIRA JR/EPA/Shutterstock",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882763"
         }
       ],
-      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401938083-gallery.html",
+      "gallery_url": "https://tiffanyx22.github.io/football-daily/real-madrid/401882763-gallery.html",
       "poster": {
-        "filename": "madrid-401938083-zh-en.png",
-        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-17/madrid-401938083-zh-en.png",
+        "filename": "madrid-401882763-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/madrid-401882763-zh-en.png",
         "width": 1080,
         "height": 1312,
         "image_embedded": true,
@@ -147,5 +127,5 @@
   "errors": [],
   "partial_day": false,
   "coverage": "皇马男足赛后独立图文",
-  "email_subject": "皇马赛后特辑 · Real Ávila 1–3 Real Madrid · 2026-12-17"
+  "email_subject": "皇马赛后特辑 · Deportivo 0–3 Real Madrid · 2026-12-20"
 }
