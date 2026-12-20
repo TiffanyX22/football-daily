@@ -567,7 +567,7 @@
     "attempts": 1,
     "last_attempt": "2026-12-19T16:08:24.607819-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-19T16:09:11.701547-08:00",
       "missing": [
         "Les Ulis / Les Ulis vs St-Ouen L'Aumone / St-Ouen L'Aumone：缺已核实配图；海报未嵌入图片；缺球员中文名：Coumada Dole",
@@ -599,7 +599,8 @@
         "罗马 / AS Roma vs 尤文图斯 / Juventus：缺球员中文名：Jhon Lucumí",
         "巴塞罗那 / Barcelona vs 皇家社会 / Real Sociedad：缺球员中文名：Rodri",
         "Saint-Pierre Milizac / Saint-Pierre Milizac vs 巴黎圣日耳曼 / Paris Saint-Germain：缺球员中文名：Maghnes Akliouche、Younes Idder"
-      ]
+      ],
+      "sent_at": "2026-12-19T16:09:14.003390-08:00"
     }
   }
 }
