@@ -3,7 +3,7 @@
   "start": "2026-12-18T16:00:00-08:00",
   "end": "2026-12-19T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-19T16:08:39.326343-08:00",
+  "generated": "2026-12-19T16:15:09.470057-08:00",
   "matches": [
     {
       "id": "401937598",
@@ -23,8 +23,9 @@
           "player": {
             "id": "5332411",
             "name": "Coumada Dole",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "库马达·多尔",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -114,8 +115,9 @@
           "player": {
             "id": "275599",
             "name": "Caoimhín Kelleher",
-            "name_zh": "",
-            "number": "1"
+            "name_zh": "曹伊文·凯莱赫",
+            "number": "1",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -143,8 +145,9 @@
           "player": {
             "id": "202232",
             "name": "Joelinton",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "乔林顿",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "243386",
@@ -170,8 +173,9 @@
           "assist": {
             "id": "286090",
             "name": "Jacob Ramsey",
-            "name_zh": "",
-            "number": "41"
+            "name_zh": "雅各布·拉姆齐",
+            "number": "41",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brentford 1, Newcastle United 3. Harvey Barnes (Newcastle United) left footed shot from the left side of the box to the centre of the goal. Assisted by Jacob Ramsey following a fast break."
@@ -281,8 +285,9 @@
           "assist": {
             "id": "254320",
             "name": "Jon Guridi",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "乔恩·古里迪",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sevilla 2, Racing de Santander 0. Rubén Vargas (Sevilla) right footed shot from the centre of the box to the top left corner. Assisted by Jon Guridi with a cross following a fast break."
@@ -294,8 +299,9 @@
           "player": {
             "id": "258923",
             "name": "Giorgi Kochorashvili",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "乔治·科乔拉什维利",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "254270",
@@ -313,14 +319,16 @@
           "player": {
             "id": "5334099",
             "name": "Marc Scuri",
-            "name_zh": "",
-            "number": "46"
+            "name_zh": "马克·斯库里",
+            "number": "46",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "258923",
             "name": "Giorgi Kochorashvili",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "乔治·科乔拉什维利",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sevilla 4, Racing de Santander 0. Marc Scuri (Sevilla) left footed shot from the centre of the box to the bottom right corner. Assisted by Giorgi Kochorashvili."
@@ -404,8 +412,9 @@
           "player": {
             "id": "286929",
             "name": "Sebastiano Esposito",
-            "name_zh": "",
-            "number": "94"
+            "name_zh": "塞巴斯蒂亚诺·埃斯波西托",
+            "number": "94",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -425,8 +434,9 @@
           "assist": {
             "id": "272873",
             "name": "Jay Idzes",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "杰伊·伊泽斯",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sassuolo 2, Parma 1. Kristian Thorstvedt (Sassuolo) left footed shot from the centre of the box to the high centre of the goal. Assisted by Jay Idzes with a headed pass following a corner."
@@ -453,8 +463,9 @@
           "player": {
             "id": "331231",
             "name": "Benjamín Domínguez",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "本杰明·多明格斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "283375",
@@ -530,8 +541,9 @@
           "player": {
             "id": "356535",
             "name": "Loïc Rivière",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "洛伊克·里维埃",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -544,8 +556,9 @@
           "player": {
             "id": "329424",
             "name": "Everson",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "埃弗森",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -558,8 +571,9 @@
           "player": {
             "id": "73342",
             "name": "Mamadou Camara",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马马杜·卡马拉",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -572,8 +586,9 @@
           "player": {
             "id": "73342",
             "name": "Mamadou Camara",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马马杜·卡马拉",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -586,8 +601,9 @@
           "player": {
             "id": "5330570",
             "name": "Mehdi Haddadou",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "迈赫迪·哈达杜",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -600,8 +616,9 @@
           "player": {
             "id": "3115001",
             "name": "Grégory Ayem",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "格雷戈里·阿耶姆",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -670,8 +687,9 @@
           "player": {
             "id": "5330002",
             "name": "Thibault Lemesle",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "蒂博·勒梅斯勒",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -684,8 +702,9 @@
           "player": {
             "id": "367722",
             "name": "Robin Legendre",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "罗宾·勒让德",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -698,8 +717,9 @@
           "player": {
             "id": "301266",
             "name": "Carnejy Antoine",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "卡内吉·安托万",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -768,8 +788,9 @@
           "player": {
             "id": "272616",
             "name": "Clément Billemaz",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "克莱门特·比勒马兹",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -782,8 +803,9 @@
           "player": {
             "id": "5329405",
             "name": "Théo Braillon",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "泰奥·布莱隆",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -852,8 +874,9 @@
           "player": {
             "id": "3121235",
             "name": "Djibril Sarr",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "吉布里尔·萨尔",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -866,8 +889,9 @@
           "player": {
             "id": "392811",
             "name": "Mathys Jean-Marie",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马蒂斯·让-马里",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -880,8 +904,9 @@
           "player": {
             "id": "5329210",
             "name": "Thibaut Barbason",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "蒂博·巴尔巴松",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -894,8 +919,9 @@
           "player": {
             "id": "356612",
             "name": "Matt Condi",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "马特·康迪",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -964,8 +990,9 @@
           "player": {
             "id": "3131733",
             "name": "Anthony George",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "安东尼·乔治",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -978,8 +1005,9 @@
           "player": {
             "id": "282391",
             "name": "Jared Khasa",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "贾里德·卡萨",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -992,8 +1020,9 @@
           "player": {
             "id": "323932",
             "name": "Leon Delpech",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "莱昂·德尔佩奇",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1006,8 +1035,9 @@
           "player": {
             "id": "3131733",
             "name": "Anthony George",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "安东尼·乔治",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1076,14 +1106,16 @@
           "player": {
             "id": "297750",
             "name": "Albert Grønbaek",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "阿尔伯特·格伦贝克",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "325024",
             "name": "Zakaria El Ouahdi",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "扎卡里亚·埃尔·瓦赫迪",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Elversberg 0, Hamburger SV 1. Albert Grønbæk (Hamburger SV) left footed shot from the centre of the box to the bottom right corner. Assisted by Zakaria El Ouahdi."
@@ -1174,8 +1206,9 @@
           "assist": {
             "id": "239574",
             "name": "Phillipp Mwene",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "菲利普·姆韦内",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mainz 1, FC Cologne 0. Phillip Tietz (Mainz) left footed shot from the centre of the box to the bottom right corner. Assisted by Phillipp Mwene."
@@ -1194,8 +1227,9 @@
           "assist": {
             "id": "290398",
             "name": "Eric Martel",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "埃里克·马特尔",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Mainz 2, FC Cologne 0. Stefan Posch (Mainz) right footed shot from the centre of the box to the bottom left corner. Assisted by Eric Martel."
@@ -1228,8 +1262,9 @@
           "player": {
             "id": "302981",
             "name": "Sebastian Sebulonsen",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "塞巴斯蒂安·塞布隆森",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "231173",
@@ -1335,7 +1370,7 @@
           "player": {
             "id": "366370",
             "name": "Jano Ter Horst",
-            "name_zh": "",
+            "name_zh": "雅诺·特尔·霍斯特",
             "number": "21",
             "name_zh_kind": "transliteration"
           },
@@ -1365,14 +1400,16 @@
           "player": {
             "id": "312389",
             "name": "Marvin Pieringer",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "马文·皮林格",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "291849",
             "name": "Rayan Philippe",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "雷安·菲利普",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Augsburg 3, Paderborn 2. Marvin Pieringer (Paderborn) right footed shot from the centre of the box to the high centre of the goal. Assisted by Rayan Philippe with a cross following a fast break."
@@ -1477,8 +1514,9 @@
           "player": {
             "id": "372788",
             "name": "Elias Baum",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "埃利亚斯·鲍姆",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1527,8 +1565,9 @@
           "player": {
             "id": "418030",
             "name": "Malik Pimpong",
-            "name_zh": "",
-            "number": "35"
+            "name_zh": "马利克·皮蓬",
+            "number": "35",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "355369",
@@ -1547,8 +1586,9 @@
           "player": {
             "id": "263134",
             "name": "Nathan Tella",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "内森·特拉",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "361212",
@@ -1624,8 +1664,9 @@
           "player": {
             "id": "346588",
             "name": "António Silva",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "安东尼奥·席尔瓦",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "279155",
@@ -1644,14 +1685,16 @@
           "player": {
             "id": "302002",
             "name": "Tatsuhiro Sakamoto",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "坂本达宏",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "236912",
             "name": "Gustavo Hamer",
-            "name_zh": "",
-            "number": "38"
+            "name_zh": "古斯塔沃·哈默",
+            "number": "38",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Bournemouth 1, Coventry City 1. Tatsuhiro Sakamoto (Coventry City) header from very close range to the bottom right corner. Assisted by Gustavo Hamer with a cross following a corner."
@@ -1761,8 +1804,9 @@
           "player": {
             "id": "366363",
             "name": "Ilyas Ansah",
-            "name_zh": "",
-            "number": "28"
+            "name_zh": "伊利亚斯·安萨",
+            "number": "28",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1860,14 +1904,16 @@
           "player": {
             "id": "203072",
             "name": "Daniel James",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "丹尼尔·詹姆斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "194801",
             "name": "Harry Wilson",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "哈里·威尔逊",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Leeds United 2, Fulham 0. Daniel James (Leeds United) left footed shot from the left side of the six yard box to the centre of the goal. Assisted by Harry Wilson."
@@ -1886,8 +1932,9 @@
           "assist": {
             "id": "203072",
             "name": "Daniel James",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "丹尼尔·詹姆斯",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Leeds United 3, Fulham 0. Dominic Calvert-Lewin (Leeds United) right footed shot from very close range to the bottom right corner. Assisted by Daniel James following a fast break."
@@ -1962,8 +2009,9 @@
           "assist": {
             "id": "311571",
             "name": "Bryan Zaragoza",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "布莱恩·萨拉戈萨",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Valencia 0, Espanyol 1. Roberto Fernández (Espanyol) right footed shot from the centre of the box to the top right corner. Assisted by Bryan Zaragoza with a cross."
@@ -2062,8 +2110,9 @@
           "player": {
             "id": "351379",
             "name": "Hugo Picard",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "雨果·皮卡德",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2076,8 +2125,9 @@
           "player": {
             "id": "403998",
             "name": "Christ Batola",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "克里斯·巴托拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2090,8 +2140,9 @@
           "player": {
             "id": "3131916",
             "name": "Idrissa Soukouna",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "伊德里萨·苏库纳",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2104,8 +2155,9 @@
           "player": {
             "id": "3131916",
             "name": "Idrissa Soukouna",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "伊德里萨·苏库纳",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2118,8 +2170,9 @@
           "player": {
             "id": "403998",
             "name": "Christ Batola",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "克里斯·巴托拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2132,8 +2185,9 @@
           "player": {
             "id": "403998",
             "name": "Christ Batola",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "克里斯·巴托拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2257,8 +2311,9 @@
           "player": {
             "id": "365783",
             "name": "Pathé Mboup",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "百代姆布",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2271,8 +2326,9 @@
           "player": {
             "id": "259960",
             "name": "Mama Baldé",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "巴尔德妈妈",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2341,8 +2397,9 @@
           "player": {
             "id": "407614",
             "name": "William Harhouz",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "威廉·哈尔豪兹",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2355,8 +2412,9 @@
           "player": {
             "id": "233702",
             "name": "Dame Guèye",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "盖耶夫人",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2440,8 +2498,9 @@
           "player": {
             "id": "5329748",
             "name": "Cheickne Samassa",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "切克内·萨马萨",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2532,8 +2591,9 @@
           "assist": {
             "id": "236210",
             "name": "Fikayo Tomori",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "菲卡约·托莫里",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! AC Milan 1, Como 0. Christian Pulisic (AC Milan) left footed shot from the centre of the box to the bottom right corner. Assisted by Fikayo Tomori."
@@ -2617,8 +2677,9 @@
           "player": {
             "id": "249524",
             "name": "Cody Gakpo",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "科迪·加克波",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "303748",
@@ -2657,8 +2718,9 @@
           "player": {
             "id": "249524",
             "name": "Cody Gakpo",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "科迪·加克波",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "328238",
@@ -2783,8 +2845,9 @@
           "assist": {
             "id": "289072",
             "name": "Sergi Cardona",
-            "name_zh": "",
-            "number": "23"
+            "name_zh": "塞尔吉·卡多纳",
+            "number": "23",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Osasuna 1, Villarreal 3. Georges Mikautadze (Villarreal) right footed shot from the centre of the box to the bottom left corner. Assisted by Sergi Cardona."
@@ -2796,8 +2859,9 @@
           "player": {
             "id": "307905",
             "name": "Enzo Boyomo",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "恩佐·博约莫",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2886,8 +2950,9 @@
           "player": {
             "id": "220714",
             "name": "Waldemar Anton",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "瓦尔德马·安东",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2900,8 +2965,9 @@
           "player": {
             "id": "222991",
             "name": "Julian Ryerson",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "朱利安·赖尔森",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2998,8 +3064,9 @@
           "assist": {
             "id": "227697",
             "name": "Jhon Lucumí",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "约翰·卢库米",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Roma 0, Juventus 1. Randal Kolo Muani (Juventus) right footed shot from the centre of the box to the bottom right corner. Assisted by Jhon Lucumí following a set piece situation."
@@ -3105,8 +3172,9 @@
           "assist": {
             "id": "231828",
             "name": "Rodri",
-            "name_zh": "",
-            "number": "16"
+            "name_zh": "罗德里",
+            "number": "16",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Barcelona 1, Real Sociedad 0. Raphinha (Barcelona) left footed shot from very close range to the centre of the goal. Assisted by Rodri."
@@ -3225,8 +3293,9 @@
           "player": {
             "id": "329690",
             "name": "Maghnes Akliouche",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马格内斯·阿克利乌什",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -3239,8 +3308,9 @@
           "player": {
             "id": "329690",
             "name": "Maghnes Akliouche",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "马格内斯·阿克利乌什",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -3283,8 +3353,9 @@
           "player": {
             "id": "3121652",
             "name": "Younes Idder",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "尤尼斯·伊德尔",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
