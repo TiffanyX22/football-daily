@@ -1,0 +1,282 @@
+{
+  "401874777": {
+    "at": "2026-12-20T22:08:33.314864+00:00",
+    "kickoff": "2026-12-20T19:45Z",
+    "score": [
+      "2",
+      "2"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874777"
+  },
+  "401874785": {
+    "at": "2026-12-20T22:08:33.314864+00:00",
+    "kickoff": "2026-12-20T14:00Z",
+    "score": [
+      "1",
+      "0"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874785"
+  },
+  "401874836": {
+    "at": "2026-12-20T22:08:33.314864+00:00",
+    "kickoff": "2026-12-20T11:30Z",
+    "score": [
+      "1",
+      "3"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874836"
+  },
+  "401875045": {
+    "at": "2026-12-20T22:08:33.314864+00:00",
+    "kickoff": "2026-12-20T17:00Z",
+    "score": [
+      "0",
+      "2"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875045"
+  },
+  "401875118": {
+    "at": "2026-12-20T22:08:33.314864+00:00",
+    "kickoff": "2026-12-20T14:00Z",
+    "score": [
+      "1",
+      "2"
+    ],
+    "slug": "ita.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875118"
+  },
+  "401878738": {
+    "at": "2026-12-20T22:08:33.697470+00:00",
+    "kickoff": "2026-12-20T14:00Z",
+    "score": [
+      "2",
+      "2"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878738"
+  },
+  "401878739": {
+    "at": "2026-12-20T22:08:33.697470+00:00",
+    "kickoff": "2026-12-20T14:00Z",
+    "score": [
+      "4",
+      "0"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878739"
+  },
+  "401879198": {
+    "at": "2026-12-20T22:08:33.697470+00:00",
+    "kickoff": "2026-12-20T14:00Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879198"
+  },
+  "401879204": {
+    "at": "2026-12-20T22:08:33.697470+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "3",
+      "2"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879204"
+  },
+  "401882759": {
+    "at": "2026-12-20T22:08:33.311797+00:00",
+    "kickoff": "2026-12-20T13:00Z",
+    "score": [
+      "3",
+      "2"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882759"
+  },
+  "401882761": {
+    "at": "2026-12-20T22:08:33.311797+00:00",
+    "kickoff": "2026-12-20T17:30Z",
+    "score": [
+      "1",
+      "0"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882761"
+  },
+  "401882763": {
+    "at": "2026-12-20T22:08:33.311797+00:00",
+    "kickoff": "2026-12-20T20:00Z",
+    "score": [
+      "0",
+      "3"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882763"
+  },
+  "401882764": {
+    "at": "2026-12-20T22:08:33.311797+00:00",
+    "kickoff": "2026-12-20T15:15Z",
+    "score": [
+      "0",
+      "2"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882764"
+  },
+  "401882766": {
+    "at": "2026-12-20T22:08:33.311797+00:00",
+    "kickoff": "2026-12-20T17:30Z",
+    "score": [
+      "2",
+      "0"
+    ],
+    "slug": "esp.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882766"
+  },
+  "401884693": {
+    "at": "2026-12-20T22:08:33.364160+00:00",
+    "kickoff": "2026-12-20T18:30Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "ger.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884693"
+  },
+  "401884694": {
+    "at": "2026-12-20T22:08:33.364160+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "1",
+      "5"
+    ],
+    "slug": "ger.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884694"
+  },
+  "401884697": {
+    "at": "2026-12-20T22:08:33.364160+00:00",
+    "kickoff": "2026-12-20T14:30Z",
+    "score": [
+      "2",
+      "1"
+    ],
+    "slug": "ger.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884697"
+  },
+  "401937566": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T13:45Z",
+    "score": [
+      "0",
+      "5"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937566"
+  },
+  "401937568": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T13:45Z",
+    "score": [
+      "0",
+      "6"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937568"
+  },
+  "401937570": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "2",
+      "3"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937570"
+  },
+  "401937573": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "0",
+      "6"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937573"
+  },
+  "401937574": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "1",
+      "0"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937574"
+  },
+  "401937578": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "1",
+      "2"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937578"
+  },
+  "401937580": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T20:00Z",
+    "score": [
+      "2",
+      "0"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937580"
+  },
+  "401937583": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T16:30Z",
+    "score": [
+      "1",
+      "3"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937583"
+  },
+  "401937584": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T13:45Z",
+    "score": [
+      "2",
+      "2"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937584"
+  },
+  "401937596": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T13:45Z",
+    "score": [
+      "1",
+      "3"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937596"
+  },
+  "401937599": {
+    "at": "2026-12-20T22:08:33.518524+00:00",
+    "kickoff": "2026-12-20T13:45Z",
+    "score": [
+      "2",
+      "3"
+    ],
+    "slug": "fra.coupe_de_france",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937599"
+  }
+}
