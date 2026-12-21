@@ -3,7 +3,7 @@
   "start": "2026-12-19T16:00:00-08:00",
   "end": "2026-12-20T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-20T16:03:46.723816-08:00",
+  "generated": "2026-12-20T18:28:05.142735-08:00",
   "matches": [
     {
       "id": "401874836",
@@ -44,14 +44,16 @@
           "player": {
             "id": "91873",
             "name": "Matteo Darmian",
-            "name_zh": "",
-            "number": "36"
+            "name_zh": "马泰奥·达米安",
+            "number": "36",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "285438",
             "name": "Roberto Piccoli",
-            "name_zh": "",
-            "number": "91"
+            "name_zh": "罗伯托·皮科利",
+            "number": "91",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Fiorentina 1, Bologna 1. Matteo Darmian (Bologna) left footed shot from the right side of the six yard box to the bottom left corner. Assisted by Roberto Piccoli."
@@ -78,8 +80,9 @@
           "player": {
             "id": "285438",
             "name": "Roberto Piccoli",
-            "name_zh": "",
-            "number": "91"
+            "name_zh": "罗伯托·皮科利",
+            "number": "91",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -92,8 +95,9 @@
           "player": {
             "id": "238407",
             "name": "Jens Odgaard",
-            "name_zh": "",
-            "number": "21"
+            "name_zh": "延斯·奥德加德",
+            "number": "21",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "355997",
@@ -176,8 +180,9 @@
           "assist": {
             "id": "180444",
             "name": "Joaquín Muñoz",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "华金·穆尼奥斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Rayo Vallecano 0, Malaga 1. Adrián Niño (Malaga) right footed shot from the centre of the box to the top right corner. Assisted by Joaquín Muñoz with a cross."
@@ -189,8 +194,9 @@
           "player": {
             "id": "240624",
             "name": "Alfonso Herrero",
-            "name_zh": "",
-            "number": "1"
+            "name_zh": "阿方索·埃雷罗",
+            "number": "1",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -203,8 +209,9 @@
           "player": {
             "id": "277292",
             "name": "Adrià Pedrosa",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "阿德里亚·佩德罗萨",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -340,8 +347,9 @@
           "player": {
             "id": "389351",
             "name": "Alexi Koum",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "阿列克谢·库姆",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -440,8 +448,9 @@
           "player": {
             "id": "372260",
             "name": "Mahamadou Nagida",
-            "name_zh": "",
-            "number": "3"
+            "name_zh": "马哈马杜·纳吉达",
+            "number": "3",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -514,8 +523,9 @@
           "player": {
             "id": "297743",
             "name": "Issa Soumaré",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "伊萨·苏马雷",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -584,8 +594,9 @@
           "player": {
             "id": "406421",
             "name": "Enzo Tacafred",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "恩佐·塔卡弗雷德",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -598,8 +609,9 @@
           "player": {
             "id": "301354",
             "name": "Ruben Kluivert",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "鲁本·克鲁伊维特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -627,8 +639,9 @@
           "player": {
             "id": "3145056",
             "name": "Lucas Schnepp",
-            "name_zh": "",
-            "number": "13"
+            "name_zh": "卢卡斯·施内普",
+            "number": "13",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -697,8 +710,9 @@
           "player": {
             "id": "88965",
             "name": "Olivier Giroud",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "奥利维尔·吉鲁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -711,8 +725,9 @@
           "player": {
             "id": "88965",
             "name": "Olivier Giroud",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "奥利维尔·吉鲁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -725,8 +740,9 @@
           "player": {
             "id": "3109315",
             "name": "Thibault Maréchal",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "蒂博·马雷夏尔",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -809,8 +825,9 @@
           "player": {
             "id": "271137",
             "name": "Lassine Sinayoko",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "拉辛·西纳约科",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -823,8 +840,9 @@
           "player": {
             "id": "270564",
             "name": "Benjamin Gomel",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "本杰明·戈梅尔",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -837,8 +855,9 @@
           "player": {
             "id": "269306",
             "name": "Kapitbafan Djoco",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "卡皮特巴凡·乔科",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -851,8 +870,9 @@
           "player": {
             "id": "269306",
             "name": "Kapitbafan Djoco",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "卡皮特巴凡·乔科",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -865,8 +885,9 @@
           "player": {
             "id": "257126",
             "name": "Jean-Phillipe Krasso",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "让-菲利普·克拉索",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -963,8 +984,9 @@
           "assist": {
             "id": "197399",
             "name": "Jefferson Lerma",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "杰斐逊·勒尔马",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Sunderland 0, Crystal Palace 2. Darío Osorio (Crystal Palace) right footed shot from the centre of the box to the bottom right corner. Assisted by Jefferson Lerma."
@@ -997,8 +1019,9 @@
           "player": {
             "id": "250543",
             "name": "Kevin Danso",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "凯文·丹索",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "290207",
@@ -1095,8 +1118,9 @@
           "assist": {
             "id": "387489",
             "name": "Chema Andrés",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "安德烈斯·切马",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 2, Ipswich Town 0. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box to the centre of the goal. Assisted by Chema Andrés."
@@ -1115,8 +1139,9 @@
           "assist": {
             "id": "301327",
             "name": "Maxim De Cuyper",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "马克西姆·德·库伊珀",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 3, Ipswich Town 0. Pascal Groß (Brighton and Hove Albion) right footed shot from outside the box to the bottom left corner. Assisted by Maxim De Cuyper."
@@ -1128,14 +1153,16 @@
           "player": {
             "id": "348787",
             "name": "Yankuba Minteh",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "扬库巴·明特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "301327",
             "name": "Maxim De Cuyper",
-            "name_zh": "",
-            "number": "29"
+            "name_zh": "马克西姆·德·库伊珀",
+            "number": "29",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Brighton and Hove Albion 4, Ipswich Town 0. Yankuba Minteh (Brighton and Hove Albion) header from very close range to the high centre of the goal. Assisted by Maxim De Cuyper with a cross following a corner."
@@ -1209,8 +1236,9 @@
           "assist": {
             "id": "238990",
             "name": "Nikola Milenkovic",
-            "name_zh": "",
-            "number": "31"
+            "name_zh": "尼古拉·米伦科维奇",
+            "number": "31",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Nottingham Forest 1, Everton 0. Dan Ndoye (Nottingham Forest) right footed shot from the centre of the box to the bottom left corner. Assisted by Nikola Milenkovic."
@@ -1229,8 +1257,9 @@
           "assist": {
             "id": "213718",
             "name": "Ibrahim Sangaré",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "易卜拉欣·桑加雷",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Nottingham Forest 2, Everton 0. Liam Delap (Nottingham Forest) right footed shot from the right side of the box to the bottom left corner. Assisted by Ibrahim Sangaré following a fast break."
@@ -1242,8 +1271,9 @@
           "player": {
             "id": "378458",
             "name": "Harrison Armstrong",
-            "name_zh": "",
-            "number": "45"
+            "name_zh": "哈里森·阿姆斯特朗",
+            "number": "45",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "276220",
@@ -1389,14 +1419,16 @@
           "player": {
             "id": "288472",
             "name": "Akor Adams",
-            "name_zh": "",
-            "number": "45"
+            "name_zh": "阿科尔·亚当斯",
+            "number": "45",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "263705",
             "name": "Gianluca Busio",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "詹卢卡·布西奥",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Venezia 1, Monza 0. Akor Adams (Venezia) right footed shot from the left side of the box to the bottom right corner. Assisted by Gianluca Busio with a headed pass."
@@ -1408,14 +1440,16 @@
           "player": {
             "id": "362776",
             "name": "Ebenezer Akinsanmiro",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "埃比尼泽·阿金桑米罗",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "224455",
             "name": "Matteo Pessina",
-            "name_zh": "",
-            "number": "32"
+            "name_zh": "马泰奥·佩西纳",
+            "number": "32",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Venezia 1, Monza 1. Ebenezer Akinsanmiro (Monza) right footed shot from the centre of the box to the top right corner. Assisted by Matteo Pessina following a set piece situation."
@@ -1519,8 +1553,9 @@
           "player": {
             "id": "216225",
             "name": "Maximilian Mittelstädt",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "马克西米利安·米特尔施泰特",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "268951",
@@ -1538,8 +1573,9 @@
           "player": {
             "id": "290232",
             "name": "Angelo Stiller",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "安杰洛·斯蒂勒",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -1552,8 +1588,9 @@
           "player": {
             "id": "346208",
             "name": "Keisuke Goto",
-            "name_zh": "",
-            "number": "42"
+            "name_zh": "后藤圭介",
+            "number": "42",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1623,8 +1660,9 @@
           "player": {
             "id": "206474",
             "name": "Marcos Llorente",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "马科斯·略伦特",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "96970",
@@ -1643,8 +1681,9 @@
           "player": {
             "id": "257786",
             "name": "Dávid Hancko",
-            "name_zh": "",
-            "number": "17"
+            "name_zh": "大卫·汉科",
+            "number": "17",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "273499",
@@ -1740,14 +1779,16 @@
           "player": {
             "id": "292062",
             "name": "Piero Hincapié",
-            "name_zh": "",
-            "number": "5"
+            "name_zh": "皮耶罗·欣卡皮耶",
+            "number": "5",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "241077",
             "name": "Ben White",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "本·怀特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arsenal 2, Manchester United 0. Piero Hincapié (Arsenal) header from the centre of the box to the bottom right corner. Assisted by Ben White."
@@ -1780,8 +1821,9 @@
           "assist": {
             "id": "241077",
             "name": "Ben White",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "本·怀特",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Arsenal 3, Manchester United 1. Kai Havertz (Arsenal) left footed shot from very close range to the high centre of the goal. Assisted by Ben White with a headed pass."
@@ -1869,8 +1911,9 @@
           "player": {
             "id": "5329676",
             "name": "Jimmy Estève",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "吉米·埃斯特夫",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1883,8 +1926,9 @@
           "player": {
             "id": "5331496",
             "name": "Anatole Dabin",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "阿纳托尔·达宾",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1897,8 +1941,9 @@
           "player": {
             "id": "5329670",
             "name": "Loan Husson",
-            "name_zh": "",
-            "number": "4"
+            "name_zh": "洛恩·胡森",
+            "number": "4",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1911,8 +1956,9 @@
           "player": {
             "id": "5329676",
             "name": "Jimmy Estève",
-            "name_zh": "",
-            "number": "8"
+            "name_zh": "吉米·埃斯特夫",
+            "number": "8",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1925,8 +1971,9 @@
           "player": {
             "id": "5331500",
             "name": "Ali Babouzid Larbas",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "阿里·巴布齐德·拉尔巴斯",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -1995,8 +2042,9 @@
           "player": {
             "id": "5334104",
             "name": "Ilies Belmokhtar",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "伊利斯·贝尔莫赫塔尔",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2039,8 +2087,9 @@
           "player": {
             "id": "362288",
             "name": "Sadibou Sané",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "萨迪布·萨内",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2068,8 +2117,9 @@
           "player": {
             "id": "292957",
             "name": "Ansu Fati",
-            "name_zh": "",
-            "number": "12"
+            "name_zh": "安苏·法蒂",
+            "number": "12",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2138,8 +2188,9 @@
           "player": {
             "id": "5331485",
             "name": "Alexandre Mangoni",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "亚历山大·曼戈尼",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2208,8 +2259,9 @@
           "player": {
             "id": "392477",
             "name": "Kaïs Benabdelouahed",
-            "name_zh": "",
-            "number": "2"
+            "name_zh": "凯斯·贝纳布德卢阿赫德",
+            "number": "2",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2222,8 +2274,9 @@
           "player": {
             "id": "341747",
             "name": "Raimane Daou",
-            "name_zh": "",
-            "number": "6"
+            "name_zh": "雷曼·达乌",
+            "number": "6",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": false,
@@ -2236,8 +2289,9 @@
           "player": {
             "id": "285710",
             "name": "Kevin Farade",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "凯文·法拉德",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2250,8 +2304,9 @@
           "player": {
             "id": "94275",
             "name": "Flavio Da Silva",
-            "name_zh": "",
-            "number": "18"
+            "name_zh": "弗拉维奥·达席尔瓦",
+            "number": "18",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2320,8 +2375,9 @@
           "player": {
             "id": "5328592",
             "name": "Alexis Chaillet",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "亚历克西斯·沙耶",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2334,8 +2390,9 @@
           "player": {
             "id": "5328592",
             "name": "Alexis Chaillet",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "亚历克西斯·沙耶",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2348,8 +2405,9 @@
           "player": {
             "id": "5331049",
             "name": "Enzo Hairion",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "恩佐·海里翁",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2362,8 +2420,9 @@
           "player": {
             "id": "5328592",
             "name": "Alexis Chaillet",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "亚历克西斯·沙耶",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2483,8 +2542,9 @@
           "player": {
             "id": "191209",
             "name": "Vladimír Coufal",
-            "name_zh": "",
-            "number": "34"
+            "name_zh": "弗拉基米尔·库法尔",
+            "number": "34",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2497,14 +2557,16 @@
           "player": {
             "id": "330455",
             "name": "Leopold Querfeld",
-            "name_zh": "",
-            "number": "14"
+            "name_zh": "利奥波德·奎尔费尔德",
+            "number": "14",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "366823",
             "name": "Livan Burcu",
-            "name_zh": "",
-            "number": "9"
+            "name_zh": "利万·布尔库",
+            "number": "9",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Union Berlin 1, Hoffenheim 4. Leopold Querfeld (Union Berlin) header from the centre of the box to the bottom right corner. Assisted by Livan Burcu with a cross."
@@ -2516,14 +2578,16 @@
           "player": {
             "id": "418789",
             "name": "Valentin Lässig",
-            "name_zh": "",
-            "number": "47"
+            "name_zh": "瓦伦丁·莱西格",
+            "number": "47",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "139520",
             "name": "Andrej Kramaric",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "安德烈·克拉马里奇",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Union Berlin 1, Hoffenheim 5. Valentin Lässig (Hoffenheim) left footed shot from outside the box to the bottom left corner. Assisted by Andrej Kramaric."
@@ -2611,8 +2675,9 @@
           "player": {
             "id": "377170",
             "name": "Idrissa Gueye",
-            "name_zh": "",
-            "number": "7"
+            "name_zh": "伊德里萨·盖耶",
+            "number": "7",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "193919",
@@ -2687,8 +2752,9 @@
           "player": {
             "id": "218122",
             "name": "Enes Ünal",
-            "name_zh": "",
-            "number": "19"
+            "name_zh": "埃内斯·乌纳尔",
+            "number": "19",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -2710,7 +2776,15 @@
           "text": "Second yellow card to Nacho Pérez (Levante) for a bad foul."
         }
       ],
-      "photos": [],
+      "photos": [
+        {
+          "url": "https://assets.laliga.com/assets/2026/12/20/xlarge/20370b242e775ab5efd52915b8fa48d6.jpeg",
+          "source": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-getafe-cf-levante-ud-17",
+          "credit": "LALIGA",
+          "kind": "match_photo",
+          "caption": "Getafe 1–0 Levante · LALIGA 官方现场照"
+        }
+      ],
       "team_aliases": {
         "home": [
           "Getafe",
@@ -2742,13 +2816,10 @@
         "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882761-zh-en.png",
         "width": 1080,
         "height": 1312,
-        "image_embedded": false,
+        "image_embedded": true,
         "team_crests_embedded": 2
       },
-      "media_missing": [
-        "缺已核实配图",
-        "海报未嵌入图片"
-      ]
+      "media_missing": []
     },
     {
       "id": "401882766",
@@ -2876,14 +2947,16 @@
           "player": {
             "id": "185906",
             "name": "Tim Kleindienst",
-            "name_zh": "",
-            "number": "11"
+            "name_zh": "蒂姆·克莱因迪恩斯特",
+            "number": "11",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "258876",
             "name": "Robin Hack",
-            "name_zh": "",
-            "number": "25"
+            "name_zh": "罗宾·哈克",
+            "number": "25",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Schalke 04 1, Borussia M'gladbach 1. Tim Kleindienst (Borussia M'gladbach) left footed shot from the centre of the box to the bottom left corner. Assisted by Robin Hack following a fast break."
@@ -3013,8 +3086,9 @@
           "assist": {
             "id": "155904",
             "name": "Giovanni Di Lorenzo",
-            "name_zh": "",
-            "number": "22"
+            "name_zh": "乔瓦尼·迪·洛伦佐",
+            "number": "22",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Atalanta 1, Napoli 2. Scott McTominay (Napoli) header from very close range to the centre of the goal. Assisted by Giovanni Di Lorenzo with a headed pass following a corner.Goal awarded following VAR Review."
@@ -3210,8 +3284,9 @@
           "player": {
             "id": "258871",
             "name": "Michaël Cuisance",
-            "name_zh": "",
-            "number": "10"
+            "name_zh": "米歇尔·库伊桑斯",
+            "number": "10",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
