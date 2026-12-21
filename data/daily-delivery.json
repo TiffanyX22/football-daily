@@ -607,6 +607,38 @@
     "status": "waiting",
     "strict": true,
     "attempts": 1,
-    "last_attempt": "2026-12-20T16:03:21.202890-08:00"
+    "last_attempt": "2026-12-20T16:03:21.202890-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-20T16:04:18.597051-08:00",
+      "missing": [
+        "佛罗伦萨 / Fiorentina vs 博洛尼亚 / Bologna：缺球员中文名：Matteo Darmian、Roberto Piccoli、Jens Odgaard",
+        "巴列卡诺 / Rayo Vallecano vs 马拉加 / Málaga：缺球员中文名：Joaquín Muñoz、Alfonso Herrero、Adrià Pedrosa",
+        "Castanet / Castanet vs 马赛 / Marseille：缺已核实配图；海报未嵌入图片；缺球员中文名：Alexi Koum",
+        "Sablé FC / Sablé FC vs 雷恩 / Stade Rennais：缺已核实配图；海报未嵌入图片；缺球员中文名：Mahamadou Nagida、Issa Soumaré",
+        "里昂 / Lyon vs AS Nancy Lorraine / AS Nancy Lorraine：缺已核实配图；海报未嵌入图片；缺球员中文名：Enzo Tacafred、Ruben Kluivert、Lucas Schnepp",
+        "Valenciennes / Valenciennes vs 里尔 / Lille：缺已核实配图；海报未嵌入图片；缺球员中文名：Olivier Giroud、Thibault Maréchal",
+        "巴黎FC / Paris FC vs Sochaux / Sochaux：缺已核实配图；海报未嵌入图片；缺球员中文名：Lassine Sinayoko、Benjamin Gomel、Kapitbafan Djoco、Jean-Phillipe Krasso",
+        "桑德兰 / Sunderland vs 水晶宫 / Crystal Palace：缺球员中文名：Jefferson Lerma、Kevin Danso",
+        "布莱顿 / Brighton & Hove Albion vs 伊普斯维奇 / Ipswich Town：缺球员中文名：Chema Andrés、Maxim De Cuyper、Yankuba Minteh",
+        "诺丁汉森林 / Nottingham Forest vs 埃弗顿 / Everton：缺球员中文名：Nikola Milenkovic、Ibrahim Sangaré、Harrison Armstrong",
+        "威尼斯 / Venezia vs 蒙扎 / Monza：缺球员中文名：Akor Adams、Gianluca Busio、Ebenezer Akinsanmiro、Matteo Pessina",
+        "弗赖堡 / SC Freiburg vs 斯图加特 / VfB Stuttgart：缺球员中文名：Maximilian Mittelstädt、Angelo Stiller、Keisuke Goto",
+        "塞尔塔 / Celta Vigo vs 马德里竞技 / Atlético Madrid：缺球员中文名：Marcos Llorente、Dávid Hancko",
+        "阿森纳 / Arsenal vs 曼联 / Manchester United：缺球员中文名：Piero Hincapié、Ben White",
+        "Bressuire / Bressuire vs Anglet Genets / Anglet Genets：缺已核实配图；海报未嵌入图片；缺球员中文名：Jimmy Estève、Anatole Dabin、Loan Husson、Ali Babouzid Larbas",
+        "Riviera / Riviera vs 摩纳哥 / AS Monaco：缺已核实配图；海报未嵌入图片；缺球员中文名：Ilies Belmokhtar、Sadibou Sané、Ansu Fati",
+        "US Marseille Endoume / US Marseille Endoume vs Bourg-Peronnas / Bourg-Peronnas：缺已核实配图；海报未嵌入图片；缺球员中文名：Alexandre Mangoni",
+        "FC Fleury 91 / FC Fleury 91 vs Concarneau / Concarneau：缺已核实配图；海报未嵌入图片；缺球员中文名：Kaïs Benabdelouahed、Raimane Daou、Kevin Farade、Flavio Da Silva",
+        "Pays de Saint-Omer / Pays de Saint-Omer vs Racing Besancon / Racing Besancon：缺已核实配图；海报未嵌入图片；缺球员中文名：Alexis Chaillet、Enzo Hairion",
+        "柏林联合 / 1. FC Union Berlin vs 霍芬海姆 / TSG Hoffenheim：缺球员中文名：Vladimír Coufal、Leopold Querfeld、Livan Burcu、Valentin Lässig、Andrej Kramaric",
+        "热那亚 / Genoa vs 乌迪内斯 / Udinese：缺球员中文名：Idrissa Gueye",
+        "赫塔费 / Getafe vs 莱万特 / Levante：缺已核实配图；海报未嵌入图片；缺球员中文名：Enes Ünal",
+        "阿拉维斯 / Alavés vs 埃尔切 / Elche：缺已核实配图；海报未嵌入图片",
+        "沙尔克04 / Schalke 04 vs 门兴格拉德巴赫 / Borussia Mönchengladbach：缺球员中文名：Tim Kleindienst、Robin Hack、Mert Can Ayhan",
+        "亚特兰大 / Atalanta vs 那不勒斯 / Napoli：缺球员中文名：Giovanni Di Lorenzo",
+        "朗斯 / Lens vs Reipertswiller / Reipertswiller：缺已核实配图；海报未嵌入图片；缺球员中文名：Michaël Cuisance"
+      ]
+    }
   }
 }
