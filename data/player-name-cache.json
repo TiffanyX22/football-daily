@@ -6573,5 +6573,25 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-20T00:14:21.843042+00:00"
+  },
+  "270817": {
+    "english": "Jurgen Ekkelenkamp",
+    "chinese": "尤尔亨·埃克伦坎普",
+    "source": "https://www.wikidata.org/wiki/Q51796228"
+  },
+  "306579": {
+    "english": "Oier Zarraga",
+    "chinese": "薩拉加",
+    "source": "https://www.wikidata.org/wiki/Q99231391"
+  },
+  "193919": {
+    "english": "Hassane Kamara",
+    "chinese": "哈桑·卡馬拉",
+    "source": "https://www.wikidata.org/wiki/Q18044346"
+  },
+  "188306": {
+    "english": "Matteo Politano",
+    "chinese": "马泰奥·波利塔诺",
+    "source": "https://www.wikidata.org/wiki/Q6789694"
   }
 }

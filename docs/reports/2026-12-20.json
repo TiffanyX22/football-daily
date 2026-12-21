@@ -1,0 +1,5330 @@
+{
+  "day": "2026-12-20",
+  "start": "2026-12-19T16:00:00-08:00",
+  "end": "2026-12-20T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-20T16:03:46.723816-08:00",
+  "matches": [
+    {
+      "id": "401874836",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": "1–3",
+      "kickoff": "2026-12-20T03:30:00-08:00",
+      "finished": "2026-12-20T05:28:33-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401874836/bologna-fiorentina",
+      "timeline": [
+        {
+          "minute": "12'",
+          "type": "Goal",
+          "players": "Mateo Pellegrino",
+          "player": {
+            "id": "312757",
+            "name": "Mateo Pellegrino",
+            "name_zh": "马特奥·佩莱格里诺",
+            "number": "32",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "367861",
+            "name": "Álex Jiménez",
+            "name_zh": "亚历克斯·希门尼斯",
+            "number": "20",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Fiorentina 1, Bologna 0. Mateo Pellegrino (Fiorentina) right footed shot from the centre of the box to the bottom left corner. Assisted by Álex Jiménez."
+        },
+        {
+          "minute": "51'",
+          "type": "Goal",
+          "players": "Matteo Darmian",
+          "player": {
+            "id": "91873",
+            "name": "Matteo Darmian",
+            "name_zh": "",
+            "number": "36"
+          },
+          "assist": {
+            "id": "285438",
+            "name": "Roberto Piccoli",
+            "name_zh": "",
+            "number": "91"
+          },
+          "scoring": true,
+          "text": "Goal! Fiorentina 1, Bologna 1. Matteo Darmian (Bologna) left footed shot from the right side of the six yard box to the bottom left corner. Assisted by Roberto Piccoli."
+        },
+        {
+          "minute": "54'",
+          "type": "Red Card",
+          "players": "Christ Inao Oulaï",
+          "player": {
+            "id": "386989",
+            "name": "Christ Inao Oulaï",
+            "name_zh": "克里斯特·伊瑙·乌莱",
+            "number": "42",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Christ Inao Oulaï (Fiorentina) for a bad foul."
+        },
+        {
+          "minute": "66'",
+          "type": "Penalty - Scored",
+          "players": "Roberto Piccoli",
+          "player": {
+            "id": "285438",
+            "name": "Roberto Piccoli",
+            "name_zh": "",
+            "number": "91"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Fiorentina 1, Bologna 2. Roberto Piccoli (Bologna) converts the penalty with a right footed shot to the centre of the goal."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Jens Odgaard",
+          "player": {
+            "id": "238407",
+            "name": "Jens Odgaard",
+            "name_zh": "",
+            "number": "21"
+          },
+          "assist": {
+            "id": "355997",
+            "name": "Samuel Mbangula",
+            "name_zh": "塞缪尔·姆班古拉",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Fiorentina 1, Bologna 3. Jens Odgaard (Bologna) left footed shot from the left side of the box to the top left corner. Assisted by Samuel Mbangula following a fast break."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/etglf3olojqwwejoomy5",
+          "caption": "Fiorentina-Bologna 1-3, vittoria felsinea in rimonta | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/fiorentina-bologna-2026-2027-1-3-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Fiorentina",
+          "FIO"
+        ],
+        "away": [
+          "Bologna",
+          "BOL"
+        ]
+      },
+      "team_logos": {
+        "Fiorentina": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "Bologna": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Fiorentina：12分，第17名，已赛16场，距本组榜首30分。",
+        "Bologna：25分，第8名，已赛16场，距本组榜首17分。"
+      ],
+      "impact": "Fiorentina本场获得0分，Bologna获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401874836-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874836-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401874836-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874836-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401882759",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "score": "3–2",
+      "kickoff": "2026-12-20T05:00:00-08:00",
+      "finished": "2026-12-20T06:56:11-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882759/malaga-rayo-vallecano",
+      "timeline": [
+        {
+          "minute": "3'",
+          "type": "Goal",
+          "players": "Adrián Niño",
+          "player": {
+            "id": "373542",
+            "name": "Adrián Niño",
+            "name_zh": "阿德里安·尼诺",
+            "number": "21",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "180444",
+            "name": "Joaquín Muñoz",
+            "name_zh": "",
+            "number": "11"
+          },
+          "scoring": true,
+          "text": "Goal! Rayo Vallecano 0, Malaga 1. Adrián Niño (Malaga) right footed shot from the centre of the box to the top right corner. Assisted by Joaquín Muñoz with a cross."
+        },
+        {
+          "minute": "23'",
+          "type": "Own Goal",
+          "players": "Alfonso Herrero",
+          "player": {
+            "id": "240624",
+            "name": "Alfonso Herrero",
+            "name_zh": "",
+            "number": "1"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Own Goal by Alfonso Herrero, Malaga. Rayo Vallecano 1, Malaga 1."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Adrià Pedrosa",
+          "player": {
+            "id": "277292",
+            "name": "Adrià Pedrosa",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Vallecano 2, Malaga 1. Adrià Pedrosa (Rayo Vallecano) left footed shot from the centre of the box to the bottom left corner."
+        },
+        {
+          "minute": "52'",
+          "type": "Goal",
+          "players": "Jorge de Frutos",
+          "player": {
+            "id": "260740",
+            "name": "Jorge de Frutos",
+            "name_zh": "豪尔赫·德·弗鲁托斯",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "264197",
+            "name": "Isi Palazón",
+            "name_zh": "伊西·帕拉松",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Rayo Vallecano 3, Malaga 1. Jorge de Frutos (Rayo Vallecano) right footed shot from the right side of the six yard box to the top right corner. Assisted by Isi Palazón following a fast break."
+        },
+        {
+          "minute": "82'",
+          "type": "Goal",
+          "players": "Adrián Niño",
+          "player": {
+            "id": "373542",
+            "name": "Adrián Niño",
+            "name_zh": "阿德里安·尼诺",
+            "number": "21",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Rayo Vallecano 3, Malaga 2. Adrián Niño (Malaga) left footed shot from the centre of the box to the bottom right corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://assets.laliga.com/assets/2026/12/20/xlarge/a9d6e7e3d5e0bc98b897dacb86dc8900.jpeg",
+          "source": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-malaga-cf-17",
+          "credit": "LALIGA",
+          "kind": "match_photo",
+          "caption": "Rayo Vallecano 3–2 Málaga · LALIGA 官方现场照"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Rayo",
+          "RAY"
+        ],
+        "away": [
+          "Málaga",
+          "MCF"
+        ]
+      },
+      "team_logos": {
+        "Rayo Vallecano": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "Málaga": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Rayo Vallecano：21分，第11名，已赛17场，距本组榜首30分。",
+        "Málaga：5分，第20名，已赛17场，距本组榜首46分。"
+      ],
+      "impact": "Rayo Vallecano本场获得3分，Málaga获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401882759-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882759-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882759-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882759-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401937566",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Castanet",
+      "away": "Marseille",
+      "score": "0–5",
+      "kickoff": "2026-12-20T05:45:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937566/marseille-castanet",
+      "timeline": [
+        {
+          "minute": "21'",
+          "type": "Goal",
+          "players": "Igor Paixão",
+          "player": {
+            "id": "289114",
+            "name": "Igor Paixão",
+            "name_zh": "伊戈尔·派桑",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Igor Paixão (Marseille) Goal at 21'"
+        },
+        {
+          "minute": "31'",
+          "type": "Goal",
+          "players": "Amine Harit",
+          "player": {
+            "id": "238917",
+            "name": "Amine Harit",
+            "name_zh": "阿明·哈里特",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Amine Harit (Marseille) Goal at 31'"
+        },
+        {
+          "minute": "47'",
+          "type": "Goal",
+          "players": "Alexi Koum",
+          "player": {
+            "id": "389351",
+            "name": "Alexi Koum",
+            "name_zh": "",
+            "number": "3"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Alexi Koum (Marseille) Goal at 47'"
+        },
+        {
+          "minute": "51'",
+          "type": "Goal",
+          "players": "Amine Gouiri",
+          "player": {
+            "id": "259743",
+            "name": "Amine Gouiri",
+            "name_zh": "阿米娜·古伊里",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Amine Gouiri (Marseille) Goal at 51'"
+        },
+        {
+          "minute": "57'",
+          "type": "Goal",
+          "players": "Amine Gouiri",
+          "player": {
+            "id": "259743",
+            "name": "Amine Gouiri",
+            "name_zh": "阿米娜·古伊里",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Amine Gouiri (Marseille) Goal at 57'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Castanet",
+          "CAS"
+        ],
+        "away": [
+          "Marseille",
+          "OLM"
+        ]
+      },
+      "team_logos": {
+        "Castanet": "",
+        "Marseille": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Marseille 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937566"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937566-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937566-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937566-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937566-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937568",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Sablé FC",
+      "away": "Stade Rennais",
+      "score": "0–6",
+      "kickoff": "2026-12-20T05:45:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937568/stade-rennais-sable-fc",
+      "timeline": [
+        {
+          "minute": "23'",
+          "type": "Goal",
+          "players": "Mahamadou Nagida",
+          "player": {
+            "id": "372260",
+            "name": "Mahamadou Nagida",
+            "name_zh": "",
+            "number": "3"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Mahamadou Nagida (Stade Rennais) Goal at 23'"
+        },
+        {
+          "minute": "28'",
+          "type": "Penalty - Scored",
+          "players": "Esteban Lepaul",
+          "player": {
+            "id": "323850",
+            "name": "Esteban Lepaul",
+            "name_zh": "埃斯特班·勒保罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Esteban Lepaul (Stade Rennais) Penalty - Scored at 28'"
+        },
+        {
+          "minute": "32'",
+          "type": "Goal",
+          "players": "Boulaye Dia",
+          "player": {
+            "id": "282381",
+            "name": "Boulaye Dia",
+            "name_zh": "布莱耶·迪亚",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Boulaye Dia (Stade Rennais) Goal at 32'"
+        },
+        {
+          "minute": "45'+2'",
+          "type": "Goal",
+          "players": "Esteban Lepaul",
+          "player": {
+            "id": "323850",
+            "name": "Esteban Lepaul",
+            "name_zh": "埃斯特班·勒保罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Esteban Lepaul (Stade Rennais) Goal at 45'+2'"
+        },
+        {
+          "minute": "61'",
+          "type": "Goal",
+          "players": "Esteban Lepaul",
+          "player": {
+            "id": "323850",
+            "name": "Esteban Lepaul",
+            "name_zh": "埃斯特班·勒保罗",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Esteban Lepaul (Stade Rennais) Goal at 61'"
+        },
+        {
+          "minute": "72'",
+          "type": "Goal",
+          "players": "Issa Soumaré",
+          "player": {
+            "id": "297743",
+            "name": "Issa Soumaré",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Issa Soumaré (Stade Rennais) Goal at 72'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Sablé FC",
+          "SAB"
+        ],
+        "away": [
+          "Rennes",
+          "REN"
+        ]
+      },
+      "team_logos": {
+        "Sablé FC": "",
+        "Stade Rennais": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Stade Rennais 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937568"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937568-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937568-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937568-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937568-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937584",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Lyon",
+      "away": "AS Nancy Lorraine",
+      "score": "2–2",
+      "kickoff": "2026-12-20T05:45:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937584/as-nancy-lorraine-lyon",
+      "timeline": [
+        {
+          "minute": "13'",
+          "type": "Goal",
+          "players": "Enzo Tacafred",
+          "player": {
+            "id": "406421",
+            "name": "Enzo Tacafred",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Enzo Tacafred (AS Nancy Lorraine) Goal at 13'"
+        },
+        {
+          "minute": "25'",
+          "type": "Goal",
+          "players": "Ruben Kluivert",
+          "player": {
+            "id": "301354",
+            "name": "Ruben Kluivert",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ruben Kluivert (Lyon) Goal at 25'"
+        },
+        {
+          "minute": "45'+1'",
+          "type": "Goal",
+          "players": "Keito Nakamura",
+          "player": {
+            "id": "265953",
+            "name": "Keito Nakamura",
+            "name_zh": "中村庆人",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Keito Nakamura (Lyon) Goal at 45'+1'"
+        },
+        {
+          "minute": "90'+2'",
+          "type": "Goal",
+          "players": "Lucas Schnepp",
+          "player": {
+            "id": "3145056",
+            "name": "Lucas Schnepp",
+            "name_zh": "",
+            "number": "13"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Lucas Schnepp (AS Nancy Lorraine) Goal at 90'+2'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Lyon",
+          "LYON"
+        ],
+        "away": [
+          "Nancy",
+          "ASNL"
+        ]
+      },
+      "team_logos": {
+        "Lyon": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "AS Nancy Lorraine": "https://a.espncdn.com/i/teamlogos/soccer/500/3267.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Lyon 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "点球 / Pens 4–1",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937584"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937584-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937584-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937584-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937584-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937596",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Valenciennes",
+      "away": "Lille",
+      "score": "1–3",
+      "kickoff": "2026-12-20T05:45:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937596/lille-valenciennes",
+      "timeline": [
+        {
+          "minute": "6'",
+          "type": "Goal",
+          "players": "Olivier Giroud",
+          "player": {
+            "id": "88965",
+            "name": "Olivier Giroud",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Olivier Giroud (Lille) Goal at 6'"
+        },
+        {
+          "minute": "52'",
+          "type": "Penalty - Scored",
+          "players": "Olivier Giroud",
+          "player": {
+            "id": "88965",
+            "name": "Olivier Giroud",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Olivier Giroud (Lille) Penalty - Scored at 52'"
+        },
+        {
+          "minute": "62'",
+          "type": "Goal",
+          "players": "Thibault Maréchal",
+          "player": {
+            "id": "3109315",
+            "name": "Thibault Maréchal",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Thibault Maréchal (Valenciennes) Goal at 62'"
+        },
+        {
+          "minute": "90'+6'",
+          "type": "Goal",
+          "players": "Ayase Ueda",
+          "player": {
+            "id": "274277",
+            "name": "Ayase Ueda",
+            "name_zh": "上田绮世",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ayase Ueda (Lille) Goal at 90'+6'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Valenciennes",
+          "VAFC"
+        ],
+        "away": [
+          "Lille",
+          "LILL"
+        ]
+      },
+      "team_logos": {
+        "Valenciennes": "https://a.espncdn.com/i/teamlogos/soccer/500/6732.png",
+        "Lille": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Lille 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937596"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937596-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937596-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937596-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937596-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937599",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Paris FC",
+      "away": "Sochaux",
+      "score": "2–3",
+      "kickoff": "2026-12-20T05:45:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937599/sochaux-paris-fc",
+      "timeline": [
+        {
+          "minute": "11'",
+          "type": "Goal",
+          "players": "Lassine Sinayoko",
+          "player": {
+            "id": "271137",
+            "name": "Lassine Sinayoko",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Lassine Sinayoko (Paris FC) Goal at 11'"
+        },
+        {
+          "minute": "52'",
+          "type": "Goal",
+          "players": "Benjamin Gomel",
+          "player": {
+            "id": "270564",
+            "name": "Benjamin Gomel",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Benjamin Gomel (Sochaux) Goal at 52'"
+        },
+        {
+          "minute": "64'",
+          "type": "Goal",
+          "players": "Kapitbafan Djoco",
+          "player": {
+            "id": "269306",
+            "name": "Kapitbafan Djoco",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kapitbafan Djoco (Sochaux) Goal at 64'"
+        },
+        {
+          "minute": "69'",
+          "type": "Goal",
+          "players": "Kapitbafan Djoco",
+          "player": {
+            "id": "269306",
+            "name": "Kapitbafan Djoco",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kapitbafan Djoco (Sochaux) Goal at 69'"
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Jean-Phillipe Krasso",
+          "player": {
+            "id": "257126",
+            "name": "Jean-Phillipe Krasso",
+            "name_zh": "",
+            "number": "15"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jean-Phillipe Krasso (Paris FC) Goal at 78'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Paris FC",
+          "PAR"
+        ],
+        "away": [
+          "Sochaux",
+          "SOC"
+        ]
+      },
+      "team_logos": {
+        "Paris FC": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+        "Sochaux": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Sochaux 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937599"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937599-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937599-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937599-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937599-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401878738",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "score": "2–2",
+      "kickoff": "2026-12-20T06:00:00-08:00",
+      "finished": "2026-12-20T07:58:07-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland",
+      "timeline": [
+        {
+          "minute": "18'",
+          "type": "Goal - Header",
+          "players": "Darío Osorio",
+          "player": {
+            "id": "315668",
+            "name": "Darío Osorio",
+            "name_zh": "达里奥·奥索里奥",
+            "number": "24",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "297370",
+            "name": "Yéremy Pino",
+            "name_zh": "耶雷米·皮诺",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Sunderland 0, Crystal Palace 1. Darío Osorio (Crystal Palace) header from very close range to the bottom right corner. Assisted by Yéremy Pino."
+        },
+        {
+          "minute": "45'+3'",
+          "type": "Goal",
+          "players": "Darío Osorio",
+          "player": {
+            "id": "315668",
+            "name": "Darío Osorio",
+            "name_zh": "达里奥·奥索里奥",
+            "number": "24",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "197399",
+            "name": "Jefferson Lerma",
+            "name_zh": "",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Sunderland 0, Crystal Palace 2. Darío Osorio (Crystal Palace) right footed shot from the centre of the box to the bottom right corner. Assisted by Jefferson Lerma."
+        },
+        {
+          "minute": "54'",
+          "type": "Goal - Header",
+          "players": "Nordi Mukiele",
+          "player": {
+            "id": "214188",
+            "name": "Nordi Mukiele",
+            "name_zh": "诺迪·穆基勒",
+            "number": "20",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "290207",
+            "name": "Trai Hume",
+            "name_zh": "特莱·休谟",
+            "number": "32",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Sunderland 1, Crystal Palace 2. Nordi Mukiele (Sunderland) header from the centre of the box to the bottom right corner. Assisted by Trai Hume with a cross following a corner."
+        },
+        {
+          "minute": "90'+5'",
+          "type": "Goal - Header",
+          "players": "Kevin Danso",
+          "player": {
+            "id": "250543",
+            "name": "Kevin Danso",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": {
+            "id": "290207",
+            "name": "Trai Hume",
+            "name_zh": "特莱·休谟",
+            "number": "32",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Sunderland 2, Crystal Palace 2. Kevin Danso (Sunderland) header from very close range to the bottom right corner. Assisted by Trai Hume with a cross following a set piece situation."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762357_1296x729_16-9.jpg",
+          "caption": "Kevin Danso celebrates scoring a late equaliser for Sunderland.",
+          "credit": "Photo by Alex Livesey/Getty Images.",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401878738"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Sunderland",
+          "SUN"
+        ],
+        "away": [
+          "C Palace",
+          "CRY"
+        ]
+      },
+      "team_logos": {
+        "Sunderland": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "Crystal Palace": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Sunderland：14分，第16名，已赛16场，距本组榜首23分。",
+        "Crystal Palace：12分，第18名，已赛16场，距本组榜首25分。"
+      ],
+      "impact": "Sunderland本场获得1分，Crystal Palace获得1分。",
+      "poster_pages": [
+        {
+          "filename": "401878738-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401878738-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401878738-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401878738-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401878739",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "score": "4–0",
+      "kickoff": "2026-12-20T06:00:00-08:00",
+      "finished": "2026-12-20T07:53:40-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401878739/ipswich-town-brighton-hove-albion",
+      "timeline": [
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "Diego Gómez",
+          "player": {
+            "id": "192278",
+            "name": "Diego Gómez",
+            "name_zh": "迭戈·戈麦斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Brighton and Hove Albion 1, Ipswich Town 0. Diego Gómez (Brighton and Hove Albion) right footed shot from the centre of the box to the top left corner."
+        },
+        {
+          "minute": "59'",
+          "type": "Goal",
+          "players": "Diego Gómez",
+          "player": {
+            "id": "192278",
+            "name": "Diego Gómez",
+            "name_zh": "迭戈·戈麦斯",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "387489",
+            "name": "Chema Andrés",
+            "name_zh": "",
+            "number": "14"
+          },
+          "scoring": true,
+          "text": "Goal! Brighton and Hove Albion 2, Ipswich Town 0. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box to the centre of the goal. Assisted by Chema Andrés."
+        },
+        {
+          "minute": "68'",
+          "type": "Goal",
+          "players": "Pascal Gross",
+          "player": {
+            "id": "132659",
+            "name": "Pascal Gross",
+            "name_zh": "帕斯卡尔·格罗斯",
+            "number": "13",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "301327",
+            "name": "Maxim De Cuyper",
+            "name_zh": "",
+            "number": "29"
+          },
+          "scoring": true,
+          "text": "Goal! Brighton and Hove Albion 3, Ipswich Town 0. Pascal Groß (Brighton and Hove Albion) right footed shot from outside the box to the bottom left corner. Assisted by Maxim De Cuyper."
+        },
+        {
+          "minute": "82'",
+          "type": "Goal - Header",
+          "players": "Yankuba Minteh",
+          "player": {
+            "id": "348787",
+            "name": "Yankuba Minteh",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": {
+            "id": "301327",
+            "name": "Maxim De Cuyper",
+            "name_zh": "",
+            "number": "29"
+          },
+          "scoring": true,
+          "text": "Goal! Brighton and Hove Albion 4, Ipswich Town 0. Yankuba Minteh (Brighton and Hove Albion) header from very close range to the high centre of the goal. Assisted by Maxim De Cuyper with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762339_1296x729_16-9.jpg",
+          "caption": "Diego Gomez of Brighton & Hove Albion",
+          "credit": "Richard Heathcote/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401878739"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Brighton",
+          "BHA"
+        ],
+        "away": [
+          "Ipswich",
+          "IPS"
+        ]
+      },
+      "team_logos": {
+        "Brighton & Hove Albion": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "Ipswich Town": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Brighton & Hove Albion：30分，第3名，已赛16场，距本组榜首7分。",
+        "Ipswich Town：12分，第19名，已赛16场，距本组榜首25分。"
+      ],
+      "impact": "Brighton & Hove Albion本场获得3分，Ipswich Town获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401878739-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401878739-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401878739-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401878739-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879198",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "score": "2–1",
+      "kickoff": "2026-12-20T06:00:00-08:00",
+      "finished": "2026-12-20T07:58:46-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879198/everton-nottingham-forest",
+      "timeline": [
+        {
+          "minute": "42'",
+          "type": "Goal",
+          "players": "Dan Ndoye",
+          "player": {
+            "id": "275842",
+            "name": "Dan Ndoye",
+            "name_zh": "丹·恩多耶",
+            "number": "14"
+          },
+          "assist": {
+            "id": "238990",
+            "name": "Nikola Milenkovic",
+            "name_zh": "",
+            "number": "31"
+          },
+          "scoring": true,
+          "text": "Goal! Nottingham Forest 1, Everton 0. Dan Ndoye (Nottingham Forest) right footed shot from the centre of the box to the bottom left corner. Assisted by Nikola Milenkovic."
+        },
+        {
+          "minute": "60'",
+          "type": "Goal",
+          "players": "Liam Delap",
+          "player": {
+            "id": "307114",
+            "name": "Liam Delap",
+            "name_zh": "利亚姆·德拉普",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "213718",
+            "name": "Ibrahim Sangaré",
+            "name_zh": "",
+            "number": "6"
+          },
+          "scoring": true,
+          "text": "Goal! Nottingham Forest 2, Everton 0. Liam Delap (Nottingham Forest) right footed shot from the right side of the box to the bottom left corner. Assisted by Ibrahim Sangaré following a fast break."
+        },
+        {
+          "minute": "75'",
+          "type": "Goal - Header",
+          "players": "Harrison Armstrong",
+          "player": {
+            "id": "378458",
+            "name": "Harrison Armstrong",
+            "name_zh": "",
+            "number": "45"
+          },
+          "assist": {
+            "id": "276220",
+            "name": "James Garner",
+            "name_zh": "詹姆斯·加纳",
+            "number": "37"
+          },
+          "scoring": true,
+          "text": "Goal! Nottingham Forest 2, Everton 1. Harrison Armstrong (Everton) header from very close range to the bottom right corner. Assisted by James Garner with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762364_1296x729_16-9.jpg",
+          "caption": "Liam Delap celebrates scoring the winner for Nottingham Forest.",
+          "credit": "Photo by Nathan Stirk/Getty Images.",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879198"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Nottm Forest",
+          "NFO"
+        ],
+        "away": [
+          "Everton",
+          "EVE"
+        ]
+      },
+      "team_logos": {
+        "Nottingham Forest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "Everton": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Nottingham Forest：18分，第13名，已赛16场，距本组榜首19分。",
+        "Everton：18分，第14名，已赛16场，距本组榜首19分。"
+      ],
+      "impact": "Nottingham Forest本场获得3分，Everton获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401879198-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401879198-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879198-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401879198-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401874785",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Torino",
+      "away": "Cagliari",
+      "score": "1–0",
+      "kickoff": "2026-12-20T06:00:00-08:00",
+      "finished": "2026-12-20T07:55:37-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401874785/cagliari-torino",
+      "timeline": [
+        {
+          "minute": "31'",
+          "type": "Penalty - Scored",
+          "players": "Rolando Mandragora",
+          "player": {
+            "id": "210392",
+            "name": "Rolando Mandragora",
+            "name_zh": "罗兰多·曼德拉戈拉",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Torino 1, Cagliari 0. Rolando Mandragora (Torino) converts the penalty with a left footed shot to the centre of the goal."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/tjte5pqb91joc50pk8zc",
+          "caption": "Torino-Cagliari 1-0, decide un rigore di Mandragora | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/torino-cagliari-2026-2027-1-0-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Torino",
+          "TOR"
+        ],
+        "away": [
+          "Cagliari",
+          "CAG"
+        ]
+      },
+      "team_logos": {
+        "Torino": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+        "Cagliari": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Torino：19分，第11名，已赛16场，距本组榜首23分。",
+        "Cagliari：17分，第13名，已赛16场，距本组榜首25分。"
+      ],
+      "impact": "Torino本场获得3分，Cagliari获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401874785-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874785-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401874785-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874785-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401875118",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Venezia",
+      "away": "Monza",
+      "score": "1–2",
+      "kickoff": "2026-12-20T06:00:00-08:00",
+      "finished": "2026-12-20T07:52:53-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401875118/monza-venezia",
+      "timeline": [
+        {
+          "minute": "21'",
+          "type": "Goal",
+          "players": "Akor Adams",
+          "player": {
+            "id": "288472",
+            "name": "Akor Adams",
+            "name_zh": "",
+            "number": "45"
+          },
+          "assist": {
+            "id": "263705",
+            "name": "Gianluca Busio",
+            "name_zh": "",
+            "number": "6"
+          },
+          "scoring": true,
+          "text": "Goal! Venezia 1, Monza 0. Akor Adams (Venezia) right footed shot from the left side of the box to the bottom right corner. Assisted by Gianluca Busio with a headed pass."
+        },
+        {
+          "minute": "28'",
+          "type": "Goal",
+          "players": "Ebenezer Akinsanmiro",
+          "player": {
+            "id": "362776",
+            "name": "Ebenezer Akinsanmiro",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": {
+            "id": "224455",
+            "name": "Matteo Pessina",
+            "name_zh": "",
+            "number": "32"
+          },
+          "scoring": true,
+          "text": "Goal! Venezia 1, Monza 1. Ebenezer Akinsanmiro (Monza) right footed shot from the centre of the box to the top right corner. Assisted by Matteo Pessina following a set piece situation."
+        },
+        {
+          "minute": "63'",
+          "type": "Goal",
+          "players": "Gustavo Varela",
+          "player": {
+            "id": "384482",
+            "name": "Gustavo Varela",
+            "name_zh": "古斯塔沃·瓦雷拉",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Venezia 1, Monza 2. Gustavo Varela (Monza) right footed shot from the centre of the box to the bottom right corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/myerwd1e9z5wtclojalj",
+          "caption": "Venezia-Monza 1-2, brianzoli al terzo successo di fila | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/venezia-monza-2026-2027-1-2-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Venezia",
+          "VEN"
+        ],
+        "away": [
+          "Monza",
+          "MON"
+        ]
+      },
+      "team_logos": {
+        "Venezia": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "Monza": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Venezia：11分，第19名，已赛16场，距本组榜首31分。",
+        "Monza：19分，第12名，已赛16场，距本组榜首23分。"
+      ],
+      "impact": "Venezia本场获得0分，Monza获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401875118-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401875118-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401875118-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401875118-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401884697",
+      "league": "德甲",
+      "slug": "ger.1",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "score": "2–1",
+      "kickoff": "2026-12-20T06:30:00-08:00",
+      "finished": "2026-12-20T08:25:39-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401884697/vfb-stuttgart-sc-freiburg",
+      "timeline": [
+        {
+          "minute": "16'",
+          "type": "Goal",
+          "players": "Yuito Suzuki",
+          "player": {
+            "id": "303031",
+            "name": "Yuito Suzuki",
+            "name_zh": "铃木唯人",
+            "number": "14"
+          },
+          "assist": {
+            "id": "171701",
+            "name": "Lukas Kübler",
+            "name_zh": "卢卡斯·库布勒",
+            "number": "17",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Freiburg 1, Stuttgart 0. Yuito Suzuki (Freiburg) right footed shot from the right side of the six yard box to the bottom right corner. Assisted by Lukas Kübler."
+        },
+        {
+          "minute": "48'",
+          "type": "Goal",
+          "players": "Maximilian Mittelstädt",
+          "player": {
+            "id": "216225",
+            "name": "Maximilian Mittelstädt",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "268951",
+            "name": "Chris Führich",
+            "name_zh": "克里斯·菲里希",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Freiburg 1, Stuttgart 1. Maximilian Mittelstädt (Stuttgart) left footed shot from a difficult angle on the left to the high centre of the goal. Assisted by Chris Führich."
+        },
+        {
+          "minute": "89'",
+          "type": "Red Card",
+          "players": "Angelo Stiller",
+          "player": {
+            "id": "290232",
+            "name": "Angelo Stiller",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Angelo Stiller (Stuttgart) for a bad foul."
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal - Header",
+          "players": "Keisuke Goto",
+          "player": {
+            "id": "346208",
+            "name": "Keisuke Goto",
+            "name_zh": "",
+            "number": "42"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Freiburg 2, Stuttgart 1. Keisuke Goto (Freiburg) header from the centre of the box to the high centre of the goal. Assisted by Yannik Engelhardt with a cross."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/11/GettyImages-2310865001.jpg?crop=235px,0px,4528px,3623px&fit=390,390",
+          "source": "https://www.bundesliga.com/de/bundesliga/news/sport-club-freiburg-vfb-stuttgart-spieltag-14-spielbericht-highlights-40508",
+          "credit": "Bundesliga",
+          "caption": "Die Freiburger feiern den Sieg in der Nachspielzeit",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Freiburg",
+          "SCF"
+        ],
+        "away": [
+          "Stuttgart",
+          "VFB"
+        ]
+      },
+      "team_logos": {
+        "SC Freiburg": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+        "VfB Stuttgart": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+      },
+      "highlights": [],
+      "standings": [
+        "SC Freiburg：30分，第2名，已赛14场，距本组榜首1分。",
+        "VfB Stuttgart：17分，第13名，已赛14场，距本组榜首14分。"
+      ],
+      "impact": "SC Freiburg本场获得3分，VfB Stuttgart获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401884697-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884697-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401884697-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884697-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401882764",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Celta Vigo",
+      "away": "Atlético Madrid",
+      "score": "0–2",
+      "kickoff": "2026-12-20T07:15:00-08:00",
+      "finished": "2026-12-20T09:06:54-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882764/atletico-madrid-celta-vigo",
+      "timeline": [
+        {
+          "minute": "45'+2'",
+          "type": "Goal",
+          "players": "Marcos Llorente",
+          "player": {
+            "id": "206474",
+            "name": "Marcos Llorente",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": {
+            "id": "96970",
+            "name": "Cristian Romero",
+            "name_zh": "克里斯蒂安·罗梅罗",
+            "number": "21",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Celta Vigo 0, Atletico Madrid 1. Marcos Llorente (Atletico Madrid) right footed shot from outside the box to the bottom left corner. Assisted by Cristian Romero."
+        },
+        {
+          "minute": "84'",
+          "type": "Goal",
+          "players": "Dávid Hancko",
+          "player": {
+            "id": "257786",
+            "name": "Dávid Hancko",
+            "name_zh": "",
+            "number": "17"
+          },
+          "assist": {
+            "id": "273499",
+            "name": "Jonathan David",
+            "name_zh": "乔纳森·戴维",
+            "number": "15",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Celta Vigo 0, Atletico Madrid 2. Dávid Hancko (Atletico Madrid) left footed shot from the centre of the box to the bottom left corner. Assisted by Jonathan David following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762417_1296x729_16-9.jpg",
+          "caption": "Marcos Llorente of Atletico de Madrid celebrates after scoring his team's first goal during the LaLiga EA Sports 2026/27 match between RC Celta de Vigo and Atletico de Madrid at Estadio Abanca-Balaidos on December 20, 2026 in Vigo, Spain.",
+          "credit": "Mateo Villalba/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882764"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Celta Vigo",
+          "CEL"
+        ],
+        "away": [
+          "Atlético",
+          "ATM"
+        ]
+      },
+      "team_logos": {
+        "Celta Vigo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "Atlético Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Celta Vigo：14分，第17名，已赛17场，距本组榜首37分。",
+        "Atlético Madrid：38分，第3名，已赛18场，距本组榜首13分。"
+      ],
+      "impact": "Celta Vigo本场获得0分，Atlético Madrid获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401882764-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882764-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882764-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882764-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879204",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "score": "3–2",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T10:24:18-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal",
+      "timeline": [
+        {
+          "minute": "7'",
+          "type": "Goal",
+          "players": "Christos Tzolis",
+          "player": {
+            "id": "303793",
+            "name": "Christos Tzolis",
+            "name_zh": "克里斯托斯·佐利斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "236322",
+            "name": "Gabriel Magalhães",
+            "name_zh": "加布里埃尔·马加良斯",
+            "number": "6",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 1, Manchester United 0. Christos Tzolis (Arsenal) right footed shot from the left side of the box to the top right corner. Assisted by Gabriel Magalhães with a headed pass following a set piece situation."
+        },
+        {
+          "minute": "32'",
+          "type": "Goal - Header",
+          "players": "Piero Hincapié",
+          "player": {
+            "id": "292062",
+            "name": "Piero Hincapié",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": {
+            "id": "241077",
+            "name": "Ben White",
+            "name_zh": "",
+            "number": "4"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 2, Manchester United 0. Piero Hincapié (Arsenal) header from the centre of the box to the bottom right corner. Assisted by Ben White."
+        },
+        {
+          "minute": "45'+4'",
+          "type": "Penalty - Scored",
+          "players": "Bruno Fernandes",
+          "player": {
+            "id": "124091",
+            "name": "Bruno Fernandes",
+            "name_zh": "布鲁诺·费尔南德斯",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Arsenal 2, Manchester United 1. Bruno Fernandes (Manchester United) converts the penalty with a right footed shot to the bottom right corner."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Kai Havertz",
+          "player": {
+            "id": "231182",
+            "name": "Kai Havertz",
+            "name_zh": "凯·哈弗茨",
+            "number": "29",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "241077",
+            "name": "Ben White",
+            "name_zh": "",
+            "number": "4"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 3, Manchester United 1. Kai Havertz (Arsenal) left footed shot from very close range to the high centre of the goal. Assisted by Ben White with a headed pass."
+        },
+        {
+          "minute": "52'",
+          "type": "Goal - Header",
+          "players": "Bruno Fernandes",
+          "player": {
+            "id": "124091",
+            "name": "Bruno Fernandes",
+            "name_zh": "布鲁诺·费尔南德斯",
+            "number": "8"
+          },
+          "assist": {
+            "id": "230945",
+            "name": "Marcus Rashford",
+            "name_zh": "马库斯·拉什福德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Arsenal 3, Manchester United 2. Bruno Fernandes (Manchester United) header from very close range to the centre of the goal. Assisted by Marcus Rashford with a cross."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762416_1296x729_16-9.jpg",
+          "caption": "Arsenal's Kai Havertz celebrates scoring their side's third goal of the game during the Premier League",
+          "credit": "John Walton/PA Images via Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879204"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Arsenal",
+          "ARS"
+        ],
+        "away": [
+          "Man Utd",
+          "MAN"
+        ]
+      },
+      "team_logos": {
+        "Arsenal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "Manchester United": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Arsenal：37分，第1名，已赛16场，距本组榜首0分。",
+        "Manchester United：11分，第20名，已赛16场，距本组榜首26分。"
+      ],
+      "impact": "Arsenal本场获得3分，Manchester United获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401879204-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401879204-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879204-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401879204-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401937570",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Bressuire",
+      "away": "Anglet Genets",
+      "score": "2–3",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937570/anglet-genets-bressuire",
+      "timeline": [
+        {
+          "minute": "36'",
+          "type": "Goal",
+          "players": "Jimmy Estève",
+          "player": {
+            "id": "5329676",
+            "name": "Jimmy Estève",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jimmy Estève (Anglet Genets) Goal at 36'"
+        },
+        {
+          "minute": "41'",
+          "type": "Penalty - Scored",
+          "players": "Anatole Dabin",
+          "player": {
+            "id": "5331496",
+            "name": "Anatole Dabin",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Anatole Dabin (Bressuire) Penalty - Scored at 41'"
+        },
+        {
+          "minute": "45'",
+          "type": "Goal",
+          "players": "Loan Husson",
+          "player": {
+            "id": "5329670",
+            "name": "Loan Husson",
+            "name_zh": "",
+            "number": "4"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Loan Husson (Anglet Genets) Goal at 45'"
+        },
+        {
+          "minute": "66'",
+          "type": "Goal",
+          "players": "Jimmy Estève",
+          "player": {
+            "id": "5329676",
+            "name": "Jimmy Estève",
+            "name_zh": "",
+            "number": "8"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Jimmy Estève (Anglet Genets) Goal at 66'"
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal",
+          "players": "Ali Babouzid Larbas",
+          "player": {
+            "id": "5331500",
+            "name": "Ali Babouzid Larbas",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ali Babouzid Larbas (Bressuire) Goal at 90'+4'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Bressuire",
+          "BRE"
+        ],
+        "away": [
+          "Anglet Genets",
+          "ANG"
+        ]
+      },
+      "team_logos": {
+        "Bressuire": "",
+        "Anglet Genets": ""
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Anglet Genets 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937570"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937570-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937570-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937570-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937570-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 0
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937573",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Riviera",
+      "away": "AS Monaco",
+      "score": "0–6",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937573/as-monaco-riviera",
+      "timeline": [
+        {
+          "minute": "17'",
+          "type": "Goal",
+          "players": "Ilies Belmokhtar",
+          "player": {
+            "id": "5334104",
+            "name": "Ilies Belmokhtar",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ilies Belmokhtar (AS Monaco) Goal at 17'"
+        },
+        {
+          "minute": "26'",
+          "type": "Goal",
+          "players": "Matthis Abline",
+          "player": {
+            "id": "318389",
+            "name": "Matthis Abline",
+            "name_zh": "马蒂斯·阿布林",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Matthis Abline (AS Monaco) Goal at 26'"
+        },
+        {
+          "minute": "30'",
+          "type": "Goal",
+          "players": "Folarin Balogun",
+          "player": {
+            "id": "282643",
+            "name": "Folarin Balogun",
+            "name_zh": "福拉林·巴洛贡",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Folarin Balogun (AS Monaco) Goal at 30'"
+        },
+        {
+          "minute": "37'",
+          "type": "Goal",
+          "players": "Sadibou Sané",
+          "player": {
+            "id": "362288",
+            "name": "Sadibou Sané",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Sadibou Sané (AS Monaco) Goal at 37'"
+        },
+        {
+          "minute": "45'+3'",
+          "type": "Goal",
+          "players": "Folarin Balogun",
+          "player": {
+            "id": "282643",
+            "name": "Folarin Balogun",
+            "name_zh": "福拉林·巴洛贡",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Folarin Balogun (AS Monaco) Goal at 45'+3'"
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Ansu Fati",
+          "player": {
+            "id": "292957",
+            "name": "Ansu Fati",
+            "name_zh": "",
+            "number": "12"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Ansu Fati (AS Monaco) Goal at 78'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Riviera",
+          "RIV"
+        ],
+        "away": [
+          "Monaco",
+          "MON"
+        ]
+      },
+      "team_logos": {
+        "Riviera": "",
+        "AS Monaco": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "AS Monaco 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937573"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937573-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937573-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937573-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937573-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937574",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "US Marseille Endoume",
+      "away": "Bourg-Peronnas",
+      "score": "1–0",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937574/bourg-peronnas-us-marseille-endoume",
+      "timeline": [
+        {
+          "minute": "90'",
+          "type": "Goal",
+          "players": "Alexandre Mangoni",
+          "player": {
+            "id": "5331485",
+            "name": "Alexandre Mangoni",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Alexandre Mangoni (US Marseille Endoume) Goal at 90'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "US Marseille",
+          "USM"
+        ],
+        "away": [
+          "Bourg-Peronnas",
+          "FBBP"
+        ]
+      },
+      "team_logos": {
+        "US Marseille Endoume": "",
+        "Bourg-Peronnas": "https://a.espncdn.com/i/teamlogos/soccer/500/11895.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "US Marseille Endoume 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937574"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937574-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937574-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937574-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937574-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937578",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "FC Fleury 91",
+      "away": "Concarneau",
+      "score": "1–2",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937578/concarneau-fc-fleury-91",
+      "timeline": [
+        {
+          "minute": "11'",
+          "type": "Goal",
+          "players": "Kaïs Benabdelouahed",
+          "player": {
+            "id": "392477",
+            "name": "Kaïs Benabdelouahed",
+            "name_zh": "",
+            "number": "2"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kaïs Benabdelouahed (Concarneau) Goal at 11'"
+        },
+        {
+          "minute": "28'",
+          "type": "Red Card",
+          "players": "Raimane Daou",
+          "player": {
+            "id": "341747",
+            "name": "Raimane Daou",
+            "name_zh": "",
+            "number": "6"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Raimane Daou (Concarneau) Red Card at 28'"
+        },
+        {
+          "minute": "74'",
+          "type": "Penalty - Scored",
+          "players": "Kevin Farade",
+          "player": {
+            "id": "285710",
+            "name": "Kevin Farade",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Kevin Farade (FC Fleury 91) Penalty - Scored at 74'"
+        },
+        {
+          "minute": "85'",
+          "type": "Goal",
+          "players": "Flavio Da Silva",
+          "player": {
+            "id": "94275",
+            "name": "Flavio Da Silva",
+            "name_zh": "",
+            "number": "18"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Flavio Da Silva (Concarneau) Goal at 85'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "FC Fleury 91",
+          "F91"
+        ],
+        "away": [
+          "Concarneau",
+          "CON"
+        ]
+      },
+      "team_logos": {
+        "FC Fleury 91": "",
+        "Concarneau": "https://a.espncdn.com/i/teamlogos/soccer/500/7718.png"
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Concarneau 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937578"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937578-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937578-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937578-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937578-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401937583",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Pays de Saint-Omer",
+      "away": "Racing Besancon",
+      "score": "1–3",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937583/racing-besancon-pays-de-saint-omer",
+      "timeline": [
+        {
+          "minute": "5'",
+          "type": "Goal",
+          "players": "Alexis Chaillet",
+          "player": {
+            "id": "5328592",
+            "name": "Alexis Chaillet",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Alexis Chaillet (Racing Besancon) Goal at 5'"
+        },
+        {
+          "minute": "18'",
+          "type": "Goal",
+          "players": "Alexis Chaillet",
+          "player": {
+            "id": "5328592",
+            "name": "Alexis Chaillet",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Alexis Chaillet (Racing Besancon) Goal at 18'"
+        },
+        {
+          "minute": "41'",
+          "type": "Goal",
+          "players": "Enzo Hairion",
+          "player": {
+            "id": "5331049",
+            "name": "Enzo Hairion",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Enzo Hairion (Pays de Saint-Omer) Goal at 41'"
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Alexis Chaillet",
+          "player": {
+            "id": "5328592",
+            "name": "Alexis Chaillet",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Alexis Chaillet (Racing Besancon) Goal at 65'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Saint-Omer",
+          "PAY"
+        ],
+        "away": [
+          "Racing Besan",
+          "BES"
+        ]
+      },
+      "team_logos": {
+        "Pays de Saint-Omer": "",
+        "Racing Besancon": ""
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Racing Besancon 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937583"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937583-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937583-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937583-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937583-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 0
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401884694",
+      "league": "德甲",
+      "slug": "ger.1",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "score": "1–5",
+      "kickoff": "2026-12-20T08:30:00-08:00",
+      "finished": "2026-12-20T10:22:49-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401884694/tsg-hoffenheim-1-fc-union-berlin",
+      "timeline": [
+        {
+          "minute": "6'",
+          "type": "Goal",
+          "players": "Adam Daghim",
+          "player": {
+            "id": "338854",
+            "name": "Adam Daghim",
+            "name_zh": "亚当·达吉姆",
+            "number": "14",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Union Berlin 0, Hoffenheim 1. Adam Daghim (Hoffenheim) left footed shot from the right side of the six yard box to the bottom right corner."
+        },
+        {
+          "minute": "14'",
+          "type": "Goal",
+          "players": "Adam Hlozek",
+          "player": {
+            "id": "292169",
+            "name": "Adam Hlozek",
+            "name_zh": "亚当·赫洛泽克",
+            "number": "10",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Union Berlin 0, Hoffenheim 2. Adam Hlozek (Hoffenheim) left footed shot from very close range to the centre of the goal."
+        },
+        {
+          "minute": "43'",
+          "type": "Goal",
+          "players": "Adam Daghim",
+          "player": {
+            "id": "338854",
+            "name": "Adam Daghim",
+            "name_zh": "亚当·达吉姆",
+            "number": "14",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "331057",
+            "name": "Fisnik Asllani",
+            "name_zh": "菲斯尼克·阿斯拉尼",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Union Berlin 0, Hoffenheim 3. Adam Daghim (Hoffenheim) left footed shot from outside the box to the top right corner. Assisted by Fisnik Asllani."
+        },
+        {
+          "minute": "64'",
+          "type": "Goal - Free-kick",
+          "players": "Vladimír Coufal",
+          "player": {
+            "id": "191209",
+            "name": "Vladimír Coufal",
+            "name_zh": "",
+            "number": "34"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Union Berlin 0, Hoffenheim 4. Vladimír Coufal (Hoffenheim) from a free kick with a right footed shot to the top right corner."
+        },
+        {
+          "minute": "79'",
+          "type": "Goal - Header",
+          "players": "Leopold Querfeld",
+          "player": {
+            "id": "330455",
+            "name": "Leopold Querfeld",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": {
+            "id": "366823",
+            "name": "Livan Burcu",
+            "name_zh": "",
+            "number": "9"
+          },
+          "scoring": true,
+          "text": "Goal! Union Berlin 1, Hoffenheim 4. Leopold Querfeld (Union Berlin) header from the centre of the box to the bottom right corner. Assisted by Livan Burcu with a cross."
+        },
+        {
+          "minute": "90'",
+          "type": "Goal",
+          "players": "Valentin Lässig",
+          "player": {
+            "id": "418789",
+            "name": "Valentin Lässig",
+            "name_zh": "",
+            "number": "47"
+          },
+          "assist": {
+            "id": "139520",
+            "name": "Andrej Kramaric",
+            "name_zh": "",
+            "number": "27"
+          },
+          "scoring": true,
+          "text": "Goal! Union Berlin 1, Hoffenheim 5. Valentin Lässig (Hoffenheim) left footed shot from outside the box to the bottom left corner. Assisted by Andrej Kramaric."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/11/imago1087412744h.jpg?crop=415px,0px,4152px,3322px&fit=390,390",
+          "source": "https://www.bundesliga.com/de/bundesliga/news/1-fc-union-berlin-tsg-hoffenheim-spieltag-14-spielbericht-highlights-40512",
+          "credit": "Bundesliga",
+          "caption": "Union-Keeper Frederik Rønnow blieb gegen die TSG Hoffenheim nur das Nachsehen",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Union Berlin",
+          "FCU"
+        ],
+        "away": [
+          "Hoffenheim",
+          "TSG"
+        ]
+      },
+      "team_logos": {
+        "1. FC Union Berlin": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+        "TSG Hoffenheim": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+      },
+      "highlights": [],
+      "standings": [
+        "1. FC Union Berlin：7分，第17名，已赛14场，距本组榜首24分。",
+        "TSG Hoffenheim：19分，第9名，已赛14场，距本组榜首12分。"
+      ],
+      "impact": "1. FC Union Berlin本场获得0分，TSG Hoffenheim获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401884694-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884694-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401884694-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884694-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401875045",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Genoa",
+      "away": "Udinese",
+      "score": "0–2",
+      "kickoff": "2026-12-20T09:00:00-08:00",
+      "finished": "2026-12-20T10:52:03-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401875045/udinese-genoa",
+      "timeline": [
+        {
+          "minute": "68'",
+          "type": "Goal",
+          "players": "Oier Zarraga",
+          "player": {
+            "id": "306579",
+            "name": "Oier Zarraga",
+            "name_zh": "薩拉加",
+            "number": "6"
+          },
+          "assist": {
+            "id": "270817",
+            "name": "Jurgen Ekkelenkamp",
+            "name_zh": "尤尔亨·埃克伦坎普",
+            "number": "32"
+          },
+          "scoring": true,
+          "text": "Goal! Genoa 0, Udinese 1. Oier Zarraga (Udinese) right footed shot from the right side of the box to the top right corner. Assisted by Jurgen Ekkelenkamp."
+        },
+        {
+          "minute": "77'",
+          "type": "Goal",
+          "players": "Idrissa Gueye",
+          "player": {
+            "id": "377170",
+            "name": "Idrissa Gueye",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": {
+            "id": "193919",
+            "name": "Hassane Kamara",
+            "name_zh": "哈桑·卡馬拉",
+            "number": "11"
+          },
+          "scoring": true,
+          "text": "Goal! Genoa 0, Udinese 2. Idrissa Gueye (Udinese) left footed shot from the centre of the box to the top left corner. Assisted by Hassane Kamara following a fast break."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/jubhzlje1eqoxpek1cpo",
+          "caption": "Genoa-Udinese 0-2, i friulani lasciano l'ultimo posto | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/genoa-udinese-0-2-i-friulani-lasciano-l-ultimo-posto",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Genoa",
+          "GEN"
+        ],
+        "away": [
+          "Udinese",
+          "UDI"
+        ]
+      },
+      "team_logos": {
+        "Genoa": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "Udinese": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Genoa：17分，第14名，已赛16场，距本组榜首25分。",
+        "Udinese：12分，第18名，已赛16场，距本组榜首30分。"
+      ],
+      "impact": "Genoa本场获得0分，Udinese获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401875045-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401875045-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401875045-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401875045-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401882761",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Getafe",
+      "away": "Levante",
+      "score": "1–0",
+      "kickoff": "2026-12-20T09:30:00-08:00",
+      "finished": "2026-12-20T11:30:18-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882761/levante-getafe",
+      "timeline": [
+        {
+          "minute": "90'+1'",
+          "type": "Penalty - Scored",
+          "players": "Enes Ünal",
+          "player": {
+            "id": "218122",
+            "name": "Enes Ünal",
+            "name_zh": "",
+            "number": "19"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Getafe 1, Levante 0. Enes Ünal (Getafe) converts the penalty with a right footed shot to the bottom right corner."
+        },
+        {
+          "minute": "90'+2'",
+          "type": "Red Card",
+          "players": "Nacho Pérez",
+          "player": {
+            "id": "409383",
+            "name": "Nacho Pérez",
+            "name_zh": "纳乔·佩雷斯",
+            "number": "29",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Nacho Pérez (Levante) for a bad foul."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Getafe",
+          "GET"
+        ],
+        "away": [
+          "Levante",
+          "LEV"
+        ]
+      },
+      "team_logos": {
+        "Getafe": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+        "Levante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Getafe：16分，第16名，已赛17场，距本组榜首35分。",
+        "Levante：13分，第18名，已赛17场，距本组榜首38分。"
+      ],
+      "impact": "Getafe本场获得3分，Levante获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401882761-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882761-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882761-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882761-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401882766",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Alavés",
+      "away": "Elche",
+      "score": "2–0",
+      "kickoff": "2026-12-20T09:30:00-08:00",
+      "finished": "2026-12-20T11:23:27-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882766/elche-alaves",
+      "timeline": [
+        {
+          "minute": "59'",
+          "type": "Goal",
+          "players": "Toni Martínez",
+          "player": {
+            "id": "181757",
+            "name": "Toni Martínez",
+            "name_zh": "托尼·马丁内斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "345991",
+            "name": "Abde Rebbach",
+            "name_zh": "阿布德·雷巴赫",
+            "number": "21",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Alaves 1, Elche 0. Toni Martínez (Alaves) right footed shot from very close range to the bottom right corner. Assisted by Abde Rebbach."
+        },
+        {
+          "minute": "71'",
+          "type": "Goal - Header",
+          "players": "Lucas Boyé",
+          "player": {
+            "id": "207236",
+            "name": "Lucas Boyé",
+            "name_zh": "卢卡斯·博耶",
+            "number": "15",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "374621",
+            "name": "Ángel Pérez",
+            "name_zh": "安赫尔·佩雷斯",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Alaves 2, Elche 0. Lucas Boyé (Alaves) header from very close range to the bottom right corner. Assisted by Ángel Pérez following a set piece situation."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Alavés",
+          "ALA"
+        ],
+        "away": [
+          "Elche",
+          "ELC"
+        ]
+      },
+      "team_logos": {
+        "Alavés": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "Elche": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Alavés：24分，第9名，已赛17场，距本组榜首27分。",
+        "Elche：12分，第19名，已赛17场，距本组榜首39分。"
+      ],
+      "impact": "Alavés本场获得3分，Elche获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401882766-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882766-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882766-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882766-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401884693",
+      "league": "德甲",
+      "slug": "ger.1",
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "score": "2–1",
+      "kickoff": "2026-12-20T10:30:00-08:00",
+      "finished": "2026-12-20T12:25:51-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401884693/borussia-monchengladbach-schalke-04",
+      "timeline": [
+        {
+          "minute": "30'",
+          "type": "Goal",
+          "players": "Hwang Hee-Chan",
+          "player": {
+            "id": "237224",
+            "name": "Hwang Hee-Chan",
+            "name_zh": "黄熙灿",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Schalke 04 1, Borussia M'gladbach 0. Hwang Hee-Chan (Schalke 04) left footed shot from the centre of the box to the high centre of the goal."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Tim Kleindienst",
+          "player": {
+            "id": "185906",
+            "name": "Tim Kleindienst",
+            "name_zh": "",
+            "number": "11"
+          },
+          "assist": {
+            "id": "258876",
+            "name": "Robin Hack",
+            "name_zh": "",
+            "number": "25"
+          },
+          "scoring": true,
+          "text": "Goal! Schalke 04 1, Borussia M'gladbach 1. Tim Kleindienst (Borussia M'gladbach) left footed shot from the centre of the box to the bottom left corner. Assisted by Robin Hack following a fast break."
+        },
+        {
+          "minute": "90'+4'",
+          "type": "Goal - Header",
+          "players": "Mert Can Ayhan",
+          "player": {
+            "id": "403400",
+            "name": "Mert Can Ayhan",
+            "name_zh": "",
+            "number": "43"
+          },
+          "assist": {
+            "id": "290166",
+            "name": "Adil Aouchiche",
+            "name_zh": "阿迪尔·奥奇切",
+            "number": "24",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Schalke 04 2, Borussia M'gladbach 1. Mertcan Ayhan (Schalke 04) header from the centre of the box to the bottom left corner. Assisted by Adil Aouchiche with a cross following a corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://assets.bundesliga.com/contender/2026/11/imago1087420295h.jpg?crop=292px,0px,2928px,2343px&fit=390,390",
+          "source": "https://www.bundesliga.com/de/bundesliga/news/fc-schalke-04-borussia-moenchengladbach-spieltag-14-spielbericht-highlights-40514",
+          "credit": "Bundesliga",
+          "caption": "Wahnsinn auf Schalke! Der späte Siegtreffer sorgt für ausgelassene Stimmung in Gelsenkrichen",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Schalke",
+          "S04"
+        ],
+        "away": [
+          "Gladbach",
+          "BMG"
+        ]
+      },
+      "team_logos": {
+        "Schalke 04": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+        "Borussia Mönchengladbach": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Schalke 04：13分，第16名，已赛14场，距本组榜首18分。",
+        "Borussia Mönchengladbach：6分，第18名，已赛14场，距本组榜首25分。"
+      ],
+      "impact": "Schalke 04本场获得3分，Borussia Mönchengladbach获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401884693-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884693-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401884693-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401884693-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401874777",
+      "league": "意甲",
+      "slug": "ita.1",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "score": "2–2",
+      "kickoff": "2026-12-20T11:45:00-08:00",
+      "finished": "2026-12-20T13:39:49-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401874777/napoli-atalanta",
+      "timeline": [
+        {
+          "minute": "15'",
+          "type": "Goal",
+          "players": "Rasmus Højlund",
+          "player": {
+            "id": "309273",
+            "name": "Rasmus Højlund",
+            "name_zh": "拉斯穆斯·霍伊伦",
+            "number": "19"
+          },
+          "assist": {
+            "id": "188306",
+            "name": "Matteo Politano",
+            "name_zh": "马泰奥·波利塔诺",
+            "number": "21"
+          },
+          "scoring": true,
+          "text": "Goal! Atalanta 0, Napoli 1. Rasmus Højlund (Napoli) left footed shot from a difficult angle on the left to the bottom left corner. Assisted by Matteo Politano."
+        },
+        {
+          "minute": "40'",
+          "type": "Penalty - Scored",
+          "players": "Franck Kessié",
+          "player": {
+            "id": "194711",
+            "name": "Franck Kessié",
+            "name_zh": "弗兰克·凯西",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Atalanta 1, Napoli 1. Franck Kessie (Atalanta) converts the penalty with a right footed shot to the bottom right corner."
+        },
+        {
+          "minute": "45'+1'",
+          "type": "Goal - Header",
+          "players": "Scott McTominay",
+          "player": {
+            "id": "255850",
+            "name": "Scott McTominay",
+            "name_zh": "斯科特·麦克托米奈",
+            "number": "8",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "155904",
+            "name": "Giovanni Di Lorenzo",
+            "name_zh": "",
+            "number": "22"
+          },
+          "scoring": true,
+          "text": "Goal! Atalanta 1, Napoli 2. Scott McTominay (Napoli) header from very close range to the centre of the goal. Assisted by Giovanni Di Lorenzo with a headed pass following a corner.Goal awarded following VAR Review."
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Nikola Krstovic",
+          "player": {
+            "id": "258158",
+            "name": "Nikola Krstovic",
+            "name_zh": "尼古拉·克爾斯托維奇",
+            "number": "90"
+          },
+          "assist": {
+            "id": "288488",
+            "name": "Nicola Zalewski",
+            "name_zh": "尼科拉·扎勒维斯基",
+            "number": "59"
+          },
+          "scoring": true,
+          "text": "Goal! Atalanta 2, Napoli 2. Nikola Krstovic (Atalanta) right footed shot from the centre of the box to the bottom right corner. Assisted by Nicola Zalewski following a fast break.Goal awarded following VAR Review."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://images.legaseriea.it/image/private/t_ratio16_9-size60-f_webp-c_fill/prd/pcwmimaj633cqlcdtmbo",
+          "caption": "Atalanta-Napoli 2-2, vince l'equilibrio | Serie A Enilive | Lega Serie A",
+          "credit": "Lega Serie A",
+          "source": "https://www.legaseriea.it/serie-a/news/atalanta-napoli-2026-2027-2-2-cronaca-risultato-gol",
+          "kind": "match_photo"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Atalanta",
+          "ATA"
+        ],
+        "away": [
+          "Napoli",
+          "NAP"
+        ]
+      },
+      "team_logos": {
+        "Atalanta": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+        "Napoli": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Atalanta：23分，第9名，已赛16场，距本组榜首19分。",
+        "Napoli：21分，第10名，已赛16场，距本组榜首21分。"
+      ],
+      "impact": "Atalanta本场获得1分，Napoli获得1分。",
+      "poster_pages": [
+        {
+          "filename": "401874777-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874777-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401874777-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401874777-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401882763",
+      "league": "西甲",
+      "slug": "esp.1",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "score": "0–3",
+      "kickoff": "2026-12-20T12:00:00-08:00",
+      "finished": "2026-12-20T13:51:46-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401882763/real-madrid-deportivo",
+      "timeline": [
+        {
+          "minute": "20'",
+          "type": "Penalty - Scored",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 1. Kylian Mbappé (Real Madrid) converts the penalty with a right footed shot to the top right corner."
+        },
+        {
+          "minute": "65'",
+          "type": "Goal",
+          "players": "Kylian Mbappé",
+          "player": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "assist": {
+            "id": "310452",
+            "name": "Arda Güler",
+            "name_zh": "阿尔达·居莱尔",
+            "number": "15"
+          },
+          "scoring": true,
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 2. Kylian Mbappé (Real Madrid) right footed shot from the centre of the box to the bottom left corner. Assisted by Arda Güler."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Jude Bellingham",
+          "player": {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "name_zh": "裘德·贝林厄姆",
+            "number": "5"
+          },
+          "assist": {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "name_zh": "基利安·姆巴佩",
+            "number": "10"
+          },
+          "scoring": true,
+          "text": "Goal! Deportivo de A Coruña 0, Real Madrid 3. Jude Bellingham (Real Madrid) right footed shot from the centre of the box to the bottom left corner. Assisted by Kylian Mbappé."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
+          "caption": "Mbappe - Real Madrid v Deportivo [1296x729]",
+          "credit": "Photo by LAVANDEIRA JR/EPA/Shutterstock",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401882763"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Deportivo",
+          "DEP"
+        ],
+        "away": [
+          "Real Madrid",
+          "RMA"
+        ]
+      },
+      "team_logos": {
+        "Deportivo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "Real Madrid": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Deportivo：19分，第13名，已赛17场，距本组榜首32分。",
+        "Real Madrid：43分，第2名，已赛18场，距本组榜首8分。"
+      ],
+      "impact": "Deportivo本场获得0分，Real Madrid获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401882763-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882763-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401882763-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401882763-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401937580",
+      "league": "法国杯",
+      "slug": "fra.coupe_de_france",
+      "home": "Lens",
+      "away": "Reipertswiller",
+      "score": "2–0",
+      "kickoff": "2026-12-20T12:00:00-08:00",
+      "finished": "2026-12-20T14:08:33.518524-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401937580/reipertswiller-lens",
+      "timeline": [
+        {
+          "minute": "14'",
+          "type": "Goal",
+          "players": "Michaël Cuisance",
+          "player": {
+            "id": "258871",
+            "name": "Michaël Cuisance",
+            "name_zh": "",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Michaël Cuisance (Lens) Goal at 14'"
+        },
+        {
+          "minute": "27'",
+          "type": "Goal",
+          "players": "Florian Sotoca",
+          "player": {
+            "id": "215687",
+            "name": "Florian Sotoca",
+            "name_zh": "弗洛里安·索托卡",
+            "number": "7",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Florian Sotoca (Lens) Goal at 27'"
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Lens",
+          "RCL"
+        ],
+        "away": [
+          "Reiperts",
+          "REI"
+        ]
+      },
+      "team_logos": {
+        "Lens": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+        "Reipertswiller": ""
+      },
+      "highlights": [],
+      "standings": [],
+      "impact": "Lens 晋级 / Advance",
+      "cup_stage": "六十四强 / Round of 64",
+      "decision": "",
+      "completion_evidence": {
+        "kind": "confirmed_by",
+        "at": "2026-12-20T22:08:33.518524+00:00",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/summary?event=401937580"
+      },
+      "poster_pages": [
+        {
+          "filename": "401937580-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937580-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401937580-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/401937580-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 1
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261219",
+      "count": 5
+    },
+    {
+      "league": "eng.1",
+      "date": "20261220",
+      "count": 4
+    },
+    {
+      "league": "eng.1",
+      "date": "20261221",
+      "count": 1
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261219",
+      "count": 4
+    },
+    {
+      "league": "esp.1",
+      "date": "20261220",
+      "count": 5
+    },
+    {
+      "league": "esp.1",
+      "date": "20261221",
+      "count": 1
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261219",
+      "count": 12
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261220",
+      "count": 11
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261219",
+      "count": 5
+    },
+    {
+      "league": "ger.1",
+      "date": "20261220",
+      "count": 3
+    },
+    {
+      "league": "ger.1",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261219",
+      "count": 3
+    },
+    {
+      "league": "ita.1",
+      "date": "20261220",
+      "count": 5
+    },
+    {
+      "league": "ita.1",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261221",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261219",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261220",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261221",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-20",
+    "expected": 17,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-20-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/cover-2026-12-20-social-1.png",
+      "matches": 28,
+      "team_crests_embedded": 46
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-20-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/cover-2026-12-20-social-1.png",
+    "matches": 28,
+    "team_crests_embedded": 46
+  },
+  "standings_charts": [
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/standings-eng.1-1-zh-en-crests-social.png",
+      "filename": "standings-eng.1-1-zh-en-crests-social.png",
+      "league": "英超",
+      "group": "2026-27 English Premier League",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
+      "rows": [
+        {
+          "team": "Arsenal",
+          "team_zh": "阿森纳",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "gamesPlayed": "16",
+          "losses": "1",
+          "pointDifferential": "+14",
+          "points": "37",
+          "pointsAgainst": "14",
+          "pointsFor": "28",
+          "ties": "4",
+          "wins": "11",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "11-4-1"
+        },
+        {
+          "team": "Manchester City",
+          "team_zh": "曼城",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+11",
+          "points": "31",
+          "pointsAgainst": "21",
+          "pointsFor": "32",
+          "ties": "4",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "9-4-3"
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "team_zh": "布莱顿",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "gamesPlayed": "16",
+          "losses": "4",
+          "pointDifferential": "+21",
+          "points": "30",
+          "pointsAgainst": "11",
+          "pointsFor": "32",
+          "ties": "3",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "9-3-4"
+        },
+        {
+          "team": "Liverpool",
+          "team_zh": "利物浦",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+7",
+          "points": "29",
+          "pointsAgainst": "16",
+          "pointsFor": "23",
+          "ties": "5",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "8-5-3"
+        },
+        {
+          "team": "Leeds United",
+          "team_zh": "利兹联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+10",
+          "points": "27",
+          "pointsAgainst": "12",
+          "pointsFor": "22",
+          "ties": "6",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "7-6-3"
+        },
+        {
+          "team": "Brentford",
+          "team_zh": "布伦特福德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+12",
+          "points": "25",
+          "pointsAgainst": "17",
+          "pointsFor": "29",
+          "ties": "7",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "6-7-3"
+        },
+        {
+          "team": "Newcastle United",
+          "team_zh": "纽卡斯尔联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+4",
+          "points": "25",
+          "pointsAgainst": "21",
+          "pointsFor": "25",
+          "ties": "4",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "7-4-5"
+        },
+        {
+          "team": "Hull City",
+          "team_zh": "赫尔城",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "gamesPlayed": "16",
+          "losses": "4",
+          "pointDifferential": "+6",
+          "points": "24",
+          "pointsAgainst": "16",
+          "pointsFor": "22",
+          "ties": "6",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "6-6-4"
+        },
+        {
+          "team": "Chelsea",
+          "team_zh": "切尔西",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "gamesPlayed": "15",
+          "losses": "6",
+          "pointDifferential": "+3",
+          "points": "23",
+          "pointsAgainst": "27",
+          "pointsFor": "30",
+          "ties": "2",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "7-2-6"
+        },
+        {
+          "team": "AFC Bournemouth",
+          "team_zh": "伯恩茅斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "0",
+          "points": "23",
+          "pointsAgainst": "22",
+          "pointsFor": "22",
+          "ties": "5",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "6-5-5"
+        },
+        {
+          "team": "Aston Villa",
+          "team_zh": "阿斯顿维拉",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "gamesPlayed": "15",
+          "losses": "3",
+          "pointDifferential": "+4",
+          "points": "22",
+          "pointsAgainst": "23",
+          "pointsFor": "27",
+          "ties": "7",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "5-7-3"
+        },
+        {
+          "team": "Tottenham Hotspur",
+          "team_zh": "托特纳姆热刺",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "gamesPlayed": "16",
+          "losses": "6",
+          "pointDifferential": "0",
+          "points": "20",
+          "pointsAgainst": "17",
+          "pointsFor": "17",
+          "ties": "5",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "5-5-6"
+        },
+        {
+          "team": "Nottingham Forest",
+          "team_zh": "诺丁汉森林",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "gamesPlayed": "16",
+          "losses": "6",
+          "pointDifferential": "-4",
+          "points": "18",
+          "pointsAgainst": "21",
+          "pointsFor": "17",
+          "ties": "6",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "4-6-6"
+        },
+        {
+          "team": "Everton",
+          "team_zh": "埃弗顿",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "gamesPlayed": "16",
+          "losses": "6",
+          "pointDifferential": "-5",
+          "points": "18",
+          "pointsAgainst": "23",
+          "pointsFor": "18",
+          "ties": "6",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "4-6-6"
+        },
+        {
+          "team": "Coventry City",
+          "team_zh": "考文垂",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "gamesPlayed": "16",
+          "losses": "10",
+          "pointDifferential": "-17",
+          "points": "16",
+          "pointsAgainst": "34",
+          "pointsFor": "17",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "5-1-10"
+        },
+        {
+          "team": "Sunderland",
+          "team_zh": "桑德兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "gamesPlayed": "16",
+          "losses": "8",
+          "pointDifferential": "-11",
+          "points": "14",
+          "pointsAgainst": "25",
+          "pointsFor": "14",
+          "ties": "5",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "3-5-8"
+        },
+        {
+          "team": "Fulham",
+          "team_zh": "富勒姆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "gamesPlayed": "16",
+          "losses": "7",
+          "pointDifferential": "-8",
+          "points": "13",
+          "pointsAgainst": "23",
+          "pointsFor": "15",
+          "ties": "7",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "2-7-7"
+        },
+        {
+          "team": "Crystal Palace",
+          "team_zh": "水晶宫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "gamesPlayed": "16",
+          "losses": "10",
+          "pointDifferential": "-16",
+          "points": "12",
+          "pointsAgainst": "38",
+          "pointsFor": "22",
+          "ties": "3",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "3-3-10"
+        },
+        {
+          "team": "Ipswich Town",
+          "team_zh": "伊普斯维奇",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "gamesPlayed": "16",
+          "losses": "10",
+          "pointDifferential": "-17",
+          "points": "12",
+          "pointsAgainst": "35",
+          "pointsFor": "18",
+          "ties": "3",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "3-3-10"
+        },
+        {
+          "team": "Manchester United",
+          "team_zh": "曼联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "gamesPlayed": "16",
+          "losses": "9",
+          "pointDifferential": "-14",
+          "points": "11",
+          "pointsAgainst": "35",
+          "pointsFor": "21",
+          "ties": "5",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "2-5-9"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/standings-esp.1-1-zh-en-crests-social.png",
+      "filename": "standings-esp.1-1-zh-en-crests-social.png",
+      "league": "西甲",
+      "group": "2026-27 LALIGA",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/esp.1/standings",
+      "rows": [
+        {
+          "team": "Barcelona",
+          "team_zh": "巴塞罗那",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "gamesPlayed": "18",
+          "losses": "1",
+          "pointDifferential": "+53",
+          "points": "51",
+          "pointsAgainst": "18",
+          "pointsFor": "71",
+          "ties": "0",
+          "wins": "17",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "17-0-1"
+        },
+        {
+          "team": "Real Madrid",
+          "team_zh": "皇家马德里",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "gamesPlayed": "18",
+          "losses": "3",
+          "pointDifferential": "+33",
+          "points": "43",
+          "pointsAgainst": "14",
+          "pointsFor": "47",
+          "ties": "1",
+          "wins": "14",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "14-1-3"
+        },
+        {
+          "team": "Atlético Madrid",
+          "team_zh": "马德里竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "gamesPlayed": "18",
+          "losses": "4",
+          "pointDifferential": "+17",
+          "points": "38",
+          "pointsAgainst": "22",
+          "pointsFor": "39",
+          "ties": "2",
+          "wins": "12",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "12-2-4"
+        },
+        {
+          "team": "Real Betis",
+          "team_zh": "皇家贝蒂斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+5",
+          "points": "31",
+          "pointsAgainst": "23",
+          "pointsFor": "28",
+          "ties": "4",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "9-4-3"
+        },
+        {
+          "team": "Sevilla",
+          "team_zh": "塞维利亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "gamesPlayed": "17",
+          "losses": "4",
+          "pointDifferential": "+9",
+          "points": "29",
+          "pointsAgainst": "23",
+          "pointsFor": "32",
+          "ties": "5",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "8-5-4"
+        },
+        {
+          "team": "Villarreal",
+          "team_zh": "比利亚雷亚尔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "gamesPlayed": "17",
+          "losses": "6",
+          "pointDifferential": "+8",
+          "points": "27",
+          "pointsAgainst": "21",
+          "pointsFor": "29",
+          "ties": "3",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "8-3-6"
+        },
+        {
+          "team": "Real Sociedad",
+          "team_zh": "皇家社会",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "gamesPlayed": "18",
+          "losses": "9",
+          "pointDifferential": "-9",
+          "points": "25",
+          "pointsAgainst": "37",
+          "pointsFor": "28",
+          "ties": "1",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "8-1-9"
+        },
+        {
+          "team": "Athletic Club",
+          "team_zh": "毕尔巴鄂竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "gamesPlayed": "16",
+          "losses": "4",
+          "pointDifferential": "+9",
+          "points": "24",
+          "pointsAgainst": "17",
+          "pointsFor": "26",
+          "ties": "6",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "6-6-4"
+        },
+        {
+          "team": "Alavés",
+          "team_zh": "阿拉维斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "gamesPlayed": "17",
+          "losses": "5",
+          "pointDifferential": "+3",
+          "points": "24",
+          "pointsAgainst": "24",
+          "pointsFor": "27",
+          "ties": "6",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "6-6-5"
+        },
+        {
+          "team": "Espanyol",
+          "team_zh": "西班牙人",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "gamesPlayed": "17",
+          "losses": "6",
+          "pointDifferential": "+2",
+          "points": "21",
+          "pointsAgainst": "17",
+          "pointsFor": "19",
+          "ties": "6",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-6-6"
+        },
+        {
+          "team": "Rayo Vallecano",
+          "team_zh": "巴列卡诺",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "gamesPlayed": "17",
+          "losses": "8",
+          "pointDifferential": "-11",
+          "points": "21",
+          "pointsAgainst": "32",
+          "pointsFor": "21",
+          "ties": "3",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "6-3-8"
+        },
+        {
+          "team": "Racing Santander",
+          "team_zh": "桑坦德竞技",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "gamesPlayed": "17",
+          "losses": "8",
+          "pointDifferential": "-15",
+          "points": "21",
+          "pointsAgainst": "40",
+          "pointsFor": "25",
+          "ties": "3",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "6-3-8"
+        },
+        {
+          "team": "Deportivo",
+          "team_zh": "拉科鲁尼亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "gamesPlayed": "17",
+          "losses": "6",
+          "pointDifferential": "-7",
+          "points": "19",
+          "pointsAgainst": "27",
+          "pointsFor": "20",
+          "ties": "7",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "4-7-6"
+        },
+        {
+          "team": "Osasuna",
+          "team_zh": "奥萨苏纳",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "gamesPlayed": "17",
+          "losses": "8",
+          "pointDifferential": "-15",
+          "points": "19",
+          "pointsAgainst": "32",
+          "pointsFor": "17",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "5-4-8"
+        },
+        {
+          "team": "Valencia",
+          "team_zh": "瓦伦西亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "gamesPlayed": "17",
+          "losses": "8",
+          "pointDifferential": "-10",
+          "points": "17",
+          "pointsAgainst": "25",
+          "pointsFor": "15",
+          "ties": "5",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-5-8"
+        },
+        {
+          "team": "Getafe",
+          "team_zh": "赫塔费",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "gamesPlayed": "17",
+          "losses": "9",
+          "pointDifferential": "-17",
+          "points": "16",
+          "pointsAgainst": "26",
+          "pointsFor": "9",
+          "ties": "4",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "4-4-9"
+        },
+        {
+          "team": "Celta Vigo",
+          "team_zh": "塞尔塔",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "gamesPlayed": "17",
+          "losses": "7",
+          "pointDifferential": "-7",
+          "points": "14",
+          "pointsAgainst": "21",
+          "pointsFor": "14",
+          "ties": "8",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "2-8-7"
+        },
+        {
+          "team": "Levante",
+          "team_zh": "莱万特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "gamesPlayed": "17",
+          "losses": "8",
+          "pointDifferential": "-9",
+          "points": "13",
+          "pointsAgainst": "31",
+          "pointsFor": "22",
+          "ties": "7",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "2-7-8"
+        },
+        {
+          "team": "Elche",
+          "team_zh": "埃尔切",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "gamesPlayed": "17",
+          "losses": "9",
+          "pointDifferential": "-11",
+          "points": "12",
+          "pointsAgainst": "28",
+          "pointsFor": "17",
+          "ties": "6",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "2-6-9"
+        },
+        {
+          "team": "Málaga",
+          "team_zh": "马拉加",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "gamesPlayed": "17",
+          "losses": "12",
+          "pointDifferential": "-28",
+          "points": "5",
+          "pointsAgainst": "43",
+          "pointsFor": "15",
+          "ties": "5",
+          "wins": "0",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "0-5-12"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/standings-ger.1-1-zh-en-crests-social.png",
+      "filename": "standings-ger.1-1-zh-en-crests-social.png",
+      "league": "德甲",
+      "group": "2026-27 German Bundesliga",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/ger.1/standings",
+      "rows": [
+        {
+          "team": "Bayer Leverkusen",
+          "team_zh": "勒沃库森",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "gamesPlayed": "14",
+          "losses": "3",
+          "pointDifferential": "+16",
+          "points": "31",
+          "pointsAgainst": "20",
+          "pointsFor": "36",
+          "ties": "1",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "10-1-3"
+        },
+        {
+          "team": "SC Freiburg",
+          "team_zh": "弗赖堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "gamesPlayed": "14",
+          "losses": "2",
+          "pointDifferential": "+15",
+          "points": "30",
+          "pointsAgainst": "15",
+          "pointsFor": "30",
+          "ties": "3",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "9-3-2"
+        },
+        {
+          "team": "Borussia Dortmund",
+          "team_zh": "多特蒙德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "gamesPlayed": "14",
+          "losses": "2",
+          "pointDifferential": "+10",
+          "points": "30",
+          "pointsAgainst": "13",
+          "pointsFor": "23",
+          "ties": "3",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "9-3-2"
+        },
+        {
+          "team": "Bayern Munich",
+          "team_zh": "拜仁慕尼黑",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "gamesPlayed": "14",
+          "losses": "1",
+          "pointDifferential": "+21",
+          "points": "29",
+          "pointsAgainst": "13",
+          "pointsFor": "34",
+          "ties": "5",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "8-5-1"
+        },
+        {
+          "team": "RB Leipzig",
+          "team_zh": "RB莱比锡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "+15",
+          "points": "25",
+          "pointsAgainst": "23",
+          "pointsFor": "38",
+          "ties": "1",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "8-1-5"
+        },
+        {
+          "team": "FC Augsburg",
+          "team_zh": "奥格斯堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "+7",
+          "points": "21",
+          "pointsAgainst": "27",
+          "pointsFor": "34",
+          "ties": "3",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "6-3-5"
+        },
+        {
+          "team": "SV Elversberg",
+          "team_zh": "埃尔弗斯贝格",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "gamesPlayed": "14",
+          "losses": "6",
+          "pointDifferential": "-1",
+          "points": "20",
+          "pointsAgainst": "28",
+          "pointsFor": "27",
+          "ties": "2",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "6-2-6"
+        },
+        {
+          "team": "Eintracht Frankfurt",
+          "team_zh": "法兰克福",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "gamesPlayed": "14",
+          "losses": "4",
+          "pointDifferential": "-6",
+          "points": "20",
+          "pointsAgainst": "29",
+          "pointsFor": "23",
+          "ties": "5",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "5-5-4"
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "team_zh": "霍芬海姆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "0",
+          "points": "19",
+          "pointsAgainst": "25",
+          "pointsFor": "25",
+          "ties": "1",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "6-1-7"
+        },
+        {
+          "team": "Werder Bremen",
+          "team_zh": "云达不来梅",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "0",
+          "points": "19",
+          "pointsAgainst": "25",
+          "pointsFor": "25",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-4-5"
+        },
+        {
+          "team": "FC Cologne",
+          "team_zh": "科隆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "gamesPlayed": "14",
+          "losses": "5",
+          "pointDifferential": "+2",
+          "points": "17",
+          "pointsAgainst": "20",
+          "pointsFor": "22",
+          "ties": "5",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "4-5-5"
+        },
+        {
+          "team": "Mainz",
+          "team_zh": "美因茨",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-3",
+          "points": "17",
+          "pointsAgainst": "30",
+          "pointsFor": "27",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "5-2-7"
+        },
+        {
+          "team": "VfB Stuttgart",
+          "team_zh": "斯图加特",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-3",
+          "points": "17",
+          "pointsAgainst": "25",
+          "pointsFor": "22",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "5-2-7"
+        },
+        {
+          "team": "Hamburg SV",
+          "team_zh": "汉堡",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-15",
+          "points": "17",
+          "pointsAgainst": "29",
+          "pointsFor": "14",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "5-2-7"
+        },
+        {
+          "team": "SC Paderborn 07",
+          "team_zh": "帕德博恩",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-5",
+          "points": "13",
+          "pointsAgainst": "24",
+          "pointsFor": "19",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "3-4-7"
+        },
+        {
+          "team": "Schalke 04",
+          "team_zh": "沙尔克04",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "gamesPlayed": "14",
+          "losses": "7",
+          "pointDifferential": "-11",
+          "points": "13",
+          "pointsAgainst": "22",
+          "pointsFor": "11",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "3-4-7"
+        },
+        {
+          "team": "1. FC Union Berlin",
+          "team_zh": "柏林联合",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "gamesPlayed": "14",
+          "losses": "9",
+          "pointDifferential": "-25",
+          "points": "7",
+          "pointsAgainst": "37",
+          "pointsFor": "12",
+          "ties": "4",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "1-4-9"
+        },
+        {
+          "team": "Borussia Mönchengladbach",
+          "team_zh": "门兴格拉德巴赫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "gamesPlayed": "14",
+          "losses": "10",
+          "pointDifferential": "-17",
+          "points": "6",
+          "pointsAgainst": "36",
+          "pointsFor": "19",
+          "ties": "3",
+          "wins": "1",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "1-3-10"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    },
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/standings-ita.1-1-zh-en-crests-social.png",
+      "filename": "standings-ita.1-1-zh-en-crests-social.png",
+      "league": "意甲",
+      "group": "2026-2027 Italian Serie A",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/ita.1/standings",
+      "rows": [
+        {
+          "team": "Lazio",
+          "team_zh": "拉齐奥",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "gamesPlayed": "16",
+          "losses": "0",
+          "pointDifferential": "+25",
+          "points": "42",
+          "pointsAgainst": "15",
+          "pointsFor": "40",
+          "ties": "3",
+          "wins": "13",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "13-3-0"
+        },
+        {
+          "team": "Internazionale",
+          "team_zh": "国际米兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "gamesPlayed": "16",
+          "losses": "1",
+          "pointDifferential": "+23",
+          "points": "37",
+          "pointsAgainst": "25",
+          "pointsFor": "48",
+          "ties": "4",
+          "wins": "11",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "11-4-1"
+        },
+        {
+          "team": "AC Milan",
+          "team_zh": "AC米兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "gamesPlayed": "16",
+          "losses": "1",
+          "pointDifferential": "+16",
+          "points": "35",
+          "pointsAgainst": "16",
+          "pointsFor": "32",
+          "ties": "5",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "10-5-1"
+        },
+        {
+          "team": "AS Roma",
+          "team_zh": "罗马",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+24",
+          "points": "33",
+          "pointsAgainst": "17",
+          "pointsFor": "41",
+          "ties": "3",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "10-3-3"
+        },
+        {
+          "team": "Como",
+          "team_zh": "科莫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "gamesPlayed": "16",
+          "losses": "3",
+          "pointDifferential": "+12",
+          "points": "33",
+          "pointsAgainst": "14",
+          "pointsFor": "26",
+          "ties": "3",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "10-3-3"
+        },
+        {
+          "team": "Juventus",
+          "team_zh": "尤文图斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+10",
+          "points": "27",
+          "pointsAgainst": "17",
+          "pointsFor": "27",
+          "ties": "3",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "8-3-5"
+        },
+        {
+          "team": "Frosinone",
+          "team_zh": "弗罗西诺内",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+5",
+          "points": "27",
+          "pointsAgainst": "32",
+          "pointsFor": "37",
+          "ties": "3",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "8-3-5"
+        },
+        {
+          "team": "Bologna",
+          "team_zh": "博洛尼亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+4",
+          "points": "25",
+          "pointsAgainst": "18",
+          "pointsFor": "22",
+          "ties": "4",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "7-4-5"
+        },
+        {
+          "team": "Atalanta",
+          "team_zh": "亚特兰大",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+1",
+          "points": "23",
+          "pointsAgainst": "29",
+          "pointsFor": "30",
+          "ties": "5",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "6-5-5"
+        },
+        {
+          "team": "Napoli",
+          "team_zh": "那不勒斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "gamesPlayed": "16",
+          "losses": "5",
+          "pointDifferential": "+4",
+          "points": "21",
+          "pointsAgainst": "18",
+          "pointsFor": "22",
+          "ties": "6",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "5-6-5"
+        },
+        {
+          "team": "Torino",
+          "team_zh": "都灵",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "gamesPlayed": "16",
+          "losses": "7",
+          "pointDifferential": "-3",
+          "points": "19",
+          "pointsAgainst": "25",
+          "pointsFor": "22",
+          "ties": "4",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "5-4-7"
+        },
+        {
+          "team": "Monza",
+          "team_zh": "蒙扎",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "gamesPlayed": "16",
+          "losses": "9",
+          "pointDifferential": "-5",
+          "points": "19",
+          "pointsAgainst": "31",
+          "pointsFor": "26",
+          "ties": "1",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "6-1-9"
+        },
+        {
+          "team": "Cagliari",
+          "team_zh": "卡利亚里",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "gamesPlayed": "16",
+          "losses": "9",
+          "pointDifferential": "-11",
+          "points": "17",
+          "pointsAgainst": "22",
+          "pointsFor": "11",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "5-2-9"
+        },
+        {
+          "team": "Genoa",
+          "team_zh": "热那亚",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "gamesPlayed": "16",
+          "losses": "9",
+          "pointDifferential": "-12",
+          "points": "17",
+          "pointsAgainst": "27",
+          "pointsFor": "15",
+          "ties": "2",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "5-2-9"
+        },
+        {
+          "team": "Sassuolo",
+          "team_zh": "萨索洛",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "gamesPlayed": "16",
+          "losses": "9",
+          "pointDifferential": "-12",
+          "points": "15",
+          "pointsAgainst": "34",
+          "pointsFor": "22",
+          "ties": "3",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-3-9"
+        },
+        {
+          "team": "Lecce",
+          "team_zh": "莱切",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "gamesPlayed": "16",
+          "losses": "11",
+          "pointDifferential": "-18",
+          "points": "13",
+          "pointsAgainst": "33",
+          "pointsFor": "15",
+          "ties": "1",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "4-1-11"
+        },
+        {
+          "team": "Fiorentina",
+          "team_zh": "佛罗伦萨",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "gamesPlayed": "16",
+          "losses": "10",
+          "pointDifferential": "-13",
+          "points": "12",
+          "pointsAgainst": "34",
+          "pointsFor": "21",
+          "ties": "3",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "3-3-10"
+        },
+        {
+          "team": "Udinese",
+          "team_zh": "乌迪内斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "gamesPlayed": "16",
+          "losses": "10",
+          "pointDifferential": "-15",
+          "points": "12",
+          "pointsAgainst": "33",
+          "pointsFor": "18",
+          "ties": "3",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "3-3-10"
+        },
+        {
+          "team": "Venezia",
+          "team_zh": "威尼斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "gamesPlayed": "16",
+          "losses": "11",
+          "pointDifferential": "-17",
+          "points": "11",
+          "pointsAgainst": "28",
+          "pointsFor": "11",
+          "ties": "2",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "3-2-11"
+        },
+        {
+          "team": "Parma",
+          "team_zh": "帕尔马",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "gamesPlayed": "16",
+          "losses": "11",
+          "pointDifferential": "-18",
+          "points": "11",
+          "pointsAgainst": "30",
+          "pointsFor": "12",
+          "ties": "2",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "3-2-11"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    }
+  ],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-20/football-2026-12-20-social.zip",
+  "media_status": "pending"
+}
