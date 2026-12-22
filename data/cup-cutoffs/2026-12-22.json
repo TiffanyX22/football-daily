@@ -1,0 +1,12 @@
+{
+  "401928184": {
+    "at": "2026-12-22T22:08:29.618274+00:00",
+    "kickoff": "2026-12-22T20:00Z",
+    "score": [
+      "1",
+      "2"
+    ],
+    "slug": "ita.super_cup",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.super_cup/summary?event=401928184"
+  }
+}
