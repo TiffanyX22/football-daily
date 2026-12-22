@@ -604,7 +604,7 @@
     }
   },
   "2026-12-20": {
-    "status": "reserved",
+    "status": "pending",
     "strict": false,
     "attempts": 13,
     "last_attempt": "2026-12-22T13:39:33.290309-08:00",
