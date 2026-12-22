@@ -1,6 +1,7 @@
 """Daily report media and durable delivery policy (independent of SMTP)."""
 import datetime as dt
 import json
+import os
 from pathlib import Path
 import subprocess
 from publish_commit import push
@@ -50,7 +51,17 @@ def save(state):
     push()
 
 
-def phase(report, state, strict=False):
+def media_policy(entry):
+    """Scheduled retries inherit the edition's policy. New dailies allow a photo supplement."""
+    value = os.environ.get('REQUIRE_COMPLETE_MEDIA', '').strip().lower()
+    if value in ('', 'auto'):
+        return entry.get('strict', False)
+    if value not in ('true', 'false'):
+        raise ValueError('REQUIRE_COMPLETE_MEDIA must be auto, true or false')
+    return value == 'true'
+
+
+def phase(report, state, strict=None):
     day = report['day']
     if day < FIRST_DAY or report.get('partial_day'):
         return None
@@ -60,7 +71,9 @@ def phase(report, state, strict=False):
     missing = missing_media(report)
     if entry.get('status') == 'pending':
         return 'supplement' if not missing else None
-    if (strict or entry.get('strict')) and missing:
+    if strict is None:
+        strict = entry.get('strict', False)
+    if strict and missing:
         return None
     return 'initial'
 
@@ -118,7 +131,9 @@ def begin_attempt(day, now=None):
     """Record attempts before install/generation, including the first edition."""
     day = str(day)
     state = load()
-    entry = state.setdefault(day, {'status': 'waiting', 'strict': True, 'attempts': 0})
+    entry = state.setdefault(day, {'status': 'waiting', 'attempts': 0})
+    if entry.get('status') == 'waiting':
+        entry['strict'] = media_policy(entry)
     if entry.get('status') in ('reserved', 'needs_review', 'complete'):
         return
     entry['attempts'] = entry.get('attempts', 0) + 1
@@ -135,15 +150,17 @@ def retry_attempt(day):
     save(state)
 
 
-def waiting(day, strict=False):
+def waiting(day, strict=None):
     state = load()
     if day < FIRST_DAY:
         return
+    if strict is None:
+        strict = media_policy(state.get(day, {}))
     if day not in state:
         state[day] = {'status': 'waiting', 'attempts': 0, 'strict': strict}
         save(state)
-    elif strict and state[day].get('status') == 'waiting' and not state[day].get('strict'):
-        state[day]['strict'] = True
+    elif state[day].get('status') == 'waiting' and state[day].get('strict') != strict:
+        state[day]['strict'] = strict
         save(state)
 
 

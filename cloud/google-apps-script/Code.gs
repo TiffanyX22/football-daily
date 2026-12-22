@@ -22,8 +22,8 @@ function github(path, payload) {
   return response.getContentText() ? JSON.parse(response.getContentText()) : null;
 }
 
-function stateFile(name) {
-  const file = github('/contents/data/' + name);
+function stateFile(name, folder = 'data/') {
+  const file = github('/contents/' + folder + name);
   return JSON.parse(Utilities.newBlob(Utilities.base64Decode(file.content)).getDataAsString());
 }
 
@@ -43,22 +43,56 @@ function lateNotice(day, entry, now) {
   // Keep this hook as a no-op so the independent timer never sends a second email.
 }
 
+function translateName(id, english) {
+  // Retry unchanged Latin output with source detection, preserving the ESPN identity.
+  for (const source of ['en', '']) {
+    const value = LanguageApp.translate(english, source, 'zh-CN').trim();
+    if (value.length <= 100 && /[\u4e00-\u9fff]/.test(value) && !/[<>\r\n]/.test(value)) return value;
+  }
+  console.warn('No Chinese result for player ' + id);
+  return '';
+}
+
 function resolveNameRequests(now) {
   const requests = stateFile('player-name-requests.json');
-  const names = {};
-  Object.values(requests).forEach(r => Object.entries(r.players).forEach(([id, english]) => names[id] = english));
-  if (!Object.keys(names).length) return false;
+  if (!Object.keys(requests).length) return;
   const props = PropertiesService.getScriptProperties();
-  if (now.getTime() - Number(props.getProperty('name_attempt') || 0) < 600000) return true;
+  if (now.getTime() - Number(props.getProperty('name_attempt') || 0) < 600000) return;
   props.setProperty('name_attempt', String(now.getTime()));
-  const translations = [];
-  Object.entries(names).slice(0, 100).forEach(([id, english]) => {
-    const chinese = LanguageApp.translate(english, 'en', 'zh-CN').trim();
-    if (/[\u4e00-\u9fff]/.test(chinese)) translations.push({id, english, chinese});
+
+  const manual = stateFile('player-names.json', '');
+  const cache = stateFile('player-name-cache.json');
+  const names = new Map();
+  for (const request of Object.values(requests)) {
+    for (const [id, english] of Object.entries(request.players)) {
+      if (manual[id]) continue;
+      if (cache[id]) {
+        if (cache[id].english !== english) console.warn('Cache identity conflict for player ' + id);
+        continue;
+      }
+      names.set(id, names.has(id) && names.get(id) !== english ? null : english);
+    }
+  }
+  const entries = Array.from(names).filter(([id, english]) => {
+    if (!english) console.warn('Conflicting or empty player name for ' + id);
+    return Boolean(english);
   });
+  if (!entries.length) return;
+  // Rotate large queues so unresolved names cannot monopolize every batch.
+  const start = Number(props.getProperty('name_offset') || 0) % entries.length;
+  const batch = entries.slice(start).concat(entries.slice(0, start)).slice(0, 100);
+  props.setProperty('name_offset', String((start + batch.length) % entries.length));
+  const translations = [];
+  for (const [id, english] of batch) {
+    try {
+      const chinese = translateName(id, english);
+      if (chinese) translations.push({id, english, chinese});
+    } catch (error) {
+      console.warn('Translation unavailable for player ' + id);
+    }
+  }
   if (translations.length) dispatch('player-names.yml', {translations: JSON.stringify(translations)}, now);
-  console.log('Chinese name requests: ' + Object.keys(names).length + '; transliterations ready: ' + translations.length);
-  return true;
+  console.log('Player names attempted: ' + batch.length + '; ready: ' + translations.length);
 }
 
 function footballTick() {
@@ -70,12 +104,12 @@ function footballTick() {
     const deliveries = stateFile('daily-delivery.json');
     const entry = deliveries[day] || {};
     lateNotice(day, entry, now);
-    if (resolveNameRequests(now)) return;
     if (!entry.status || entry.status === 'waiting') dispatch('daily.yml', {report_date: day}, now);
     // Google egress may be blocked by ESPN. GitHub performs the lightweight
     // match check itself; the Google timer only uses the GitHub API.
     dispatch('real-madrid.yml', {}, now);
-    console.log('Checked football delivery for ' + day + '; Madrid cloud check scheduled when due');
+    // Dispatch time-sensitive checks before any potentially slow translation calls.
+    resolveNameRequests(now);
   } finally { lock.releaseLock(); }
 }
 

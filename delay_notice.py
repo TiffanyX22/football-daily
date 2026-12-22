@@ -61,12 +61,17 @@ def build_message(day, items, sender, recipient):
 
 def notify(day, report=None, now=None, dry_run=None):
     now = now or dt.datetime.now(LA)
-    items = missing_items(report)
-    if not items or (report and report.get('partial_day')):
-        print('No delay notice: report materials complete or manual preview')
+    if report and report.get('partial_day'):
         return False
     state = delivery.load()
     entry = state.get(day, {})
+    strict = delivery.media_policy(entry)
+    # Optional photos are listed in the initial email, not in a separate delay alert.
+    if report and not strict and not report.get('errors') and not missing_names(report):
+        return False
+    items = missing_items(report)
+    if not items:
+        return False
     if not due(day, entry, now):
         print('No duplicate or premature delay notice')
         return False
@@ -84,7 +89,7 @@ def notify(day, report=None, now=None, dry_run=None):
     try:
         with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context(), timeout=60) as smtp:
             smtp.login(sender, password.replace(' ', ''))
-            entry = state.setdefault(day, {'status': 'waiting', 'strict': True, 'attempts': 0})
+            entry = state.setdefault(day, {'status': 'waiting', 'strict': strict, 'attempts': 0})
             notice = {'status': 'reserved', 'reserved_at': now.isoformat(), 'missing': items}
             entry['delay_notice'] = notice
             # Persist BEFORE SMTP DATA; an ambiguous response must never cause a duplicate.

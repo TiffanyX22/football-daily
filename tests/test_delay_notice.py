@@ -77,3 +77,12 @@ class DelayNoticeTests(unittest.TestCase):
 
     def test_missing_report_explains_scan_is_incomplete(self):
         self.assertIn('比赛数据或图文生成尚未完成',notice.missing_items(None)[0])
+
+    def test_optional_photos_do_not_trigger_separate_delay_email(self):
+        report = fixture()
+        report['matches'][0]['timeline'][0]['player']['name_zh'] = '球员'
+        now = dt.datetime(2026, 11, 30, tzinfo=dt.timezone.utc)
+        with patch.dict(os.environ, REQUIRE_COMPLETE_MEDIA='false'), \
+             patch('daily_delivery.load', return_value={}), patch('delay_notice.smtplib.SMTP_SSL') as smtp:
+            self.assertFalse(notice.notify(report['day'], report, now))
+            smtp.assert_not_called()

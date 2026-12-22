@@ -45,10 +45,11 @@ on:
         default: false
         type: boolean
       require_complete_media:
-        description: 'Compatibility input; daily email requires one verified photo per match. Galleries and video are for the Madrid worker.'
+        description: 'Wait for all photos? auto preserves prior policy and allows photo supplements for new reports.'
         required: false
-        default: false
-        type: boolean
+        type: choice
+        options: ['auto', 'true', 'false']
+        default: 'auto'
 
 permissions:
   contents: write
@@ -80,6 +81,7 @@ jobs:
         run: python cup_cutoff.py
       - name: Lock report date and build timestamp
         env:
+          REQUIRE_COMPLETE_MEDIA: ${{ inputs.require_complete_media }}
           MATERIALS_CHANGED: ${{ github.event_name == 'push' }}
           REQUESTED_DATE: ${{ inputs.report_date }}
           PREVIEW: ${{ inputs.partial_day }}
@@ -143,6 +145,7 @@ jobs:
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
+          REQUIRE_COMPLETE_MEDIA: ${{ inputs.require_complete_media }}
         run: python delay_notice.py --date "$REPORT_DATE"
       - name: Preserve daily history
         if: env.REPORT_DATE != ''
@@ -176,7 +179,7 @@ jobs:
           REQUIRE_COMPLETE_MEDIA: ${{ inputs.require_complete_media }}
         run: |
           if [ -n "$SMTP_USERNAME" ] && [ -n "$SMTP_PASSWORD" ] && [ -n "$REPORT_EMAIL" ]; then
-            python -c "import os; from daily_delivery import waiting; waiting(os.environ['REPORT_DATE'], True)"
+            python -c "import os; from daily_delivery import waiting; waiting(os.environ['REPORT_DATE'])"
           fi
       - name: Email PNG and ZIP attachments
         if: env.REPORT_DATE != '' && inputs.partial_day != true

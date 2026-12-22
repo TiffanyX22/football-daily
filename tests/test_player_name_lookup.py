@@ -33,3 +33,22 @@ class NameLookupTests(unittest.TestCase):
             require_names(report)
         report['matches'][0]['timeline'][0]['player']['name_zh'] = '测试姓名'
         require_names(report)
+
+    def test_ayhan_backfill_marks_only_schalke_for_render_and_clears_its_queue(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from player_name_lookup import queue_missing
+        player = {'id': '403400', 'name': 'Mert Can Ayhan', 'name_zh': '', 'number': '43'}
+        report = {'day': '2026-12-20', 'matches': [
+            {'id': '401884693', 'timeline': [{'player': player}]}, {'id': 'other'}]}
+        with TemporaryDirectory() as tmp, patch('player_name_lookup.lookup') as lookup:
+            path = Path(tmp) / 'requests.json'
+            path.write_text(json.dumps({'other': {'players': {'1': 'Other'}}}))
+            self.assertTrue(queue_missing(report, path=path))
+            self.assertEqual(enrich_report(report), {'401884693'})
+            self.assertEqual(player['name_zh'], '梅尔特詹·艾汉')
+            self.assertEqual(player['name'], 'Mert Can Ayhan')
+            self.assertFalse(queue_missing(report, path=path))
+            self.assertEqual(set(json.loads(path.read_text())), {'other'})
+            lookup.assert_not_called()

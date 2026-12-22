@@ -230,19 +230,74 @@ class DailyDeliveryTests(unittest.TestCase):
                 mail_report.main()
                 self.assertEqual(smtp.send_message.call_count, 1)
 
-    def test_missing_media_is_held_even_when_environment_requests_non_strict(self):
-        report = fixture()
-        with tempfile.TemporaryDirectory() as temp:
-            root = Path(temp)
-            (root/'reports').mkdir()
-            (root/'reports'/'2026-11-25.json').write_text(json.dumps(report))
-            with patch.dict(os.environ, {'REQUIRE_COMPLETE_MEDIA':'false'}), patch('sys.argv',
-                 ['mail_report.py','--date','2026-11-25','--out',temp]), \
-                 patch('daily_delivery.load', return_value={}), patch('daily_delivery.waiting') as waiting, \
-                 patch('mail_report.smtplib.SMTP_SSL') as smtp:
+    def test_media_policy_persists_per_edition_and_respects_explicit_override(self):
+        day = '2026-12-20'
+        state = {day: {'status': 'waiting', 'strict': True}}
+        with patch('daily_delivery.load', return_value=state), patch('daily_delivery.save'):
+            for setting, expected in [('auto', True), ('false', False), ('', False), ('true', True)]:
+                with patch.dict(os.environ, REQUIRE_COMPLETE_MEDIA=setting):
+                    delivery.begin_attempt(day)
+                    self.assertIs(state[day]['strict'], expected)
+                    self.assertEqual(delivery.phase(fixture(), {'2026-11-25': state[day]}),
+                                     None if expected else 'initial')
+            with patch.dict(os.environ, REQUIRE_COMPLETE_MEDIA='auto'):
+                delivery.begin_attempt('2026-12-21')
+                self.assertFalse(state['2026-12-21']['strict'])
+            with patch.dict(os.environ, REQUIRE_COMPLETE_MEDIA='typo'), self.assertRaises(ValueError):
+                delivery.media_policy({})
+
+    def mail_fixture(self):
+        temp = self.enterContext(tempfile.TemporaryDirectory())
+        day = '2026-11-25'
+        path = Path(temp) / 'reports' / (day + '.json')
+        path.parent.mkdir()
+        self.enterContext(patch.dict(os.environ, SMTP_USERNAME='a@example.invalid', SMTP_PASSWORD='test',
+                                     REPORT_EMAIL='b@example.invalid', REQUIRE_COMPLETE_MEDIA='false'))
+        self.enterContext(patch('sys.argv', ['mail_report.py', '--date', day, '--out', temp]))
+        state = {day: {'status': 'waiting', 'strict': True}}
+        self.enterContext(patch('daily_delivery.load', return_value=state))
+        self.enterContext(patch('daily_delivery.save'))
+        self.enterContext(patch('mail_report.build_messages', return_value=[MagicMock()]))
+        transport = self.enterContext(patch('mail_report.smtplib.SMTP_SSL'))
+        transport.return_value.__enter__.return_value.send_message.return_value = {}
+        return path, state[day], transport
+
+    def test_non_strict_sends_once_then_supplements_once(self):
+        path, entry, transport = self.mail_fixture()
+        path.write_text(json.dumps(fixture()))
+        with patch('delay_notice.notify') as notice:
+            mail_report.main()
+            self.assertEqual((entry['status'], entry['phase']), ('pending', 'initial'))
+            mail_report.main()
+            self.assertEqual(transport.call_count, 1)
+            path.write_text(json.dumps(fixture(False)))
+            mail_report.main()
+            self.assertEqual((entry['status'], entry['phase']), ('complete', 'supplement'))
+            mail_report.main()
+            self.assertEqual(transport.call_count, 2)
+            notice.assert_not_called()
+
+    def test_media_flag_never_bypasses_names_data_or_reservations(self):
+        path, entry, transport = self.mail_fixture()
+        with patch('delay_notice.notify') as notice:
+            for reason in ('errors', 'names', 'strict'):
+                report = fixture()
+                if reason == 'errors':
+                    report['errors'] = ['score mismatch']
+                elif reason == 'names':
+                    report['matches'][0]['timeline'] = [{'player': {'id': '1', 'name': 'Missing'}}]
+                else:
+                    os.environ['REQUIRE_COMPLETE_MEDIA'] = 'true'
+                path.write_text(json.dumps(report))
                 mail_report.main()
-                smtp.assert_not_called()
-                waiting.assert_called_once_with('2026-11-25', strict=True)
+                self.assertEqual(entry['status'], 'waiting')
+            self.assertEqual(notice.call_count, 3)
+            os.environ['REQUIRE_COMPLETE_MEDIA'] = 'false'
+            for status in ('reserved', 'needs_review', 'complete'):
+                entry['status'] = status
+                mail_report.main()
+                self.assertEqual(entry['status'], status)
+        transport.assert_not_called()
 
     def test_material_backoff_applies_to_every_retry_entry(self):
         now = dt.datetime(2026,11,29,17,tzinfo=dt.timezone.utc)

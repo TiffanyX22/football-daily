@@ -27,3 +27,52 @@ test('active run and cooldown prevent duplicate dispatches',()=>{
  assert.equal(ctx.dispatch('daily.yml',{},new Date()),false);
  assert.equal(calls.filter(c=>c.payload).length,1);
 });
+
+function timer(players, translate, cache = {}, manual = {}) {
+  const {ctx, memory} = setup();
+  const calls = [];
+  ctx.LockService = {getScriptLock: () => ({tryLock: () => true, releaseLock() {}})};
+  ctx.stateFile = name => ({
+    'daily-delivery.json': {},
+    'player-name-requests.json': {daily: {players}},
+    'player-name-cache.json': cache,
+    'player-names.json': manual
+  })[name];
+  ctx.LanguageApp = {translate};
+  ctx.dispatch = (workflow, inputs) => calls.push([workflow, inputs]);
+  return {ctx, memory, calls};
+}
+
+test('untranslated name, cooldown and translation outage leave both checks running', () => {
+  for (const translate of [name => name, () => {throw Error('quota');}]) {
+    const {ctx, calls} = timer({'403400': 'Mert Can Ayhan'}, translate);
+    ctx.footballTick();
+    ctx.footballTick();
+    assert.deepEqual(calls.map(c => c[0]), ['daily.yml','real-madrid.yml','daily.yml','real-madrid.yml']);
+  }
+});
+
+test('skip cached and curated names, isolate failures and preserve original identity on fallback', () => {
+  const tried = [];
+  const {ctx, calls} = timer({'1':'Old', '2':'Manual', '3':'Bad', '4':'Player Name'},
+    (name, source) => {
+      tried.push([name, source]);
+      if (name === 'Bad') throw Error('unavailable');
+      return source ? name : '球员';
+    }, {'1':{english:'Old', chinese:'原名'}}, {'2':'人工'});
+  ctx.footballTick();
+  assert.deepEqual(tried, [['Bad','en'],['Player Name','en'],['Player Name','']]);
+  assert.equal(calls[2][0], 'player-names.yml');
+  assert.deepEqual(JSON.parse(calls[2][1].translations), [{id:'4',english:'Player Name',chinese:'球员'}]);
+});
+
+test('large unresolved queue does not starve player 101', () => {
+  const players = Object.fromEntries(Array.from({length:101}, (_,i) => [i+1, 'Name '+(i+1)]));
+  const {ctx, calls} = timer(players, name => name === 'Name 101' ? '球员' : name);
+  ctx.console = {log(){}, warn(){}};
+  const now = Date.now();
+  ctx.resolveNameRequests(new Date(now));
+  ctx.resolveNameRequests(new Date(now + 600000));
+  assert.equal(calls.length, 1);
+  assert.equal(JSON.parse(calls[0][1].translations)[0].id, '101');
+});
