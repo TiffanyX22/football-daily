@@ -7,38 +7,81 @@ import subprocess
 from publish_commit import push
 
 
+def valid_chinese(value):
+    return (isinstance(value, str) and len(value) <= 100
+            and any('\u4e00' <= c <= '\u9fff' for c in value)
+            and not any(c in value for c in '<>\r\n'))
+
+
 def merge(requests, cache, entries):
-    allowed = {str(pid): name for request in requests.values() for pid, name in request['players'].items()}
+    """Validate the whole callback before adding unique, newly requested names."""
     if not isinstance(entries, list) or len(entries) > 100:
         raise ValueError('Expected at most 100 requested player names')
-    updated = 0
+    allowed = {}
+    for request in requests.values():
+        for pid, name in request['players'].items():
+            allowed.setdefault(str(pid), set()).add(name)
+
+    pending = {}
     for entry in entries:
+        if not isinstance(entry, dict) or type(entry.get('id')) not in (str, int):
+            raise ValueError('Invalid player identity')
         pid = str(entry['id'])
-        chinese = entry.get('chinese', '').strip()
-        if allowed.get(pid) != entry.get('english'):
-            raise ValueError('Player identity is not in the current request queue')
-        if not chinese or len(chinese) > 100 or not any('\u4e00' <= c <= '\u9fff' for c in chinese) or any(c in chinese for c in '<>\r\n'):
+        english = entry.get('english')
+        if not pid.strip() or not isinstance(english, str) or not english.strip():
+            raise ValueError('Invalid player identity')
+        if pid in allowed and allowed[pid] != {english}:
+            raise ValueError('Player identity conflicts with the current request queue')
+        if not valid_chinese(entry.get('chinese')):
             raise ValueError('Invalid Chinese transliteration')
-        cache[pid] = {'english': entry['english'], 'chinese': chinese, 'kind': 'transliteration',
-                      'source': 'Google Apps Script LanguageApp', 'updated_at': dt.datetime.now(dt.timezone.utc).isoformat()}
-        updated += 1
-    return updated
+        chinese = entry['chinese'].strip()
+
+        # A queued run may check out main after an earlier import cleared its IDs.
+        if pid in cache or pid in pending:
+            previous = cache[pid] if pid in cache else pending[pid]
+            if (not isinstance(previous, dict) or previous.get('english') != english
+                    or previous.get('chinese') != chinese):
+                raise ValueError('Conflicting player identity or transliteration')
+            continue
+        if pid not in allowed:
+            raise ValueError('Player identity is not in the current request queue')
+        pending[pid] = {
+            'english': english, 'chinese': chinese, 'kind': 'transliteration',
+            'source': 'Google Apps Script LanguageApp',
+            'updated_at': dt.datetime.now(dt.timezone.utc).isoformat(),
+        }
+    cache.update(pending)
+    return len(pending)
+
+
+def newly_complete(players, cache, added):
+    if added.isdisjoint(players):
+        return False
+    for pid, name in players.items():
+        record = cache.get(pid)
+        if not isinstance(record, dict) or record.get('english') != name or not valid_chinese(record.get('chinese')):
+            return False
+    return True
 
 
 def main():
-    requests = json.loads(Path('data/player-name-requests.json').read_text())
+    requests_path = Path('data/player-name-requests.json')
+    requests = json.loads(requests_path.read_text())
     cache_path = Path('data/player-name-cache.json')
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     entries = json.loads(os.environ['TRANSLATED_NAMES'])
-    # A delayed duplicate is harmless after the first import cleared its queue.
-    if not requests:
-        print('No player name requests pending')
+    existing = set(cache)
+    if not merge(requests, cache, entries):
+        print('No new player names to import')
         return
-    merge(requests, cache, entries)
-    complete = [r for r in requests.values() if all(cache.get(str(pid), {}).get('english') == name for pid, name in r['players'].items())]
-    requests = {k: r for k, r in requests.items() if r not in complete}
+    added = cache.keys() - existing
+    complete = []
+    for key, request in list(requests.items()):
+        if newly_complete(request['players'], cache, added):
+            complete.append(requests.pop(key))
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + '\n')
-    Path('data/player-name-requests.json').write_text(json.dumps(requests, ensure_ascii=False, indent=2) + '\n')
+    if complete:
+        requests_path.write_text(json.dumps(requests, ensure_ascii=False, indent=2) + '\n')
     subprocess.run(['git', 'add', 'data/player-name-cache.json', 'data/player-name-requests.json'], check=True)
     changed = subprocess.run(['git', 'diff', '--cached', '--quiet']).returncode != 0
     if changed:

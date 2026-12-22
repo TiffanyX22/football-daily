@@ -140,20 +140,20 @@ def main():
     folder = Path(args.out)
     report = json.loads((folder / 'reports' / f'{args.date}.json').read_text())
     from player_name_lookup import require_names, missing_names
-    from daily_delivery import load, save, phase, missing_media, waiting
+    from daily_delivery import load, save, phase, missing_media, waiting, media_policy
     if missing_names(report):
         if not args.dry_run:
-            waiting(report['day'], strict=True)
+            waiting(report['day'])
             from delay_notice import notify
             notify(report['day'], report)
         print('Email held: waiting for Chinese player names; this is not a transport failure')
         return
     require_names(report)
-    strict = True  # Every daily delivery needs real match photos; highlights are optional here.
     if not args.dry_run:
         state = load()
-        if missing_media(report) or report.get('errors'):
-            waiting(report['day'], strict=True)
+        strict = media_policy(state.get(report['day'], {}))
+        if report.get('errors') or ((strict or args.correction) and missing_media(report)):
+            waiting(report['day'])
             from delay_notice import notify
             notify(report['day'], report)
             print('Email held: waiting for real match photos and verified match data')
@@ -166,8 +166,6 @@ def main():
         else:
             selected = phase(report, state, strict)
         if not selected:
-            if strict and missing_media(report) and not report.get('partial_day'):
-                waiting(report['day'], strict=True)
             print('No new email delivery eligible')
             return
         report['delivery_phase'] = selected
