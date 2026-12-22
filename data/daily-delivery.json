@@ -604,7 +604,7 @@
     }
   },
   "2026-12-20": {
-    "status": "waiting",
+    "status": "reserved",
     "strict": false,
     "attempts": 13,
     "last_attempt": "2026-12-22T13:39:33.290309-08:00",
@@ -640,7 +640,10 @@
         "朗斯 / Lens vs Reipertswiller / Reipertswiller：缺已核实配图；海报未嵌入图片；缺球员中文名：Michaël Cuisance"
       ],
       "sent_at": "2026-12-20T16:04:20.816192-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 2,
+    "accepted": 0
   },
   "2026-12-21": {
     "status": "complete",
