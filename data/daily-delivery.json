@@ -653,5 +653,11 @@
     "phase": "initial",
     "total": 1,
     "accepted": 1
+  },
+  "2026-12-22": {
+    "status": "waiting",
+    "attempts": 1,
+    "strict": false,
+    "last_attempt": "2026-12-22T16:03:28.063814-08:00"
   }
 }
