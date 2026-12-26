@@ -682,7 +682,7 @@
     "accepted": 1
   },
   "2026-12-25": {
-    "status": "reserved",
+    "status": "complete",
     "attempts": 1,
     "strict": false,
     "last_attempt": "2026-12-25T16:03:18.256353-08:00",
