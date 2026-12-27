@@ -7052,5 +7052,33 @@
     "english": "Olivier Boscagli",
     "chinese": "奧利維爾·博斯卡利",
     "source": "https://www.wikidata.org/wiki/Q19968607"
+  },
+  "168424": {
+    "english": "John Egan",
+    "chinese": "约翰·伊根",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-27T00:08:21.067002+00:00"
+  },
+  "304242": {
+    "english": "Yasin Ayari",
+    "chinese": "亚辛·阿亚里",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-27T00:08:21.067029+00:00"
+  },
+  "340240": {
+    "english": "Noah Sadiki",
+    "chinese": "诺亚·萨迪基",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-27T00:08:21.067034+00:00"
+  },
+  "387460": {
+    "english": "Tymur Tutierov",
+    "chinese": "蒂穆尔·图捷罗夫",
+    "kind": "transliteration",
+    "source": "Google Apps Script LanguageApp",
+    "updated_at": "2026-12-27T00:08:21.067038+00:00"
   }
 }
