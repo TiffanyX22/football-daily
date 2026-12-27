@@ -691,7 +691,7 @@
     "accepted": 1
   },
   "2026-12-26": {
-    "status": "waiting",
+    "status": "reserved",
     "attempts": 2,
     "strict": false,
     "last_attempt": "2026-12-26T16:08:59.489681-08:00",
@@ -704,6 +704,9 @@
         "赫尔城 / Hull City vs 利物浦 / Liverpool：缺球员中文名：John Egan"
       ],
       "sent_at": "2026-12-26T16:03:49.213121-08:00"
-    }
+    },
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   }
 }
