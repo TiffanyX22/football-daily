@@ -3,7 +3,7 @@
   "start": "2026-12-25T16:00:00-08:00",
   "end": "2026-12-26T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-26T16:03:36.708046-08:00",
+  "generated": "2026-12-26T16:09:18.466802-08:00",
   "matches": [
     {
       "id": "401878737",
@@ -239,8 +239,9 @@
           "player": {
             "id": "304242",
             "name": "Yasin Ayari",
-            "name_zh": "",
-            "number": "26"
+            "name_zh": "亚辛·阿亚里",
+            "number": "26",
+            "name_zh_kind": "transliteration"
           },
           "assist": null,
           "scoring": true,
@@ -385,14 +386,16 @@
           "player": {
             "id": "340240",
             "name": "Noah Sadiki",
-            "name_zh": "",
-            "number": "27"
+            "name_zh": "诺亚·萨迪基",
+            "number": "27",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "387460",
             "name": "Tymur Tutierov",
-            "name_zh": "",
-            "number": "57"
+            "name_zh": "蒂穆尔·图捷罗夫",
+            "number": "57",
+            "name_zh_kind": "transliteration"
           },
           "scoring": true,
           "text": "Goal! Everton 0, Sunderland 2. Noah Sadiki (Sunderland) right footed shot from outside the box to the top right corner. Assisted by Tymur Tutierov."
@@ -479,8 +482,9 @@
           "player": {
             "id": "168424",
             "name": "John Egan",
-            "name_zh": "",
-            "number": "15"
+            "name_zh": "约翰·伊根",
+            "number": "15",
+            "name_zh_kind": "transliteration"
           },
           "assist": {
             "id": "250478",
