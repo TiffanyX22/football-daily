@@ -696,13 +696,14 @@
     "strict": false,
     "last_attempt": "2026-12-26T16:03:21.177514-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2026-12-26T16:03:47.174124-08:00",
       "missing": [
         "富勒姆 / Fulham vs 布莱顿 / Brighton & Hove Albion：缺球员中文名：Yasin Ayari",
         "埃弗顿 / Everton vs 桑德兰 / Sunderland：缺球员中文名：Noah Sadiki、Tymur Tutierov",
         "赫尔城 / Hull City vs 利物浦 / Liverpool：缺球员中文名：John Egan"
-      ]
+      ],
+      "sent_at": "2026-12-26T16:03:49.213121-08:00"
     }
   }
 }
