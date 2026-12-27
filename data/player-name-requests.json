@@ -1,1 +1,12 @@
-{}
+{
+  "daily:2026-12-26": {
+    "kind": "daily",
+    "day": "2026-12-26",
+    "players": {
+      "304242": "Yasin Ayari",
+      "340240": "Noah Sadiki",
+      "387460": "Tymur Tutierov",
+      "168424": "John Egan"
+    }
+  }
+}
