@@ -7080,5 +7080,20 @@
     "kind": "transliteration",
     "source": "Google Apps Script LanguageApp",
     "updated_at": "2026-12-27T00:08:21.067038+00:00"
+  },
+  "219362": {
+    "english": "Daichi Kamada",
+    "chinese": "鎌田大地",
+    "source": "https://www.wikidata.org/wiki/Q20039495"
+  },
+  "308947": {
+    "english": "Malo Gusto",
+    "chinese": "马洛·古斯托",
+    "source": "https://www.wikidata.org/wiki/Q78752401"
+  },
+  "246954": {
+    "english": "Ephron Mason-Clark",
+    "chinese": "艾夫隆·梅森-克拉克",
+    "source": "https://www.wikidata.org/wiki/Q27107132"
   }
 }
