@@ -713,6 +713,13 @@
     "status": "waiting",
     "attempts": 1,
     "strict": false,
-    "last_attempt": "2026-12-27T16:41:25.732974-08:00"
+    "last_attempt": "2026-12-27T16:41:25.732974-08:00",
+    "delay_notice": {
+      "status": "reserved",
+      "reserved_at": "2026-12-27T16:44:57.888559-08:00",
+      "missing": [
+        "考文垂 / Coventry City vs 切尔西 / Chelsea：缺球员中文名：João Pedro"
+      ]
+    }
   }
 }
