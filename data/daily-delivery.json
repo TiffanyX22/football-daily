@@ -733,9 +733,12 @@
     "accepted": 1
   },
   "2026-12-29": {
-    "status": "waiting",
+    "status": "reserved",
     "attempts": 1,
     "strict": false,
-    "last_attempt": "2026-12-29T16:28:24.987004-08:00"
+    "last_attempt": "2026-12-29T16:28:24.987004-08:00",
+    "phase": "initial",
+    "total": 1,
+    "accepted": 0
   }
 }
