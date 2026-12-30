@@ -29,6 +29,16 @@
     "slug": "eng.1",
     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879188"
   },
+  "401879189": {
+    "at": "2026-12-30T22:59:42.644708+00:00",
+    "kickoff": "2026-12-30T20:15Z",
+    "score": [
+      "0",
+      "4"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879189"
+  },
   "401879191": {
     "at": "2026-12-30T22:04:42.543584+00:00",
     "kickoff": "2026-12-30T19:30Z",
@@ -48,5 +58,15 @@
     ],
     "slug": "eng.1",
     "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879193"
+  },
+  "401879194": {
+    "at": "2026-12-30T22:59:42.644708+00:00",
+    "kickoff": "2026-12-30T20:15Z",
+    "score": [
+      "2",
+      "5"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879194"
   }
 }
