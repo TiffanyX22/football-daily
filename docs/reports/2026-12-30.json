@@ -3,7 +3,7 @@
   "start": "2026-12-29T16:00:00-08:00",
   "end": "2026-12-30T16:00:00-08:00",
   "partial_day": false,
-  "generated": "2026-12-30T18:40:19.718003-08:00",
+  "generated": "2026-12-30T19:28:30.546642-08:00",
   "matches": [
     {
       "id": "401878730",
@@ -795,7 +795,7 @@
           "player": {
             "id": "234306",
             "name": "Federico Chiesa",
-            "name_zh": "",
+            "name_zh": "费代里科·基耶萨",
             "number": "14"
           },
           "assist": null,
@@ -809,7 +809,7 @@
           "player": {
             "id": "350661",
             "name": "Lewis Koumas",
-            "name_zh": "",
+            "name_zh": "劉易斯·庫馬斯",
             "number": "67"
           },
           "assist": {
