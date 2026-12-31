@@ -1,0 +1,1803 @@
+{
+  "day": "2026-12-30",
+  "start": "2026-12-29T16:00:00-08:00",
+  "end": "2026-12-30T16:00:00-08:00",
+  "partial_day": false,
+  "generated": "2026-12-30T17:47:16.255345-08:00",
+  "matches": [
+    {
+      "id": "401878730",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "score": "1–3",
+      "kickoff": "2026-12-30T11:30:00-08:00",
+      "finished": "2026-12-30T13:25:26-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401878730/brentford-coventry-city",
+      "timeline": [
+        {
+          "minute": "5'",
+          "type": "Goal",
+          "players": "Jaidon Anthony",
+          "player": {
+            "id": "307657",
+            "name": "Jaidon Anthony",
+            "name_zh": "查當·安東尼",
+            "number": "19"
+          },
+          "assist": {
+            "id": "301894",
+            "name": "Igor Thiago",
+            "name_zh": "伊戈尔·蒂亚戈",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Coventry City 0, Brentford 1. Jaidon Anthony (Brentford) right footed shot from the centre of the box to the bottom right corner. Assisted by Igor Thiago."
+        },
+        {
+          "minute": "27'",
+          "type": "Goal",
+          "players": "Jack Rudoni",
+          "player": {
+            "id": "286967",
+            "name": "Jack Rudoni",
+            "name_zh": "杰克·鲁多尼",
+            "number": "5",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "281139",
+            "name": "Milan van Ewijk",
+            "name_zh": "",
+            "number": "27"
+          },
+          "scoring": true,
+          "text": "Goal! Coventry City 1, Brentford 1. Jack Rudoni (Coventry City) right footed shot from the right side of the box to the bottom left corner. Assisted by Milan van Ewijk."
+        },
+        {
+          "minute": "45'",
+          "type": "Penalty - Scored",
+          "players": "Igor Thiago",
+          "player": {
+            "id": "301894",
+            "name": "Igor Thiago",
+            "name_zh": "伊戈尔·蒂亚戈",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Coventry City 1, Brentford 2. Igor Thiago (Brentford) converts the penalty with a right footed shot to the centre of the goal."
+        },
+        {
+          "minute": "66'",
+          "type": "Red Card",
+          "players": "Frank Onyeka",
+          "player": {
+            "id": "258491",
+            "name": "Frank Onyeka",
+            "name_zh": "弗蘭克·安耶卡",
+            "number": "16"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Second yellow card to Frank Onyeka (Coventry City) for a bad foul."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Fábio Carvalho",
+          "player": {
+            "id": "231049",
+            "name": "Fábio Carvalho",
+            "name_zh": "法比奥·卡瓦略",
+            "number": "14",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Coventry City 1, Brentford 3. Fábio Carvalho (Brentford) right footed shot from very close range to the centre of the goal."
+        }
+      ],
+      "photos": [],
+      "team_aliases": {
+        "home": [
+          "Coventry",
+          "COV"
+        ],
+        "away": [
+          "Brentford",
+          "BRE"
+        ]
+      },
+      "team_logos": {
+        "Coventry City": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "Brentford": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Coventry City：16分，第17名，已赛18场，距本组榜首25分。",
+        "Brentford：29分，第6名，已赛18场，距本组榜首12分。"
+      ],
+      "impact": "Coventry City本场获得0分，Brentford获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401878730-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401878730-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401878730-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401878730-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": false,
+        "team_crests_embedded": 2
+      },
+      "media_missing": [
+        "缺已核实配图",
+        "海报未嵌入图片"
+      ]
+    },
+    {
+      "id": "401879187",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "score": "2–2",
+      "kickoff": "2026-12-30T11:30:00-08:00",
+      "finished": "2026-12-30T13:26:47-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united",
+      "timeline": [
+        {
+          "minute": "10'",
+          "type": "Goal",
+          "players": "Harvey Barnes",
+          "player": {
+            "id": "243386",
+            "name": "Harvey Barnes",
+            "name_zh": "哈维·巴恩斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Newcastle United 1, Nottingham Forest 0. Harvey Barnes (Newcastle United) left footed shot from the centre of the box to the bottom left corner."
+        },
+        {
+          "minute": "20'",
+          "type": "Goal - Header",
+          "players": "Harvey Barnes",
+          "player": {
+            "id": "243386",
+            "name": "Harvey Barnes",
+            "name_zh": "哈维·巴恩斯",
+            "number": "11",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "303444",
+            "name": "Malick Thiaw",
+            "name_zh": "马利克·蒂奥",
+            "number": "12",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Newcastle United 2, Nottingham Forest 0. Harvey Barnes (Newcastle United) header from the centre of the box to the bottom right corner. Assisted by Malick Thiaw with a headed pass following a set piece situation."
+        },
+        {
+          "minute": "49'",
+          "type": "Goal",
+          "players": "Liam Delap",
+          "player": {
+            "id": "307114",
+            "name": "Liam Delap",
+            "name_zh": "利亚姆·德拉普",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Newcastle United 2, Nottingham Forest 1. Liam Delap (Nottingham Forest) right footed shot from the centre of the box to the bottom left corner."
+        },
+        {
+          "minute": "62'",
+          "type": "Goal",
+          "players": "Morgan Gibbs-White",
+          "player": {
+            "id": "243396",
+            "name": "Morgan Gibbs-White",
+            "name_zh": "摩根·吉布斯-怀特",
+            "number": "10"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Newcastle United 2, Nottingham Forest 2. Morgan Gibbs-White (Nottingham Forest) left footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "minute": "90'+3'",
+          "type": "Red Card",
+          "players": "Dan Burn",
+          "player": {
+            "id": "198138",
+            "name": "Dan Burn",
+            "name_zh": "",
+            "number": "33"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Dan Burn (Newcastle United) is shown the red card for violent conduct."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765820_1296x729_16-9.jpg",
+          "caption": "Nottingham Forest's Liam Delap celebrates scoring",
+          "credit": "Owen Humphreys/PA Images via Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879187"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Newcastle",
+          "NEW"
+        ],
+        "away": [
+          "Nottm Forest",
+          "NFO"
+        ]
+      },
+      "team_logos": {
+        "Newcastle United": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "Nottingham Forest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Newcastle United：26分，第9名，已赛18场，距本组榜首15分。",
+        "Nottingham Forest：19分，第13名，已赛18场，距本组榜首22分。"
+      ],
+      "impact": "Newcastle United本场获得1分，Nottingham Forest获得1分。",
+      "poster_pages": [
+        {
+          "filename": "401879187-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879187-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879187-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879187-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879188",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "score": "2–0",
+      "kickoff": "2026-12-30T11:30:00-08:00",
+      "finished": "2026-12-30T13:25:19-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united",
+      "timeline": [
+        {
+          "minute": "2'",
+          "type": "Goal",
+          "players": "Marcus Rashford",
+          "player": {
+            "id": "230945",
+            "name": "Marcus Rashford",
+            "name_zh": "马库斯·拉什福德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "271170",
+            "name": "Bryan Mbeumo",
+            "name_zh": "布莱恩·姆贝莫",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Manchester United 1, Sunderland 0. Marcus Rashford (Manchester United) left footed shot from the centre of the box to the top left corner. Assisted by Bryan Mbeumo."
+        },
+        {
+          "minute": "67'",
+          "type": "Goal",
+          "players": "Bruno Fernandes",
+          "player": {
+            "id": "124091",
+            "name": "Bruno Fernandes",
+            "name_zh": "布鲁诺·费尔南德斯",
+            "number": "8"
+          },
+          "assist": {
+            "id": "230945",
+            "name": "Marcus Rashford",
+            "name_zh": "马库斯·拉什福德",
+            "number": "9",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Manchester United 2, Sunderland 0. Bruno Fernandes (Manchester United) right footed shot from the left side of the box to the bottom right corner. Assisted by Marcus Rashford."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765808_1296x729_16-9.jpg",
+          "caption": "Manchester United's English striker #09 Marcus Rashford (C) celebrates scoring the team's first goal during the English Premier League football match between Manchester United and Sunderland at Old Trafford in Manchester, north west England, on December 3",
+          "credit": "Oli SCARFF / AFP via Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879188"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Man Utd",
+          "MAN"
+        ],
+        "away": [
+          "Sunderland",
+          "SUN"
+        ]
+      },
+      "team_logos": {
+        "Manchester United": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "Sunderland": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Manchester United：17分，第15名，已赛18场，距本组榜首24分。",
+        "Sunderland：17分，第16名，已赛18场，距本组榜首24分。"
+      ],
+      "impact": "Manchester United本场获得3分，Sunderland获得0分。",
+      "poster_pages": [
+        {
+          "filename": "401879188-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879188-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879188-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879188-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879191",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "score": "1–2",
+      "kickoff": "2026-12-30T11:30:00-08:00",
+      "finished": "2026-12-30T13:21:39-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham",
+      "timeline": [
+        {
+          "minute": "12'",
+          "type": "Goal",
+          "players": "Calvin Bassey",
+          "player": {
+            "id": "263110",
+            "name": "Calvin Bassey",
+            "name_zh": "卡爾文·貝西",
+            "number": "3"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Fulham 1, Arsenal 0. Calvin Bassey (Fulham) left footed shot from very close range to the bottom left corner following a corner."
+        },
+        {
+          "minute": "20'",
+          "type": "Goal",
+          "players": "Piero Hincapié",
+          "player": {
+            "id": "292062",
+            "name": "Piero Hincapié",
+            "name_zh": "皮耶罗·欣卡皮耶",
+            "number": "5",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "293236",
+            "name": "Noni Madueke",
+            "name_zh": "诺尼·马杜埃凯",
+            "number": "20"
+          },
+          "scoring": true,
+          "text": "Goal! Fulham 1, Arsenal 1. Piero Hincapié (Arsenal) left footed shot from very close range to the bottom left corner. Assisted by Noni Madueke."
+        },
+        {
+          "minute": "41'",
+          "type": "Goal",
+          "players": "Christos Tzolis",
+          "player": {
+            "id": "303793",
+            "name": "Christos Tzolis",
+            "name_zh": "克里斯托斯·佐利斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "231182",
+            "name": "Kai Havertz",
+            "name_zh": "凯·哈弗茨",
+            "number": "29",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Fulham 1, Arsenal 2. Christos Tzolis (Arsenal) left footed shot from the left side of the six yard box to the high centre of the goal. Assisted by Kai Havertz with a through ball following a fast break."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765824_1296x729_16-9.jpg",
+          "caption": "Gabriel and David Raya of Arsenal celebrate after Christos Tzolis of Arsenal scores his teamâs second goal during the Premier League 2026/27 match between Fulham and Arsenal FC at Craven Cottage on December 30, 2026 in London",
+          "credit": "(Photo by Stuart MacFarlane/Arsenal FC via Getty Images)",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879191"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Fulham",
+          "FUL"
+        ],
+        "away": [
+          "Arsenal",
+          "ARS"
+        ]
+      },
+      "team_logos": {
+        "Fulham": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "Arsenal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Fulham：13分，第18名，已赛18场，距本组榜首28分。",
+        "Arsenal：41分，第1名，已赛18场，距本组榜首0分。"
+      ],
+      "impact": "Fulham本场获得0分，Arsenal获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401879191-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879191-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879191-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879191-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879193",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "score": "0–2",
+      "kickoff": "2026-12-30T11:30:00-08:00",
+      "finished": "2026-12-30T13:29:42-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879193/afc-bournemouth-crystal-palace",
+      "timeline": [
+        {
+          "minute": "72'",
+          "type": "Goal",
+          "players": "David Brooks",
+          "player": {
+            "id": "72487",
+            "name": "David Brooks",
+            "name_zh": "",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Crystal Palace 0, Bournemouth 1. David Brooks (Bournemouth) left footed shot from the right side of the box to the bottom left corner."
+        },
+        {
+          "minute": "90'+2'",
+          "type": "Penalty - Scored",
+          "players": "Justin Kluivert",
+          "player": {
+            "id": "245916",
+            "name": "Justin Kluivert",
+            "name_zh": "贾斯汀·克鲁伊维特",
+            "number": "19",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Crystal Palace 0, Bournemouth 2. Justin Kluivert (Bournemouth) converts the penalty with a right footed shot to the bottom right corner."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765819_1296x729_16-9.jpg",
+          "caption": "David Brooks of Bournemouth celebrates after scoring to make it 1-0 during the Premier League 2026/27 match between Crystal Palace FC and AFC Bournemouth",
+          "credit": "Getty",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879193"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "C Palace",
+          "CRY"
+        ],
+        "away": [
+          "Bournemouth",
+          "BOU"
+        ]
+      },
+      "team_logos": {
+        "Crystal Palace": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "AFC Bournemouth": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Crystal Palace：13分，第19名，已赛18场，距本组榜首28分。",
+        "AFC Bournemouth：26分，第10名，已赛18场，距本组榜首15分。"
+      ],
+      "impact": "Crystal Palace本场获得0分，AFC Bournemouth获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401879193-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879193-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879193-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879193-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879189",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "score": "0–4",
+      "kickoff": "2026-12-30T12:15:00-08:00",
+      "finished": "2026-12-30T14:06:25-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879189/chelsea-ipswich-town",
+      "timeline": [
+        {
+          "minute": "37'",
+          "type": "Goal - Header",
+          "players": "Moisés Caicedo",
+          "player": {
+            "id": "289877",
+            "name": "Moisés Caicedo",
+            "name_zh": "莫伊塞斯·凯塞多",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "308947",
+            "name": "Malo Gusto",
+            "name_zh": "马洛·古斯托",
+            "number": "27"
+          },
+          "scoring": true,
+          "text": "Goal! Ipswich Town 0, Chelsea 1. Moisés Caicedo (Chelsea) header from the centre of the box to the bottom right corner. Assisted by Malo Gusto with a cross following a corner."
+        },
+        {
+          "minute": "50'",
+          "type": "Goal",
+          "players": "Moisés Caicedo",
+          "player": {
+            "id": "289877",
+            "name": "Moisés Caicedo",
+            "name_zh": "莫伊塞斯·凯塞多",
+            "number": "25",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "265653",
+            "name": "Morgan Rogers",
+            "name_zh": "摩根·罗杰斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
+          },
+          "scoring": true,
+          "text": "Goal! Ipswich Town 0, Chelsea 2. Moisés Caicedo (Chelsea) right footed shot from the centre of the box to the centre of the goal. Assisted by Morgan Rogers following a corner."
+        },
+        {
+          "minute": "78'",
+          "type": "Goal",
+          "players": "Morgan Rogers",
+          "player": {
+            "id": "265653",
+            "name": "Morgan Rogers",
+            "name_zh": "摩根·罗杰斯",
+            "number": "17",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Ipswich Town 0, Chelsea 3. Morgan Rogers (Chelsea) right footed shot from the left side of the box to the top right corner. Assisted by Roméo Lavia."
+        },
+        {
+          "minute": "83'",
+          "type": "Goal - Header",
+          "players": "João Pedro",
+          "player": {
+            "id": "284960",
+            "name": "João Pedro",
+            "name_zh": "",
+            "number": "9"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Ipswich Town 0, Chelsea 4. João Pedro (Chelsea) header from the right side of the six yard box to the high centre of the goal following a set piece situation."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765849_1296x729_16-9.jpg",
+          "caption": "Morgan Rogers of Chelsea celebrates scoring his teamâs third goal with Maxence Lacroix during the Premier League 2026/27 match between Ipswich Town and Chelsea FC at Portman Road on December 30, 2026 in Ipswich, England.",
+          "credit": "(Photo by Julian Finney/Getty Images)",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879189"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Ipswich",
+          "IPS"
+        ],
+        "away": [
+          "Chelsea",
+          "CHE"
+        ]
+      },
+      "team_logos": {
+        "Ipswich Town": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "Chelsea": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Ipswich Town：13分，第20名，已赛18场，距本组榜首28分。",
+        "Chelsea：29分，第7名，已赛18场，距本组榜首12分。"
+      ],
+      "impact": "Ipswich Town本场获得0分，Chelsea获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401879189-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879189-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879189-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879189-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    },
+    {
+      "id": "401879194",
+      "league": "英超",
+      "slug": "eng.1",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "score": "2–5",
+      "kickoff": "2026-12-30T12:15:00-08:00",
+      "finished": "2026-12-30T14:17:45-08:00",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879194/liverpool-aston-villa",
+      "timeline": [
+        {
+          "minute": "21'",
+          "type": "Goal",
+          "players": "Pau Torres",
+          "player": {
+            "id": "251100",
+            "name": "Pau Torres",
+            "name_zh": "保罗·托雷斯",
+            "number": "14",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Aston Villa 1, Liverpool 0. Pau Torres (Aston Villa) right footed shot from very close range to the bottom left corner following a corner."
+        },
+        {
+          "minute": "26'",
+          "type": "Penalty - Scored",
+          "players": "John McGinn",
+          "player": {
+            "id": "162843",
+            "name": "John McGinn",
+            "name_zh": "約翰·麥克金",
+            "number": "7"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 0. John McGinn (Aston Villa) converts the penalty with a left footed shot to the top left corner."
+        },
+        {
+          "minute": "40'",
+          "type": "Red Card",
+          "players": "Tyrone Mings",
+          "player": {
+            "id": "181312",
+            "name": "Tyrone Mings",
+            "name_zh": "",
+            "number": "5"
+          },
+          "assist": null,
+          "scoring": false,
+          "text": "Tyrone Mings (Aston Villa) is shown the red card."
+        },
+        {
+          "minute": "45'+8'",
+          "type": "Goal",
+          "players": "Trey Nyoni",
+          "player": {
+            "id": "356075",
+            "name": "Trey Nyoni",
+            "name_zh": "特雷·尼奥尼",
+            "number": "42",
+            "name_zh_kind": "transliteration"
+          },
+          "assist": {
+            "id": "303748",
+            "name": "Florian Wirtz",
+            "name_zh": "弗洛里安·维尔茨",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 1. Trey Nyoni (Liverpool) left footed shot from the left side of the box to the bottom left corner. Assisted by Florian Wirtz."
+        },
+        {
+          "minute": "62'",
+          "type": "Goal",
+          "players": "Alexis Mac Allister",
+          "player": {
+            "id": "249299",
+            "name": "Alexis Mac Allister",
+            "name_zh": "亚历克西斯·麦卡利斯特",
+            "number": "10"
+          },
+          "assist": {
+            "id": "257206",
+            "name": "Dominik Szoboszlai",
+            "name_zh": "多米尼克·索博斯洛伊",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 2. Alexis Mac Allister (Liverpool) right footed shot from very close range to the centre of the goal. Assisted by Dominik Szoboszlai with a cross.Goal confirmed following VAR Review."
+        },
+        {
+          "minute": "71'",
+          "type": "Goal",
+          "players": "Federico Chiesa",
+          "player": {
+            "id": "234306",
+            "name": "Federico Chiesa",
+            "name_zh": "",
+            "number": "14"
+          },
+          "assist": null,
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 3. Federico Chiesa (Liverpool) right footed shot from the centre of the box to the bottom right corner following a corner."
+        },
+        {
+          "minute": "87'",
+          "type": "Goal",
+          "players": "Lewis Koumas",
+          "player": {
+            "id": "350661",
+            "name": "Lewis Koumas",
+            "name_zh": "",
+            "number": "67"
+          },
+          "assist": {
+            "id": "303748",
+            "name": "Florian Wirtz",
+            "name_zh": "弗洛里安·维尔茨",
+            "number": "7"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 4. Lewis Koumas (Liverpool) right footed shot from very close range to the centre of the goal. Assisted by Florian Wirtz."
+        },
+        {
+          "minute": "89'",
+          "type": "Goal",
+          "players": "Florian Wirtz",
+          "player": {
+            "id": "303748",
+            "name": "Florian Wirtz",
+            "name_zh": "弗洛里安·维尔茨",
+            "number": "7"
+          },
+          "assist": {
+            "id": "257206",
+            "name": "Dominik Szoboszlai",
+            "name_zh": "多米尼克·索博斯洛伊",
+            "number": "8"
+          },
+          "scoring": true,
+          "text": "Goal! Aston Villa 2, Liverpool 5. Florian Wirtz (Liverpool) right footed shot from the centre of the box to the bottom left corner. Assisted by Dominik Szoboszlai."
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765850_1296x729_16-9.jpg",
+          "caption": "Federico Chiesa of Liverpool celebrates after he scores a goal to make it 2-3 during the Premier League 2026/27 match between Aston Villa FC and Liverpool FC at Villa Park on December 30, 2026 in Birmingham, England.",
+          "credit": "Catherine Ivill - AMA/Getty Images",
+          "source": "https://www.espn.com/soccer/report/_/gameId/401879194"
+        }
+      ],
+      "team_aliases": {
+        "home": [
+          "Aston Villa",
+          "AVL"
+        ],
+        "away": [
+          "Liverpool",
+          "LIV"
+        ]
+      },
+      "team_logos": {
+        "Aston Villa": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "Liverpool": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+      },
+      "highlights": [],
+      "standings": [
+        "Aston Villa：28分，第8名，已赛18场，距本组榜首13分。",
+        "Liverpool：33分，第4名，已赛18场，距本组榜首8分。"
+      ],
+      "impact": "Aston Villa本场获得0分，Liverpool获得3分。",
+      "poster_pages": [
+        {
+          "filename": "401879194-zh-en.png",
+          "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879194-zh-en.png"
+        }
+      ],
+      "poster": {
+        "filename": "401879194-zh-en.png",
+        "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/401879194-zh-en.png",
+        "width": 1080,
+        "height": 1312,
+        "image_embedded": true,
+        "team_crests_embedded": 2
+      },
+      "media_missing": []
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "league": "afc.asian.cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "afc.asian.cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "caf.nations",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "concacaf.gold",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "concacaf.nations.league",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "conmebol.america",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "eng.1",
+      "date": "20261229",
+      "count": 3
+    },
+    {
+      "league": "eng.1",
+      "date": "20261230",
+      "count": 7
+    },
+    {
+      "league": "eng.1",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "eng.charity",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "eng.fa",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "eng.league_cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "esp.1",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "esp.copa_del_rey",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "esp.super_cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.confederations",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.friendly",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.world",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.afc",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.caf",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.concacaf",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.conmebol",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.ofc",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fifa.worldq.uefa",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fra.1",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fra.coupe_de_france",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "fra.super_cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ger.1",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ger.dfb_pokal",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ger.super_cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ita.1",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ita.coppa_italia",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "ita.super_cup",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "uefa.champions",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "uefa.euro",
+      "date": "20261231",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261229",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261230",
+      "count": 0
+    },
+    {
+      "league": "uefa.nations",
+      "date": "20261231",
+      "count": 0
+    }
+  ],
+  "audit": {
+    "url": "https://www.soccerbase.com/matches/results.sd?date=2026-12-30",
+    "expected": 7,
+    "findings": [],
+    "scope": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准"
+  },
+  "coverage": "五大联赛当日UK赛果单向交叉核对；跨日及国家队/欧冠仍以主源为准",
+  "covers": [
+    {
+      "filename": "cover-2026-12-30-social-1.png",
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/cover-2026-12-30-social-1.png",
+      "matches": 7,
+      "team_crests_embedded": 14
+    }
+  ],
+  "cover": {
+    "filename": "cover-2026-12-30-social-1.png",
+    "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/cover-2026-12-30-social-1.png",
+    "matches": 7,
+    "team_crests_embedded": 14
+  },
+  "standings_charts": [
+    {
+      "url": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/standings-eng.1-1-zh-en-crests-social.png",
+      "filename": "standings-eng.1-1-zh-en-crests-social.png",
+      "league": "英超",
+      "group": "2026-27 English Premier League",
+      "source": "https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings",
+      "rows": [
+        {
+          "team": "Arsenal",
+          "team_zh": "阿森纳",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "gamesPlayed": "18",
+          "losses": "1",
+          "pointDifferential": "+15",
+          "points": "41",
+          "pointsAgainst": "16",
+          "pointsFor": "31",
+          "ties": "5",
+          "wins": "12",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "1",
+          "rankChange": "0",
+          "overall": "12-5-1"
+        },
+        {
+          "team": "Manchester City",
+          "team_zh": "曼城",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "gamesPlayed": "18",
+          "losses": "3",
+          "pointDifferential": "+12",
+          "points": "35",
+          "pointsAgainst": "22",
+          "pointsFor": "34",
+          "ties": "5",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "2",
+          "rankChange": "0",
+          "overall": "10-5-3"
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "team_zh": "布莱顿",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "gamesPlayed": "18",
+          "losses": "4",
+          "pointDifferential": "+25",
+          "points": "34",
+          "pointsAgainst": "12",
+          "pointsFor": "37",
+          "ties": "4",
+          "wins": "10",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "3",
+          "rankChange": "0",
+          "overall": "10-4-4"
+        },
+        {
+          "team": "Liverpool",
+          "team_zh": "利物浦",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "gamesPlayed": "18",
+          "losses": "3",
+          "pointDifferential": "+10",
+          "points": "33",
+          "pointsAgainst": "19",
+          "pointsFor": "29",
+          "ties": "6",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "4",
+          "rankChange": "0",
+          "overall": "9-6-3"
+        },
+        {
+          "team": "Leeds United",
+          "team_zh": "利兹联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "gamesPlayed": "18",
+          "losses": "4",
+          "pointDifferential": "+13",
+          "points": "30",
+          "pointsAgainst": "14",
+          "pointsFor": "27",
+          "ties": "6",
+          "wins": "8",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "5",
+          "rankChange": "0",
+          "overall": "8-6-4"
+        },
+        {
+          "team": "Brentford",
+          "team_zh": "布伦特福德",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "gamesPlayed": "18",
+          "losses": "3",
+          "pointDifferential": "+14",
+          "points": "29",
+          "pointsAgainst": "18",
+          "pointsFor": "32",
+          "ties": "8",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "6",
+          "rankChange": "0",
+          "overall": "7-8-3"
+        },
+        {
+          "team": "Chelsea",
+          "team_zh": "切尔西",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "gamesPlayed": "18",
+          "losses": "7",
+          "pointDifferential": "+7",
+          "points": "29",
+          "pointsAgainst": "30",
+          "pointsFor": "37",
+          "ties": "2",
+          "wins": "9",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "7",
+          "rankChange": "0",
+          "overall": "9-2-7"
+        },
+        {
+          "team": "Aston Villa",
+          "team_zh": "阿斯顿维拉",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "gamesPlayed": "18",
+          "losses": "4",
+          "pointDifferential": "+5",
+          "points": "28",
+          "pointsAgainst": "28",
+          "pointsFor": "33",
+          "ties": "7",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "8",
+          "rankChange": "0",
+          "overall": "7-7-4"
+        },
+        {
+          "team": "Newcastle United",
+          "team_zh": "纽卡斯尔联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "gamesPlayed": "18",
+          "losses": "6",
+          "pointDifferential": "+3",
+          "points": "26",
+          "pointsAgainst": "25",
+          "pointsFor": "28",
+          "ties": "5",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "9",
+          "rankChange": "0",
+          "overall": "7-5-6"
+        },
+        {
+          "team": "AFC Bournemouth",
+          "team_zh": "伯恩茅斯",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "gamesPlayed": "18",
+          "losses": "6",
+          "pointDifferential": "+1",
+          "points": "26",
+          "pointsAgainst": "23",
+          "pointsFor": "24",
+          "ties": "5",
+          "wins": "7",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "10",
+          "rankChange": "0",
+          "overall": "7-5-6"
+        },
+        {
+          "team": "Hull City",
+          "team_zh": "赫尔城",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "gamesPlayed": "18",
+          "losses": "5",
+          "pointDifferential": "+1",
+          "points": "25",
+          "pointsAgainst": "22",
+          "pointsFor": "23",
+          "ties": "7",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "11",
+          "rankChange": "0",
+          "overall": "6-7-5"
+        },
+        {
+          "team": "Tottenham Hotspur",
+          "team_zh": "托特纳姆热刺",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "gamesPlayed": "18",
+          "losses": "6",
+          "pointDifferential": "+1",
+          "points": "24",
+          "pointsAgainst": "18",
+          "pointsFor": "19",
+          "ties": "6",
+          "wins": "6",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "12",
+          "rankChange": "0",
+          "overall": "6-6-6"
+        },
+        {
+          "team": "Nottingham Forest",
+          "team_zh": "诺丁汉森林",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "gamesPlayed": "18",
+          "losses": "7",
+          "pointDifferential": "-6",
+          "points": "19",
+          "pointsAgainst": "25",
+          "pointsFor": "19",
+          "ties": "7",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "13",
+          "rankChange": "0",
+          "overall": "4-7-7"
+        },
+        {
+          "team": "Everton",
+          "team_zh": "埃弗顿",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "gamesPlayed": "18",
+          "losses": "7",
+          "pointDifferential": "-7",
+          "points": "19",
+          "pointsAgainst": "25",
+          "pointsFor": "18",
+          "ties": "7",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "14",
+          "rankChange": "0",
+          "overall": "4-7-7"
+        },
+        {
+          "team": "Manchester United",
+          "team_zh": "曼联",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "gamesPlayed": "18",
+          "losses": "9",
+          "pointDifferential": "-10",
+          "points": "17",
+          "pointsAgainst": "35",
+          "pointsFor": "25",
+          "ties": "5",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "15",
+          "rankChange": "0",
+          "overall": "4-5-9"
+        },
+        {
+          "team": "Sunderland",
+          "team_zh": "桑德兰",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "gamesPlayed": "18",
+          "losses": "9",
+          "pointDifferential": "-11",
+          "points": "17",
+          "pointsAgainst": "27",
+          "pointsFor": "16",
+          "ties": "5",
+          "wins": "4",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "16",
+          "rankChange": "0",
+          "overall": "4-5-9"
+        },
+        {
+          "team": "Coventry City",
+          "team_zh": "考文垂",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "gamesPlayed": "18",
+          "losses": "12",
+          "pointDifferential": "-21",
+          "points": "16",
+          "pointsAgainst": "40",
+          "pointsFor": "19",
+          "ties": "1",
+          "wins": "5",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "17",
+          "rankChange": "0",
+          "overall": "5-1-12"
+        },
+        {
+          "team": "Fulham",
+          "team_zh": "富勒姆",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "gamesPlayed": "18",
+          "losses": "9",
+          "pointDifferential": "-13",
+          "points": "13",
+          "pointsAgainst": "29",
+          "pointsFor": "16",
+          "ties": "7",
+          "wins": "2",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "18",
+          "rankChange": "0",
+          "overall": "2-7-9"
+        },
+        {
+          "team": "Crystal Palace",
+          "team_zh": "水晶宫",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "gamesPlayed": "18",
+          "losses": "11",
+          "pointDifferential": "-18",
+          "points": "13",
+          "pointsAgainst": "41",
+          "pointsFor": "23",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "19",
+          "rankChange": "0",
+          "overall": "3-4-11"
+        },
+        {
+          "team": "Ipswich Town",
+          "team_zh": "伊普斯维奇",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "gamesPlayed": "18",
+          "losses": "11",
+          "pointDifferential": "-21",
+          "points": "13",
+          "pointsAgainst": "39",
+          "pointsFor": "18",
+          "ties": "4",
+          "wins": "3",
+          "advanced": "0",
+          "deductions": "",
+          "ppg": "0",
+          "rank": "20",
+          "rankChange": "0",
+          "overall": "3-4-11"
+        }
+      ],
+      "bilingual_complete": true,
+      "logos_complete": true
+    }
+  ],
+  "poster_bundle": "https://tiffanyx22.github.io/football-daily/posters/2026-12-30/football-2026-12-30-social.zip",
+  "media_status": "pending"
+}
