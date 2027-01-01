@@ -1,0 +1,12 @@
+{
+  "401879182": {
+    "at": "2027-01-01T22:44:23.830722+00:00",
+    "kickoff": "2027-01-01T20:00Z",
+    "score": [
+      "3",
+      "1"
+    ],
+    "slug": "eng.1",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879182"
+  }
+}
