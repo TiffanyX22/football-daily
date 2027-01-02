@@ -14,5 +14,12 @@
       "72487": "David Brooks",
       "284960": "João Pedro"
     }
+  },
+  "daily:2027-01-01": {
+    "kind": "daily",
+    "day": "2027-01-01",
+    "players": {
+      "302162": "Charly Alcaraz"
+    }
   }
 }
