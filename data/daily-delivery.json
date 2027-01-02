@@ -774,11 +774,12 @@
     "strict": false,
     "last_attempt": "2027-01-01T16:17:49.678454-08:00",
     "delay_notice": {
-      "status": "reserved",
+      "status": "sent",
       "reserved_at": "2027-01-01T16:18:14.531472-08:00",
       "missing": [
         "利兹联 / Leeds United vs 埃弗顿 / Everton：缺球员中文名：Charly Alcaraz"
-      ]
+      ],
+      "sent_at": "2027-01-01T16:18:16.554540-08:00"
     }
   }
 }
